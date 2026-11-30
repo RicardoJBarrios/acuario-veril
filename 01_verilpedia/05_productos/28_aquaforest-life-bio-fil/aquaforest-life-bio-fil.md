@@ -31,7 +31,9 @@ Fuentes: [ficha comercial][af] y [guía de conservación tras la apertura][apert
 ## Aplicación a Veril
 
 El [19 de noviembre se registró la compra](../../../04_operaciones/2026/11/2026-11-19.md#compra-de-productos)
-de **1200 ml**, con caducidad **02/2028**. La caducidad impresa y la
+de **1200 ml**, con caducidad **02/2028**. El **30 de noviembre de 2026**,
+el propietario comunicó que añadió **190 ml** dentro de un calcetín colgado
+en la tercera cámara de Veril. La caducidad impresa y la
 recomendación de 90 días desde la apertura son referencias distintas.
 Si se abre el envase, la fecha de apertura permite calcular el plazo.
 
@@ -43,14 +45,9 @@ producto no establece su instalación ni un cambio de configuración.
 [Seguimiento del ciclado](../../../03_pendientes/ciclado/README.md) ·
 [Base del ensayo](../../../03_pendientes/ciclado/01_plan.md)
 
-Si se decide usarlo, el papel que tendría en Veril es **refuerzo de la
-filtración existente durante la maduración**. La opción a valorar sería
-añadirlo junto a los medios existentes en un hueco sumergido con paso real
-de agua, sin apretar el material ni comprometer la circulación o el acceso
-para limpiar. C1 es un punto a inspeccionar por su uso actual como cámara
-biológica. La disponibilidad de espacio y el paso de agua deben
-comprobarse allí antes de elegir la posición. La ficha comercial contempla
-también su uso en acuarios ya en marcha. El [método Kickstart](../../06_procesos/07_metodo-aquaforest.md)
+En Veril se comunicó su incorporación como **refuerzo de la filtración
+existente durante la maduración**. La ficha comercial contempla su uso en
+acuarios ya en marcha. El [método Kickstart](../../06_procesos/07_metodo-aquaforest.md)
 es una aplicación distinta y más amplia.
 
 | Cálculo para Veril | Resultado |
@@ -60,9 +57,9 @@ es una aplicación distinta y más amplia.
 | Comparación con el envase | **1200 ml** equivalen a **6,4 veces** esa referencia |
 | Renovación según la pauta comercial, si se colocasen 190 ml | Aproximadamente **19–38 ml** cada seis semanas |
 
-Estas cifras sirven para dimensionar la opción. El plan de maduración es
-la autoridad para decidir si se añade, cuánto y dónde. La renovación
-comercial tampoco constituye una pauta adoptada para Veril.
+La cantidad comunicada para Veril, **190 ml**, coincide aproximadamente con
+el escalado de la pauta comercial a 75 L. La renovación comercial no
+constituye una pauta adoptada para Veril.
 [Plan de maduración](../../../03_pendientes/maduracion/01_plan.md)
 
 ## Resultado que cabe esperar
@@ -79,7 +76,8 @@ comercial tampoco constituye una pauta adoptada para Veril.
 - **Maduración:** disponer de más superficie biológica puede ser útil
   como margen ante futuras entradas de carga. El volumen de medio no
   permite predecir cuántos animales puede sostener el acuario ni cuándo.
-- **Seguimiento:** si se instala, registrar fecha, cantidad y cámara.
+- **Seguimiento:** se registraron la fecha, cantidad y cámara de la
+  incorporación en Veril.
   Comparar amonio y nitrito con lecturas anteriores y anotar cambios de
   agua u otras incorporaciones que coincidan. Observar también que el
   medio permanece sumergido y que no se acumula detrito. La incorporación

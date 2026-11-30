@@ -42,6 +42,7 @@ y aceptación pertenecen a `02_configuracion/`, a los planes y a las operaciones
 - [SONOFF SNZB-05P](sonoff-snzb-05p/sonoff-snzb-05p.md)
 - [Excellux ZG-109TDS](zigbee-7-en-1-monitor-calidad-agua/excellux-zg-109tds.md)
 - [Termómetro de cristal ICA KA21](termometro-cristal-ica-ka21/termometro-cristal-ica-ka21.md)
+- [ICA Temperamatic Pro 100 W](ica-temperamatic-pro-100w/ica-temperamatic-pro-100w.md): termocalentador para agua dulce y salada
 
 ## Integraciones
 

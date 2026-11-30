@@ -16,5 +16,6 @@ La operación es una capa transversal, no una octava dimensión ni una fase post
 - [Cambios de agua](01_cambios-agua.md): preparación, comprobación, registro y contribución del agua nueva
 - [Plan transversal de medición y selección de tests](02_medicion-y-tests.md): métodos, instrumentos y criterios de elección aplicables a todas las fases
 - [Rellenado de resina DI](03_rellenado-resina-di.md): carga, enjuague, comprobación y renovación de las dos carcasas T33
+- [Revisión de Aquaforest Life Bio Fil](../../01_verilpedia/05_productos/28_aquaforest-life-bio-fil/aquaforest-life-bio-fil.md): valorar la renovación del 10–20 % del medio el **11 de enero de 2027**, seis semanas después de la incorporación del 30 de noviembre de 2026. Para los 190 ml colocados, equivale a aproximadamente **19–38 ml**. Es una fecha de revisión basada en la recomendación del fabricante.
 
 Los procedimientos recurrentes de mantenimiento, seguimiento e incidencias se añadirán aquí cuando estén definidos.

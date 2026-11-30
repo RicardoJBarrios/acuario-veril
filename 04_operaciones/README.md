@@ -74,3 +74,4 @@ Este directorio es el diario de actuaciones y observaciones de Veril. Cada día 
 - [26 de noviembre: adición de aproximadamente 70 ml de fitoplancton](2026/11/2026-11-26.md)
 - [27 de noviembre: adición de aproximadamente 70 ml de fitoplancton](2026/11/2026-11-27.md)
 - [28 de noviembre: medición de parámetros y observaciones de copépodos, biofilm y algas](2026/11/2026-11-28.md)
+- [30 de noviembre: incorporación de biobolas, Life Bio Fil y FritzZyme 9; colocación y ajuste del termocalentador](2026/11/2026-11-30.md)
