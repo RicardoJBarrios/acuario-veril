@@ -79,3 +79,4 @@ Este directorio es el diario de actuaciones y observaciones de Veril. Cada día 
 ### Diciembre de 2026
 
 - [1 de diciembre: adición de 50 ml de fitoplancton y temperatura del agua](2026/12/2026-12-01.md)
+- [2 de diciembre: adición de aproximadamente 50 ml de fitoplancton, limpieza de cristales y temperatura del agua](2026/12/2026-12-02.md)
