@@ -28,3 +28,9 @@ reconstruidos son ilustrativos.
 
 Render basado en dos fotografías del 19 de noviembre. Sus detalles
 reconstruidos son ilustrativos.
+
+- [Vista frontal de referencia del perfil B con valores PPFD](frontal-par.png) · [vista frontal del acuario](frontal.png)
+- [Vista superior de referencia del perfil B con valores PPFD](superior-par.png) · [vista superior del acuario](superior.png)
+
+Las vistas del perfil B representan la distribución aproximada de referencia
+descrita en el [plan de iluminación por etapas](../03_pendientes/maduracion/05_plan-iluminacion.md).

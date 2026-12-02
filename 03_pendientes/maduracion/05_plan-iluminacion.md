@@ -96,6 +96,21 @@ puntos muestreados. A dio un 6,5 % menos que el alto y B un 8 % más. En A,
 siete puntos quedaron entre −5 y 0 respecto al alto. En B, seis quedaron
 iguales y la cima pasó de 100 a 130, el máximo observado.
 
+### Vista frontal del perfil B
+
+![Vista frontal del perfil B con el PPFD de referencia por zonas](../../../05_multimedia/frontal-par.png)
+
+La vista frontal muestra el perfil B sobre el acuario, con los valores
+de PPFD de referencia aproximados en las superficies medibles del
+hardscape y la arena.
+
+### Vista superior del perfil B
+
+![Vista superior del perfil B con el PPFD de referencia por zonas](../../../05_multimedia/superior-par.png)
+
+La vista superior muestra la distribución del perfil B sobre la composición
+de roca y sustrato.
+
 ### PPFD de referencia para Veril
 
 Para interpretar el mapa y planificar ubicaciones se usa el **PPFD de
