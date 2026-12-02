@@ -6,49 +6,42 @@
   </a>
 </div>
 
-Veril es un **nano reef de arrecife mixto de aproximadamente 75 litros (20 US gallons)**, pensado para mantener peces, corales e invertebrados en una urna AIO. Como referencia práctica, se estiman **unos 60 litros en el display** y **75 litros en el sistema completo**, incluido el compartimento técnico. Son cifras aproximadas para describir la escala del acuario, no mediciones exactas del volumen neto.
+Veril es un **nano reef de arrecife mixto de aproximadamente 75 litros (20 US gallons)**, pensado para mantener peces, corales e invertebrados en una urna AIO. Como referencia práctica, se estiman **unos 60 litros en el display** y **75 litros en el sistema completo**, incluido el compartimento técnico.
 
 <div align="center">
   <img src="05_multimedia/2026-11-20-acuario-iluminacion-azul.jpg" alt="Veril con la iluminación azul del 20 de noviembre de 2026" width="720">
 </div>
 
-Esta documentación reúne, en un único lugar, lo que voy aprendiendo, las decisiones que tomo o me vienen impuestas y, sobre todo, los motivos que hay detrás de ellas. También recoge las actuaciones que realizo, sus consecuencias, las formas de cuidar y mantener el acuario, las dificultades que a menudo no se explican al principio y las distintas fases por las que irá pasando el sistema. En conjunto, pretende ser un registro de lo que necesito aprender para mantenerlo de forma responsable.
-
-La hago pública por si la experiencia puede resultar útil a alguien y para poder ofrecer contexto cuando necesite pedir ayuda. Soy totalmente novato, así que lo que aparece aquí puede contener errores, interpretaciones incompletas o decisiones que no sean las más adecuadas. No pretendo ocultar los problemas ni presentar el proceso como más sencillo o más bonito de lo que es. Cualquier información interesante debería tomarse como punto de partida y contrastarse con fuentes fiables, documentación del fabricante y la situación real del acuario.
-
-La inteligencia artificial se ha utilizado de forma extensa tanto para investigar y contrastar información como para redactar, organizar y revisar esta documentación. Todo el contenido ha pasado por una revisión editorial y de contenido humana por mi parte, y la responsabilidad de lo que se publica es mía. Esta revisión no garantiza que no haya errores, por lo que siguen siendo necesarios el criterio propio y el contraste con fuentes competentes.
-
-Para que todo quede claramente diferenciado, la documentación separa el conocimiento general de referencia, la configuración vigente de Veril, las actuaciones que todavía están pendientes y las operaciones que ya se han ejecutado. Los prefijos numéricos orientan la lectura y cada apartado enlaza con la información más concreta cuando es necesario.
+Con esta documentación comparto el aprendizaje y la evolución del acuario Veril: sus decisiones, motivos, actuaciones y dificultades. Se publica para ayudar y dar contexto, aunque reconozco que puede contener errores y recomiendo contrastar la información, ya que se ha hecho uso de IA con revisión humana.
 
 ## Estado
 
-Retrato orientativo formado con la última información disponible para cada aspecto. Las mediciones no son simultáneas y pueden haber cambiado.
+Retrato orientativo formado con la última información disponible para cada aspecto.
 
 | Aspecto | Estado conocido |
 | --- | --- |
 | Sistema | Acuario marino AIO; **75 L** (display **60 L**). |
 | Skimmer | **Sice Shark Skimmer 300**. |
 | Bombas | **Jebao DC-650**; **Mantis Tourbon 60**. |
-| Calentador | **ICA Temperamatic Pro 100 W**. |
+| Temperatura | **ICA Temperamatic Pro 100 W**; AC habitación. |
 | Reposición | **D-D Compact ATO Gen 2**; Barril de 15 L con **RODI**. |
 | Fauna y microfauna | Copépodos *Tisbe* sp. y *Tigriopus* sp.; Stomatellas; 1 microofiura; 1 trochus; esponja. |
 | Luz | **AI Prime 16HD Reef**; [Perfil de iluminación](03_pendientes/maduracion/05_plan-iluminacion.md). |
-| Filtración | Roca **D-D Marco Coraline Rock**; Arena **AF Bio Sand**; Biobolas **Mantis Bio-Filter Sphere**; Roca madura cedida. |
-| Estado | **Maduración** desde el **18/11/2026**. |
+| Filtración | Roca **D-D Marco Coraline Rock**; Arena **AF Bio Sand**; Biobolas **Mantis Bio-Filter Sphere**; Roca madura cedida; Rocas **AF LifeBio Fil**. |
 | Temperatura del agua | **25,3 °C** (25-26 ºC). |
 | Salinidad | **1.025 SG** (33,2 ppt). |
-| Amonio (NH₃+NH₄⁺) | **0**. |
-| Nitrito (NO₂) | **0**. |
-| Nitrato (NO₃) | **25-50**. |
+| Amonio (NH₃+NH₄⁺) | **0 mg/L**. |
+| Nitrito (NO₂) | **0 mg/L**. |
+| Nitrato (NO₃) | **25-50 mg/L**. |
 | Alcalinidad (KH) | **6,7 dKH**. |
 | Calcio (Ca) | **370 mg/L**. |
-| Magnesio (Mg) | **1290 mg/L**. |
-| pH | **8**. |
-| Último cambio de agua | **12 L** con Aquaforest Reef Salt, lote **4502148**, y reposición de nivel con RO/DI el **20/11/2026**. |
+| Magnesio (Mg) | **1.290 mg/L**. |
+| pH | **8,0**. |
+| Último cambio de agua | **12 L** (20/11/2026). |
 
-Tres días después de la segunda carga, el 10 de noviembre, se registraron amonio **0** y nitrito **0,1–0**. Ambos marcaron **0** en la [ronda de cierre del 18 de noviembre](04_operaciones/2026/11/2026-11-18.md).
+El [ciclado](03_pendientes/ciclado/README.md) de Veril se desarrolló del **12/10/2026** al **18/11/2026**. Actualmente se encuentra en fase de [maduración](03_pendientes/maduracion/README.md).
 
-Los valores de química y el estado de los equipos se amplían en [Operaciones](04_operaciones/README.md), [Configuración](02_configuracion/README.md) y el [seguimiento del ciclado](03_pendientes/ciclado/README.md).
+Los valores de química y el estado de los equipos se amplían en [Operaciones](04_operaciones/README.md), [Configuración](02_configuracion/README.md), [seguimiento del ciclado](03_pendientes/ciclado/README.md) y [maduración](03_pendientes/maduracion/README.md).
 
 ## Índice
 
