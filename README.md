@@ -6,7 +6,7 @@
   </a>
 </div>
 
-Veril es un **nano reef de arrecife mixto de aproximadamente 75 litros (20 US gallons)**, pensado para mantener peces, corales e invertebrados en una urna AIO. Como referencia práctica, se estiman **unos 60 litros en el display** y **75 litros en el sistema completo**, incluido el compartimento técnico.
+Veril es un **nano reef de arrecife mixto de aproximadamente 75 litros (20 US gallons)**, pensado para mantener peces, corales e invertebrados en una urna con compartimento técnico integrado. Se estiman **60 litros en la zona visible** y **75 litros reales en todo el sistema**.
 
 <div align="center">
   <img src="05_multimedia/2026-11-20-acuario-iluminacion-azul.jpg" alt="Veril con la iluminación azul del 20 de noviembre de 2026" width="720">
@@ -16,31 +16,44 @@ Con esta documentación comparto el aprendizaje y la evolución del acuario Veri
 
 ## Estado
 
-Retrato orientativo formado con la última información disponible para cada aspecto.
+Veril está en fase de [maduración](03_pendientes/maduracion/README.md). El objetivo ahora es desarrollar una **base trófica diversa y estable**. Esto incluye favorecer el biofilm y la microfauna, como los copépodos, que forman parte de la red alimentaria del acuario. Los peces y corales forman parte del proyecto de arrecife mixto.
+
+El [ciclado](03_pendientes/ciclado/README.md) se desarrolló del **12/10/2026** al **18/11/2026**. Se hicieron dos cargas de prueba y, al cierre, los tests de amonio y nitrito marcaron **0**.
+
+He observado que las algas y el biofilm aparecen y retroceden. En la observación más reciente, los cristales, la arena y la roca estaban prácticamente limpios.
+
+### Equipo y habitantes
+
+La tabla reúne el equipo instalado, la pauta de aditivos y la fauna registrada.
 
 | Aspecto | Estado conocido |
 | --- | --- |
-| Sistema | Acuario marino AIO; **75 L** (display **60 L**). |
-| Skimmer | **Sice Shark Skimmer 300**. |
+| Espumador | **Sicce Shark Skimmer 300**. |
 | Bombas | **Jebao DC-650**; **Mantis Tourbon 60**. |
-| Temperatura | **ICA Temperamatic Pro 100 W**; AC habitación. |
-| Reposición | **D-D Compact ATO Gen 2**; Barril de 15 L con **RODI**. |
-| Fauna y microfauna | Copépodos *Tisbe* sp. y *Tigriopus* sp.; Stomatellas; 1 microofiura; 1 trochus; esponja. |
+| Control de temperatura | **ICA Temperamatic Pro 100 W** y aire acondicionado de la habitación. |
+| Reposición automática | **D-D Compact ATO Gen 2** con barril de 15 L de agua de ósmosis y desionización (RODI). |
+| Fauna y microfauna | Copépodos *Tisbe* sp. y *Tigriopus* sp., una microofiura, un caracol (posible *Trochus*), esponja y organismos del cristal sin identificar (posibles *Stomatella*). [Registro de habitantes](02_configuracion/03_biologia/04_unidades-incorporadas/README.md) |
 | Luz | **AI Prime 16HD Reef**; [Perfil de iluminación](03_pendientes/maduracion/05_plan-iluminacion.md). |
 | Filtración | Roca **D-D Marco Coraline Rock**; Arena **AF Bio Sand**; Biobolas **Mantis Bio-Filter Sphere**; Roca madura cedida; **AF LifeBio Fil**. |
 | Aditivos | **AF Life Source** (5 ml/semana). |
-| Temperatura del agua | **25,3 °C** (25-26 ºC). |
-| Salinidad | **1.025 SG** (33,2 ppt). |
-| Amonio (NH₃+NH₄⁺) | **0 mg/L**. |
-| Nitrito (NO₂) | **0 mg/L**. |
-| Nitrato (NO₃) | **25-50 mg/L**. |
-| Alcalinidad (KH) | **6,7 dKH**. |
-| Calcio (Ca) | **370 mg/L**. |
-| Magnesio (Mg) | **1.290 mg/L**. |
-| pH | **8,0**. |
-| Último cambio de agua | **20 L** (04/12/2026). |
 
-El [ciclado](03_pendientes/ciclado/README.md) de Veril se desarrolló del **12/10/2026** al **18/11/2026**. Actualmente se encuentra en fase de [maduración](03_pendientes/maduracion/README.md). La biomasa contrarresta la aparición de algas y biofilm, que aparecen y desaparecen de forma equilibrada. Actualmente, los cristales, la arena y la roca están prácticamente limpios.
+### Últimas mediciones registradas
+
+El [4 de diciembre de 2026](04_operaciones/2026/12/2026-12-04.md) se cambiaron **20 L** de agua. La química de la tabla corresponde a la ronda anterior al cambio. Quedó previsto repetir los tests cuando el agua estuviera bien mezclada. El objetivo es volver gradualmente a **35 ppt** mediante los cambios de agua.
+
+| Parámetro | Resultado registrado | Fecha |
+| --- | --- | --- |
+| Temperatura del agua | **25,3 °C** | [02/12/2026](04_operaciones/2026/12/2026-12-02.md#temperatura) |
+| Salinidad (densidad relativa) | **1,025 SG** | 28/11/2026 |
+| Amoniaco (NH₃) | **0 mg/L** | 28/11/2026 |
+| Nitrito (NO₂) | **0 mg/L** | 28/11/2026 |
+| Nitrato (NO₃) | **50 mg/L** | 28/11/2026 |
+| Alcalinidad (KH) | **6,7 dKH** | 28/11/2026 |
+| Calcio (Ca) | **370 mg/L** | 28/11/2026 |
+| Magnesio (Mg) | **1.290 mg/L** | 28/11/2026 |
+| pH | **8,0** | 28/11/2026 |
+
+[Registro de la ronda de mediciones del 28 de noviembre](04_operaciones/2026/11/2026-11-28.md#medición-de-parámetros).
 
 Los valores de química y el estado de los equipos se amplían en [Operaciones](04_operaciones/README.md), [Configuración](02_configuracion/README.md), [seguimiento del ciclado](03_pendientes/ciclado/README.md) y [maduración](03_pendientes/maduracion/README.md).
 
