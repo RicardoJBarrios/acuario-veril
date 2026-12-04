@@ -24,6 +24,7 @@ están en [Iluminación por etapas](05_plan-iluminacion.md).
 ## Documentos
 
 - [Iluminación por etapas](05_plan-iluminacion.md): mapa de PPFD, dosis diaria y criterios para preparar los primeros corales.
+- [Ubicación de corales](06_plan-ubicacion-corales.md): opciones principales y alternativas por zona, condicionadas al PPFD y la corriente en cada soporte.
 
 - [Plan de maduración](01_plan.md): entrada en la fase, seguimiento y condiciones para avanzar.
 - [Equipo de limpieza](02_plan-equipo-limpieza.md): secuencia por recurso, capacidad de consumo, recepción y alimentación posterior.
