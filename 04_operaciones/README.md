@@ -82,3 +82,4 @@ Este directorio es el diario de actuaciones y observaciones de Veril. Cada día 
 - [2 de diciembre: adición de aproximadamente 50 ml de fitoplancton, limpieza de cristales y temperatura del agua](2026/12/2026-12-02.md)
 - [3 de diciembre: compra y colocación de un imán limpiacristales y compra de Life Source y fitoplancton](2026/12/2026-12-03.md)
 - [4 de diciembre: cambio de agua y adiciones](2026/12/2026-12-04.md)
+- [5 de diciembre: mediciones, adición de fitoplancton, activación del skimmer y limpieza del filtro de entrada](2026/12/2026-12-05.md)

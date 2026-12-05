@@ -39,21 +39,21 @@ La tabla reúne el equipo instalado, la pauta de aditivos y la fauna registrada.
 
 ### Últimas mediciones registradas
 
-El [4 de diciembre de 2026](04_operaciones/2026/12/2026-12-04.md) se cambiaron **20 L** de agua. La química de la tabla corresponde a la ronda anterior al cambio. Quedó previsto repetir los tests cuando el agua estuviera bien mezclada. El objetivo es volver gradualmente a **35 ppt** mediante los cambios de agua.
+El [4 de diciembre de 2026](04_operaciones/2026/12/2026-12-04.md) se cambiaron **20 L** de agua. Las mediciones más recientes son las comunicadas el [5 de diciembre](04_operaciones/2026/12/2026-12-05.md#medición-de-parámetros). El objetivo es volver gradualmente a **35 ppt** mediante los cambios de agua.
 
-| Parámetro | Resultado registrado | Fecha |
+| Parámetro | Resultado comunicado | Fecha |
 | --- | --- | --- |
-| Temperatura del agua | **25,3 °C** | [02/12/2026](04_operaciones/2026/12/2026-12-02.md#temperatura) |
-| Salinidad (densidad relativa) | **1,025 SG** | 28/11/2026 |
-| Amoniaco (NH₃) | **0 mg/L** | 28/11/2026 |
-| Nitrito (NO₂) | **0 mg/L** | 28/11/2026 |
-| Nitrato (NO₃) | **50 mg/L** | 28/11/2026 |
-| Alcalinidad (KH) | **6,7 dKH** | 28/11/2026 |
-| Calcio (Ca) | **370 mg/L** | 28/11/2026 |
-| Magnesio (Mg) | **1.290 mg/L** | 28/11/2026 |
-| pH | **8,0** | 28/11/2026 |
+| Temperatura del agua | **25,2 °C** | 05/12/2026 |
+| Salinidad | Aproximadamente **1.026 SG** o cerca de **34 ppt** | 05/12/2026 |
+| Amoniaco (NH₃) | **0 mg/L** | 05/12/2026 |
+| Nitrito (NO₂) | **0 mg/L** | 05/12/2026 |
+| Nitrato (NO₃) | **25 mg/L** | 05/12/2026 |
+| Alcalinidad (KH) | **6,1 dKH** (jeringa: **0,6**) | 05/12/2026 |
+| Calcio (Ca) | **400 mg/L** (jeringa: **0,2**) | 05/12/2026 |
+| Magnesio (Mg) | **1.380 mg/L** (jeringa: **0,08**) | 05/12/2026 |
+| pH | **8,0** | 05/12/2026 |
 
-[Registro de la ronda de mediciones del 28 de noviembre](04_operaciones/2026/11/2026-11-28.md#medición-de-parámetros).
+[Registro de la ronda de mediciones del 5 de diciembre](04_operaciones/2026/12/2026-12-05.md#medición-de-parámetros).
 
 Los valores de química y el estado de los equipos se amplían en [Operaciones](04_operaciones/README.md), [Configuración](02_configuracion/README.md), [seguimiento del ciclado](03_pendientes/ciclado/README.md) y [maduración](03_pendientes/maduracion/README.md).
 

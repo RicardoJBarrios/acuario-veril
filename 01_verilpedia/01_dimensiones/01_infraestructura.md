@@ -2,13 +2,9 @@
 
 ## Qué es
 
-Esta dimensión de infraestructura se centra en un acuario AIO (*All-in-One*), que es una urna en la que el espacio visible de exhibición y el compartimento técnico forman una única unidad física. El agua sale del display hacia una o varias cámaras integradas, atraviesa los equipos o medios previstos y retorna al display sin depender de un sump inferior externo.
+La dimensión de infraestructura describe un acuario AIO, donde el display y el compartimento técnico lateral forman una sola unidad y el agua vuelve al display sin un sump externo.
 
-Esta dimensión de infraestructura se concreta en un acuario AIO de pequeño volumen con el compartimento técnico integrado en uno de los laterales de la urna. El concepto AIO se utiliza como marco general, pero el objeto principal de esta ficha es la organización física, las ventajas y las limitaciones de la disposición lateral.
-
-La dimensión de infraestructura define cómo se relacionan el espacio visible, la zona técnica, los límites de agua, los accesos y las superficies de soporte. No define por sí sola el procesamiento, la configuración biológica, la organización espacial del aquascape, el régimen de iluminación, el campo hidráulico ni los equipos concretos que deben instalarse.
-
-Los criterios generales de movimiento, renovación y transporte del agua pertenecen a la [dimensión hidráulica](03_hidraulica.md). Esta dimensión de infraestructura conserva únicamente sus consecuencias sobre niveles, retorno, parada, seguridad y acceso.
+La ficha se centra en la disposición física del compartimento técnico: espacio, niveles de agua, accesos y superficies de soporte. No determina los equipos ni la configuración biológica, hidráulica, lumínica o del aquascape. Los criterios generales de circulación se tratan en la [dimensión hidráulica](03_hidraulica.md); aquí solo se consideran sus efectos sobre seguridad, niveles, parada y acceso.
 
 La tesis de esta dimensión es:
 
