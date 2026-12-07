@@ -9,14 +9,14 @@ La composición declarada y los límites del producto pertenecen a la [ficha de 
 ## Decisiones adoptadas
 
 - Preparar el agua nueva con agua RO/DI y [Aquaforest Reef Salt](../../01_verilpedia/05_productos/02_aquaforest-reef-salt/aquaforest-reef-salt.md)
-- Tomar como referencia un cambio nominal de **10 L** y preparar el agua nueva para mantener **1,025 de densidad relativa** en Veril; la base de cálculo y la masa inicial de sal se detallan en «Base nominal para cambios y sal»
+- Hacer un cambio ordinario semanal de **7,5 L** y preparar el agua nueva para mantener **1,025 de densidad relativa** en Veril; la base de cálculo y la masa inicial de sal se detallan en «Base nominal para cambios y sal»
 - Utilizar exclusivamente agua RO/DI sin sal para reponer la evaporación mediante el [ATO seleccionado](../../01_verilpedia/04_hardware/dd-h2ocean-compact-ato/dd-h2ocean-compact-ato.md)
 - Registrar el lote de sal, la preparación y las mediciones asociadas a cada cambio
 - No utilizar un cambio de agua como sustituto de identificar una fuente, un consumo anómalo, una precipitación o un problema de procesamiento
 
 ## Decisiones pendientes
 
-- Frecuencia o condición que desencadenará un cambio
+- Condiciones que motivarán cambios extraordinarios
 - Momento y parámetros de la medición posterior en el acuario
 - Límites que obligarán a aplazar, repetir o modificar una preparación
 - Diferencia máxima admisible de temperatura y salinidad entre el agua nueva y Veril
@@ -25,13 +25,13 @@ La composición declarada y los límites del producto pertenecen a la [ficha de 
 
 ## Base nominal para cambios y sal
 
-La convención simplificada vigente de Veril es **75 L para el sistema completo** y **60 L para el display**. El cambio nominal será de **10 L**, aproximadamente el 13,3 % del sistema completo. Si en una ocasión se decide expresar un cambio como porcentaje, el cálculo será:
+La convención simplificada vigente de Veril es **75 L para el sistema completo** y **60 L para el display**. El cambio semanal será de **7,5 L**, el **10 %** del sistema completo. Si en una ocasión se decide expresar un cambio como porcentaje, el cálculo será:
 
 ```text
 Volumen del cambio (L) = 75 L × porcentaje / 100
 ```
 
-Si el cálculo se refiere solo al display, se utilizarán sus **60 L** nominales. La frecuencia o el motivo que desencadenará el cambio sigue pendiente y no se fija aquí.
+Si el cálculo se refiere solo al display, se utilizarán sus **60 L** nominales. El [plan de mantenimiento](../../04_operaciones/01_descripcion/01_mantenimiento.md#preparación-y-reposición-del-barril) detalla el objetivo de **27 L útiles** en un barril nominal de **30 L**, sujeto a calibración con los equipos instalados, y la reposición de **22,5 L cada 21 días** tras el tercer cambio. El ciclo requiere una sal compatible con el plazo de almacenamiento.
 
 La caja de Aquaforest Reef Salt del lote **4502148** indica **390 g por 10 L**
 en la fila de **1,025**. Utiliza esa cantidad como referencia inicial para el
@@ -41,16 +41,16 @@ la lectura del sistema y del volumen del cambio.
 
 ## Compra y conservación de la sal
 
-La previsión de compra usa como base provisional **390 g por cada 10 L**. No fija una frecuencia de cambio: la frecuencia y el volumen ejecutados se registrarán por separado.
+La pauta semanal de **7,5 L** equivale a **390 L al año** con 52 cambios. Para comparar con presupuestos anteriores, los escenarios siguientes usan **390 g por cada 10 L** de Aquaforest Reef Salt. A esa proporción, 390 L requerirían unos **15,2 kg**.
 
 | Escenario de planificación | Consumo calculado | Duración aproximada de 10 kg |
 | --- | ---: | ---: |
 | 10 L cada dos semanas | 10,1 kg/año | 12 meses |
 | 8 L cada semana | 16,2 kg/año | 7,4 meses |
 
-El cálculo futuro de 8 L semanales es una comparación de compra, no una modificación de la pauta actualmente adoptada de 10 L. A 390 g por 10 L, 10 kg permiten 25 cambios completos de 10 L o 32 de 8 L.
+Los escenarios de la tabla son referencias históricas de compra.
 
-Como referencia comercial puntual, el **5 de octubre de 2026** Urban Natura mostraba Aquaforest Reef Salt de 10 kg a **32,98 € y en stock**, el formato de 22 kg a **69,48 € y bajo pedido**, y la caja de 25 kg a **65,17 € y bajo pedido**. El precio por kilogramo de esas ofertas era aproximadamente 3,30 €, 3,16 € y 2,61 €, respectivamente. No se ha confirmado el coste ni la disponibilidad de envío a Tenerife; los precios pueden cambiar. La caja de 25 kg tenía el menor coste unitario anunciado, pero su disponibilidad pendiente y el mayor tiempo de almacenamiento reducen la utilidad de esa comparación. Para el inicio se considera más proporcionado el formato de **10 kg** si se mantiene disponible a un coste de envío aceptable. Cuando se confirme el ritmo semanal, se volverá a comparar el coste total entregado de 10, 22 y 25 kg; no se dará por adoptado un proveedor por esta consulta.
+Como referencia comercial puntual, el **5 de octubre de 2026** Urban Natura mostraba Aquaforest Reef Salt de 10 kg a **32,98 € y en stock**, el formato de 22 kg a **69,48 € y bajo pedido**, y la caja de 25 kg a **65,17 € y bajo pedido**. El precio por kilogramo de esas ofertas era aproximadamente 3,30 €, 3,16 € y 2,61 €, respectivamente. No se ha confirmado el coste ni la disponibilidad de envío a Tenerife; los precios pueden cambiar. La caja de 25 kg tenía el menor coste unitario anunciado, pero su disponibilidad pendiente y el mayor tiempo de almacenamiento reducen la utilidad de esa comparación. Para el inicio se considera más proporcionado el formato de **10 kg** si se mantiene disponible a un coste de envío aceptable. Al revisar la compra, se volverá a comparar el coste total entregado de 10, 22 y 25 kg; no se dará por adoptado un proveedor por esta consulta.
 
 Aquaforest recomienda guardar la sal seca y en lugar oscuro. Su guía de productos advierte que las sales pueden separarse por tamaño de grano durante el transporte y recomienda rodar el cubo después del envío. Antes de usar un lote recién transportado, se homogeneizará el contenido seco dentro del envase cerrado cuando su formato lo permita, sin abrirlo en un lugar húmedo. Después de cada uso se cerrará de nuevo y se evitará la entrada de agua. El agua ya disuelta del envase comprado se utilizará dentro de los cinco días indicados en su caja; la sal seca sobrante no se confundirá con agua preparada ni se le asignará una caducidad que la documentación consultada no establece.
 
@@ -157,7 +157,7 @@ Fritz menciona los cambios de agua, la incorporación de nuevos peces, la limpie
 
 En Veril, un cambio de agua rutinario por sí solo **no será motivo para dosificar FritzZyme 9**. Tras introducir peces u otra fauna que aumente la carga biológica, se vigilarán amoniaco y nitrito; se reservará el producto para una necesidad concreta de refuerzo del biofiltro. La misma condición se aplicará después de una intervención que pueda reducir significativamente la población bacteriana. Durante el ciclado sin peces prevalecen las dosis y el procedimiento del [plan de ciclado](../ciclado/01_plan.md).
 
-Para un sistema establecido, Fritz publica **30 ml por cada 19 L**. El cálculo se hace sobre el volumen total del sistema, no solo sobre los 10 L cambiados ni sobre el volumen de animales incorporados. Con la base nominal de **75 L**, corresponde a **aproximadamente 118 ml por aplicación**. Si se actualiza el volumen operativo, se recalculará proporcionalmente.
+Para un sistema establecido, Fritz publica **30 ml por cada 19 L**. El cálculo se hace sobre el volumen total del sistema, no solo sobre los litros cambiados ni sobre el volumen de animales incorporados. Con la base nominal de **75 L**, corresponde a **aproximadamente 118 ml por aplicación**. Si se actualiza el volumen operativo, se recalculará proporcionalmente.
 
 Fritz indica mantener apagados el skimmer y los esterilizadores UV durante al menos **cinco días** después de la aplicación y mantener flujo o aireación adecuados. Como esta condición interrumpe el funcionamiento normal del skimmer de Veril, no se dosificará preventivamente: solo se valorará una aplicación si existe una necesidad concreta de refuerzo y se puede cumplir el periodo de apagado de forma segura. Si no es viable, se mantendrá la vigilancia de amoniaco y nitrito y no se usará el producto. La dosis, las condiciones y los límites del producto se detallan en la [ficha de FritzZyme 9](../../01_verilpedia/05_productos/09_fritzzyme-9/fritzzyme-9.md).
 

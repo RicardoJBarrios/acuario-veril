@@ -164,7 +164,7 @@ El número y la alimentación se revisan conforme al [módulo de limpieza](../..
 
 La rutina incluirá:
 
-- Cambios de agua según el [procedimiento vigente](../../../03_pendientes/operacion-recurrente/01_cambios-agua.md), que adopta **10 L** sobre los **75 L nominales**; la propuesta inicial de este escenario era de **7–8 L semanales**, ajustados al volumen neto, consumo y mediciones
+- Cambios de agua según el [procedimiento vigente](../../../03_pendientes/operacion-recurrente/01_cambios-agua.md), que adopta **7,5 L semanales** sobre los **75 L nominales**; la propuesta inicial de este escenario era de **7–8 L semanales**, ajustados al volumen neto, consumo y mediciones
 - Sifonado por sectores sin desmontar el paisaje
 - Limpieza de cristales y equipos antes de que la alga coralina, el GSP o la *Clavularia* bloqueen el acceso
 - Poda del GSP y la *Clavularia* antes de que formen viseras o alcancen superficies no previstas; en la isla, la poda se realizará retirando la pieza cuando sea necesario

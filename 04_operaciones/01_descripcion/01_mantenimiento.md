@@ -11,22 +11,43 @@
 
 ## Mantenimiento semanal
 
-### El día anterior
+### Preparación y reposición del barril
 
-Preparar el **agua de cambio**. Si ya está preparada, comprobar su estado, temperatura y salinidad.
+El barril de **30 L nominales** tendrá un objetivo inicial de **27 L útiles**,
+con **3 L de margen nominal**. Calibrar las marcas con los equipos instalados
+antes de usarlo y comprobar el nivel mínimo de la bomba y la inmersión del
+calentador con 12 L.
 
-1. Comprobar la limpieza del recipiente y los equipos.
-2. Comprobar que el agua RO/DI tiene 0 ppm de TDS.
-3. Llenar el recipiente con 10 L de agua RO/DI.
-4. Activar la bomba de circulación.
-5. Activar el calentador y ajustar a 25 °C.
-6. Agregar aproximadamente 370–400 g de Tropic Marin Pro-Reef Salt hasta alcanzar 35 ppt.
-7. Esperar hasta su completa disolución.
-8. Comprobar la temperatura, salinidad y alcalinidad.
-9. Ajustar los parámetros si procede.
-10. Mantener el recipiente tapado.
+| Momento | Antes del cambio | Después del cambio |
+| --- | ---: | ---: |
+| Llenado inicial | 27 L | |
+| Semana 1 | 27 L | 19,5 L |
+| Semana 2 | 19,5 L | 12 L |
+| Semana 3 | 12 L | 4,5 L |
 
-Durante las primeras semanas de utilización de la sal, o cuando se estrene un lote, comprobar también el calcio y el magnesio.
+Después del tercer cambio, reponer **22,5 L de agua salada** hasta la marca de
+27 L y circular durante **8 horas**. Preparar con RO/DI comprobada, registrar
+la sal y el lote, y verificar claridad, salinidad y KH tras homogeneizar.
+La referencia vigente para el agua de cambio es **1,025 de densidad relativa**,
+según la [química de Veril](../../02_configuracion/01_dimensiones/05_quimica.md).
+Medir también Ca y Mg durante las primeras semanas de uso de la sal y al
+estrenar lote. Mantener el barril tapado, con bomba y calentador apagados
+durante el almacenamiento.
+
+La reposición cada **21 días** renueva el **83,3 %** del barril y conserva
+**4,5 L de reserva nominal**. Con 52 cambios semanales se consumen **390 L**
+al año y se hacen **17–18 reposiciones**, además del llenado inicial cuando
+se pone en marcha. Aplicar este ciclo con una sal apta para el almacenamiento
+previsto, como Pro-Reef. La etiqueta del lote Aquaforest 4502148 limita el
+agua preparada a cinco días.
+
+### Antes de cada cambio
+
+Homogeneizar el agua almacenada, calentarla hasta aproximarla a la temperatura
+del acuario y comprobar claridad, salinidad y alcalinidad. Encender el
+calentador solo con **27, 19,5 o 12 L**, una vez comprobada su inmersión.
+Apagarlo con antelación y dejarlo enfriar sumergido antes de extraer agua.
+Mantener apagado el calentador con los **4,5 L** residuales.
 
 ### El día del cambio
 
@@ -63,10 +84,10 @@ El cambio se realiza después de que se apaguen las luces del acuario.
 2. Desactivar el calentador y dejar que se enfríe.
 3. Desactivar el skimmer.
 4. Desactivar la bomba de retorno y la de movimiento.
-5. Retirar 10 L de Veril (13,33 % de 75 L), aprovechando para sifonar las acumulaciones de detritos.
+5. Retirar 7,5 L de Veril (10 % de 75 L nominales), aprovechando para sifonar las acumulaciones de detritos.
 6. Renovar 20 mL de **AF Life Bio Fil**, si corresponde (cada 6 semanas).
 7. Desconectar los equipos del recipiente de agua de cambio.
-8. Introducir lentamente 10 L de agua nueva.
+8. Introducir lentamente 7,5 L de agua nueva.
 9. Activar las bombas de retorno y movimiento.
 10. Comprobar los niveles de agua del display y del sump.
 11. Activar el calentador, comprobando que está sumergido.
@@ -148,6 +169,7 @@ Priorizar la estabilidad de los parámetros frente a la consecución de valores 
 
 ## Mantenimiento trimestral
 
+- Realizar una limpieza integral del barril de agua salada y sus equipos, con frecuencia trimestral inicial.
 - Realizar una limpieza profunda de las bombas.
 - Realizar una limpieza profunda del skimmer.
 - Comprobar el funcionamiento y autonomía de los SAI.
@@ -166,7 +188,7 @@ Escalonar la limpieza de los equipos para preservar las colonias bacterianas.
 
 | Producto | Dosis | Frecuencia |
 |---|---:|---|
-| Tropic Marin Pro-Reef Salt | 370–400 g aprox. | Semanal |
+| Tropic Marin Pro-Reef Salt | Según el volumen preparado y la salinidad medida | Llenado inicial y reposición cada 21 días |
 | Fitoplancton vivo | 3 mL | Diaria |
 | AF Life Source | 5 mL | Semanal |
 | Tropic Marin Nitribiotic | 0,4 mL | Semanal |

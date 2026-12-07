@@ -280,8 +280,7 @@ refrigerado no son el procedimiento doméstico de este plan.
 El equipo complementa el sifonado y la retirada física de materia. Se mantiene
 el [procedimiento de cambios de agua](../operacion-recurrente/01_cambios-agua.md):
 cuando se sifona, el volumen retirado se repone con agua nueva preparada, no
-con el agua sucia. La referencia de TFP del 10 % semanal no sustituye los
-**10 L sobre 75 L nominales** ya previstos para Veril.
+con el agua sucia. La pauta ordinaria de Veril es de **7,5 L semanales sobre 75 L nominales**.
 
 La luz sigue su [configuración propia](../../02_configuracion/01_dimensiones/04_iluminacion.md).
 El método de TFP usa luz y skimmer durante el ciclado; esta adaptación no

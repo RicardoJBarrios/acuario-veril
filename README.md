@@ -34,7 +34,7 @@ La tabla reúne el equipo instalado, la pauta de aditivos y la fauna registrada.
 | Reposición automática | **D-D Compact ATO Gen 2** con barril de 15 L de agua de ósmosis y desionización (RODI). |
 | Fauna y microfauna | Copépodos *Tisbe* sp. y *Tigriopus* sp., una microofiura, un caracol (posible *Trochus*), esponja y organismos del cristal sin identificar (posibles *Stomatella*). [Registro de habitantes](02_configuracion/03_biologia/04_unidades-incorporadas/README.md) |
 | Luz | **AI Prime 16HD Reef**; [Perfil de iluminación](03_pendientes/maduracion/05_plan-iluminacion.md). |
-| Filtración | Roca **D-D Marco Coraline Rock**; Arena **AF Bio Sand**; Biobolas **Mantis Bio-Filter Sphere**; Roca madura cedida; **AF LifeBio Fil**. |
+| Filtración | Roca **D-D Marco Coraline Rock**; Arena **AF Bio Sand**; Biobolas **Mantis Bio-Filter Sphere**; Roca madura cedida; **AF Life Bio Fil**. |
 | Aditivos | **AF Life Source** (5 ml/semana). |
 
 ### Últimas mediciones registradas
