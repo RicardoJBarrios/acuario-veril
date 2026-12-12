@@ -85,3 +85,6 @@ Este directorio es el diario de actuaciones y observaciones de Veril. Cada día 
 - [5 de diciembre: mediciones, adición de fitoplancton, activación del skimmer y limpieza del filtro de entrada](2026/12/2026-12-05.md)
 - [6 de diciembre: prueba de la sal del lote 4502148 a 35 ppt](2026/12/2026-12-06.md)
 - [7 de diciembre: compra de Tropic Marin Pro-Reef y reactivo Hanna HI736-25](2026/12/2026-12-07.md)
+- [9 de diciembre: medición de alcalinidad](2026/12/2026-12-09.md)
+- [11 de diciembre: apertura del cubo de Tropic Marin Pro-Reef, preparación de agua salada a 35 ppt, cambio de 10 L y adición de AF Life Source y fitoplancton](2026/12/2026-12-11.md)
+- [12 de diciembre: medición de parámetros con Salifert y de fósforo con Hanna HI736](2026/12/2026-12-12.md)
