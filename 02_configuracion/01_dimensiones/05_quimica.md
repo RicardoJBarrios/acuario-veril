@@ -8,7 +8,7 @@ La química de Veril se seguirá mediante las [fichas de parámetros](../../01_v
 
 El agua tiene como zona preferida **25–26 °C** y como objetivo normal **24,5–26,5 °C**. Las bandas y respuestas operativas están en [Régimen térmico adoptado](../README.md#régimen-térmico-adoptado). Aquí la temperatura se interpreta como variable química y contexto de medición.
 
-El agua de reposición por evaporación será agua RO/DI mediante el [ATO seleccionado](../../01_verilpedia/04_hardware/dd-h2ocean-compact-ato/dd-h2ocean-compact-ato.md), sin añadir sal: la evaporación retira agua, no sal. El llenado inicial del ciclado utilizó agua de mar filtrada con UV de Elite Reef Kanarias. El agua nueva para los cambios posteriores se preparará con RO/DI y [Aquaforest Reef Salt](../../01_verilpedia/05_productos/02_aquaforest-reef-salt/aquaforest-reef-salt.md), según el [procedimiento operativo de cambios de agua](../../03_pendientes/operacion-recurrente/01_cambios-agua.md), para mantener el objetivo de **1,025 de densidad relativa** en Veril.
+El agua de reposición por evaporación será agua RO/DI mediante el [ATO seleccionado](../../01_verilpedia/04_hardware/dd-h2ocean-compact-ato/dd-h2ocean-compact-ato.md), sin añadir sal: la evaporación retira agua, no sal. El llenado inicial del ciclado utilizó agua de mar filtrada con UV de Elite Reef Kanarias. El agua nueva para los cambios posteriores se preparará con RO/DI y [Aquaforest Reef Salt](../../01_verilpedia/05_productos/02_aquaforest-reef-salt/aquaforest-reef-salt.md), según el [procedimiento operativo de cambios de agua](../../03_pendientes/operacion-recurrente/01_cambios-agua.md), para mantener el objetivo de **35 ppt** en Veril.
 
 Para los cálculos de cambios de agua de Veril se toma como base nominal **75 L para el sistema completo** y **60 L para el display**. Se adopta un cambio semanal de **7,5 L**, el **10 %** del sistema nominal. La cantidad inicial de sal y la verificación del agua preparada se recogen en el [procedimiento de cambios de agua](../../03_pendientes/operacion-recurrente/01_cambios-agua.md).
 
@@ -24,7 +24,7 @@ actuar se apoya en la calidad de la medida, su tendencia y la carga presente.
 
 | Parámetro | Valor o rango | Estado | Por qué se usa en Veril |
 | --- | --- | --- | --- |
-| [Salinidad](../../01_verilpedia/03_parametros/salinidad.md) | **1,025 de densidad relativa** | Objetivo adoptado | Coincide con la referencia de los proveedores del propietario y da un punto común para comparar agua preparada y agua del acuario. Mantener la misma escala y un método calibrado. |
+| [Salinidad](../../01_verilpedia/03_parametros/salinidad.md) | **35 ppt** | Objetivo adoptado | Sirve de referencia para comparar el agua preparada y la del acuario con un instrumento calibrado. |
 | [Temperatura](../../01_verilpedia/03_parametros/temperatura.md) | Preferida **25–26 °C**. Banda normal **24,5–26,5 °C** | Régimen adoptado | Conserva margen para las oscilaciones habituales y separa la zona preferida de los umbrales de actuación del control térmico. |
 | [Alcalinidad (KH)](../../01_verilpedia/03_parametros/alcalinidad.md) | Nominal **≈7 dKH**. Comparación **7–8 dKH** | Nominal del escenario y banda orientativa | El escenario ya toma 7 dKH como referencia. La banda se sitúa en el extremo bajo de los rangos habituales de arrecife y permite seguir el tampón y el consumo sin perseguir una alcalinidad alta. |
 | [pH](../../01_verilpedia/03_parametros/ph.md) | **7,8–8,4** | Banda orientativa | Da contexto al equilibrio entre alcalinidad y CO₂. Es suficientemente amplia para interpretar la oscilación diaria. Para comparar tendencias, medir a una hora similar y contrastar con KH. |
@@ -57,10 +57,9 @@ El agua de mar suministrada prepara la matriz salina, pero no inocula bacterias 
 
 ## Justificación de la salinidad objetivo
 
-El propietario adopta **1,025 de densidad relativa** como objetivo operativo
-de Veril porque es el valor de referencia de sus proveedores. La medición de
+El objetivo operativo de salinidad de Veril es **35 ppt**. La medición histórica de
 **1,025** tras el [cambio de agua del 20 de noviembre de 2026](../../04_operaciones/2026/11/2026-11-20.md#cambio-de-agua)
-queda registrada como contexto de la decisión.
+se conserva en su escala original.
 
 La referencia `S_P = 35` corresponde al ciclado y se conserva en su historial.
 Las tablas del fabricante a 33 y 35 ppt siguen siendo referencias de

@@ -35,24 +35,24 @@ La tabla reúne el equipo instalado, la pauta de aditivos y la fauna registrada.
 | Fauna y microfauna | Copépodos *Tisbe* sp. y *Tigriopus* sp., una microofiura, un caracol (posible *Trochus*), esponja y organismos del cristal sin identificar (posibles *Stomatella*). [Registro de habitantes](02_configuracion/03_biologia/04_unidades-incorporadas/README.md) |
 | Luz | **AI Prime 16HD Reef**; [Perfil de iluminación](03_pendientes/maduracion/05_plan-iluminacion.md). |
 | Filtración | Roca **D-D Marco Coraline Rock**; Arena **AF Bio Sand**; Biobolas **Mantis Bio-Filter Sphere**; Roca madura cedida; **AF Life Bio Fil**. |
-| Aditivos | **AF Life Source** (5 ml/semana). Fitoplakton (50 mL/día) |
+| Aditivos | **AF Life Source** (5 ml/semana). Fitoplakton (50 mL/día). Ambos suspendidos temporalmente |
 
 ### Últimas mediciones registradas
 
-El [11 de diciembre de 2026](04_operaciones/2026/12/2026-12-11.md#cambio-de-10-l-de-agua-a-las-1845) se cambiaron **10 L** de agua y se midió una salinidad de **35 ppt** tras el cambio. En la [ronda del 12 de diciembre](04_operaciones/2026/12/2026-12-12.md#medición-de-parámetros-del-agua) se utilizó IA y un algoritmo para afinar la lectura colorimétrica de los tests Salifert.
+| Parámetro | Resultado en Veril | Objetivo o referencia | Fecha |
+| --- | --- | --- | --- |
+| Temperatura del agua | **25 °C** | 24,5–26,5 °C | 16/12/2026 |
+| Salinidad | **35 ppt** | 35 ppt | 16/12/2026 |
+| Amoníaco y amonio (NH₃ + NH₄⁺) | **0,0 mg/L** | No detectable | 12/12/2026 |
+| Nitrito (NO₂) | **0,05 mg/L** | No detectable | 12/12/2026 |
+| Nitrato (NO₃) | **≈18 mg/L** | 5–25 mg/L | 16/12/2026 |
+| Alcalinidad (KH) | **7,3 dKH** | 7–8 dKH | 16/12/2026 |
+| Calcio (Ca) | **≈419 mg/L** | 380–450 mg/L | 16/12/2026 |
+| Magnesio (Mg) | **≈1.381 mg/L** | 1.250–1.400 mg/L | 16/12/2026 |
+| pH | **8,0** | 7,8–8,4 | 16/12/2026 |
+| Fosfato (PO₄) | **≈0,092 mg/L** | 0,03–0,10 mg/L | 16/12/2026 |
 
-| Parámetro | Resultado | Fecha |
-| --- | --- | --- |
-| Temperatura del agua | **25,3 °C** | 12/12/2026 |
-| Salinidad | **35 ppt** | 11/12/2026 |
-| Amoníaco y amonio (NH₃ + NH₄⁺) | **0,0 mg/L** | 12/12/2026 |
-| Nitrito (NO₂) | **0,05 mg/L** | 12/12/2026 |
-| Nitrato (NO₃) | **35 mg/L** | 12/12/2026 |
-| Alcalinidad (KH) | **7,3 dKH** (jeringa **0,52 mL**) | 12/12/2026 |
-| Calcio (Ca) | **400 mg/L** (jeringa **0,20 mL**) | 12/12/2026 |
-| Magnesio (Mg) | **1.410 mg/L** (jeringa **0,06 mL**) | 12/12/2026 |
-| pH | **8** | 12/12/2026 |
-| Fosfato (PO₄) | **0,291 ppm**, calculadas a partir de **95 ppb de fósforo** (Hanna HI736) | 12/12/2026 |
+[Registro del 16 de diciembre](04_operaciones/2026/12/2026-12-16.md#mediciones-antes-del-cambio-de-agua) · [Objetivos y referencias químicas de Veril](02_configuracion/01_dimensiones/05_quimica.md#referencias-químicas-para-la-maduración)
 
 Los valores de química y el estado de los equipos se amplían en [Operaciones](04_operaciones/README.md), [Configuración](02_configuracion/README.md), [seguimiento del ciclado](03_pendientes/ciclado/README.md) y [maduración](03_pendientes/maduracion/README.md).
 

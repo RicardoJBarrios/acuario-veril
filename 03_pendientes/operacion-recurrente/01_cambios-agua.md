@@ -9,7 +9,7 @@ La composición declarada y los límites del producto pertenecen a la [ficha de 
 ## Decisiones adoptadas
 
 - Preparar el agua nueva con agua RO/DI y [Aquaforest Reef Salt](../../01_verilpedia/05_productos/02_aquaforest-reef-salt/aquaforest-reef-salt.md)
-- Hacer un cambio ordinario semanal de **7,5 L** y preparar el agua nueva para mantener **1,025 de densidad relativa** en Veril; la base de cálculo y la masa inicial de sal se detallan en «Base nominal para cambios y sal»
+- Hacer un cambio ordinario semanal de **7,5 L** y preparar el agua nueva para mantener **35 ppt** en Veril; la base de cálculo y la masa inicial de sal se detallan en «Base nominal para cambios y sal»
 - Utilizar exclusivamente agua RO/DI sin sal para reponer la evaporación mediante el [ATO seleccionado](../../01_verilpedia/04_hardware/dd-h2ocean-compact-ato/dd-h2ocean-compact-ato.md)
 - Registrar el lote de sal, la preparación y las mediciones asociadas a cada cambio
 - No utilizar un cambio de agua como sustituto de identificar una fuente, un consumo anómalo, una precipitación o un problema de procesamiento
@@ -20,7 +20,7 @@ La composición declarada y los límites del producto pertenecen a la [ficha de 
 - Momento y parámetros de la medición posterior en el acuario
 - Límites que obligarán a aplazar, repetir o modificar una preparación
 - Diferencia máxima admisible de temperatura y salinidad entre el agua nueva y Veril
-- Criterio de preparación del agua nueva cuando la salinidad real de Veril difiera del objetivo de **1,025 de densidad relativa**
+- Criterio de preparación del agua nueva cuando la salinidad real de Veril difiera del objetivo de **35 ppt**
 - Criterio operativo de aceptación del agua RO/DI
 
 ## Base nominal para cambios y sal
@@ -34,8 +34,9 @@ Volumen del cambio (L) = 75 L × porcentaje / 100
 Si el cálculo se refiere solo al display, se utilizarán sus **60 L** nominales. El [plan de mantenimiento](../../04_operaciones/01_descripcion/01_mantenimiento.md#preparación-y-reposición-del-barril) detalla el objetivo de **27 L útiles** en un barril nominal de **30 L**, sujeto a calibración con los equipos instalados, y la reposición de **22,5 L cada 21 días** tras el tercer cambio. El ciclo requiere una sal compatible con el plazo de almacenamiento.
 
 La caja de Aquaforest Reef Salt del lote **4502148** indica **390 g por 10 L**
-en la fila de **1,025**. Utiliza esa cantidad como referencia inicial para el
-agua nueva y comprueba la lectura tras disolver y homogeneizar. Si el acuario
+para **33 ppt (1,025 de densidad relativa)**. Para preparar agua a **35 ppt**,
+consulta la dosis inicial de la sal que uses y comprueba la salinidad tras
+disolver y homogeneizar. Si el acuario
 se desvía del objetivo, decide la preparación del agua nueva en función de
 la lectura del sistema y del volumen del cambio.
 
@@ -67,7 +68,7 @@ Por la diferencia de alcalinidad, no se hará una sustitución sin medir y compa
 Cuando las mediciones justifiquen probar esta estrategia:
 
 1. Establecer una línea de referencia con mediciones repetidas de alcalinidad, calcio y magnesio del acuario y de agua nueva preparada solo con Reef Salt, junto con el intervalo entre cambios y cualquier dosis aplicada
-2. Preparar por separado agua con cada sal hasta **1,025 de densidad relativa** y medir sus parámetros; mezclar volúmenes medidos de ambas aguas para obtener la proporción de prueba, evitando fijar la mezcla seca como receta antes de comprobar la homogeneidad del lote
+2. Preparar por separado agua con cada sal hasta **35 ppt** y medir sus parámetros; mezclar volúmenes medidos de ambas aguas para obtener la proporción de prueba, evitando fijar la mezcla seca como receta antes de comprobar la homogeneidad del lote
 3. Registrar lote, proporción por volumen, mediciones del agua resultante y fecha del cambio; usar el agua preparada dentro del plazo indicado por el fabricante
 4. Aumentar la proporción de Reef Salt+ solo en etapas que permitan medir la respuesta del sistema antes de la siguiente modificación; no se fija ahora el tamaño ni la duración de esas etapas
 5. Comparar la tendencia de alcalinidad, calcio y magnesio y el consumo/dosificación con la línea de referencia; conservar la proporción, ajustarla o volver a Reef Salt según el resultado
@@ -86,7 +87,7 @@ La preparación seguirá la [ficha del producto](../../01_verilpedia/05_producto
 4. Registrar la masa de sal añadida
 5. Añadir la masa inicial definida en «Base nominal para cambios y sal» —o la referencia validada para ese lote— y mezclar con una bomba o movimiento suficiente
 6. Mantener la mezcla durante al menos **15 minutos**, tiempo de disolución publicado por Aquaforest
-7. Comprobar la claridad y medir la salinidad con un instrumento calibrado para agua marina; ajustar gradualmente con RO/DI o con salmuera preparada por separado hasta **1,025 de densidad relativa**, homogeneizando y midiendo de nuevo tras cada ajuste
+7. Comprobar la claridad y medir la salinidad con un instrumento calibrado para agua marina; ajustar gradualmente con RO/DI o con salmuera preparada por separado hasta **35 ppt**, homogeneizando y midiendo de nuevo tras cada ajuste
 8. Igualar la temperatura con el acuario antes del uso y medir los parámetros adicionales definidos para esa fase o tipo de cambio
 9. Registrar las mediciones y cualquier ajuste realizado
 

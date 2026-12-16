@@ -28,7 +28,7 @@ calentador con 12 L.
 Después del tercer cambio, reponer **22,5 L de agua salada** hasta la marca de
 27 L y circular durante **8 horas**. Preparar con RO/DI comprobada, registrar
 la sal y el lote, y verificar claridad, salinidad y KH tras homogeneizar.
-La referencia vigente para el agua de cambio es **1,025 de densidad relativa**,
+La referencia vigente para el agua de cambio es **35 ppt**,
 según la [química de Veril](../../02_configuracion/01_dimensiones/05_quimica.md).
 Medir también Ca y Mg durante las primeras semanas de uso de la sal y al
 estrenar lote. Mantener el barril tapado, con bomba y calentador apagados

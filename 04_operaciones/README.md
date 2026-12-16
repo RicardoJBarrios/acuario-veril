@@ -88,3 +88,5 @@ Este directorio es el diario de actuaciones y observaciones de Veril. Cada día 
 - [9 de diciembre: medición de alcalinidad](2026/12/2026-12-09.md)
 - [11 de diciembre: apertura del cubo de Tropic Marin Pro-Reef, preparación de agua salada a 35 ppt, cambio de 10 L y adición de AF Life Source y fitoplancton](2026/12/2026-12-11.md)
 - [12 de diciembre: medición de parámetros con Salifert y de fósforo con Hanna HI736, y encendido del skimmer](2026/12/2026-12-12.md)
+- [15 de diciembre: preparación y ajuste de salinidad del agua con Tropic Marin Pro-Reef y mediciones del agua RO/DI](2026/12/2026-12-15.md)
+- [16 de diciembre: mediciones de Veril y del agua salada preparada antes del cambio de agua](2026/12/2026-12-16.md)
