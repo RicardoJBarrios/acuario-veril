@@ -34,3 +34,5 @@ reconstruidos son ilustrativos.
 
 Las vistas del perfil B representan la distribución aproximada de referencia
 descrita en el [plan de iluminación por etapas](../03_pendientes/maduracion/05_plan-iluminacion.md).
+
+- Zoas incorporados el 16 de diciembre de 2026: [vista frontal](2026-12-16-zoas-vista-frontal.jpg) · [vista con luz azul](2026-12-16-zoas-luz-azul.jpg). Fotografías del propietario de los cuatro frags fijados a la roca. Véase el [registro de posiciones iniciales](../02_configuracion/03_biologia/04_unidades-incorporadas/zoas-2026-12-16.md).

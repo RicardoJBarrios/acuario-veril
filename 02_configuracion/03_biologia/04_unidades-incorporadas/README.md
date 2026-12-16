@@ -12,5 +12,6 @@ Este registro identifica los ejemplares observados y los grupos que el propietar
 | [`liv-0007` — Grupo de *Tigriopus* sp.](liv-0007-tigriopus.md) | Grupo inoculado | *Tigriopus* sp. | Inoculado el 20/11/2026 |
 | [`liv-0008` — Esponjas de la roca viva](liv-0008-esponjas.md) | Grupo sobre sustrato | Esponjas (Porifera), sin determinar | Observadas en la roca viva incorporada el 19/11/2026 |
 | [`liv-0009` — Organismos del cristal](liv-0009-organismos-del-cristal.md) | Grupo observado, al menos 10 ejemplares | Sin determinar. Acelo o *Stomatella* como hipótesis. | Observados el 22/11/2026 |
+| [`liv-0010` a `liv-0013` — Zoas](zoas-2026-12-16.md) | Cuatro frags con identificadores individuales | Zoas (*Zoanthus* sp., identificación provisional) | Incorporados el 16/12/2026 |
 
 Las identificaciones conservan el nivel confirmado o declarado para cada unidad; no amplían por analogía la identificación de especie o género.

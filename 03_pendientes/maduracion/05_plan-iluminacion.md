@@ -145,7 +145,7 @@ incidencia oblicua y la distancia a la fuente.
 | --- | ---: | --- |
 | Arena derecha frontal | 65 | En el extremo de la cobertura y parcialmente sombreada por la masa principal. El propietario identifica el saliente de la terraza como origen de la sombra. Sirve de referencia para la transición entre arena abierta y sombra. |
 | Arena central frontal | 130 | Casi en la vertical de la lámpara según el propietario. Es el punto de arena más iluminado del mapa y la referencia para comparar el centro con los extremos. |
-| Roca baja izquierda frontal | 90 | Punto bajo y despejado según el propietario, con luz oblicua. Es la lectura de partida para situar los zoas y comprobar el PPFD a la altura de sus pólipos. |
+| Roca baja izquierda frontal | 90 | Punto bajo y despejado según el propietario, con luz oblicua. Referencia del perfil B para la zona de los zoas. |
 | Arena derecha trasera | 50 | Punto trasero del lado derecho. Queda en el mismo tramo de luz baja que la arena derecha frontal. Es útil para comprobar el alcance lateral del haz en la parte trasera. |
 | Arena central trasera | 95 | Punto central de la franja trasera. Recibe más luz que la arena derecha trasera y menos que el centro frontal. Ofrece una referencia intermedia para reservar una ubicación en arena. |
 | Roca izquierda trasera | 100 | El propietario describe una llegada oblicua y sin obstáculos, similar a la roca izquierda frontal. Es el punto de partida para valorar GSP o xenia en un soporte aislado. |
@@ -233,10 +233,11 @@ A esa media se le aplica ×1,25 y se redondea a múltiplos de cinco.
 En particular, la cima dio 130 en la primera pasada y 105 al repetir.
 La media sirve como referencia provisional para ese punto.
 
-La transición a B se puede comprobar manteniendo el horario y midiendo
-en los puntos ocupados. El horario final queda por decidir según la dosis
-diaria y la respuesta observada. Para modelar intensidades intermedias
-de B haría falta otra serie con sus propias proporciones de canales.
+Para valorar una transición a B, mantener el horario y observar la respuesta
+de los corales con el mapa existente como referencia. El horario final queda
+por decidir según la dosis diaria y la respuesta observada. La interpolación
+entre los perfiles bajo y alto solo se aplica a la proporción de canales
+que comparten esos dos perfiles.
 
 ## Qué significa para el hardscape
 
@@ -296,10 +297,9 @@ las diferencias espaciales. Al 60 % da unos 44 para una lectura alta de
 70, frente a 43 con la interpolación de las dos rocas de los primeros corales.
 
 El modelo se apoya en dos intensidades y se usa dentro del intervalo medido.
-Una comprobación intermedia en las dos rocas y la terraza permitirá valorar
-cuánto se acerca al resultado real. Confirmar en el soporte del coral antes
-de ajustar su exposición y volver a medir si cambia el montaje o la
-proporción entre canales. Las pruebas A y B sirven para comparar espectros.
+Sus valores intermedios son estimaciones para los puntos del mapa, con el
+mismo montaje y la misma proporción entre canales. Las pruebas A y B sirven
+para comparar espectros.
 
 Para estimar el DLI de referencia se usa el PPFD previsto de meseta
 multiplicado por 1,25 antes de redondear. El
@@ -333,24 +333,42 @@ programas de seis horas también pueden tener dosis distintas.
    seis horas solo si hay un motivo concreto, como una ventana de observación
    distinta o una respuesta a lo que se observe en el acuario.
 2. **Preparar los primeros Zoanthus y GSP.** Mantener inicialmente las cinco
-   horas y medir a la altura de los pólipos durante la meseta, con posición
-   de lámpara, nivel de agua y bombas comparables. Si se desconoce el PAR
-   de procedencia, usar como referencias iniciales **≈75–90 de PPFD de referencia para
-   zoas** y **≈65–90 para GSP**. El 60 % relativo de myAI puede servir
-   como prueba. La lectura en cada soporte decidirá el ajuste.
+   horas y usar el mapa existente como referencia por zona y perfil. Ajustar
+   gradualmente según la apertura y el color de cada frag.
 3. **Tras el asentamiento.** Si interesa alargar el día, probar seis horas
    con el mismo pico y observar extensión y color. Si aparece retracción
    persistente o pérdida de color, revisar también flujo y parámetros.
    Cambiar una variable cada vez facilita interpretar lo observado.
 4. **Añadir el primer LPS cuando la pieza y la ubicación encajen.** Confirmar
    estabilidad de KH, salinidad, temperatura y nutrientes, junto con flujo
-   y espacio disponible. Medir el punto exacto y elegir entre terraza y
-   arena según la pieza.
+   y espacio disponible. Comparar la terraza y la arena con el mapa
+   existente y elegir según la pieza.
 5. **Valorar la transición al perfil B y estabilizar el horario según la respuesta.** Los escalones 40/60/85/100 %
-   y el horario final 09:00–19:00 del borrador quedan como opciones. Repetir
-   el mapa completo si cambia materialmente el montaje o perfil y usar
-   medidas puntuales para ajustes menores. Anotar el PPFD directo y dejar
-   el ×1,25 y el PPFD de referencia identificados por separado.
+   y el horario final 09:00–19:00 del borrador quedan como opciones. Usar
+   el mapa ya levantado, con las lecturas directas y las referencias
+   estimadas identificadas por separado.
+
+## Aclimatación lumínica de los zoas incorporados el 16 de diciembre
+
+Los [cuatro frags `liv-0010` a `liv-0013`](../../02_configuracion/03_biologia/04_unidades-incorporadas/zoas-2026-12-16.md)
+comparten una roca baja junto al cristal frontal. En las fotos de la
+incorporación se ven pólipos retraídos. La apertura de los pólipos y su
+color durante los primeros días servirán de referencia para seguir la
+aclimatación.
+
+1. Mantener el horario y la intensidad durante los primeros días. Si sigue
+   activo el horario inicial documentado, conservar **12:00–17:00** con rampas
+   de **30 min**.
+2. Usar el mapa ya levantado como referencia de la zona. El punto de la
+   roca baja izquierda frontal dio **25 µmol·m⁻²·s⁻¹** con el perfil bajo
+   y **70 µmol·m⁻²·s⁻¹** con el perfil alto, en lecturas directas. Los
+   **90 µmol·m⁻²·s⁻¹** son la referencia estimada de ese punto con el
+   **perfil B final propuesto**. Son valores del punto del mapa.
+3. Si el perfil utilizado y la respuesta de los frags justifican aumentar
+   la exposición, subir la intensidad de forma gradual con el mismo horario.
+   Cuando la apertura y el color se mantengan con una intensidad adecuada,
+   se puede ensayar más adelante una jornada de **seis horas** con el mismo
+   pico.
 
 ## Referencias y trazabilidad
 
