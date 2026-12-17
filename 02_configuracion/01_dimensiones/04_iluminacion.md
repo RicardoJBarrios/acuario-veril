@@ -119,6 +119,15 @@ Es el perfil de arranque del [plan de maduración](../../03_pendientes/maduracio
 Los porcentajes son valores de canal de myAI. El mapa de PPFD se medirá
 con la luminaria en el tramo estable.
 
+## Serie ZOAS
+
+El propietario comunicó la creación de **ZOAS 1** el 17 de diciembre de
+2026. La [captura del preset](../../04_operaciones/2026/12/2026-12-17.md#creación-del-preset-zoas-1-en-myai)
+muestra **11:00–17:00** con rampas de **30 min**. El propietario desactivó
+Moonlight después de la captura y el canal queda al **0 %**. El
+[plan de maduración](../../03_pendientes/maduracion/05_plan-iluminacion.md#serie-zoas-hasta-el-perfil-b)
+recoge las consignas para la progresión hasta el perfil B.
+
 ## Relaciones con otras decisiones de Veril
 
 - La [dimensión espacial](02_espacial.md) define la altura, la orientación, las superficies inferiores y la playa que deben recibir luz o formar parte de la composición

@@ -35,24 +35,24 @@ La tabla reúne el equipo instalado, la pauta de aditivos y la fauna registrada.
 | Fauna y microfauna | Copépodos *Tisbe* sp. y *Tigriopus* sp., una microofiura, un caracol (posible *Trochus*), esponja y organismos del cristal sin identificar (posibles *Stomatella*). [Registro de habitantes](02_configuracion/03_biologia/04_unidades-incorporadas/README.md) |
 | Luz | **AI Prime 16HD Reef**; [Perfil de iluminación](03_pendientes/maduracion/05_plan-iluminacion.md). |
 | Filtración | Roca **D-D Marco Coraline Rock**; Arena **AF Bio Sand**; Biobolas **Mantis Bio-Filter Sphere**; Roca madura cedida; **AF Life Bio Fil**. |
-| Aditivos | **AF Life Source** (5 ml/semana). Fitoplakton (50 mL/día). Ambos suspendidos temporalmente |
+| Aditivos | **AF Life Source** (5 ml/semana). **Easy Reefs Easybooster Nano** (0,75 mL/día) |
 
 ### Últimas mediciones registradas
 
 | Parámetro | Resultado en Veril | Objetivo o referencia | Fecha |
 | --- | --- | --- | --- |
-| Temperatura del agua | **25 °C** | 24,5–26,5 °C | 16/12/2026 |
-| Salinidad | **35 ppt** | 35 ppt | 16/12/2026 |
+| Temperatura del agua | **25,1 °C** | 24,5–26,5 °C | 16/12/2026 |
+| Salinidad | **35,5 ppt** | 35 ppt | 16/12/2026 |
 | Amoníaco y amonio (NH₃ + NH₄⁺) | **0,0 mg/L** | No detectable | 12/12/2026 |
-| Nitrito (NO₂) | **0,05 mg/L** | No detectable | 12/12/2026 |
-| Nitrato (NO₃) | **≈18 mg/L** | 5–25 mg/L | 16/12/2026 |
+| Nitrito (NO₂) | **0,0 mg/L** | No detectable | 12/12/2026 |
+| Nitrato (NO₃) | **16 mg/L** | 5–25 mg/L | 16/12/2026 |
 | Alcalinidad (KH) | **7,3 dKH** | 7–8 dKH | 16/12/2026 |
 | Calcio (Ca) | **≈419 mg/L** | 380–450 mg/L | 16/12/2026 |
 | Magnesio (Mg) | **≈1.381 mg/L** | 1.250–1.400 mg/L | 16/12/2026 |
 | pH | **8,0** | 7,8–8,4 | 16/12/2026 |
-| Fosfato (PO₄) | **≈0,092 mg/L** | 0,03–0,10 mg/L | 16/12/2026 |
+| Fosfato (PO₄) | **≈0,083 mg/L** | 0,03–0,10 mg/L | 16/12/2026 |
 
-[Registro del 16 de diciembre](04_operaciones/2026/12/2026-12-16.md#mediciones-antes-del-cambio-de-agua) · [Objetivos y referencias químicas de Veril](02_configuracion/01_dimensiones/05_quimica.md#referencias-químicas-para-la-maduración)
+[Registro del 16 de diciembre](04_operaciones/2026/12/2026-12-16.md#mediciones-después-del-cambio-de-agua-a-las-2145) · [Objetivos y referencias químicas de Veril](02_configuracion/01_dimensiones/05_quimica.md#referencias-químicas-para-la-maduración)
 
 Los valores de química y el estado de los equipos se amplían en [Operaciones](04_operaciones/README.md), [Configuración](02_configuracion/README.md), [seguimiento del ciclado](03_pendientes/ciclado/README.md) y [maduración](03_pendientes/maduracion/README.md).
 

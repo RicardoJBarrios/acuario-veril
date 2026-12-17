@@ -370,6 +370,48 @@ aclimatación.
    se puede ensayar más adelante una jornada de **seis horas** con el mismo
    pico.
 
+## Serie ZOAS hasta el perfil B
+
+El [ZOAS 1 creado el 17 de diciembre](../../04_operaciones/2026/12/2026-12-17.md#creación-del-preset-zoas-1-en-myai)
+adelanta el encendido a las **11:00** y mantiene el apagado a las **17:00**.
+Con dos rampas de **30 min**, equivale a **5,5 horas a intensidad de pico**
+con el modelo de rampas lineales. El perfil bajo de cinco horas equivalía a
+**4,5 horas**. El aumento de duración aporta cerca de un **22 %** más de luz
+al mismo pico. Al combinarlo con el nuevo pico, el modelo de la roca baja
+estima algo más del doble de luz diaria frente al perfil bajo, sin
+cuantificar el aporte del canal Moonlight.
+
+La captura inicial de ZOAS 1 muestra **Moonlight al 60 % de máximo**.
+El propietario desactivó ese canal después de la captura. La tabla recoge
+ZOAS 1 con **Moonlight al 0 %** y las tres etapas propuestas. Las cuatro
+etapas mantienen **Sunrise 11:00**, **Sunset 17:00**, **Ramp Time 30 min**
+y todos los mínimos a **0 %**. Las horas son de Canarias.
+
+| Preset | Semana | UV | Violet | Royal Blue | Blue | Green | Deep Red | Cool White | Moonlight | PPFD de referencia en la roca baja |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| ZOAS 1 ajustado | 1 | 27 % | 27 % | 45 % | 45 % | 0 % | 0 % | 15 % | 0 % | ≈55 |
+| ZOAS 2 | 2 | 33 % | 33 % | 55 % | 55 % | 0 % | 0 % | 18 % | 0 % | ≈65 |
+| ZOAS 3 | 3 | 39 % | 39 % | 65 % | 65 % | 0 % | 0 % | 21 % | 0 % | ≈75 |
+| ZOAS 4 · perfil B | 4 | 45 % | 45 % | 75 % | 75 % | 5 % | 3 % | 24 % | 0 % | ≈90 |
+
+Las tres primeras filas usan aproximadamente **60 %, 73 % y 87 %** del
+perfil alto con redondeo de los canales. Los PPFD están expresados en
+µmol·m⁻²·s⁻¹. Las tres primeras referencias proceden de la interpolación
+del mapa entre bajo y alto. La última procede de las lecturas existentes
+del perfil B. Son referencias para la zona, con el factor orientativo
+del mapa.
+
+**Permanencia propuesta de al menos siete días por etapa.** Avanzar si
+se mantiene la apertura habitual durante el día y el color se conserva.
+Si se aprecia cierre persistente o pérdida de color tras un aumento,
+mantener el escalón o volver al anterior según la evolución. El perfil B
+es el destino de la serie y el calendario puede alargarse. Con ZOAS 1
+como primera semana, ZOAS 4 empieza tras tres intervalos semanales y
+ocupa la cuarta semana. Las consignas ZOAS 2–4 quedan preparadas para
+introducirlas en myAI.
+
+[Easy Setup de AquaIllumination](https://support.aquaillumination.com/hc/en-us/articles/13170358878231-Using-Easy-Setup) · [Modo de aclimatación de AquaIllumination](https://support.aquaillumination.com/hc/en-us/articles/360046180734-AI-Light-Using-the-Effects)
+
 ## Referencias y trazabilidad
 
 - [Registro de las dos series originales](../../04_operaciones/2026/11/2026-11-21.md)
