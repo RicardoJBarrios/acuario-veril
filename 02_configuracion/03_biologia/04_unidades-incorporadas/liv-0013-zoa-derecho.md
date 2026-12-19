@@ -6,7 +6,7 @@
 | Tipo de unidad | Frag |
 | Identificación | *Zoanthus* sp. |
 | Nombre comercial | **Corona** (candidato principal) |
-| Recuento | Cinco pólipos |
+| Recuento | Seis pólipos |
 | Procedencia comunicada | Coralero de Elite Reef Kanarias |
 | Posición inicial | Extremo derecho de la roca |
 | Registro del grupo | [Grupo de zoas](zoas-2026-12-16.md) |
@@ -16,8 +16,8 @@
 | Zona del pólipo | Color observado |
 | --- | --- |
 | Boca | Amarilla |
-| Anillo del disco oral | Verde azulado, con predominio del verde |
-| Tentáculos del borde del disco oral (falda) | Base azul oscura y puntas amarillas |
+| Disco oral | Verde alrededor de la boca, con un degradado hacia el azul en el borde |
+| Tentáculos del borde del disco oral (falda) | Azules con puntas amarillas |
 
 ## Fotografías de Veril
 
@@ -29,9 +29,9 @@
 
 **Corona** es el candidato principal. Las fotos comerciales muestran un
 centro amarillo, un disco azul y puntas amarillas sobre una base oscura
-en los tentáculos. Coincide la distribución del amarillo. En Veril, el
-anillo se describe como más verde que en esas referencias, por lo que
-el nombre sigue siendo provisional.
+en los tentáculos. Coincide la distribución del amarillo. El degradado
+de verde a azul del disco oral del frag de Veril mantiene la identificación
+como provisional.
 [Corona en Zoanthids.com](https://zoanthids.com/products/corona-zoas) · [Corona en RecifAtHome](https://www.recifathome.com/en/zoanthus-farming-2a/32971-wysiwyg-zoanthus-corona.html)
 
 **ZOI** es la alternativa más cercana. En la foto de Tidal Gardens

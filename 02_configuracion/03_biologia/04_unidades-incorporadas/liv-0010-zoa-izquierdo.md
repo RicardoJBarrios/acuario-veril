@@ -6,7 +6,7 @@
 | Tipo de unidad | Frag |
 | Identificación | *Zoanthus* sp. |
 | Nombre comercial | **Rasta** |
-| Recuento | Un pólipo |
+| Recuento | Dos pólipos |
 | Procedencia comunicada | Coralero de Elite Reef Kanarias |
 | Posición inicial | Lado izquierdo, en la base circular más grande de las cuatro |
 | Registro del grupo | [Grupo de zoas](zoas-2026-12-16.md) |

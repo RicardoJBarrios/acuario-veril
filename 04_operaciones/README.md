@@ -91,3 +91,5 @@ Este directorio es el diario de actuaciones y observaciones de Veril. Cada día 
 - [15 de diciembre: preparación y ajuste de salinidad del agua con Tropic Marin Pro-Reef y mediciones del agua RO/DI](2026/12/2026-12-15.md)
 - [16 de diciembre: mediciones antes y después del cambio de 7,5 L, compras, adición de Easybooster Nano, limpieza e incorporación de cuatro zoas](2026/12/2026-12-16.md)
 - [17 de diciembre: apertura de los zoas, creación del preset ZOAS 1 y adición de Easybooster Nano](2026/12/2026-12-17.md)
+- [18 de diciembre: adición de 0,75 mL de Easybooster Nano](2026/12/2026-12-18.md)
+- [19 de diciembre: adición de 0,75 mL de Easybooster Nano](2026/12/2026-12-19.md)
