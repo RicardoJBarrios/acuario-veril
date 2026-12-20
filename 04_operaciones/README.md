@@ -93,3 +93,4 @@ Este directorio es el diario de actuaciones y observaciones de Veril. Cada día 
 - [17 de diciembre: apertura de los zoas, creación del preset ZOAS 1 y adición de Easybooster Nano](2026/12/2026-12-17.md)
 - [18 de diciembre: adición de 0,75 mL de Easybooster Nano](2026/12/2026-12-18.md)
 - [19 de diciembre: adición de 0,75 mL de Easybooster Nano](2026/12/2026-12-19.md)
+- [20 de diciembre: respuesta de los zoas a la luz y filamentos blancos en la roca con esponjas](2026/12/2026-12-20.md)
