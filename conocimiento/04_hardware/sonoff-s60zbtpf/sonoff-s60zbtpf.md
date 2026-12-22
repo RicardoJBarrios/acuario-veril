@@ -29,17 +29,7 @@
 
 ## Especificaciones
 
-| Parámetro | Valor declarado |
-| --- | --- |
-| Entrada | 250 V CA, 50/60 Hz |
-| Corriente máxima | 16 A |
-| Carga máxima | 4000 W |
-| Consumo en espera | Menos de 1 W |
-| Dimensiones | 50 × 50 × 61,5 mm |
-| Material de la carcasa | PC V0 |
-| Temperatura de funcionamiento | −10–40 °C |
-| Humedad de funcionamiento | 5–95 %, sin condensación |
-| Protección declarada | Sobrecarga |
+Consulta las [especificaciones del iPlug S60ZBTPF](sonoff-iplug-s60zbtpf.md#especificaciones-técnicas) y los [tipos de carga](sonoff-iplug-s60zbtpf.md#cargas-adecuadas-y-no-recomendadas). La potencia máxima declarada corresponde a carga resistiva.
 
 Los límites de 16 A y 4000 W describen la capacidad eléctrica máxima del enchufe. No son una recomendación para conectar cualquier carga en un entorno húmedo ni sustituyen el diferencial, la puesta a tierra, la protección contra salpicaduras o una instalación eléctrica adecuada.
 

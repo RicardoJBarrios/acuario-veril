@@ -6,10 +6,8 @@
 | Tipo de unidad | Frag |
 | Identificación | *Zoanthus* sp. |
 | Nombre comercial | **Smurf Blood** |
-| Recuento | Cuatro pólipos |
-| Procedencia comunicada | Coralero de Elite Reef Kanarias |
-| Posición inicial | Centro delantero, más cerca del cristal frontal que `liv-0011` |
-| Registro del grupo | [Grupo de zoas](zoas-2026-12-16.md) |
+
+[Posición, procedencia y recuento del grupo](zoas-2026-12-16.md#identificación-comercial)
 
 ## Descripción del pólipo
 

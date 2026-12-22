@@ -57,4 +57,4 @@ Mejorar acceso y circulación sin golpear el tejido, retirar detrito, aislar la 
 - [Revisión sobre microbioma y enfermedad de pérdida de tejido](https://pmc.ncbi.nlm.nih.gov/articles/PMC9998881/)
 - Tambutté et al. (2011), [Coral biomineralization: From the gene to the environment](https://doi.org/10.1016/j.jembe.2011.07.026)
 - van Woesik et al. (2022), [Coral-bleaching responses to climate change across biological scales](https://pmc.ncbi.nlm.nih.gov/articles/PMC9545801/)
-- [Coral Pathology: Identification and Management in Aquarium](https://www.oceano.org/wp-content/uploads/2026/02/Coral-Pathology-Identification-and-Management-in-Aquarium_institut_oceanographique_monaco.pdf)
+- [Coral Pathology: Identification and Management in Aquarium](https://www.oceano.org/wp-content/uploads/2026/03/Coral-Pathology-Identification-and-Management-in-Aquarium_institut_oceanographique_monaco-mars26.pdf)

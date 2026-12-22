@@ -2,8 +2,9 @@
 
 [Corales LPS](README.md) · [Lectura rápida](#lectura-rápida) · [Parámetros](#parámetros-de-mantenimiento-medibles) · [Aplicación a Veril](#aplicación-a-veril)
 
-![GONIOPORA GLITTER FLUOR](https://www.elitereefkanarias.es/5186-home_default/goniopora-glitter-fluor.jpg)
+![Goniopora](../../../../../multimedia/organismos/goniopora.jpg)
 
+*Goniopora* · Peter Young Cho, MD · [Original en Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Goniopora_closeup.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 ## Qué es
 
@@ -46,19 +47,9 @@ La transcripción insiste en que no debe tratarse como coral fácil de principia
 
 ## Parámetros de mantenimiento medibles
 
-| Parámetro | Rango o condición cuantificada | Unidad / escala | Alcance y evidencia |
-| --- | --- | --- | --- |
-| Temperatura | 24–26 como referencia práctica de las fichas; envolvente Veril: preferida 25–26, objetivo operativo normal 24,5–26,5, fresca 24–24,5, excursión fría 23–24 (investigar si persiste), <23 fuera del objetivo, <22 revisión prioritaria y banda cálida 26,5–27,5 | °C | El dato de Veril es criba de compatibilidad, no tolerancia demostrada de especie |
-| Salinidad | 35 (objetivo operativo local; la ficha también cita gravedad específica 1.024–1.026 sin temperatura de referencia ni instrumento, por lo que no se convierte) | `S_P`; gravedad específica original sin referencia | No convertir escalas sin temperatura/instrumento de referencia |
-| pH | 8,0–8,4 | unidades de pH | [Referencia general de arrecife](../../README.md#cómo-interpretar-las-cifras). La tolerancia de la especie requiere evidencia propia. |
-| PAR | Media; referencia orientativa de 80-200 µmol fotones m⁻² s⁻¹ según especie | µmol fotones m⁻² s⁻¹ si fotosintético; no aplica si no fotosintético | [Alcance de las referencias](../../README.md#cómo-interpretar-las-cifras). Medir con DanoPlus DP-414 bajo el agua a la altura y orientación del ejemplar. |
-| Fotoperiodo | Sin intervalo cuantitativo específico localizado para esta ficha | h/día | No inferirlo de las horas programadas de luminaria |
-| Velocidad de flujo | 5–20 como referencia experimental general | cm/s | [Qué midieron los estudios](../../README.md#por-qué-importa-qué-se-midió-en-cada-estudio). La velocidad local depende de la posición y no se deduce del caudal de la bomba. |
-| Espacio / tamaño | No existe mínimo universal en litros para un cnidario sésil | talla adulta cm; área cm²; L no aplica como umbral universal | Evaluar talla, área ocupada, distancia a vecinos y necesidades de alimentación |
-| Química específica | Sin intervalo específico de especie adicional documentado; en corales calcificadores: Ca 380–450 mg/L, alcalinidad 7–11 dKH y Mg 1250–1400 mg/L como referencia general de arrecife | Ca/Mg mg/L; alcalinidad dKH | Referencia de arrecife, no requisito universal de especie |
-| Alimentación | [Dieta](#lectura-rápida) y [condiciones de alimentación](#requisitos-de-mantenimiento) | Tamaño de presa, frecuencia y masa | [Cómo interpretar la alimentación](../../README.md#cómo-interpretar-la-alimentación). Frecuencia y cantidad sin cuantificar salvo cita expresa. |
+**Luz.** Media; referencia orientativa de 80-200 µmol fotones m⁻² s⁻¹ según especie.
 
-Los valores generales de Veril no demuestran tolerancia de la especie. `Sin intervalo cuantitativo específico localizado` indica falta de evidencia publicada/revisada, no ausencia de necesidad de control.
+[Medición de luz, corriente y alimentación](../../README.md#cómo-interpretar-las-cifras) · [Condiciones del agua y límites de los datos](../../../README.md#condiciones-comunes-de-mantenimiento)
 
 ## Requisitos de mantenimiento
 - **Ubicación**: Zona baja o media, con espacio para pólipos largos
@@ -112,27 +103,15 @@ En Veril actuaría como indicador sensible de estabilidad, nutrición y circulac
 
 ## Aplicación a Veril
 
-La selección y el estado de este organismo para Veril se documentan en [su ficha de aplicación en el proyecto](../../../../../sistema/03_biologia/02_candidatos/02_corales-y-analogos.md#cnidarios-sesiles--corales--lps--goniopora).
+[Selección y estado en Veril](../../../../../sistema/03_biologia/02_candidatos/02_corales-y-analogos.md#cnidarios-sesiles--corales--lps--goniopora)
 
 ## Variantes comerciales observadas
 
-### Goniopora Glitter Fluor
+Ejemplos del catálogo de Elite Reef Kanarias consultado el 22 de diciembre de 2026 · [Blue Purpple](https://www.elitereefkanarias.es/6097-goniopora-blue-purpple.html) · [Red Ultra](https://www.elitereefkanarias.es/6168-goniopora-red-ultra.html).
 
-![GONIOPORA GLITTER FLUOR](https://www.elitereefkanarias.es/5186-home_default/goniopora-glitter-fluor.jpg)
+[Cómo interpretar los nombres del catálogo histórico](../../README.md#fotografías-y-nombres-comerciales)
 
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5585-goniopora-glitter-fluor.html)
-
-### Goniopora Ultra Red
-
-![GONIOPORA ULTRA RED](https://www.elitereefkanarias.es/5187-home_default/goniopora-ultra-red.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5586-goniopora-ultra-red.html)
-
-### Goniopora Ultra
-
-![Goniopora Ultra](https://www.elitereefkanarias.es/5111-large_default/goniopora-ultra-.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5516-goniopora-ultra-.html)
+Goniopora Glitter Fluor · Goniopora Ultra Red · Goniopora Ultra
 
 ## Pendiente de verificación
 
@@ -156,5 +135,4 @@ La selección y el estado de este organismo para Veril se documentan en [su fich
 - Sunnyside Corals, Goniopora care
 - Manta Systems, Goniopora care guide
 - Referencias taxonómicas de *Goniopora*
-- Elite Reef Kanarias, variantes comerciales observadas
 - [Elite Reef Kanarias, catálogo de corales](https://www.elitereefkanarias.es/105-corales)

@@ -6,10 +6,8 @@
 | Tipo de unidad | Frag |
 | Identificación | *Zoanthus* sp. |
 | Nombre comercial | **Rasta** |
-| Recuento | Dos pólipos |
-| Procedencia comunicada | Coralero de Elite Reef Kanarias |
-| Posición inicial | Lado izquierdo, en la base circular más grande de las cuatro |
-| Registro del grupo | [Grupo de zoas](zoas-2026-12-16.md) |
+
+[Posición, procedencia y recuento del grupo](zoas-2026-12-16.md#identificación-comercial)
 
 ## Descripción del pólipo
 
@@ -32,4 +30,4 @@ La foto de The Underwater Gardener muestra la misma secuencia de colores
 en el disco y las puntas verdes en los tentáculos de su ejemplar de
 **Rasta**. [Rasta en The Underwater Gardener](https://theunderwatergardener.com/shop/soft-corals/zoa/rasta-zoanthid-4-6-polyp-frag/)
 
-![Rasta, foto de The Underwater Gardener](https://theunderwatergardener.com/wp-content/uploads/2026/11/image-2-991x1024.jpg)
+[Otra referencia visual de Rasta en Tidal Gardens](https://tidalgardens.com/stock-rasta-zoanthids.html)

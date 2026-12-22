@@ -2,7 +2,7 @@
 
 [Aprender con Veril · Nivel 2](README.md#medir-e-interpretar) · [Manual del HI736](../quimica/fosfato/hanna-hi736.md) · [Interpretar el fosfato](../quimica/fosfato/fosfato.md)
 
-En este ejercicio hipotético el **HI736** muestra **27**. El primer paso es escribir la unidad y qué sustancia expresa. Si solo guardas los dígitos, después será difícil distinguir el resultado original de una conversión.
+En la [ronda del 16 de diciembre a las 21:45](../operaciones/2026/12.md#dia-16) se registró **27** con el **HI736**. El primer paso es escribir la unidad y qué sustancia expresa. Si solo guardas los dígitos, después será difícil distinguir el resultado original de una conversión.
 
 | Instrumento | Magnitud en pantalla | Para expresar fosfato en ppm |
 | --- | --- | --- |

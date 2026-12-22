@@ -2,10 +2,9 @@
 
 [Cangrejos ermitaños y afines](README.md) · [Lectura rápida](#lectura-rápida) · [Parámetros](#parámetros-de-mantenimiento-medibles) · [Aplicación a Veril](#aplicación-a-veril)
 
-![Clibanarius tricolor](https://www.elitereefkanarias.es/700-home_default/clibanarius-tricolor-come-cianobacteria.jpg)
+![Clibanarius tricolor](../../../../multimedia/organismos/ermitanos-pequenos.jpg)
 
-**Imagen:** Imagen de referencia procedente de Elite Reef Kanarias; la identificación y el alcance de la imagen se determinan por el contenido de la ficha.
-
+*Clibanarius tricolor* · RevolverOcelot · [Original en Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hermit_crab_cropped.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 ## Qué es
 
@@ -50,22 +49,11 @@ La transcripción separa ermitaños de patas azules, patas rojas y variantes gra
 
 Todos los ermitaños pueden volverse oportunistas si falta comida. También pueden estresar corales al pasar por encima o al arrancar algas entre zoanthus; si el coral queda muy irritado o retraído, el ermitaño puede tratar el tejido como algo debilitado y picotearlo. Por eso el riesgo no es solo "se come corales", sino hambre, tamaño, insistencia y contacto repetido con pólipos.
 
-
 ## Parámetros de mantenimiento medibles
 
-| Parámetro | Valor cuantitativo o estado del dato | Unidad / escala | Alcance y método |
-| --- | --- | --- | --- |
-| Temperatura | 25–26 preferida; 24,5–26,5 objetivo operativo normal; 24–24,5 fresca; 23–24 excursión fría (investigar si persiste); <23 fuera del objetivo; <22 revisión prioritaria; 26,5–27,5 banda cálida local vigente | °C | Criba de compatibilidad del sistema, no tolerancia demostrada de esta especie; buscar rango específico en fuentes |
-| Salinidad | Objetivo operativo de Veril: 35 | ppt | Referencia del acuario para valorar la compatibilidad de la especie |
-| pH | 8,0–8,4 | unidades de pH | [Referencia general de arrecife](../../README.md#cómo-comparar-las-fichas-de-fauna). La tolerancia específica requiere evidencia propia. |
-| Luz / PAR | Sin objetivo de PAR para el animal | No aplica | Para estudiar el hábitat, distingue zonas iluminadas y refugios en sombra. |
-| Fotoperiodo | Sin intervalo cuantitativo específico localizado para esta ficha | h/día | No deducirlo de las horas programadas de luminaria |
-| Flujo | Sin velocidad local cuantitativa específica localizada | cm/s de velocidad local | No convertir caudal de bomba ni recambios/h a cm/s; requiere fuente o medición local |
-| Espacio / tamaño | Sin volumen mínimo específico confirmado | Talla adulta en cm | ¿Qué refugios quedan disponibles al crecer y con qué otros animales los comparte? [Comparar el grupo](README.md#para-practicar) |
-| Química específica | Sin intervalo adicional específico localizado | mg/L, dKH u otra unidad según parámetro | En calcificadores, consultar Ca/alk/Mg de arrecife; no inferir una exigencia específica de especie |
-| Alimentación | [Dieta y mantenimiento](#requisitos-de-mantenimiento) | Frecuencia, masa o tamaño de presa | Indica cantidades y frecuencias solo cuando estén documentadas. Distingue alimento disponible de ingesta observada. |
+**Espacio.** ¿Qué refugios quedan disponibles al crecer y con qué otros animales los comparte? [Comparar el grupo](README.md#para-practicar)
 
-Los valores de temperatura, salinidad y pH de Veril son criterios de cribado local. No prueban que el organismo tolere todo el intervalo ni sustituyen sus requisitos publicados. `Sin intervalo cuantitativo específico localizado` identifica una laguna documental, no una recomendación para mantener el organismo sin control.
+[Condiciones del agua y límites de los datos](../../README.md#condiciones-comunes-de-mantenimiento) · [Dieta y mantenimiento](#requisitos-de-mantenimiento)
 
 ## Requisitos de mantenimiento
 
@@ -102,7 +90,7 @@ Señales de buen estado:
 
 ## Aplicación a Veril
 
-La selección y el estado de este organismo para Veril se documentan en [su ficha de aplicación en el proyecto](../../../../sistema/03_biologia/02_candidatos/04_invertebrados.md#invertebrados--cangrejos-ermitanos--ermitanos-pequenos).
+[Selección y estado en Veril](../../../../sistema/03_biologia/02_candidatos/04_invertebrados.md#invertebrados--cangrejos-ermitanos--ermitanos-pequenos)
 
 ## Bioma canario
 
@@ -113,8 +101,6 @@ CanariWiki añade *Clibanarius erythropus*, un ermitaño de roca nativo seguro d
 ## Variantes comerciales observadas
 
 ### Clibanarius tricolor
-
-![Clibanarius tricolor](https://www.elitereefkanarias.es/700-home_default/clibanarius-tricolor-come-cianobacteria.jpg)
 
 **Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/420-clibanarius-tricolor-come-cianobacteria.html)
 

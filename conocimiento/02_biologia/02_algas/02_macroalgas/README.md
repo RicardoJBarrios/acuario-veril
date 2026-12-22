@@ -36,6 +36,6 @@ Los gramos de biomasa húmeda no indican por sí solos cuántos miligramos de ni
 
 ## Cómo leer las tablas de mantenimiento
 
-El intervalo de pH **8,0–8,4** corresponde a la [referencia general de las fichas biológicas](../../plantilla-ficha-organismo.md). La [configuración química de Veril](../../../../sistema/01_dimensiones/05_quimica.md#referencias-químicas-para-la-maduración) usa **7,8–8,4** como banda orientativa durante la maduración. Una lectura de 7,9 entra en la segunda y queda por debajo de la primera. Para valorar una especie concreta hace falta contrastar los requisitos documentados para ella y las condiciones de la medición.
+Para decidir dónde colocar una macroalga, comprueba el sustrato, el espacio que ocupará al crecer y la luz que recibe sumergida. Consulta las [condiciones comunes](../../README.md#condiciones-comunes-de-mantenimiento) y el [ejemplo de pH durante la maduración](../../README.md#cómo-comparar-las-fichas-de-fauna).
 
 [Qué exige una comparación química](../../../../aprender/valorar-correccion.md) · [Qué significa ser candidato](../../../../aprender/seleccion.md)

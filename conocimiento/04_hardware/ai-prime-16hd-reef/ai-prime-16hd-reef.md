@@ -110,6 +110,7 @@ La instalación se aceptará después de:
 - [AquaIllumination: Prime 16HD Reef](https://www.aquaillumination.com/products/prime)
 - [AquaIllumination: Distribución física de los LED](https://www.aquaillumination.com/wp-content/uploads/2019/10/Prime-16-HD.jpg)
 - [AquaIllumination: Mapa de espectro](https://www.aquaillumination.com/wp-content/uploads/2019/10/prime16HD_reef_spectrum.png)
+- [Manual local de iluminación AI](AI_Light_Manual.pdf)
 - [AquaIllumination: Manual de Prime 16](https://support.aquaillumination.com/hc/en-us/articles/4402388563479-Prime-16-Product-Manual)
 - [AquaIllumination: Prime Hanging Kit](https://shop.aquaillumination.com/products/prime-hanging-kit)
 - [AquaIllumination: Montaje del kit para colgar](https://support.aquaillumination.com/hc/en-us/articles/13231337537303-Prime-Hanging-Kit-Assembly)

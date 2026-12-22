@@ -2,8 +2,9 @@
 
 [Corales LPS](README.md) · [Lectura rápida](#lectura-rápida) · [Parámetros](#parámetros-de-mantenimiento-medibles) · [Aplicación a Veril](#aplicación-a-veril)
 
-![CHALICE AVATAR](https://www.elitereefkanarias.es/5088-home_default/chalice-avatar-.jpg)
+![Echinophyllia tarae, ejemplo del grupo comercial chalice](../../../../../multimedia/organismos/chalice.jpg)
 
+*Echinophyllia tarae, ejemplo del grupo comercial chalice* · Francesca Benzoni · [Original en Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Echinophyllia_tarae,_variaciones_2.jpg) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 
 ## Qué es
 
@@ -46,19 +47,9 @@ El vídeo los sitúa en una dificultad intermedia por sensibilidad lumínica y r
 
 ## Parámetros de mantenimiento medibles
 
-| Parámetro | Rango o condición cuantificada | Unidad / escala | Alcance y evidencia |
-| --- | --- | --- | --- |
-| Temperatura | 24–26 como referencia práctica de las fichas; envolvente Veril: preferida 25–26, objetivo operativo normal 24,5–26,5, fresca 24–24,5, excursión fría 23–24 (investigar si persiste), <23 fuera del objetivo, <22 revisión prioritaria y banda cálida 26,5–27,5 | °C | El dato de Veril es criba de compatibilidad, no tolerancia demostrada de especie |
-| Salinidad | 35 (objetivo operativo local; la ficha también cita gravedad específica 1.024–1.026 sin temperatura de referencia ni instrumento, por lo que no se convierte) | `S_P`; gravedad específica original sin referencia | No convertir escalas sin temperatura/instrumento de referencia |
-| pH | 8,0–8,4 | unidades de pH | [Referencia general de arrecife](../../README.md#cómo-interpretar-las-cifras). La tolerancia de la especie requiere evidencia propia. |
-| PAR | Baja a moderada; referencia orientativa de 50-150 µmol fotones m⁻² s⁻¹ según género | µmol fotones m⁻² s⁻¹ si fotosintético; no aplica si no fotosintético | [Alcance de las referencias](../../README.md#cómo-interpretar-las-cifras). Medir con DanoPlus DP-414 bajo el agua a la altura y orientación del ejemplar. |
-| Fotoperiodo | Sin intervalo cuantitativo específico localizado para esta ficha | h/día | No inferirlo de las horas programadas de luminaria |
-| Velocidad de flujo | 5–20 como referencia experimental general | cm/s | [Qué midieron los estudios](../../README.md#por-qué-importa-qué-se-midió-en-cada-estudio). La velocidad local depende de la posición y no se deduce del caudal de la bomba. |
-| Espacio / tamaño | No existe mínimo universal en litros para un cnidario sésil | talla adulta cm; área cm²; L no aplica como umbral universal | Evaluar talla, área ocupada, distancia a vecinos y necesidades de alimentación |
-| Química específica | Sin intervalo específico de especie adicional documentado; en corales calcificadores: Ca 380–450 mg/L, alcalinidad 7–11 dKH y Mg 1250–1400 mg/L como referencia general de arrecife | Ca/Mg mg/L; alcalinidad dKH | Referencia de arrecife, no requisito universal de especie |
-| Alimentación | [Dieta](#lectura-rápida) y [condiciones de alimentación](#requisitos-de-mantenimiento) | Tamaño de presa, frecuencia y masa | [Cómo interpretar la alimentación](../../README.md#cómo-interpretar-la-alimentación). Frecuencia y cantidad sin cuantificar salvo cita expresa. |
+**Luz.** Baja a moderada; referencia orientativa de 50-150 µmol fotones m⁻² s⁻¹ según género.
 
-Los valores generales de Veril no demuestran tolerancia de la especie. `Sin intervalo cuantitativo específico localizado` indica falta de evidencia publicada/revisada, no ausencia de necesidad de control.
+[Medición de luz, corriente y alimentación](../../README.md#cómo-interpretar-las-cifras) · [Condiciones del agua y límites de los datos](../../../README.md#condiciones-comunes-de-mantenimiento)
 
 ## Requisitos de mantenimiento
 - **Ubicación**: Zona baja o media-baja, en soporte estable y con margen alrededor
@@ -113,67 +104,21 @@ En Veril solo ayuda a cubrir de forma deliberada un soporte controlable. Su sens
 
 ## Aplicación a Veril
 
-La selección y el estado de este organismo para Veril se documentan en [su ficha de aplicación en el proyecto](../../../../../sistema/03_biologia/02_candidatos/02_corales-y-analogos.md#cnidarios-sesiles--corales--lps--chalice).
+[Selección y estado en Veril](../../../../../sistema/03_biologia/02_candidatos/02_corales-y-analogos.md#cnidarios-sesiles--corales--lps--chalice)
 
 ## Variantes comerciales observadas
 
-### Chalice Avatar
-
-![CHALICE AVATAR](https://www.elitereefkanarias.es/5088-home_default/chalice-avatar-.jpg)
-
-**Fuentes observadas:** [Elite Reef Kanarias 1](https://www.elitereefkanarias.es/5484-chalice-avatar-.html), [Elite Reef Kanarias 2](https://www.elitereefkanarias.es/5485-chalice-avatar-.html)
-
-### Chalice Blood and Ice
-
-![CHALICE BLOOD AND ICE](https://www.elitereefkanarias.es/4469-home_default/chalice-blood-and-ice.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/4765-chalice-blood-and-ice.html)
-
-### Chalice Frag Premium
-
-![CHALICE FRAG PREMIUM](https://www.elitereefkanarias.es/4680-home_default/chalice-frag-premium-.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5020-chalice-frag-premium-.html)
-
-### Chalice Goldmeister
-
-![CHALICE GOLDMEISTER](https://www.elitereefkanarias.es/4370-home_default/chalice-goldmeister.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/4654-chalice-goldmeister.html)
-
-### Chalice Iron Man
-
-![CHALICE IRON MAN](https://www.elitereefkanarias.es/4467-home_default/chalice-iron-man-.jpg)
-
-**Fuentes observadas:** [Elite Reef Kanarias 1](https://www.elitereefkanarias.es/4763-chalice-iron-man-.html), [Elite Reef Kanarias 2](https://www.elitereefkanarias.es/4764-chalice-iron-man-.html)
+[Cómo interpretar los nombres del catálogo histórico](../../README.md#fotografías-y-nombres-comerciales)
 
 ### Chalice Katar / Ktar Orenji
 
-![CHALICE KTAR ORENJI](https://www.elitereefkanarias.es/5033-home_default/chalice-ktar-orenji.jpg)
-
-**Fuentes observadas:** [Elite Reef Kanarias 1](https://www.elitereefkanarias.es/5424-chalice-ktar-orenji.html), [Elite Reef Kanarias 2](https://www.elitereefkanarias.es/5286-katar-orenji-orange-blue.html), [Elite Reef Kanarias 3](https://www.elitereefkanarias.es/5287-katar-orenji-orange-blue.html), [Elite Reef Kanarias 4](https://www.elitereefkanarias.es/5288-katar-orenji-orange-blue.html), [Elite Reef Kanarias 5](https://www.elitereefkanarias.es/5289-katar-orenji-orange-blue.html)
-
 Las grafías **KTAR ORENJI** y **KATAR ORENJI** quedan agrupadas aquí.
-
-### Chalice Premium
-
-![Chalice PREMIUM](https://www.elitereefkanarias.es/4457-home_default/chalice-premium-.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/4753-chalice-premium-.html)
-
-### Chalice Space Invader
-
-![Chalice Space Invader](https://www.elitereefkanarias.es/4921-home_default/chalice-space-invader.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5297-chalice-space-invader.html)
 
 ### Chalice Ultra
 
-![CHALICE ULTRA](https://www.elitereefkanarias.es/4914-home_default/chalice-ultra.jpg)
-
-**Fuentes observadas:** [Elite Reef Kanarias 1](https://www.elitereefkanarias.es/5290-chalice-ultra.html), [Elite Reef Kanarias 2](https://www.elitereefkanarias.es/5291-chalice-ultra.html), [Elite Reef Kanarias 3](https://www.elitereefkanarias.es/5292-chalice-ultra-.html), [Elite Reef Kanarias 4](https://www.elitereefkanarias.es/5293-chalice-ultra.html), [Elite Reef Kanarias 5](https://www.elitereefkanarias.es/5294-chalice-ultra.html), [Elite Reef Kanarias 6](https://www.elitereefkanarias.es/5295-chalice-ultra-.html), [Elite Reef Kanarias 7](https://www.elitereefkanarias.es/5296-chalice-ultra-.html)
-
 Entradas agrupadas por ser variantes/lotes comerciales sin cambio de mantenimiento.
+
+Otras denominaciones registradas en el catálogo · Chalice Avatar, Chalice Blood and Ice, Chalice Frag Premium, Chalice Goldmeister, Chalice Iron Man, Chalice Premium, Chalice Space Invader.
 
 ## Pendiente de verificación
 
@@ -193,5 +138,4 @@ Entradas agrupadas por ser variantes/lotes comerciales sin cambio de mantenimien
 - Top Shelf Aquatics, Chalice Coral Care Series
 - Reefs.com / Reef2Reef, Coral Spotlight: Chalice
 - Meta Reef, Chalice Coral Care Guide
-- Elite Reef Kanarias, variantes comerciales observadas
 - [Elite Reef Kanarias, catálogo de corales](https://www.elitereefkanarias.es/105-corales)

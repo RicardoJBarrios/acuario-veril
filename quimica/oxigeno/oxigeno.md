@@ -120,6 +120,8 @@ La primera alcanza 100 × 6,0 ÷ 6,8 ≈ 88,2 %. La segunda alcanza 100 × 5,9 �
 
 ## Otros parámetros relacionados
 
+[Intercambio superficial, circulación y renovación efectiva](../../conocimiento/01_dimensiones/03_hidraulica.md)
+
 [Sistema carbonato](../sistema-carbonato.md) · [Temperatura](../temperatura/temperatura.md) · [Salinidad](../salinidad/salinidad.md) · [pH](../ph/ph.md)
 
 - **Temperatura:** modifica la solubilidad y puede aumentar simultáneamente la demanda metabólica

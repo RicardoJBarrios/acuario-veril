@@ -142,9 +142,9 @@ Un valor dentro del intervalo práctico tampoco demuestra que la comunidad esté
 
 ## Fuentes
 
-- [Dickson, Sabine y Christian: Guide to Best Practices for Ocean CO₂ Measurements](https://doi.org/10.3334/CDIAC/otg.CO2_guide), escalas de pH, sistema carbonato y medición de CO₂ en medios marinos
+- [Dickson, Sabine y Christian: Guide to Best Practices for Ocean CO₂ Measurements](https://doi.org/10.25607/OBP-1342), escalas de pH, sistema carbonato y medición de CO₂ en medios marinos
 - [NOAA OCADS](https://www.ncei.noaa.gov/products/ocean-carbon-acidification-data-system), datos y métodos de referencia para pH, CO₂, alcalinidad y carbono inorgánico disuelto
-- [Randy Holmes-Farley: pH and the Reef Aquarium](https://reefkeeping.com/issues/2007-05/rhf/), relación práctica entre pH, alcalinidad, CO₂ y aireación en acuarios de arrecife
+- [Randy Holmes-Farley: pH and the Reef Aquarium](https://www.reef2reef.com/ams/ph-and-the-reef-aquarium.7/), relación práctica entre pH, alcalinidad, CO₂ y aireación en acuarios de arrecife
 - [ReefCalcs: parámetros ideales de arrecife](https://reefcalcs.com/guides/ideal-reef-parameters/), rango práctico y límites de interpretación
 - [ReefCalcs: calculadora de CO₂, pH y alcalinidad](https://reefcalcs.com/calculators/co2-ph/), relación práctica entre pH, alcalinidad y CO₂
 

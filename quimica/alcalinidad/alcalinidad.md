@@ -150,7 +150,7 @@ Una alcalinidad normal no garantiza un pH normal ni una calcificación adecuada.
 
 ## Fuentes
 
-- [Dickson, Sabine y Christian: Guide to Best Practices for Ocean CO₂ Measurements](https://doi.org/10.3334/CDIAC/otg.CO2_guide), definiciones y buenas prácticas de medición del sistema carbonato
+- [Dickson, Sabine y Christian: Guide to Best Practices for Ocean CO₂ Measurements](https://doi.org/10.25607/OBP-1342), definiciones y buenas prácticas de medición del sistema carbonato
 - [NOAA OCADS: cálculo de alcalinidad](https://www.ncei.noaa.gov/access/ocean-carbon-acidification-data-system/oceans/ndp_065/3d.html), contexto oceanográfico para la alcalinidad y el sistema carbonato
 - [Randy Holmes-Farley: Optimal Parameters for a Coral Reef Aquarium](https://www.reef2reef.com/threads/optimal-parameters-for-a-coral-reef-aquarium-by-randy-holmes-farley.173563/), aplicación química al mantenimiento de arrecifes
 - [ReefCalcs: referencia de alcalinidad](https://reefcalcs.com/parameters/alkalinity/), rango práctico e interpretación en acuariofilia

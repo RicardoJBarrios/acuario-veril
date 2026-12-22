@@ -87,7 +87,7 @@ Para las dos series del 21 de noviembre de 2026 se calculó una columna
 orientativa mediante **PPFD estimado = lectura del DP-414 × 1,25**. El
 multiplicador es el punto medio del intervalo aproximado de **1,2 a 1,3**
 comunicado por usuarios que compararon sus DanoPlus con un Apogee.
-[Comparación de usuarios en Reef2Reef](https://www.reef2reef.com/threads/vbr-aqua-par-meter-for-aquarium-r-g-b-par-seperately/page-5).
+[Comparación de usuarios en Reef2Reef](https://www.reef2reef.com/threads/vbr-aqua-par-meter-for-aquarium-r-g-b-par-seperately.1011898/page-5).
 
 Por ejemplo, una lectura de 70 da **87,5 µmol fotones·m⁻²·s⁻¹**. El punto medio
 es una referencia de cálculo. La calibración de la unidad de Veril requeriría
@@ -168,5 +168,5 @@ La varilla se manejará sin golpear el cristal, la roca, el sustrato ni los cora
 - [Manual local en español del DP-414](danoplus-dp-414-manual-es.pdf)
 - [Manual del DanoPlus KIB0414](https://manuals.plus/asin/B0D3LVT1MR)
 - [Comparativa de DanoPlus, VBR-Aqua y Apogee publicada por Serious Reefs](https://www.patreon.com/SeriousReefs/posts/mq510-575-par-vs-151737140)
-- [Comparativa de usuarios entre DanoPlus y Apogee](https://www.reef2reef.com/threads/vbr-aqua-par-meter-for-aquarium-r-g-b-par-seperately/page-5)
+- [Comparativa de usuarios entre DanoPlus y Apogee](https://www.reef2reef.com/threads/vbr-aqua-par-meter-for-aquarium-r-g-b-par-seperately.1011898/page-5)
 - [Prueba comparativa de DanoPlus y Apogee en ReefTank](https://www.reddit.com/r/ReefTank/comments/1p2v9of/would_this_par_meter_do_the_job_thoughts/)

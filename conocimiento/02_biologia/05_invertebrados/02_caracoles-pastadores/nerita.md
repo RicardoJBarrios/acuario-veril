@@ -2,9 +2,9 @@
 
 [Caracoles pastadores](README.md) · [Lectura rápida](#lectura-rápida) · [Parámetros](#parámetros-de-mantenimiento-medibles) · [Aplicación a Veril](#aplicación-a-veril)
 
-![Nerita versicolor](https://commons.wikimedia.org/wiki/Special:FilePath/Nerita%20versicolor%20%28four-toothed%20nerite%20snails%29%20Bahamas.jpg)
+![Nerita versicolor](../../../../multimedia/organismos/nerita.jpg)
 
-**Imagen:** [Wikimedia Commons, *Nerita versicolor*](<https://commons.wikimedia.org/wiki/File:Nerita_versicolor_%28four-toothed_nerite_snails%29_Bahamas.jpg>)
+James St. John · [Original en Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nerita_versicolor_%28four-toothed_nerite_snails%29_Bahamas.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
 
 ## Qué es
 
@@ -41,19 +41,9 @@ La transcripción las menciona dentro del grupo práctico recomendado para empez
 
 ## Parámetros de mantenimiento medibles
 
-| Parámetro | Valor cuantitativo o estado del dato | Unidad / escala | Alcance y método |
-| --- | --- | --- | --- |
-| Temperatura | 25–26 preferida; 24,5–26,5 objetivo operativo normal; 24–24,5 fresca; 23–24 excursión fría (investigar si persiste); <23 fuera del objetivo; <22 revisión prioritaria; 26,5–27,5 banda cálida local vigente | °C | Criba de compatibilidad del sistema, no tolerancia demostrada de esta especie; buscar rango específico en fuentes |
-| Salinidad | Objetivo operativo de Veril: 35 | ppt | Referencia del acuario para valorar la compatibilidad de la especie |
-| pH | 8,0–8,4 | unidades de pH | [Referencia general de arrecife](../../README.md#cómo-comparar-las-fichas-de-fauna). La tolerancia específica requiere evidencia propia. |
-| Luz / PAR | Sin objetivo de PAR para el animal | No aplica | Para estudiar el hábitat, distingue zonas iluminadas y refugios en sombra. |
-| Fotoperiodo | Sin intervalo cuantitativo específico localizado para esta ficha | h/día | No deducirlo de las horas programadas de luminaria |
-| Flujo | Sin velocidad local cuantitativa específica localizada | cm/s de velocidad local | No convertir caudal de bomba ni recambios/h a cm/s; requiere fuente o medición local |
-| Espacio / tamaño | Sin volumen mínimo específico confirmado | Talla adulta en cm | ¿Qué superficie con alimento puede recorrer el animal a talla adulta? [Comparar el grupo](README.md#para-practicar) |
-| Química específica | Sin intervalo adicional específico localizado | mg/L, dKH u otra unidad según parámetro | En calcificadores, consultar Ca/alk/Mg de arrecife; no inferir una exigencia específica de especie |
-| Alimentación | [Dieta y mantenimiento](#requisitos-de-mantenimiento) | Frecuencia, masa o tamaño de presa | Indica cantidades y frecuencias solo cuando estén documentadas. Distingue alimento disponible de ingesta observada. |
+**Espacio.** ¿Qué superficie con alimento puede recorrer el animal a talla adulta? [Comparar el grupo](README.md#para-practicar)
 
-Los valores de temperatura, salinidad y pH de Veril son criterios de cribado local. No prueban que el organismo tolere todo el intervalo ni sustituyen sus requisitos publicados. `Sin intervalo cuantitativo específico localizado` identifica una laguna documental, no una recomendación para mantener el organismo sin control.
+[Condiciones del agua y límites de los datos](../../README.md#condiciones-comunes-de-mantenimiento) · [Dieta y mantenimiento](#requisitos-de-mantenimiento)
 
 ## Requisitos de mantenimiento
 
@@ -80,7 +70,7 @@ Riesgos concretos:
 
 ## Aplicación a Veril
 
-La selección y el estado de este organismo para Veril se documentan en [su ficha de aplicación en el proyecto](../../../../sistema/03_biologia/02_candidatos/04_invertebrados.md#invertebrados--caracoles-pastadores--nerita).
+[Selección y estado en Veril](../../../../sistema/03_biologia/02_candidatos/04_invertebrados.md#invertebrados--caracoles-pastadores--nerita)
 
 ## Variantes comerciales observadas
 

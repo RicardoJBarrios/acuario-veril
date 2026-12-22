@@ -14,14 +14,14 @@ Los recuentos documentados en Veril suman **16 pólipos** entre cuatro bases. Pa
 
 ## Del recuento a la observación
 
-El [17 de diciembre](../operaciones/2026/12.md#dia-17) se contaron 1, 4, 4 y 5 pólipos. Las [fichas revisadas](../sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-16.md) recogen 2, 4, 4 y 6 en el mismo orden. ¿En qué bases buscarías primero una explicación? ¿Puedes calcular una tasa de crecimiento?
+El [17 de diciembre](../operaciones/2026/12.md#dia-17) se observó buena apertura. El [recuento por base](../sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-16.md#identificación-comercial) incorpora las correcciones del propietario. ¿Puedes calcular una tasa de crecimiento a partir de esa revisión?
 
 <details>
-<summary>Localizar la diferencia antes de interpretar el total</summary>
+<summary>Qué observaciones harían falta</summary>
 
-El recuento pasa de 14 a 16 al comparar documentos. Las diferencias están en los dos extremos, uno más en la izquierda y otro en la derecha. Una revisión del recuento inicial también podría producir ese resultado. Para estimar crecimiento necesitarías dos observaciones fechadas y comparables que permitan reconocer los pólipos anteriores y localizar los nuevos.
+Corregir un recuento cambia el registro. Para medir crecimiento necesitas dos observaciones fechadas y comparables que permitan reconocer los pólipos anteriores y localizar los nuevos.
 
-El [20 de diciembre](../operaciones/2026/12.md#dia-20) destacó el estiramiento del Fruit Loops del centro posterior. Es una de las bases cuyo recuento coincide. Para seguir el estiramiento, compara su perfil lateral a igual tiempo desde el encendido y con el mismo ángulo. Para seguir el número, busca el contorno de cada pólipo en toda la base.
+El [20 de diciembre](../operaciones/2026/12.md#dia-20) destacó el estiramiento del Fruit Loops del centro posterior. Compara su perfil lateral a igual tiempo desde el encendido y con el mismo ángulo. Para contar, busca el contorno de cada pólipo en toda la base.
 
 </details>
 

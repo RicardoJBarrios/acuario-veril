@@ -17,9 +17,15 @@ Un organismo **sésil** vive fijado a una superficie. Sus pólipos pueden abrirs
 
 Las fichas generales reúnen información sobre identidad, alimentación, crecimiento, compatibilidad y riesgos. Para evaluar una incorporación a Veril, contrasta los [criterios de selección](../../../sistema/03_biologia/01_criterios/01_corales.md) con el [espacio previsto](../../../planes-y-procedimientos/maduracion/06_plan-ubicacion-corales.md). El [registro de unidades](../../../sistema/03_biologia/04_unidades-incorporadas/README.md) identifica los ejemplares y grupos documentados.
 
+## Fotografías y nombres comerciales
+
+Las fotografías de cabecera ilustran el organismo o un representante del grupo. Para reconocer un ejemplar de Veril, usa las [fotos de su unidad](../../../sistema/03_biologia/04_unidades-incorporadas/README.md). Para comparar morfos comerciales, comprueba los rasgos del lote y la iluminación de la toma.
+
+Las fichas conservan los nombres y grafías observados en el catálogo de Elite Reef Kanarias. Las referencias enlazadas en diciembre de 2026 pueden mostrar otros lotes. La coincidencia del nombre comercial por sí sola no acredita especie, linaje ni disponibilidad.
+
 ## Cómo interpretar las cifras
 
-- **pH.** Las fichas usan 8,0–8,4 como orientación general de arrecife. La [referencia de maduración de Veril](../../../sistema/01_dimensiones/05_quimica.md#referencias-químicas-para-la-maduración) es 7,8–8,4. Una lectura de 7,9 queda dentro de la segunda banda. Para evaluar la tolerancia de una especie se necesita información propia de ella.
+- **pH.** [Compara la referencia general con la banda de maduración de Veril](../README.md#cómo-comparar-las-fichas-de-fauna) antes de interpretar una medición.
 - **Luz.** En las tablas, PAR identifica el intervalo de radiación fotosintéticamente activa. La magnitud expresada en µmol de fotones·m⁻²·s⁻¹ es la densidad de flujo de fotones fotosintéticos o PPFD. En el [mapa de los zoas](../../../aprender/zoas-y-luz.md) se distingue la lectura del sensor de la estimación de zona.
 - **Corriente.** Una velocidad local en cm/s, un caudal en L/h y el porcentaje del controlador describen magnitudes distintas. Para interpretar el movimiento visible, compara [dos grupos de zoas en la misma roca](../../../aprender/flujo-y-polipos.md). Los ensayos citados más abajo estudian respuestas distintas y no fijan una velocidad óptima compartida.
 
@@ -29,8 +35,8 @@ La [plantilla de organismos](../plantilla-ficha-organismo.md) distingue referenc
 
 | Magnitud | Referencia cuantitativa | Alcance |
 | --- | --- | --- |
-| Temperatura | Veril: preferida **25–26 °C**, objetivo normal **24,5–26,5 °C**; **24–24,5 °C** fresca; **23–24 °C** excursión fría, investigar si persiste; **<23 °C** fuera del objetivo; **<22 °C** revisión prioritaria. Banda cálida vigente: **26,5–27,5 °C** | Criterio local del sistema, no tolerancia declarada de cada especie; los límites publicados de cada especie pueden ser más restrictivos |
-| Salinidad | Veril: objetivo **35 ppt** | Consigna del sistema, no intervalo de tolerancia de cada organismo |
+| Temperatura | 24–26 °C como referencia práctica de grupo | Contrasta el intervalo de cada especie con el [régimen de Veril](../../../sistema/README.md#régimen-térmico-adoptado). |
+| Salinidad | Las fichas citan salinidad práctica de 35 y gravedad específica de 1,024–1,026 | Sin la temperatura de referencia y el instrumento, conserva cada escala por separado. [Escalas y equivalencias](../../../quimica/salinidad/salinidad.md#escalas-y-equivalencias). |
 | pH | Referencia general de acuario de arrecife **8,0–8,4** | Orientación general; registrar escala y método si se conocen |
 | PAR de corales blandos | **50–150 µmol fotones m⁻² s⁻¹** como intervalo inicial de grupo | Referencia de cuidado acuarístico; especies y morfos pueden diferir |
 | PAR de LPS | **50–150 µmol fotones m⁻² s⁻¹** como intervalo inicial de grupo | No sustituye un rango de especie. Hay LPS con necesidades distintas |
@@ -58,6 +64,6 @@ Compara [*Zoanthus*](02_analogos-coraliformes/zoanthus.md), que obtiene energía
 - [Tidal Gardens: Anacropora](https://tidalgardens.com/articles/coral-care-articles/anacropora-coral-care.html), 100–300 PAR
 - [Tidal Gardens: Goniopora](https://tidalgardens.com/articles/coral-care-articles/goniopora-coral-care.html), recomendación 75–125 PAR y experiencia entre 50 y más de 200 PAR
 - [Schutter et al., 2007: flujo y crecimiento de *Sinularia flexibilis*](https://doi.org/10.1016/j.jembe.2007.06.007), medición experimental; mayor crecimiento medio a 11 cm/s bajo sus condiciones
-- [Cocito et al., 2012: flujo y captura de presas de *Balanophyllia europaea*](https://doi.org/10.1017/S002531541100146X), velocidades ensayadas de 2,5, 5, 7,5 y 15 cm/s; mayor captura a 5 cm/s
+- [Purser et al., 2014, flujo y captura de presas de *Balanophyllia europaea*](https://doi.org/10.1017/S0025315414000046), velocidades ensayadas de 2,5, 5, 7,5 y 15 cm/s; mayor captura a 5 cm/s
 
 Cuando una ficha no tenga un intervalo de especie, deberá decirlo explícitamente y usar los valores generales solo como punto de partida de medición, no como garantía de compatibilidad. La ficha también identificará necesidades que no puedan reducirse a un valor único, por ejemplo la turbulencia, dirección del flujo, expansión de tentáculos o alimentación de NPS.

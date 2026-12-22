@@ -65,7 +65,7 @@ En ambos casos quedan por valorar el ejemplar concreto, su procedencia, la compa
 
 **Lectura editorial al 20 de diciembre.** El diario documenta una buena apertura inicial y un patrón de respuesta al encendido y apagado. Para valorar otra incorporación, daría prioridad a seguir cada base y comparar nuevas rondas de agua con las del día 16. La apertura por sí sola deja sin resolver tanto la estabilidad posterior como los recursos que necesitaría el siguiente animal.
 
-Al revisar la química, comprueba también la fecha de cada fila. El [nitrito del 12 de diciembre](../estado-del-sistema.md#mediciones-fechadas) figura como 0,05 mg/L en el diario y 0,0 mg/L en la síntesis anterior. Ambas cifras son anteriores a la llegada de los zoas. Elegir una de ellas no resuelve cómo respondió el acuario después.
+Al revisar la química, comprueba también la fecha de cada fila. Compara las [dos cifras documentadas de nitrito del 12 de diciembre](../estado-del-sistema.md#mediciones-fechadas). Ambas cifras son anteriores a la llegada de los zoas. Elegir una de ellas no resuelve cómo respondió el acuario después.
 
 Para practicar con otra propuesta, completa solo los campos pertinentes. Conserva los hechos en el diario y el razonamiento en la evaluación.
 

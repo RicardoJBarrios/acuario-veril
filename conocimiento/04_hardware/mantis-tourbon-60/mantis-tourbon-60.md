@@ -157,7 +157,6 @@ Por tanto, la aceptación de la unidad de Veril se basará en una prueba propia:
 - [Mantis Aquarium: ficha oficial de Tourbon Wave Pump](https://mantisaquarium.com/wave-pump/tourbon-wave-pump/)
 - [Mantis Aquarium: página general del fabricante](https://mantisaquarium.com/)
 - [Manual de la serie Mantis Tourbon](mantis-tourbon-manual.pdf)
-- [Manual público de la serie Tourbon](https://www.aquaticline.es/wp-content/uploads/sites/3/2021/07/Instrucciones-Nuevas-Tourbon-Series-1.pdf)
 - [Tropical Nature: Tourbon 60, 4.000 l/h](https://tropicalnature.it/en/product-detail/6317/pumps-movement/mantis-tourbon-60-4000l-h)
 - [A.G.P.: Tourbon 60 / 100 / 200](https://www.agpsrl.eu/apparecchiature-tecniche/pompe-di-movimento/tourbon-60-100-200.html)
 - [Aquaristic Online: Mantis Tourbon Wavemaker 60](https://www.aquaristiconline.com.au/collections/mantis/products/mantis-tourbon-wavemaker-60)

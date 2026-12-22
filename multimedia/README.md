@@ -4,6 +4,10 @@ Este directorio conserva recursos visuales complementarios. Un archivo visual
 solo acredita lo que permite observar y no sustituye las mediciones ni los
 registros de operación.
 
+## Fotografías de referencia
+
+Las imágenes de [organismos](organismos/) ilustran las [fichas de biología](../conocimiento/02_biologia/README.md). Cada ficha identifica la imagen, su autor cuando se conoce, la página de origen en Wikimedia Commons y la licencia correspondiente. Se conservan las fotografías originales o las versiones a menor resolución servidas por Commons, sin retoque. Para reutilizarlas, consulta los créditos de la imagen concreta.
+
 ## Evidencias del diario
 
 | Fecha | Imágenes | Registro |

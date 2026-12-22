@@ -426,7 +426,7 @@ El borrador planteaba medir a la altura de los pólipos durante la meseta, con p
 - [Registro de las dos series originales](../../operaciones/2026/11.md#dia-21)
 - [Configuración de iluminación de Veril](../../sistema/01_dimensiones/04_iluminacion.md)
 - [Ficha del DanoPlus y fundamento del ×1,25](../../conocimiento/04_hardware/danoplus-dp-414/danoplus-dp-414.md#estimación-orientativa-del-mapa-de-veril)
-- [Comparaciones de usuarios en Reef2Reef](https://www.reef2reef.com/threads/vbr-aqua-par-meter-for-aquarium-r-g-b-par-seperately/page-5)
+- [Comparaciones de usuarios en Reef2Reef](https://www.reef2reef.com/threads/vbr-aqua-par-meter-for-aquarium-r-g-b-par-seperately.1011898/page-5)
 - [Candidatos de coral y criterios de aplicación](../../sistema/03_biologia/02_candidatos/02_corales-y-analogos.md)
 - [Escenario unificado de Veril](../../sistema/03_biologia/03_escenarios/01_escenario-unificado-veril.md)
 - [AquaIllumination, Prime 16HD y redistribución de potencia](https://www.aquaillumination.com/products/prime)

@@ -66,6 +66,8 @@ En futuras propuestas de aquascape, cada indicación de montaje deberá especifi
 
 ### Roca 01
 
+[Superior](roca-01-vista-superior.jpg) · [Inferior](roca-01-vista-inferior.jpg) · [Lateral A](roca-01-vista-lateral-a.jpg) · [Lateral B](roca-01-vista-lateral-b.jpg)
+
 Pieza de tamaño medio, con una huella irregular y un punto de mayor altura desplazado hacia un lateral. Presenta varias superficies y relieves que pueden servir para apoyar piezas encima o crear una transición de altura.
 
 - Envolvente aproximada: **160 × 130 × 100 mm**
@@ -76,6 +78,8 @@ Pieza de tamaño medio, con una huella irregular y un punto de mayor altura desp
 - Riesgo: Puede quedar inestable si se apoya sobre el pico en lugar de sobre su zona más ancha
 
 ### Roca 02
+
+[Superior](roca-02-vista-superior.jpg) · [Inferior](roca-02-vista-inferior.jpg) · [Lateral A](roca-02-vista-lateral-a.jpg) · [Lateral B](roca-02-vista-lateral-b.jpg)
 
 Es la pieza más pequeña del inventario. Tiene una forma compacta, con salientes verticales y un relieve suficiente para funcionar como fragmento estructural o elemento aislado.
 
@@ -88,6 +92,8 @@ Es la pieza más pequeña del inventario. Tiene una forma compacta, con saliente
 
 ### Roca 03
 
+[Superior](roca-03-vista-superior.jpg) · [Inferior](roca-03-vista-inferior.jpg) · [Lateral A](roca-03-vista-lateral-a.jpg) · [Lateral B](roca-03-vista-lateral-b.jpg)
+
 Pieza ancha y relativamente plana, con una silueta alargada y una cara superior aprovechable. Es una de las mejores candidatas para formar una terraza o un techo sobre apoyos separados.
 
 - Envolvente aproximada: **220 × 150 × 70 mm**
@@ -98,6 +104,8 @@ Pieza ancha y relativamente plana, con una silueta alargada y una cara superior 
 - Riesgo: Si se apoya completamente sobre el fondo puede cerrar la circulación; conviene sostenerla sobre apoyos estables
 
 ### Roca 04
+
+[Superior](roca-04-vista-superior.jpg) · [Inferior](roca-04-vista-inferior.jpg) · [Lateral A](roca-04-vista-lateral-a.jpg) · [Lateral B](roca-04-vista-lateral-b.jpg)
 
 Pieza irregular y triangular, con una zona más elevada y otra más ancha que puede servir de base. Tiene una escala intermedia y puede aportar volumen sin extenderse tanto longitudinalmente como las losas grandes.
 
@@ -110,6 +118,8 @@ Pieza irregular y triangular, con una zona más elevada y otra más ancha que pu
 
 ### Roca 05
 
+[Superior](roca-05-vista-superior.jpg) · [Inferior](roca-05-vista-inferior.jpg) · [Lateral A](roca-05-vista-lateral-a.jpg) · [Lateral B](roca-05-vista-lateral-b.jpg)
+
 Pieza ancha y baja, con una superficie superior extensa y una forma que recuerda a una losa de arrecife. Puede aportar una plataforma visualmente natural y es útil para separar niveles de coral.
 
 - Envolvente aproximada: **210 × 160 × 90 mm**
@@ -120,6 +130,8 @@ Pieza ancha y baja, con una superficie superior extensa y una forma que recuerda
 - Riesgo: Su anchura puede consumir mucho espacio frontal si se orienta transversalmente
 
 ### Roca 06
+
+[Superior](roca-06-vista-superior.jpg) · [Inferior](roca-06-vista-inferior.jpg) · [Lateral A](roca-06-vista-lateral-a.jpg) · [Lateral B](roca-06-vista-lateral-b.jpg)
 
 Masa grande, ancha y voluminosa, con una forma compacta y múltiples relieves. Tiene capacidad para constituir una base importante de la composición principal, pero también puede consumir rápidamente espacio y volumen útil.
 
@@ -132,6 +144,8 @@ Masa grande, ancha y voluminosa, con una forma compacta y múltiples relieves. T
 
 ### Roca 07
 
+[Superior](roca-07-vista-superior.jpg) · [Inferior](roca-07-vista-inferior.jpg) · [Lateral A](roca-07-vista-lateral-a.jpg) · [Lateral B](roca-07-vista-lateral-b.jpg)
+
 Bloque ancho y relativamente plano, de altura moderada. Tiene una silueta adecuada para construir una base baja o para recibir otra pieza sin elevar excesivamente la composición.
 
 - Envolvente aproximada: **220 × 160 × 80 mm**
@@ -142,6 +156,8 @@ Bloque ancho y relativamente plano, de altura moderada. Tiene una silueta adecua
 - Riesgo: La cara inferior puede cerrar una zona de flujo si se apoya completamente sobre la placa
 
 ### Roca 08
+
+[Superior](roca-08-vista-superior.jpg) · [Inferior](roca-08-vista-inferior.jpg) · [Lateral A](roca-08-vista-lateral-a.jpg) · [Lateral B](roca-08-vista-lateral-b.jpg)
 
 Una de las piezas de mayor tamaño. Su forma es irregular, con una gran superficie y relieves que pueden crear volumen, pero también con riesgo de convertirse en una masa demasiado compacta para el display.
 
@@ -154,6 +170,8 @@ Una de las piezas de mayor tamaño. Su forma es irregular, con una gran superfic
 
 ### Roca 09
 
+[Superior](roca-09-vista-superior.jpg) · [Inferior](roca-09-vista-inferior.jpg) · [Lateral A](roca-09-vista-lateral-a.jpg) · [Lateral B](roca-09-vista-lateral-b.jpg)
+
 Pieza alargada y estratificada, con una silueta de placa y una altura relativamente baja. Es especialmente interesante para crear un puente, una terraza o un voladizo sobre dos apoyos.
 
 - Envolvente aproximada: **230 × 130 × 70 mm**
@@ -164,6 +182,8 @@ Pieza alargada y estratificada, con una silueta de placa y una altura relativame
 - Riesgo: Puede bascular si los apoyos quedan demasiado próximos a un solo extremo
 
 ### Roca 10
+
+[Superior](roca-10-vista-superior.jpg) · [Inferior](roca-10-vista-inferior.jpg) · [Lateral A](roca-10-vista-lateral-a.jpg) · [Lateral B](roca-10-vista-lateral-b.jpg)
 
 Pieza ancha con relieve superior y una silueta irregular. Combina una base de tamaño considerable con una cara superior que puede sostener corales o completar una terraza.
 

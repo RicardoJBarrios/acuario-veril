@@ -183,7 +183,7 @@ Esta declaración de control de calidad no sustituye la medición de la salinida
 ## Fuentes
 
 - [PDF del ICP-OES del lote 4502148](icp-oes-lote-4502148.pdf)
-- [Copia local de la guía de productos Aquaforest](aquaforest-product-guide-en.pdf)
+- [Copia local de la guía de productos Aquaforest](../01_af-bio-sand/aquaforest-product-guide-en.pdf)
 - [Aquaforest: Reef Salt](https://aquaforest.eu/en/products/seawater/marine-salts/reef-salt/)
 - [Aquaforest: guía de productos](https://aquaforest.eu/wp-content/uploads/2024/09/AF_Products-Guide_EN_WEB_241120.pdf), referencias de composición de Reef Salt a 33 y 35 ppt
 - [Aquaforest: cómo medir la salinidad del agua](https://aquaforest.eu/en/knowledge-base/ways-to-measure-salinity-of-water/), referencia general de 35 ppt para acuarios de arrecife y 33 ppt para sistemas fish-only

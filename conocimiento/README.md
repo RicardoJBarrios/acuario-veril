@@ -30,4 +30,4 @@ Verilpedia reúne investigación e interpretaciones personales. Las fuentes cita
 
 La [configuración](../sistema/README.md) recoge las decisiones aplicadas a Veril. Los [planes y procedimientos](../planes-y-procedimientos/README.md) explican qué se propone hacer. El [diario de operaciones](../operaciones/README.md) permite comprobar qué se hizo y con qué resultado.
 
-Para comparar ediciones se conserva el [índice anterior de parámetros](03_parametros/README.md). Para interpretar una lectura nueva, consulta los [métodos de medición](../quimica/README.md#consultar-un-parámetro).
+Para interpretar una lectura, busca el [parámetro y su método de medición](../quimica/README.md#consultar-un-parámetro).

@@ -52,6 +52,8 @@ Si dos aparatos parecen discrepar, mide la **misma muestra**, revisa la calibrac
 
 Para medir con el D-D AQPR001, consulta la [calibración](dd-atc-natural-sea-water-refractometer.md#calibración) y la [lectura de la muestra](dd-atc-natural-sea-water-refractometer.md#cómo-medir-la-salinidad-del-acuario).
 
+Para contrastar una lectura también se puede recurrir a un picnómetro o a un densímetro de laboratorio.
+
 ## Interpretación de desviaciones
 
 Cuando el agua se evapora, las sales se quedan en el acuario y se concentran. Para compensarlo, repón el volumen perdido con agua sin sales añadidas. El espumado húmedo, las salpicaduras, el mantenimiento y la aclimatación pueden retirar agua salada. Si repones esa pérdida con agua dulce, la salinidad baja. También pueden desplazarla una mezcla mal pesada o disuelta, un cambio con agua incompatible o la variabilidad del agua marina natural. La dosificación continuada de soluciones iónicas puede producir deriva de sales incluso si el parámetro dosificado permanece estable. Confirma la lectura y la causa antes de corregir de forma gradual.

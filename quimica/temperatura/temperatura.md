@@ -204,7 +204,7 @@ solo informa de la condición térmica medida.
 - [USGS: Temperature and water](https://www.usgs.gov/water-science-school/science/temperature-and-water), efectos de la temperatura sobre solubilidad, reacciones y organismos acuáticos
 - [NOAA: Temperature and oxygen tolerances of marine species](https://coastalscience.noaa.gov/news/temperature-and-oxygen-tolerances-of-marine-species-predict-their-distributions/), relación entre temperatura, oxígeno y tolerancia de organismos marinos
 - [Berkelmans y van Oppen: The susceptibility and resilience of corals to thermal stress: adaptation, acclimatization or both?](https://doi.org/10.1111/j.1365-294X.2010.04575.x), susceptibilidad, resiliencia, aclimatación y asociaciones simbióticas
-- [Safaie et al.: A global analysis of coral bleaching over the past two decades](https://doi.org/10.1073/pnas.1808831115), relación entre intensidad, frecuencia e historia del estrés térmico y blanqueamiento
+- [Sully et al., A global analysis of coral bleaching over the past two decades](https://doi.org/10.1038/s41467-019-09238-2), relación entre intensidad, frecuencia e historia del estrés térmico y blanqueamiento
 - [ReefCalcs: Parámetros ideales de arrecife](https://reefcalcs.com/guides/ideal-reef-parameters/), referencia práctica de rango y estabilidad
 - [ReefCalcs: Calculadora de refrigeración](https://reefcalcs.com/calculators/chiller-btu/), relación práctica entre temperatura, carga térmica y ambiente
 

@@ -2,9 +2,11 @@
 
 [Análogos coraliformes](README.md) · [Lectura rápida](#lectura-rápida) · [Parámetros](#parámetros-de-mantenimiento-medibles) · [Aplicación a Veril](#aplicación-a-veril)
 
-![Zoanthus Alien Antivenom](https://www.elitereefkanarias.es/4856-home_default/zoanthus-alien-antivenom.jpg)
+![Zoanthus sp., Dragon Eye](../../../../multimedia/organismos/zoanthus.jpg)
 
-*Referencia comercial de Elite Reef Kanarias, Alien Antivenom. Para identificar las bases de Veril, consulta las [fotografías de los cuatro grupos](../../../../sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-16.md#fotografías).*
+*Zoanthus sp., Dragon Eye* · Kazvorpal · [Original en Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zoanthus-dragon-eye.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+
+*Para identificar las bases de Veril, consulta las [fotografías de los cuatro grupos](../../../../sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-16.md#fotografías).*
 
 ## Qué es
 
@@ -59,19 +61,9 @@ Un *Zoanthus* sano suele abrir durante el fotoperiodo, mantener boca cerrada, te
 
 ## Parámetros de mantenimiento medibles
 
-| Parámetro | Rango o condición cuantificada | Unidad / escala | Alcance y evidencia |
-| --- | --- | --- | --- |
-| Temperatura | 24–26 como referencia práctica de las fichas; envolvente Veril: preferida 25–26, objetivo operativo normal 24,5–26,5, fresca 24–24,5, excursión fría 23–24 (investigar si persiste), <23 fuera del objetivo, <22 revisión prioritaria y banda cálida 26,5–27,5 | °C | El dato de Veril es criba de compatibilidad, no tolerancia demostrada de especie |
-| Salinidad | 35 (objetivo operativo local; la ficha también cita gravedad específica 1.024–1.026 sin temperatura de referencia ni instrumento, por lo que no se convierte) | `S_P`; gravedad específica original sin referencia | No convertir escalas sin temperatura/instrumento de referencia |
-| pH | 8,0–8,4 | unidades de pH | [Referencia general de arrecife](../README.md#cómo-interpretar-las-cifras). La tolerancia de la especie requiere evidencia propia. |
-| PAR | Baja a moderada; referencia orientativa de 60-150 µmol fotones m⁻² s⁻¹, con margen superior solo si la variedad está aclimatada | µmol fotones m⁻² s⁻¹ si fotosintético; no aplica si no fotosintético | [Alcance de las referencias](../README.md#cómo-interpretar-las-cifras). Medir con DanoPlus DP-414 bajo el agua a la altura y orientación del ejemplar. |
-| Fotoperiodo | Sin intervalo cuantitativo específico localizado para esta ficha | h/día | No inferirlo de las horas programadas de luminaria |
-| Velocidad de flujo | 5–20 como referencia experimental general | cm/s | [Qué midieron los estudios](../README.md#por-qué-importa-qué-se-midió-en-cada-estudio). La velocidad local depende de la posición y no se deduce del caudal de la bomba. |
-| Espacio / tamaño | No existe mínimo universal en litros para un cnidario sésil | talla adulta cm; área cm²; L no aplica como umbral universal | Evaluar talla, área ocupada, distancia a vecinos y necesidades de alimentación |
-| Química específica | Sin intervalo específico de especie adicional documentado; en corales calcificadores: Ca 380–450 mg/L, alcalinidad 7–11 dKH y Mg 1250–1400 mg/L como referencia general de arrecife | Ca/Mg mg/L; alcalinidad dKH | Referencia de arrecife, no requisito universal de especie |
-| Alimentación | [Dieta](#lectura-rápida) y [condiciones de alimentación](#requisitos-de-mantenimiento) | Tamaño de presa, frecuencia y masa | [Cómo interpretar la alimentación](../README.md#cómo-interpretar-la-alimentación). Frecuencia y cantidad sin cuantificar salvo cita expresa. |
+**Luz.** Baja a moderada; referencia orientativa de 60-150 µmol fotones m⁻² s⁻¹, con margen superior solo si la variedad está aclimatada.
 
-Los valores generales de Veril no demuestran tolerancia de la especie. `Sin intervalo cuantitativo específico localizado` indica falta de evidencia publicada/revisada, no ausencia de necesidad de control.
+[Medición de luz, corriente y alimentación](../README.md#cómo-interpretar-las-cifras) · [Condiciones del agua y límites de los datos](../../README.md#condiciones-comunes-de-mantenimiento)
 
 ## Requisitos de mantenimiento
 - **Ubicación**: Isla de roca, plug, roca satélite o zona que pueda retirarse. Evitar la roca estructural principal si se quiere conservar margen de diseño
@@ -157,211 +149,105 @@ La [evaluación inicial como candidato](../../../../sistema/03_biologia/02_candi
 
 ## Variantes comerciales observadas
 
+Ejemplos del catálogo de Elite Reef Kanarias consultado el 22 de diciembre de 2026 · [Vampire](https://www.elitereefkanarias.es/6017-zoanthus-vampire.html) · [Twizler](https://www.elitereefkanarias.es/6029-zoanthus-twizler.html) · [Orange Mandarin](https://www.elitereefkanarias.es/6036-zoanthus-orange-mandarin.html) · [Smurf Blood](https://www.elitereefkanarias.es/6038-zoanthus-sangre-de-pitufo-smurf-blood.html) · [Dragon Ball](https://www.elitereefkanarias.es/6057-zoanthus-dragon-ball.html) · [Lasser Lemon](https://www.elitereefkanarias.es/6058-zoanthus-lasser-lemon.html).
+
+[Cómo interpretar los nombres del catálogo histórico](../README.md#fotografías-y-nombres-comerciales)
+
 Existen cientos de morfos comerciales de *Zoanthus*. Los nombres de venta describen color, patrón o linaje comercial; no deben tratarse como especies distintas. Las diferencias relevantes para Veril son el tamaño real de pólipo, ritmo de crecimiento, salud de la colonia, soporte y facilidad de aislamiento.
 
 ### Zoanthus Alien Antivenom
-
-![Zoanthus Alien Antivenom](https://www.elitereefkanarias.es/4856-home_default/zoanthus-alien-antivenom.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5220-zoanthus-alien-antivenom.html)
 
 Morfo de alto contraste con tonos verdes, amarillos y rosados bajo luz azul. No presenta requisitos distintos al grupo.
 
 ### Zoanthus Candy Apple Red
 
-![Zoanthus Candy Apple Red](https://www.elitereefkanarias.es/4859-home_default/zoanthus-candy-apple-red.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5226-zoanthus-candy-apple-red.html)
-
-**Otras fuentes observadas:** [Elite Reef Kanarias 1](https://www.elitereefkanarias.es/5227-zoanthus-candy-apple-red-.html), [Elite Reef Kanarias 2](https://www.elitereefkanarias.es/5228-zoanthus-candy-apple-red-.html), [Elite Reef Kanarias 3](https://www.elitereefkanarias.es/5230-zoanthus-candy-apple-red-.html), [Elite Reef Kanarias 4](https://www.elitereefkanarias.es/5231-zoanthus-candy-apple-red-.html)
-
 Variedad con disco rojo y falda verde fluorescente. Las entradas repetidas parecen corresponder a lote o número de pólipos, no a fichas separadas.
 
 ### Zoanthus Candy Apple
-
-![Zoanthus Candy Apple](https://www.elitereefkanarias.es/4865-home_default/zoanthus-candy-apple.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5232-zoanthus-candy-apple.html)
-
-**Otra fuente observada:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5233-zoanthus-candy-apple-.html)
 
 Morfo relacionado con la línea Candy Apple, con contraste entre tonos cálidos y falda verde.
 
 ### Zoanthus Dragon Ball
 
-![Zoanthus Dragon Ball](https://www.elitereefkanarias.es/4854-home_default/zoanthus-dragon-ball.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5218-zoanthus-dragon-ball.html)
-
 Morfo naranja y amarillo con alta fluorescencia bajo iluminación actínica.
 
 ### Zoanthus Eagle Eye
-
-![Zoanthus Eagle](https://www.elitereefkanarias.es/4852-home_default/zoanthus-eagle.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5216-zoanthus-eagle.html)
 
 Variedad clásica de disco naranja o rojizo con anillo verde. Suele considerarse resistente y de crecimiento relativamente rápido.
 
 ### Zoanthus Fake Chili
 
-![Zoanthus Fake Chili](https://www.elitereefkanarias.es/5358-home_default/zoanthus-fake-chili.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5814-zoanthus-fake-chili.html)
-
 Morfo rojizo con contraste amarillo y verde.
 
 ### Zoanthus Gorilla Nipples
-
-![Zoanthus Gorilla Nipples](https://www.elitereefkanarias.es/4842-home_default/zoanthus-gorilla-nipples.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5207-zoanthus-gorilla-nipples.html)
 
 Morfo oscuro con centro verde fluorescente y falda púrpura. Puede crecer con rapidez si las condiciones son favorables.
 
 ### Zoanthus Ice Phantom
 
-![Zoanthus Ice Phantom](https://www.elitereefkanarias.es/4834-home_default/zoanthus-ice-phantom.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5199-zoanthus-ice-phantom.html)
-
-**Otra fuente observada:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5816-zoanthus-ice-phantom-4-polipos.html)
-
 Morfo claro, azulado o turquesa según iluminación. La entrada de 4 pólipos queda aquí por ser una variante de presentación comercial.
 
 ### Zoanthus Laser Lemon
-
-![Zoanthus Laser Lemon](https://www.elitereefkanarias.es/5343-home_default/zoanthus-laser-lemon.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5799-zoanthus-laser-lemon.html)
 
 Morfo amarillo y verde de fluorescencia alta.
 
 ### Zoanthus Lord of the Ring
 
-![Zoanthus Lord of the Ring](https://www.elitereefkanarias.es/4846-home_default/zoanthus-lord-of-the-ring.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5211-zoanthus-lord-of-the-ring.html)
-
 Morfo de tonos oscuros, verdes y naranjas con aspecto anillado.
 
 ### Zoanthus Mix
-
-![Zoanthus Mix](https://www.elitereefkanarias.es/4845-home_default/zoanthus-mix-.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5210-zoanthus-mix-.html)
 
 Fragmento con varios morfos mezclados. En Veril solo conviene si la roca o plug permite controlar el crecimiento conjunto.
 
 ### Zoanthus Orange Mandarine
 
-![Zoanthus Orange Mandarine](https://www.elitereefkanarias.es/4837-home_default/zoanthus-orange-mandarine-.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5202-zoanthus-orange-mandarine-.html)
-
-**Otra fuente observada:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5219-zoanthus-orange-mandarine-.html)
-
 Morfo naranja con contraste amarillo o verde.
 
 ### Zoanthus Predators
-
-![Zoanthus Predators](https://www.elitereefkanarias.es/4832-home_default/zoanthus-predators.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5198-zoanthus-predators.html)
 
 Morfo de tonos rojos, amarillos y verdes.
 
 ### Zoanthus Radioactive
 
-![Zoanthus Radioactive](https://www.elitereefkanarias.es/4844-home_default/zoanthus-radioactive.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5209-zoanthus-radioactive.html)
-
 Morfo verde fluorescente, normalmente resistente y vistoso bajo luz azul.
 
 ### Zoanthus Rainbow Hornet
-
-![Zoanthus Rainbow Hornet](https://www.elitereefkanarias.es/5347-home_default/zoanthus-rainbow-hornet.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5803-zoanthus-rainbow-hornet.html)
 
 Morfo multicolor de interés ornamental alto. Confirmar tamaño de pólipo y ritmo de crecimiento antes de situarlo en Veril.
 
 ### Zoanthus Red Ring
 
-![Zoanthus Red Ring](https://www.elitereefkanarias.es/5344-home_default/zoanthus-red-ring.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5800-zoanthus-red-ring.html)
-
 Morfo con anillo rojo o magenta y contraste verde.
 
 ### Zoanthus Scrambled Egg
-
-![Zoanthus Scrambled Egg](https://www.elitereefkanarias.es/5113-home_default/zoanthus-scrambled-egg-5-6-polipos.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5518-zoanthus-scrambled-egg-5-6-polipos.html)
 
 Morfo amarillo y naranja. La referencia de 5-6 pólipos se considera presentación comercial, no ficha separada.
 
 ### Zoanthus Twizzlers
 
-![Zoanthus Twizzlers](https://www.elitereefkanarias.es/5346-home_default/zoanthus-twizler.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5802-zoanthus-twizler.html)
-
 Morfo rojizo con contraste rosa y verde.
 
 ### Zoanthus Ultra Indonesia
-
-![Zoanthus Ultra Indonesia](https://www.elitereefkanarias.es/4858-home_default/zoanthus-ultra-indonesia.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5225-zoanthus-ultra-indonesia.html)
-
-**Otra fuente observada:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5229-zoanthus-ultra-indonesia.html)
 
 Nombre comercial para ejemplares multicolor procedentes o asociados a Indonesia. Confirmar pieza real, no decidir solo por el nombre.
 
 ### Zoanthus Utter Chaos
 
-![Zoanthus Utter Chaos](https://www.elitereefkanarias.es/4836-home_default/zoanthus-utter-chaos.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5201-zoanthus-utter-chaos.html)
-
-**Otras fuentes observadas:** [Elite Reef Kanarias 1](https://www.elitereefkanarias.es/5213-zoanthus-utter-chaos-.html), [Elite Reef Kanarias 2](https://www.elitereefkanarias.es/5550-zoanthus-uter-chaos-4-5-polipos.html)
-
 Morfo muy popular de tonos cálidos y patrón moteado. Las entradas repetidas y la grafía "Uter Chaos" quedan agrupadas aquí.
 
 ### Zoanthus Valentine Day Massacre
-
-![Zoanthus Valentine Day Masacre](https://www.elitereefkanarias.es/4839-home_default/zoanthus-valentine-day-masacre.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5204-zoanthus-valentine-day-masacre.html)
-
-**Otra fuente observada:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5205-zoanthus-valentine-day-masacre-.html)
 
 Morfo rosado o rojizo con contraste verde. Se mantiene bajo los criterios generales del género.
 
 ### Zoanthus Victoria Secret
 
-![Zoanthus Victoria Secret](https://www.elitereefkanarias.es/4738-home_default/zoanthus-victoria-secret-frag.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5081-zoanthus-victoria-secret-frag.html)
-
 Morfo comercial en frag, con tonos magenta, rosa y verde.
 
 ### Capitan America
 
-![Capitan America](https://www.elitereefkanarias.es/2602-home_default/capitan-america.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/2582-capitan-america.html)
-
 Morfo comercial de *Zoanthus* con disco gris azulado, boca azul turquesa, anillo naranja y falda verde fluorescente. No presenta diferencias de mantenimiento respecto al grupo.
 
 ### Zoanthus sp.
-
-![Zoanthus sp.](https://www.elitereefkanarias.es/4850-large_default/zoanthus.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5214-zoanthus.html)
 
 Entrada genérica sin morfo específico. Debe evaluarse por pieza real: tamaño, color, soporte, número de pólipos, apertura y presencia de plagas.
 

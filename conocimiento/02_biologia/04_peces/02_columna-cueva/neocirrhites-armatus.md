@@ -2,9 +2,9 @@
 
 [Peces de columna y cuevas](README.md) · [Lectura rápida](#lectura-rápida) · [Parámetros](#parámetros-de-mantenimiento-medibles) · [Antes de elegir un ejemplar](#antes-de-elegir-un-ejemplar)
 
-![Pez halcón llama, Neocirrhites armatus](https://upload.wikimedia.org/wikipedia/commons/1/1a/Flame_Hawkfish_Neocirrhites_armatus.jpg)
+![Pez halcón llama, Neocirrhites armatus](../../../../multimedia/organismos/neocirrhites-armatus.jpg)
 
-**Imagen:** Brian Gratwicke, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flame_Hawkfish_Neocirrhites_armatus.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); sin modificaciones.
+Brian Gratwicke · [Original en Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flame_Hawkfish_Neocirrhites_armatus.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
 
 ## Qué es
 

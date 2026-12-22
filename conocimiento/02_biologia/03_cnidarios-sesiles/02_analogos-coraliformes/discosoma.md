@@ -2,8 +2,9 @@
 
 [Análogos coraliformes](README.md) · [Lectura rápida](#lectura-rápida) · [Parámetros](#parámetros-de-mantenimiento-medibles) · [Aplicación a Veril](#aplicación-a-veril)
 
-![Discosoma Orange](https://www.elitereefkanarias.es/4681-home_default/discosoma-orange.jpg)
+![Discosoma sp. sobre Zoanthus](../../../../multimedia/organismos/discosoma.jpg)
 
+*Discosoma sp. sobre Zoanthus* · Kevmin · [Original en Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Discosoma_sp_01.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 ## Qué es
 
@@ -58,19 +59,9 @@ Puede modificar lentamente su posición, desprenderse si está incómodo o reapa
 
 ## Parámetros de mantenimiento medibles
 
-| Parámetro | Rango o condición cuantificada | Unidad / escala | Alcance y evidencia |
-| --- | --- | --- | --- |
-| Temperatura | 24–26 como referencia práctica de las fichas; envolvente Veril: preferida 25–26, objetivo operativo normal 24,5–26,5, fresca 24–24,5, excursión fría 23–24 (investigar si persiste), <23 fuera del objetivo, <22 revisión prioritaria y banda cálida 26,5–27,5 | °C | El dato de Veril es criba de compatibilidad, no tolerancia demostrada de especie |
-| Salinidad | 35 (objetivo operativo local; la ficha también cita gravedad específica 1.024–1.026 sin temperatura de referencia ni instrumento, por lo que no se convierte) | `S_P`; gravedad específica original sin referencia | No convertir escalas sin temperatura/instrumento de referencia |
-| pH | 8,0–8,4 | unidades de pH | [Referencia general de arrecife](../README.md#cómo-interpretar-las-cifras). La tolerancia de la especie requiere evidencia propia. |
-| PAR | Baja a moderada; referencia orientativa de 40-100 µmol fotones m⁻² s⁻¹, con margen hasta 150 µmol fotones m⁻² s⁻¹ si la aclimatación es lenta | µmol fotones m⁻² s⁻¹ si fotosintético; no aplica si no fotosintético | [Alcance de las referencias](../README.md#cómo-interpretar-las-cifras). Medir con DanoPlus DP-414 bajo el agua a la altura y orientación del ejemplar. |
-| Fotoperiodo | Sin intervalo cuantitativo específico localizado para esta ficha | h/día | No inferirlo de las horas programadas de luminaria |
-| Velocidad de flujo | 5–20 como referencia experimental general | cm/s | [Qué midieron los estudios](../README.md#por-qué-importa-qué-se-midió-en-cada-estudio). La velocidad local depende de la posición y no se deduce del caudal de la bomba. |
-| Espacio / tamaño | No existe mínimo universal en litros para un cnidario sésil | talla adulta cm; área cm²; L no aplica como umbral universal | Evaluar talla, área ocupada, distancia a vecinos y necesidades de alimentación |
-| Química específica | Sin intervalo específico de especie adicional documentado; en corales calcificadores: Ca 380–450 mg/L, alcalinidad 7–11 dKH y Mg 1250–1400 mg/L como referencia general de arrecife | Ca/Mg mg/L; alcalinidad dKH | Referencia de arrecife, no requisito universal de especie |
-| Alimentación | [Dieta](#lectura-rápida) y [condiciones de alimentación](#requisitos-de-mantenimiento) | Tamaño de presa, frecuencia y masa | [Cómo interpretar la alimentación](../README.md#cómo-interpretar-la-alimentación). Frecuencia y cantidad sin cuantificar salvo cita expresa. |
+**Luz.** Baja a moderada; referencia orientativa de 40-100 µmol fotones m⁻² s⁻¹, con margen hasta 150 µmol fotones m⁻² s⁻¹ si la aclimatación es lenta.
 
-Los valores generales de Veril no demuestran tolerancia de la especie. `Sin intervalo cuantitativo específico localizado` indica falta de evidencia publicada/revisada, no ausencia de necesidad de control.
+[Medición de luz, corriente y alimentación](../README.md#cómo-interpretar-las-cifras) · [Condiciones del agua y límites de los datos](../../README.md#condiciones-comunes-de-mantenimiento)
 
 ## Requisitos de mantenimiento
 - **Ubicación**: Zona baja, lateral, sombreada parcial o recoveco tranquilo; idealmente en isla, roca pequeña o soporte que pueda retirarse
@@ -108,55 +99,35 @@ La transcripción los reconoce como muy fáciles, pero también advierte que alg
 
 ## Aplicación a Veril
 
-La selección y el estado de este organismo para Veril se documentan en [su ficha de aplicación en el proyecto](../../../../sistema/03_biologia/02_candidatos/02_corales-y-analogos.md#cnidarios-sesiles--analogos-coraliformes--discosoma).
+[Selección y estado en Veril](../../../../sistema/03_biologia/02_candidatos/02_corales-y-analogos.md#cnidarios-sesiles--analogos-coraliformes--discosoma)
 
 ## Variantes comerciales observadas
 
+Ejemplos del catálogo de Elite Reef Kanarias consultado el 22 de diciembre de 2026 · [Lava Lamp](https://www.elitereefkanarias.es/6108-discosoma-lava-lamp.html).
+
+[Cómo interpretar los nombres del catálogo histórico](../README.md#fotografías-y-nombres-comerciales)
+
 ### Discosoma Orange
-
-![Discosoma Orange](https://www.elitereefkanarias.es/4681-home_default/discosoma-orange.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5021-discosoma-orange.html)
 
 Morfo caracterizado por una coloración naranja intensa, uniforme o ligeramente jaspeada. Muy utilizado para aportar un punto cálido en la base del arrecife.
 
 ### Mushroom Bounce
 
-![Mushroom Bounce](https://www.elitereefkanarias.es/4765-home_default/mushroom-bounce-.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5123-mushroom-bounce-.html)
-
 Variante comercial con grandes vesículas infladas ("bounce") sobre el disco oral. Estas protuberancias son su principal atractivo y hacen que sea una variedad muy cotizada. Su mantenimiento es similar al resto de Discosoma.
 
 ### Mushroom Ultra
-
-![Mushroom Ultra](https://www.elitereefkanarias.es/5386-home_default/mushroom-ultra.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5846-mushroom-ultra.html)
 
 Nombre comercial utilizado para ejemplares con coloraciones especialmente intensas o fluorescentes. No implica diferencias biológicas respecto a otros Discosoma.
 
 ### Mushroom Ultra Color
 
-![Mushroom Ultra Color](https://www.elitereefkanarias.es/4798-home_default/mushroom-ultra-color.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5160-mushroom-ultra-color.html)
-
 Morfo multicolor con fuertes contrastes cromáticos y elevada fluorescencia bajo iluminación azul.
 
 ### Mushroom Superman
 
-![Mushroom Superman](https://www.elitereefkanarias.es/4437-home_default/mushroom-superman.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/4728-mushroom-superman.html)
-
 Variante comercial caracterizada por la combinación de tonos rojos y azules que recuerda al esquema de colores del personaje Superman. Muy apreciada por su contraste.
 
 ### Roca Mushroom
-
-![Roca Mushroom](https://www.elitereefkanarias.es/4429-home_default/roca-mushroom-.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/4721-roca-mushroom-.html)
 
 Pieza comercial compuesta por una roca completamente colonizada por múltiples Discosoma de diferentes tamaños. Permite obtener un efecto de jardín maduro desde el primer momento.
 

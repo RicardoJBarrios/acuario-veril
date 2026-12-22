@@ -257,7 +257,7 @@ y [análisis ICP de agua marina](../../06_procesos/10_analisis-icp.md).
 ## Fuentes
 
 - [TRITON ICP testing](https://www.triton.de/en/icp-testing): descripción general, panel y prestaciones declaradas; instrucciones vigentes consultadas el 27-09-2026 indican tres viales, enjuague en el acuario, muestra y reserva, registro del código y plazo desde recepción.
-- [Tienda europea TRITON ICP-OES](https://shop.triton.de/triton-icp-oes.html): panel regional, presentación y precio consultados el 27-09-2026.
+- [Manual de TRITON ICP-OES](https://www.triton-lab.de/fileadmin/user_upload/support-uploads/Manuals/Manual_ICP_EN.pdf), elementos analizados y procedimiento de toma de muestras. El precio y la presentación de la tienda europea corresponden a la consulta histórica del 27 de septiembre de 2026.
 - [FAQ de TRITON](https://www.triton.de/en/faq): plazos, uso del ICP y logística según región; consultada el 27-09-2026.
 - [Límites de detección y calibración ICP de TRITON, PDF v1.1](https://www.triton-lab.de/fileadmin/triton-lab/triton_lod.pdf): valores declarados; comprobar actualización.
 - [TRITONREEF: TRITON ICP-OES Testing Masterclass](https://www.youtube.com/watch?v=RJa78o0IO-M): demostración del kit, flujo del laboratorio y portal, publicada el 26-09-2024; subtítulos automáticos en inglés.

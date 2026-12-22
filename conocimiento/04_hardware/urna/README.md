@@ -1,5 +1,7 @@
 # Urna de Veril
 
+[Imagen de la urna](urna.png)
+
 [Recorrido guiado por las tres cámaras](../../../aprender/urna.md) · [Qué ocurre cuando baja el nivel](../../../aprender/reposicion.md)
 
 Urna marina artesanal de tipo AIO y disposición longitudinal tipo península, fabricada por **Elite Reef Kanarias S.L.** El compartimento técnico ocupa el lateral derecho y el display el resto de la urna.

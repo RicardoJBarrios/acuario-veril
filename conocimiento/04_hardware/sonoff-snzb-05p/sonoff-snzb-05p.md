@@ -440,6 +440,7 @@ El sensor y la batería deben entregarse en los sistemas de recogida correspondi
 
 ## Fuentes internas
 
+- [Manual del accesorio WLDC200, versión 2.0](wldc200-manual-v2-0.pdf)
 - [Manual de usuario SNZB-05P V1.0](User-Manual-SNZB-05P-EN-V1.0.pdf) — especificaciones, elementos, instalación, cable detector, batería, seguridad y conformidad.
 - [Guía rápida SNZB-05P V1.2](Quick-Guide-SNZB-05P-V1.2.pdf) — puesta en marcha y emparejamiento.
 - [Declaración UE de conformidad](SONOFF_SNZB-05P_CE_DoC.pdf) — SKU, directivas, normas, ensayos y responsables.

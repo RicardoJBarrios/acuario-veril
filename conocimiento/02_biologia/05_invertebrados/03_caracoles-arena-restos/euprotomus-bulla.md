@@ -2,9 +2,9 @@
 
 [Caracoles de arena y restos](README.md) · [Lectura rápida](#lectura-rápida) · [Parámetros](#parámetros-de-mantenimiento-medibles) · [Aplicación a Veril](#aplicación-a-veril)
 
-![Euprotomus bulla](https://upload.wikimedia.org/wikipedia/commons/1/1f/Euprotomus_bulla_01.JPG)
+![Euprotomus bulla](../../../../multimedia/organismos/euprotomus-bulla.jpg)
 
-**Imagen:** [Wikimedia Commons, *Euprotomus bulla*](https://commons.wikimedia.org/wiki/File:Euprotomus_bulla_01.JPG)
+H. Zell · [Original en Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Euprotomus_bulla_01.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 ## Qué es
 
@@ -42,19 +42,9 @@ Como incorporación junto a *Strombus luhuanus*, destaca sobre todo por la conch
 
 ## Parámetros de mantenimiento medibles
 
-| Parámetro | Valor cuantitativo o estado del dato | Unidad / escala | Alcance y método |
-| --- | --- | --- | --- |
-| Temperatura | 25–26 preferida; 24,5–26,5 objetivo operativo normal; 24–24,5 fresca; 23–24 excursión fría (investigar si persiste); <23 fuera del objetivo; <22 revisión prioritaria; 26,5–27,5 banda cálida local vigente | °C | Criba de compatibilidad del sistema, no tolerancia demostrada de esta especie; buscar rango específico en fuentes |
-| Salinidad | Objetivo operativo de Veril: 35 | ppt | Referencia del acuario para valorar la compatibilidad de la especie |
-| pH | 8,0–8,4 | unidades de pH | [Referencia general de arrecife](../../README.md#cómo-comparar-las-fichas-de-fauna). La tolerancia específica requiere evidencia propia. |
-| Luz / PAR | Sin objetivo de PAR para el animal | No aplica | Para estudiar el hábitat, distingue zonas iluminadas y refugios en sombra. |
-| Fotoperiodo | Sin intervalo cuantitativo específico localizado para esta ficha | h/día | No deducirlo de las horas programadas de luminaria |
-| Flujo | Sin velocidad local cuantitativa específica localizada | cm/s de velocidad local | No convertir caudal de bomba ni recambios/h a cm/s; requiere fuente o medición local |
-| Espacio / tamaño | Sin volumen mínimo específico confirmado | Talla adulta en cm | ¿Cuánta arena queda libre de roca y recibe el alimento que aprovecha esta especie? [Comparar el grupo](README.md#para-practicar) |
-| Química específica | Sin intervalo adicional específico localizado | mg/L, dKH u otra unidad según parámetro | En calcificadores, consultar Ca/alk/Mg de arrecife; no inferir una exigencia específica de especie |
-| Alimentación | [Dieta y mantenimiento](#requisitos-de-mantenimiento) | Frecuencia, masa o tamaño de presa | Indica cantidades y frecuencias solo cuando estén documentadas. Distingue alimento disponible de ingesta observada. |
+**Espacio.** ¿Cuánta arena queda libre de roca y recibe el alimento que aprovecha esta especie? [Comparar el grupo](README.md#para-practicar)
 
-Los valores de temperatura, salinidad y pH de Veril son criterios de cribado local. No prueban que el organismo tolere todo el intervalo ni sustituyen sus requisitos publicados. `Sin intervalo cuantitativo específico localizado` identifica una laguna documental, no una recomendación para mantener el organismo sin control.
+[Condiciones del agua y límites de los datos](../../README.md#condiciones-comunes-de-mantenimiento) · [Dieta y mantenimiento](#requisitos-de-mantenimiento)
 
 ## Requisitos de mantenimiento
 
@@ -77,7 +67,7 @@ Riesgos concretos:
 
 ## Aplicación a Veril
 
-La selección y el estado de este organismo para Veril se documentan en [su ficha de aplicación en el proyecto](../../../../sistema/03_biologia/02_candidatos/04_invertebrados.md#invertebrados--caracoles-arena-restos--euprotomus-bulla).
+[Selección y estado en Veril](../../../../sistema/03_biologia/02_candidatos/04_invertebrados.md#invertebrados--caracoles-arena-restos--euprotomus-bulla)
 
 ## Variantes comerciales observadas
 

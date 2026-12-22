@@ -56,7 +56,7 @@ Para una aplicación bajo el agua, Aquaforest indica apagar las bombas de circul
 ## Fuentes
 
 - Etiqueta e instrucciones del envase adquirido
-- [Copia local de la guía de productos Aquaforest](aquaforest-product-guide-en.pdf)
+- [Copia local de la guía de productos Aquaforest](../01_af-bio-sand/aquaforest-product-guide-en.pdf)
 - [Aquaforest: Stone Fix y productos de aquascaping](https://aquaforest.eu/en/products_/seawater/aquascaping/)
 - [Aquaforest: guía de Stone Fix](https://aquaforest.eu/en/knowledge-base-tag/af-stone-fix/)
 - [Registro del hardscape](../../../sistema/02_hardscape/README.md)

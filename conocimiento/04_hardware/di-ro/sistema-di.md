@@ -26,6 +26,8 @@ El permeado se dividirá después de la membrana RO y antes del postfiltro de ca
 
 ![Esquema del sistema RO/DI adquirido para Veril](ro-di.png)
 
+[Editar el esquema en Draw.io](ro-di.drawio)
+
 *Esquema de la separación entre la salida RO para consumo y la rama DI, con monitorización TDS antes, entre y después de las dos carcasas de resina.*
 
 ## Orden hidráulico previsto

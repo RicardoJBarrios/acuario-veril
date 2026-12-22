@@ -209,7 +209,7 @@ La prueba se repetirá después de la primera limpieza y después de cualquier c
 ## Fuentes
 
 - [Manual oficial Sicce Micra y Micra Plus](https://us.sicce.com/media/wysiwyg/ISTRUZIONI/82600-H_SICCE_Micra_Instruction.pdf)
-- [Manual local de la Sicce Micra Plus](sicce-micra-instruction.pdf)
+- [Manual local de la Sicce Micra Plus](../sicce-micra/sicce-micra-instruction.pdf)
 - [Catálogo técnico Sicce Easy Line](https://us.sicce.com/media/wysiwyg/UTSD207-A_EN-DE_catalogo2018_ISSUU.pdf)
 - [Piezas de repuesto y datos técnicos Sicce](https://us.sicce.com/media/wysiwyg/UTSD210_EN-DE_spare_parts_preview.pdf)
 - [Sicce: gama Easy Line](https://us.sicce.com/en/products/multifunction-pumps/easy-line.html?___from_store=fr)

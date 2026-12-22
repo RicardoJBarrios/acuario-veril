@@ -6,10 +6,8 @@
 | Tipo de unidad | Frag |
 | Identificación | *Zoanthus* sp. |
 | Nombre comercial | **Fruit Loops** |
-| Recuento | Cuatro pólipos |
-| Procedencia comunicada | Coralero de Elite Reef Kanarias |
-| Posición inicial | Centro posterior, en la parte elevada de la roca |
-| Registro del grupo | [Grupo de zoas](zoas-2026-12-16.md) |
+
+[Posición, procedencia y recuento del grupo](zoas-2026-12-16.md#identificación-comercial)
 
 ## Descripción del pólipo
 

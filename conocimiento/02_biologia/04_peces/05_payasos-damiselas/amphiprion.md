@@ -2,10 +2,9 @@
 
 [Payasos y damiselas](README.md) · [Lectura rápida](#lectura-rápida) · [Parámetros](#parámetros-de-mantenimiento-medibles) · [Aplicación a Veril](#aplicación-a-veril)
 
-![Amphiprion ocellaris talla SM](https://www.elitereefkanarias.es/2788-home_default/amphiprion-ocellaris-2-3-cm.jpg)
+![Amphiprion ocellaris](../../../../multimedia/organismos/amphiprion.jpg)
 
-**Imagen:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/2817-amphiprion-ocellaris-2-3-cm.html)
-
+*Amphiprion ocellaris* · Nick Hobgood · [Original en Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Amphiprion_ocellaris_%28Clown_anemonefish%29_by_Nick_Hobgood.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 ## Qué es
 
@@ -44,22 +43,11 @@ No necesitan anémona para vivir bien. Los ejemplares de cría viven perfectamen
 
 El directo de Cetamar recuerda que la simbiosis no está garantizada en ejemplares de cría y advierte de que un payaso grande o insistente puede dañar físicamente una anémona pequeña. Para Veril esto refuerza dos decisiones ya vigentes: no forzar la asociación y no incorporar una anémona para completar la imagen de la pareja.
 
-
 ## Parámetros de mantenimiento medibles
 
-| Parámetro | Valor cuantitativo o estado del dato | Unidad / escala | Alcance y método |
-| --- | --- | --- | --- |
-| Temperatura | 25–26 preferida; 24,5–26,5 objetivo operativo normal; 24–24,5 fresca; 23–24 excursión fría (investigar si persiste); <23 fuera del objetivo; <22 revisión prioritaria; 26,5–27,5 banda cálida local vigente | °C | Criba de compatibilidad del sistema, no tolerancia demostrada de esta especie; buscar rango específico en fuentes |
-| Salinidad | Objetivo operativo de Veril: 35 | ppt | Referencia del acuario para valorar la compatibilidad de la especie |
-| pH | 8,0–8,4 | unidades de pH | [Referencia general de arrecife](../../README.md#cómo-comparar-las-fichas-de-fauna). La tolerancia específica requiere evidencia propia. |
-| Luz / PAR | Sin objetivo de PAR para el animal | No aplica | Para estudiar el hábitat, distingue zonas iluminadas y refugios en sombra. |
-| Fotoperiodo | Sin intervalo cuantitativo específico localizado para esta ficha | h/día | No deducirlo de las horas programadas de luminaria |
-| Flujo | Sin velocidad local cuantitativa específica localizada | cm/s de velocidad local | No convertir caudal de bomba ni recambios/h a cm/s; requiere fuente o medición local |
-| Espacio / tamaño | Sin volumen mínimo específico confirmado | Talla adulta en cm | ¿Qué espacio de nado conservan los vecinos cuando la pareja o el grupo ocupa su zona habitual? [Comparar el grupo](README.md#para-practicar) |
-| Química específica | Sin intervalo adicional específico localizado | mg/L, dKH u otra unidad según parámetro | En calcificadores, consultar Ca/alk/Mg de arrecife; no inferir una exigencia específica de especie |
-| Alimentación | [Dieta y mantenimiento](#requisitos-de-mantenimiento) | Frecuencia, masa o tamaño de presa | Indica cantidades y frecuencias solo cuando estén documentadas. Distingue alimento disponible de ingesta observada. |
+**Espacio.** ¿Qué espacio de nado conservan los vecinos cuando la pareja o el grupo ocupa su zona habitual? [Comparar el grupo](README.md#para-practicar)
 
-Los valores de temperatura, salinidad y pH de Veril son criterios de cribado local. No prueban que el organismo tolere todo el intervalo ni sustituyen sus requisitos publicados. `Sin intervalo cuantitativo específico localizado` identifica una laguna documental, no una recomendación para mantener el organismo sin control.
+[Condiciones del agua y límites de los datos](../../README.md#condiciones-comunes-de-mantenimiento) · [Dieta y mantenimiento](#requisitos-de-mantenimiento)
 
 ## Requisitos de mantenimiento
 
@@ -98,25 +86,17 @@ Señales de buen estado:
 
 ### Amphiprion ocellaris
 
-![Amphiprion ocellaris talla SM](https://www.elitereefkanarias.es/2788-home_default/amphiprion-ocellaris-2-3-cm.jpg)
-
-**Fuente de imagen:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/2817-amphiprion-ocellaris-2-3-cm.html)
-
 **Amphiprion ocellaris** es el pez payaso común. En comercio aparecen muchas variedades de cría con patrones blancos, negros, naranjas o moteados. Si pertenecen realmente a esta especie, el mantenimiento base no cambia por color.
 
 ### Amphiprion percula
 
 ![Amphiprion percula Platinum talla M](https://www.elitereefkanarias.es/3550-home_default/amphiprion-percula-platinum.jpg)
 
-**Fuente de imagen:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/3433-amphiprion-percula-platinum.html)
-
 **Amphiprion percula** es muy próximo en uso acuarístico a *A. ocellaris*. En Veril exige la misma prudencia: pareja protagonista, carga controlada y validación de especie real, tamaño y conducta.
 
 ## Variantes comerciales observadas
 
 ### Amphiprion ocellaris talla SM
-
-![Amphiprion ocellaris talla SM](https://www.elitereefkanarias.es/2788-home_default/amphiprion-ocellaris-2-3-cm.jpg)
 
 **Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/2817-amphiprion-ocellaris-2-3-cm.html)
 
@@ -140,7 +120,7 @@ Morfo Platinum observado en catálogo. Para Veril debe confirmarse especie real,
 
 ## Aplicación a Veril
 
-La selección y el estado de este organismo para Veril se documentan en [su ficha de aplicación en el proyecto](../../../../sistema/03_biologia/02_candidatos/03_peces.md#peces--amphiprion).
+[Selección y estado en Veril](../../../../sistema/03_biologia/02_candidatos/03_peces.md#peces--amphiprion)
 
 ## Criterios prácticos
 

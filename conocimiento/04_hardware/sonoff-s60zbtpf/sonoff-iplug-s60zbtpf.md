@@ -412,7 +412,7 @@ El producto es un residuo de aparato eléctrico y electrónico y no debe elimina
 
 ## Fuentes internas
 
-- [Manual de usuario S60ZBTPF V1.1](User-Manual-S60ZBTPF-EN-V1.1.pdf) — funcionamiento, especificaciones, pasarelas, seguridad, radiofrecuencia, emparejamiento y restablecimiento.
+- [Manual de usuario S60ZBTPF V1.1](sonoff-s60zbtpf-manual-en-v1-1.pdf) — funcionamiento, especificaciones, pasarelas, seguridad, radiofrecuencia, emparejamiento y restablecimiento.
 - [Guía rápida S60ZBTPF V1.1](Quick-Guide-S60ZBTPF-V1.1.pdf) — instalación y puesta en marcha.
 - [Declaración UE de conformidad S60ZBTPF/S60ZBTPFR2](SONOFF_S60ZBTPF-S60ZBTPFR2_CE_DoC.pdf) — directivas, normas, ensayos, SKU y responsables.
 - [Declaración del Reglamento europeo de Datos](SONOFF_S60ZBTPF_Data_Rev.0.pdf) — datos generados, almacenamiento, acceso y contacto del titular.

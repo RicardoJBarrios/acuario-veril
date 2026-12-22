@@ -38,7 +38,7 @@ La espuma quedará bajo la urna y no estará en contacto directo con el agua del
 
 ## Referencias
 
-- [BIBODU, rollo de goma EVA de 150 × 32 cm, 5 mm y 80 kg/m³](https://oficina.wikicolegios.com/comprar/bibodu-pack-de-2-rollos-de-goma-eva-5mm)
+- [BIBODU, rollo de goma EVA de 150 × 32 cm, 5 mm y 80 kg/m³](https://ibspot.com/products/bibodu-pack-of-2-rolls-of-eva-foam-5-mm-black-colour-foam-rubber-5-mm-thick-size-150-cm-x-32-cm-density-80-kg-m3-eva-foam-cosplay-diy-crafts-eva-foam-suitable-for-boys-and-girls)
 - [Artículo técnico sobre comportamiento mecánico de EVA de célula cerrada de 80 kg/m³](https://pmc.ncbi.nlm.nih.gov/articles/PMC10780418/)
 - [EVA marina de célula cerrada: propiedades declaradas por fabricante](https://www.ycdeck.com/faq)
-- [Ficha técnica de espuma EVA de célula cerrada con ensayos de absorción y compresión](https://foamatelier.nl/basis/data/mediablocks/TechnischeFicheEVAFoam.pdf)
+- [Espuma EV-20D de polietileno con EVA, ensayos de absorción y compresión](https://rapiddiecut.com/website_rdc/static/src/datasheets/closed_cell_foam/EVA.2_ALL.COLORS.pdf)

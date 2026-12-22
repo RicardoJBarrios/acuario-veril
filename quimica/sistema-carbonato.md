@@ -256,7 +256,7 @@ Una medición aislada tampoco permite separar de forma fiable un cambio de DIC, 
 
 ## Fuentes
 
-- [Dickson, Sabine y Christian: Guide to Best Practices for Ocean CO₂ Measurements](https://doi.org/10.3334/CDIAC/otg.CO2_guide), Definiciones, escalas y métodos del sistema carbonato marino
+- [Dickson, Sabine y Christian: Guide to Best Practices for Ocean CO₂ Measurements](https://doi.org/10.25607/OBP-1342), Definiciones, escalas y métodos del sistema carbonato marino
 - [NOAA OCADS](https://www.ncei.noaa.gov/products/ocean-carbon-acidification-data-system), Datos y métodos oceanográficos de pH, CO₂, alcalinidad y carbono inorgánico disuelto
 - [Zeebe y Wolf-Gladrow: CO₂ in Seawater](https://shop.elsevier.com/books/co2-in-seawater-equilibrium-kinetics-isotopes/zeebe/978-0-444-50946-8), Referencia académica sobre equilibrio, alcalinidad, escalas de pH y química del CO₂ en agua de mar
 - [ReefCalcs: Calculadora de CO₂, pH y alcalinidad](https://reefcalcs.com/calculators/co2-ph/), Herramienta práctica de interpretación para acuarios

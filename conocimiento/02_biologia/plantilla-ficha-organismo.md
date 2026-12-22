@@ -1,10 +1,8 @@
 # Plantilla de parámetros de mantenimiento medibles
 
-Usar esta matriz en todas las fichas individuales de mantenimiento de
-cnidarios, peces, invertebrados y algas. Adaptar los campos a su biología: los
-parámetros no aplicables se marcan como tales y se justifican. No dejar celdas
-vacías ni sustituir magnitudes por adjetivos. No es una plantilla para fichas
-de enfermedades, plagas, panorámicas de grupos ni microorganismos oportunistas.
+Usa la matriz como lista de comprobación para cnidarios, peces, invertebrados y algas. Publica en la ficha los valores propios del organismo, sus límites y las preguntas que permitan valorar su ubicación. Enlaza las [condiciones comunes](README.md#condiciones-comunes-de-mantenimiento) una sola vez. Reserva la tabla completa para comparaciones que la necesiten.
+
+En las filas que conserves, explica qué falta medir o por qué una magnitud no se aplica. Esta plantilla excluye enfermedades, plagas, panorámicas de grupos y microorganismos oportunistas.
 
 ## Parámetros de mantenimiento medibles
 
@@ -24,7 +22,7 @@ de enfermedades, plagas, panorámicas de grupos ni microorganismos oportunistas.
 
 - **Especie:** priorizar mediciones o recomendaciones publicadas para la especie y sus condiciones. Anotar identidad taxonómica incierta cuando cambie los requisitos.
 - **Grupo:** si solo existe un rango de acuariofilia para un género o grupo funcional, declararlo expresamente como referencia de grupo, no como umbral fisiológico específico.
-- **Veril:** los valores del sistema son criterios locales de compatibilidad, nunca tolerancias demostradas del organismo. La banda preferida es 25–26 °C y el objetivo operativo normal, 24,5–26,5 °C. Entre 24–24,5 °C se considera fresco; 23–24 °C es una excursión fría que se investiga si persiste; por debajo de 23 °C queda fuera del objetivo y por debajo de 22 °C requiere revisión prioritaria. La banda cálida local 26,5–27,5 °C mantiene la clasificación vigente del plan térmico. Estas cifras no son umbrales fisiológicos universales. Los mínimos o máximos específicos publicados para cada organismo pueden ser más restrictivos. El objetivo de salinidad es 35 ppt y el intervalo orientativo general de pH de arrecife es 8,0–8,4. Consultar la configuración vigente antes de reutilizar estos datos.
+- Compara la especie con el [régimen térmico vigente](../../sistema/README.md#régimen-térmico-adoptado) y las [referencias químicas](../../sistema/01_dimensiones/05_quimica.md#referencias-químicas-para-la-maduración).
 - **Sin dato:** escribir `Sin rango cuantitativo específico localizado` y especificar qué medición local permitiría describir las condiciones de Veril. Añadir una referencia numérica de grupo o de compatibilidad solo si está documentada, separándola claramente del valor específico ausente. No completar el hueco con una cifra deducida de la categoría comercial.
 - **No aplica:** escribir `No aplica` y explicar la causa biológica; no asignar cero como si fuese un valor fisiológico.
 - **Medición local:** identificar instrumento, punto de medición, condiciones y límites. Para PAR, medir donde estaría el organismo, a su altura y orientación, con el DanoPlus DP-414 sumergido; documentar incertidumbre y espectro.

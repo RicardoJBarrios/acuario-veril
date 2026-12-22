@@ -6,21 +6,18 @@ Una tabla de últimos resultados permite localizar una cifra. Para explicar un c
 
 ## Reconstruir dos fechas
 
-En la [síntesis consultada el 20 de diciembre de 2026](../estado-del-sistema.md#mediciones-fechadas), agrupa las diez filas por fecha. **¿Podrías determinar la fracción de amoníaco libre del día 12 con el pH de la tabla?**
+En la [tabla de mediciones de diciembre de 2026](../estado-del-sistema.md#mediciones-fechadas), agrupa las diez filas por fecha. **¿Podrías determinar la fracción de amoníaco libre del día 12 con el pH de la tabla?**
 
 <details>
 <summary>Ordenar los resultados por fecha y magnitud</summary>
 
-| Fecha de 2026 | Resultados de la síntesis | Qué permiten estudiar |
-| --- | --- | --- |
-| 12 de diciembre | Amoníaco total 0,0 mg/L y nitrito 0,0 mg/L en la síntesis anterior | El [diario](../operaciones/2026/12.md#dia-12) recoge 0,05 mg/L de nitrito. Mantén ambas cifras identificadas por fuente. |
-| 16 de diciembre | Temperatura 25,1 °C y salinidad 35,5 ppt | Las condiciones del agua registradas cuatro días después. |
-| 16 de diciembre | pH 8,0, alcalinidad 7,3 dKH, calcio ≈419 mg/L y magnesio ≈1.381 mg/L | La relación entre los parámetros del sistema carbonato y las referencias locales. |
-| 16 de diciembre | Nitrato 16 mg/L y fosfato ≈0,083 mg/L | El estado de ambos nutrientes en esa fecha. |
+| Muestra | Qué puedes comparar |
+| --- | --- |
+| [12 de diciembre](../operaciones/2026/12.md#dia-12) | Localiza amoníaco total y nitrito. Comprueba qué resultado de nitrito procede del diario. |
+| [16 de diciembre, 10:00](../operaciones/2026/12.md#dia-16) | Lee juntos pH, alcalinidad, calcio y magnesio. Distingue la muestra de Veril de la mezcla del barril. |
+| 16 de diciembre, 21:45 | Contrasta temperatura, salinidad, alcalinidad, nitrato y fósforo con la ronda de la mañana. El fosfato se calcula a partir del fósforo. |
 
 La [proporción de NH₃ dentro del total](amonio/amonio.md) depende del pH, la temperatura y la salinidad de la muestra. Los valores del día 16 no reconstruyen las condiciones del 12. Además, el 0,0 comunicado conserva la resolución del ensayo. Atribuirle una concentración exacta de NH₃ libre excedería lo que aporta el test.
-
-El día 20 corresponde a la consulta de la síntesis. En las [rondas del 16](../operaciones/2026/12.md#dia-16), el calcio y el magnesio proceden de las 10:00 y el nitrato de 16 mg/L de las 21:45.
 
 </details>
 

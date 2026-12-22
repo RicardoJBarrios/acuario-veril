@@ -52,19 +52,9 @@ Las observaciones compartidas muestran un ejemplar que, en tres días, dejó zon
 
 ## Parámetros de mantenimiento medibles
 
-| Parámetro | Valor cuantitativo o estado del dato | Unidad / escala | Alcance y método |
-| --- | --- | --- | --- |
-| Temperatura | 25–26 preferida; 24,5–26,5 objetivo operativo normal; 24–24,5 fresca; 23–24 excursión fría (investigar si persiste); <23 fuera del objetivo; <22 revisión prioritaria; 26,5–27,5 banda cálida local vigente | °C | Criba de compatibilidad del sistema, no tolerancia demostrada de esta especie; buscar rango específico en fuentes |
-| Salinidad | Objetivo operativo de Veril: 35 | ppt | Referencia del acuario para valorar la compatibilidad de la especie |
-| pH | 8,0–8,4 | unidades de pH | [Referencia general de arrecife](../../README.md#cómo-comparar-las-fichas-de-fauna). La tolerancia específica requiere evidencia propia. |
-| Luz / PAR | Sin objetivo de PAR para el animal | No aplica | Para estudiar el hábitat, distingue zonas iluminadas y refugios en sombra. |
-| Fotoperiodo | Sin intervalo cuantitativo específico localizado para esta ficha | h/día | No deducirlo de las horas programadas de luminaria |
-| Flujo | Sin velocidad local cuantitativa específica localizada | cm/s de velocidad local | No convertir caudal de bomba ni recambios/h a cm/s; requiere fuente o medición local |
-| Espacio / tamaño | Sin volumen mínimo específico confirmado | Talla adulta en cm | ¿Qué superficie de roca, grietas o fondo puede aprovechar según su forma de desplazarse y comer? [Comparar el grupo](README.md#para-practicar) |
-| Química específica | Sin intervalo adicional específico localizado | mg/L, dKH u otra unidad según parámetro | En calcificadores, consultar Ca/alk/Mg de arrecife; no inferir una exigencia específica de especie |
-| Alimentación | [Dieta y mantenimiento](#requisitos-de-mantenimiento) | Frecuencia, masa o tamaño de presa | Indica cantidades y frecuencias solo cuando estén documentadas. Distingue alimento disponible de ingesta observada. |
+**Espacio.** ¿Qué superficie de roca, grietas o fondo puede aprovechar según su forma de desplazarse y comer? [Comparar el grupo](README.md#para-practicar)
 
-Los valores de temperatura, salinidad y pH de Veril son criterios de cribado local. No prueban que el organismo tolere todo el intervalo ni sustituyen sus requisitos publicados. `Sin intervalo cuantitativo específico localizado` identifica una laguna documental, no una recomendación para mantener el organismo sin control.
+[Condiciones del agua y límites de los datos](../../README.md#condiciones-comunes-de-mantenimiento) · [Dieta y mantenimiento](#requisitos-de-mantenimiento)
 
 ## Requisitos de mantenimiento
 
@@ -104,7 +94,7 @@ Señales de buen estado:
 
 ## Aplicación a Veril
 
-La selección y el estado de este organismo para Veril se documentan en [su ficha de aplicación en el proyecto](../../../../sistema/03_biologia/02_candidatos/04_invertebrados.md#invertebrados--equinodermos--mespilia-globulus).
+[Selección y estado en Veril](../../../../sistema/03_biologia/02_candidatos/04_invertebrados.md#invertebrados--equinodermos--mespilia-globulus)
 
 ## Variantes comerciales observadas
 
@@ -136,7 +126,7 @@ Entrada comercial con grafía de catálogo **MESPHILIA GLOBULUS**. Debe confirma
 - Como pez en el agua, [Erizos de mar · Invertebrados para acuario marino](https://www.youtube.com/watch?v=k-ZTzV8RS04), usado para contrastar anatomía, pastoreo y riesgos generales
 - Acuarios MisiFu, [*Mespilia globulus*: incorporación al acuario](https://www.youtube.com/watch?v=Le_rlCwcr2E), [boca y dientes](https://www.youtube.com/watch?v=KtOhsQ_G-CA) y [pastoreo de la roca en tres días](https://www.youtube.com/watch?v=YNZzdmg7HY0), usados como observaciones del comportamiento de un ejemplar
 - Craggs et al., [cría ex situ y cocultivo de *Mespilia globulus* con reclutas de *Acropora millepora*](https://pmc.ncbi.nlm.nih.gov/articles/PMC6737180/)
-- Natural History Museum, [reproducción y ciclo de vida de los erizos](https://www.nhm.ac.uk/our-science/data/echinoid-directory/intro/reproduction.html)
+- C. A. Ettensohn, [desarrollo embrionario de los erizos de mar](https://labs.bio.cmu.edu/ettensohn/wp-content/uploads/sites/36/2024/01/sea_urchins_as_model_system_for_studying_development.pdf)
 - Elite Reef Kanarias, [Acuario marino libre de algas con estos 5 animales](https://www.youtube.com/watch/R5p_H2Z0mEk)
 - Elite Reef Kanarias, [catálogo de invertebrados](https://www.elitereefkanarias.es/141-invertebrados-)
 - Criterios internos de Veril en [15 - Fauna](../../../../sistema/03_biologia/01_criterios/02_fauna.md)

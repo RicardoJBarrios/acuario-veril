@@ -10,12 +10,7 @@ El 16 de diciembre de 2026 se incorporaron cuatro pequeñas colonias de *Zoanthu
 
 Busca primero la posición de cada base. En el centro hay dos, una detrás de otra. Usa la [vista frontal](../multimedia/2026-12-16-zoas-vista-frontal.jpg) y la [vista con luz azul](../multimedia/2026-12-16-zoas-luz-azul.jpg). El color aparente puede variar con la iluminación.
 
-| Posición | Ficha y recuento documentado |
-| --- | --- |
-| Izquierda | [liv-0010 · 2 pólipos](../sistema/03_biologia/04_unidades-incorporadas/liv-0010-zoa-izquierdo.md) |
-| Centro posterior | [liv-0011 · 4 pólipos](../sistema/03_biologia/04_unidades-incorporadas/liv-0011-zoa-centro-posterior.md) |
-| Centro delantero | [liv-0012 · 4 pólipos](../sistema/03_biologia/04_unidades-incorporadas/liv-0012-zoa-centro-delantero.md) |
-| Derecha | [liv-0013 · 6 pólipos](../sistema/03_biologia/04_unidades-incorporadas/liv-0013-zoa-derecho.md) |
+Comprueba tu identificación en la [tabla de posiciones y nombres](../sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-16.md#identificación-comercial).
 
 ## Leer el mapa
 

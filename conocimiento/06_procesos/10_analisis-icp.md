@@ -117,5 +117,5 @@ Esta ficha no decide una frecuencia universal ni una marca concreta.
 - [ATI Laboratory Analysis Pro](https://shop.atiaquaristik.com/en/icp-lab-analysis-pro-eu-non-eu/3000011EU/): variantes, parámetros declarados y procedimiento de activación y envío.
 - [Fauna Marin Reef ICP](https://www.faunamarin.de/reef-icp/): alcance declarado de su análisis ICP de agua marina.
 - [Aquaforest ICP Tests](https://aquaforest.eu/en/products_/lab/icp-tests/): variantes de muestra marina y de agua RO.
-- [Modern Reef Reef Water Analysis Pro Duo](https://www.modernreef.com.br/icppro.php): métodos complementarios y parámetros declarados por el laboratorio.
+- Modern Reef comercializaba el análisis Pro Duo. La [ficha de ICP Flex Duo](https://www.modernreefusa.com/shop/icp-ic-reef-lab-water-analysis/icp-flex-duo-1-set-1-icp-reef-water-icp-flex-1-ro-di-water-analysis-pro/) permite comparar el análisis de agua de arrecife y de ósmosis en otra presentación. Los paneles pueden diferir.
 - [Thermo Fisher, ICP-OES en muestras de agua](https://documents.thermofisher.com/TFS-Assets/CMD/Application-Notes/an-44480-icp-oes-multielements-water-din11885-an44480-en.pdf): aplicación técnica y condiciones de introducción de muestra en ICP-OES.

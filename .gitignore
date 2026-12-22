@@ -1,59 +1,36 @@
-# Archivos del sistema
+# Sistema, editores y archivos temporales
 .DS_Store
 ._*
-
-# Temporales de editores
+.idea/
 *.swp
 *.swo
 *~
-
-# Entornos y secretos locales
-.env
-.env.*
-!.env.example
-
-# Registros y temporales de herramientas
 *.log
 tmp/
 temp/
 
-# Configuración local de editores
-.idea/
+# Credenciales y documentación privada
+.env
+.env.*
+!.env.example
+factura*
+invoice*
+presupuesto*
+pedido*
+*datos-personales*
+*confidencial*
 
-# Documentos comerciales, económicos o con datos personales
-**/factura*
-**/facturas/**
-**/invoice*
-**/presupuesto*
-**/pedido*
-**/*datos-personales*
-**/*personal*
-**/*confidencial*
+# Vídeos locales
+*.mp4
+*.mov
+*.m4v
+*.avi
 
-# Vídeos y otros medios audiovisuales no destinados al repositorio
-**/*.mp4
-**/*.mov
-**/*.m4v
-**/*.avi
-
-# Desarrollo local y ediciones instaladas de Veril
-/planes-y-procedimientos/reconstruccion-espacial/
+# Piezas instaladas y copias locales de fabricación
 /planes-y-procedimientos/disenos-3d/*
 !/planes-y-procedimientos/disenos-3d/README.md
 !/planes-y-procedimientos/disenos-3d/rejilla-dc650/
-/planes-y-procedimientos/disenos-3d/rejilla-dc650/*
-!/planes-y-procedimientos/disenos-3d/rejilla-dc650/README.md
-!/planes-y-procedimientos/disenos-3d/rejilla-dc650/modelo.png
-!/planes-y-procedimientos/disenos-3d/rejilla-dc650/rejilla-dc-650-v05.3mf
-!/planes-y-procedimientos/disenos-3d/rejilla-dc650/rejilla-dc-650-v05.FCStd
 !/planes-y-procedimientos/disenos-3d/soporte-biobolas-cradle/
-/planes-y-procedimientos/disenos-3d/soporte-biobolas-cradle/*
-!/planes-y-procedimientos/disenos-3d/soporte-biobolas-cradle/README.md
-!/planes-y-procedimientos/disenos-3d/soporte-biobolas-cradle/asas-2.3mf
-!/planes-y-procedimientos/disenos-3d/soporte-biobolas-cradle/columnas-8.3mf
-!/planes-y-procedimientos/disenos-3d/soporte-biobolas-cradle/hotel-inferior.3mf
-!/planes-y-procedimientos/disenos-3d/soporte-biobolas-cradle/modelo-colores.png
-!/planes-y-procedimientos/disenos-3d/soporte-biobolas-cradle/separador.3mf
-!/planes-y-procedimientos/disenos-3d/soporte-biobolas-cradle/soporte-biobolas.FCStd
-!/planes-y-procedimientos/disenos-3d/soporte-biobolas-cradle/tapa.3mf
-!/planes-y-procedimientos/disenos-3d/soporte-biobolas-cradle/tuercas-4.3mf
+*.FCStd[0-9]*
+*.FCBak
+*.gcode

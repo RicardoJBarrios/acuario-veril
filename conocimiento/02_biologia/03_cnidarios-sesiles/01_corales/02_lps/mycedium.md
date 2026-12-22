@@ -2,8 +2,9 @@
 
 [Corales LPS](README.md) · [Lectura rápida](#lectura-rápida) · [Parámetros](#parámetros-de-mantenimiento-medibles) · [Aplicación a Veril](#aplicación-a-veril)
 
-![Mycedium Ultra](https://www.elitereefkanarias.es/5326-large_default/mycedium-ultra.jpg)
+![Mycedium elephantotus](../../../../../multimedia/organismos/mycedium.jpg)
 
+*Mycedium elephantotus* · Kerryn Johns · [Original en Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mycedium_elephantotus,_Aureed.JPG) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ## Qué es
 
@@ -44,19 +45,9 @@ Debe evaluarse de noche si es posible, porque la agresividad real puede no verse
 
 ## Parámetros de mantenimiento medibles
 
-| Parámetro | Rango o condición cuantificada | Unidad / escala | Alcance y evidencia |
-| --- | --- | --- | --- |
-| Temperatura | 24–26 como referencia práctica de las fichas; envolvente Veril: preferida 25–26, objetivo operativo normal 24,5–26,5, fresca 24–24,5, excursión fría 23–24 (investigar si persiste), <23 fuera del objetivo, <22 revisión prioritaria y banda cálida 26,5–27,5 | °C | El dato de Veril es criba de compatibilidad, no tolerancia demostrada de especie |
-| Salinidad | 35 (objetivo operativo local; la ficha también cita gravedad específica 1.024–1.026 sin temperatura de referencia ni instrumento, por lo que no se convierte) | `S_P`; gravedad específica original sin referencia | No convertir escalas sin temperatura/instrumento de referencia |
-| pH | 8,0–8,4 | unidades de pH | [Referencia general de arrecife](../../README.md#cómo-interpretar-las-cifras). La tolerancia de la especie requiere evidencia propia. |
-| PAR | 50–150 µmol fotones m⁻² s⁻¹ como referencia inicial de grupo; comprobar rango de especie y morfo | µmol fotones m⁻² s⁻¹ si fotosintético; no aplica si no fotosintético | [Alcance de las referencias](../../README.md#cómo-interpretar-las-cifras). Medir con DanoPlus DP-414 bajo el agua a la altura y orientación del ejemplar. |
-| Fotoperiodo | Sin intervalo cuantitativo específico localizado para esta ficha | h/día | No inferirlo de las horas programadas de luminaria |
-| Velocidad de flujo | 5–20 como referencia experimental general | cm/s | [Qué midieron los estudios](../../README.md#por-qué-importa-qué-se-midió-en-cada-estudio). La velocidad local depende de la posición y no se deduce del caudal de la bomba. |
-| Espacio / tamaño | No existe mínimo universal en litros para un cnidario sésil | talla adulta cm; área cm²; L no aplica como umbral universal | Evaluar talla, área ocupada, distancia a vecinos y necesidades de alimentación |
-| Química específica | Sin intervalo específico de especie adicional documentado; en corales calcificadores: Ca 380–450 mg/L, alcalinidad 7–11 dKH y Mg 1250–1400 mg/L como referencia general de arrecife | Ca/Mg mg/L; alcalinidad dKH | Referencia de arrecife, no requisito universal de especie |
-| Alimentación | [Dieta](#lectura-rápida) y [condiciones de alimentación](#requisitos-de-mantenimiento) | Tamaño de presa, frecuencia y masa | [Cómo interpretar la alimentación](../../README.md#cómo-interpretar-la-alimentación). Frecuencia y cantidad sin cuantificar salvo cita expresa. |
+**Luz.** 50–150 µmol fotones m⁻² s⁻¹ como referencia inicial de grupo; comprobar rango de especie y morfo.
 
-Los valores generales de Veril no demuestran tolerancia de la especie. `Sin intervalo cuantitativo específico localizado` indica falta de evidencia publicada/revisada, no ausencia de necesidad de control.
+[Medición de luz, corriente y alimentación](../../README.md#cómo-interpretar-las-cifras) · [Condiciones del agua y límites de los datos](../../../README.md#condiciones-comunes-de-mantenimiento)
 
 ## Requisitos de mantenimiento
 - **Ubicación**: Zona baja o media-baja, con soporte estable
@@ -110,23 +101,19 @@ En Veril puede ocupar un soporte lateral controlado, pero la placa termina alter
 
 ## Aplicación a Veril
 
-La selección y el estado de este organismo para Veril se documentan en [su ficha de aplicación en el proyecto](../../../../../sistema/03_biologia/02_candidatos/02_corales-y-analogos.md#cnidarios-sesiles--corales--lps--mycedium).
+[Selección y estado en Veril](../../../../../sistema/03_biologia/02_candidatos/02_corales-y-analogos.md#cnidarios-sesiles--corales--lps--mycedium)
 
 ## Variantes comerciales observadas
 
+Ejemplos del catálogo de Elite Reef Kanarias consultado el 22 de diciembre de 2026 · [Ultra](https://www.elitereefkanarias.es/6032-mycedium-ultra.html).
+
+[Cómo interpretar los nombres del catálogo histórico](../../README.md#fotografías-y-nombres-comerciales)
+
 ### Mycedium Ultra
-
-![Mycedium Ultra](https://www.elitereefkanarias.es/5326-large_default/mycedium-ultra.jpg)
-
-**Fuentes observadas:** [Elite Reef Kanarias 1](https://www.elitereefkanarias.es/5782-mycedium-ultra.html), [Elite Reef Kanarias 2](https://www.elitereefkanarias.es/5783-mycedium-ultra.html), [Elite Reef Kanarias 3](https://www.elitereefkanarias.es/5784-mycedium-ultra.html), [Elite Reef Kanarias 4](https://www.elitereefkanarias.es/5478-mycedium-ultra.html), [Elite Reef Kanarias 5](https://www.elitereefkanarias.es/5480-mycedium-ultra.html)
 
 Entradas agrupadas por morfo/lote comercial.
 
 ### My
-
-![My](https://www.elitereefkanarias.es/5329-large_default/my.jpg)
-
-**Fuente:** [Elite Reef Kanarias](https://www.elitereefkanarias.es/5785-my.html)
 
 Entrada incompleta; confirmar si corresponde realmente a *Mycedium*.
 
@@ -146,5 +133,4 @@ Entrada incompleta; confirmar si corresponde realmente a *Mycedium*.
 - Meta Reef, Chalice Coral Care Guide
 - Reefs.com / Reef2Reef, Coral Spotlight: Chalice
 - Referencias taxonómicas de *Mycedium*
-- Elite Reef Kanarias, variantes comerciales observadas
 - [Elite Reef Kanarias, catálogo de corales](https://www.elitereefkanarias.es/105-corales)

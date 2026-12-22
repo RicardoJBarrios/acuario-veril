@@ -86,7 +86,7 @@ La ruta de eWeLink es independiente de la integración con Zigbee2MQTT. Para eva
 
 ## Fuentes
 
-- [Manual local del SNZB-02LD, versión 1.0 en inglés](sonoff-snzb-02ld-manual.pdf)
+- [Manual local del SNZB-02LD, versión 1.0 en inglés](../../conocimiento/04_hardware/sonoff-snzb-02ld/sonoff-snzb-02ld-manual-en-v1-0.pdf)
 - [Página oficial del SONOFF SNZB-02LD](https://sonoff.tech/en-eu/products/sonoff-snzb-02ld-ip65-zigbee-lcd-smart-thermometer-probe-version)
 - [Manual oficial del SNZB-02LD](https://support.sonoff.tech/snzb-02ld-usermanual/)
 - [Descarga directa del PDF oficial](https://cdn.shopify.com/s/files/1/0742/9963/8001/files/User_Manual_SNZB-02LD_EN_V1.0.pdf?v=1749029821)

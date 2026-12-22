@@ -120,12 +120,12 @@ La respuesta debe valorar nitrato, organismos, entradas, reservorios minerales y
 
 **¿Se puede reconstruir la pantalla a partir del resumen?**
 
-El [resumen del 16 de diciembre](../../estado-del-sistema.md#mediciones-fechadas) indica ≈0,083 mg/L de PO₄. Un ejercicio con el HI736 obtiene ≈0,083 ppm de PO₄. ¿Permite esa coincidencia afirmar que el instrumento marcó 27 ppb de P aquel día?
+La [síntesis anterior](../../estado-del-sistema.md#mediciones-fechadas) expresaba el fosfato en mg/L. ¿Qué dato permite saber qué mostró el HI736 y distinguir la medición del cálculo?
 
 <details>
 <summary>Contrastar la respuesta</summary>
 
-El ejercicio parte de 27 ppb de P como supuesto. El cálculo 27 × 3,066 ÷ 1.000 = 0,082782 ppm de PO₄ explica el redondeo del ejemplo. Para documentar la lectura histórica hay que recuperar el dato original y la convención de unidades usada al pasar al resumen. Conserva la distinción entre ppm y mg/L.
+En el [diario del 16 de diciembre](../../operaciones/2026/12.md#dia-16), busca la columna de Veril de las 21:45. La fila de fósforo contiene la lectura del HI736. La de fosfato contiene el resultado redondeado de la [conversión a ppm](../../aprender/fosforo-y-fosfato.md). Que coincidan los decimales con el resumen anterior no demuestra una conversión a mg/L.
 
 </details>
 

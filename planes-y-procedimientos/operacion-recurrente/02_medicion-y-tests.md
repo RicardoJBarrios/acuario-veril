@@ -515,13 +515,13 @@ dosificación o cuando se observe un consumo que justifique su seguimiento.
 - [Sets Fauna Marin Reef ICP (catálogo 2022)](https://www.faunamarin.de/FM_Katalog_22_web_180522.pdf): correspondencia de los formatos M (2) y L (3+1) de la nomenclatura de Elite.
 - [Fauna Marin Reef ICP Total](https://www.faunamarin.de/en/reef-icp-test-total/): panel distinto de más de 90 valores; se incluye para evitar confundirlo con el Reef ICP básico.
 - [AquaForest Lab ICP Test 2](https://aquaforestlab.com/product/icp-test-2): panel, contenido del kit y protocolo de muestreo acuario/RO.
-- [TRITON ICP-OES, tienda europea](https://shop.triton.de/triton-icp-oes.html): panel y contenido de kit declarados para esa tienda.
+- [Manual de TRITON ICP-OES](https://www.triton-lab.de/fileadmin/user_upload/support-uploads/Manuals/Manual_ICP_EN.pdf), panel de elementos y toma de muestras.
 - [TRITON ICP testing](https://www.triton.de/en/icp-testing): panel general, tipo de informe y prestaciones declaradas por el laboratorio.
 - [TRITON FAQ sobre envío, plazos y uso opcional del ICP](https://www.triton.de/en/faq): devolución prepagada según región, resultados tras recepción y confirmación de que el ICP se puede usar sin adoptar el método completo.
 - [TRITON: límites de detección y calibración ICP, versión 1.1](https://www.triton-lab.de/fileadmin/triton-lab/triton_lod.pdf): límites declarados, calibración y representación de valores bajo/sobre LOD.
 - [Michael Reef Tenerife: experiencia con TRITON ICP](https://www.youtube.com/watch?v=r9trBAU4ei0&t=263s), publicado el 14 de marzo de 2026; vídeo y comentarios revisados el 27 de septiembre de 2026.
 - [Guía de productos Aquaforest 2024](https://aquaforest.eu/wp-content/uploads/2024/09/AF_Products-Guide_EN_WEB_241120.pdf): nomenclatura y recuento histórico del panel ICP.
-- [Modern Reef Reef Water Analysis Pro Duo](https://www.modernreef.com.br/icppro.php): métodos y parámetros declarados por el laboratorio.
+- Modern Reef comercializaba el análisis Pro Duo. La [ficha de ICP Flex Duo](https://www.modernreefusa.com/shop/icp-ic-reef-lab-water-analysis/icp-flex-duo-1-set-1-icp-reef-water-icp-flex-1-ro-di-water-analysis-pro/) permite comparar el análisis de agua de arrecife y de ósmosis en otra presentación. Los paneles pueden diferir.
 - [TRITON N-DOC](https://www.triton.de/en/n-doc): alcance declarado de TIC, TOC y TNb, complementario del ICP.
 - [Análisis ICP de agua marina](../../conocimiento/06_procesos/10_analisis-icp.md): método, límites e interpretación.
 - [DanoPlus DP-414](../../conocimiento/04_hardware/danoplus-dp-414/danoplus-dp-414.md)

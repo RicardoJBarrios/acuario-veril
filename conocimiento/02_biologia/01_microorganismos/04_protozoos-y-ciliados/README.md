@@ -1,8 +1,10 @@
 # Protozoos y ciliados marinos
 
-![Ciliados observados al microscopio](https://www.happyscientist.com/sites/default/files/ciliate.jpg)
+![Tintínidos del estuario del Ganges](../../../../multimedia/organismos/tintinidos.jpg)
 
-*Imagen ilustrativa de The Happy Scientist. [Ver la imagen de origen](https://www.happyscientist.com/sites/default/files/ciliate.jpg).*
+*Tintínidos del estuario del Ganges* · Tintinnidguy · [Original en Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GangesTins.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+Estos ciliados ilustran la diversidad de formas en un estuario de la India. La foto no procede de Veril.
 
 ## Del biofilm a la red alimentaria
 
