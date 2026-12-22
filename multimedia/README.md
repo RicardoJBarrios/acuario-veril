@@ -14,7 +14,7 @@ Las imágenes de [organismos](organismos/) ilustran las [fichas de biología](..
 | --- | --- | --- |
 | 19 de noviembre de 2026 | [Roca viva original](2026-11-19-roca-viva-original.jpg) · [Detalle de Ofelia](2026-11-19-ofelia-original.jpg) | [Incorporación y observaciones](../operaciones/2026/11.md#dia-19) |
 | 20 de noviembre de 2026 | [Captura inicial de myAI](2026-11-20-myai-iluminacion-inicial.jpg) | [Inicio de la luz](../operaciones/2026/11.md#dia-20) |
-| 17 de diciembre de 2026 | [Captura de ZOAS 1](2026-12-17-myai-zoas-1.jpg) | [Creación del perfil](../operaciones/2026/12.md#dia-17) |
+| 17 de diciembre de 2026 | [Captura de Azul 45](2026-12-17-myai-azul-45.jpg) | [Creación del perfil](../operaciones/2026/12.md#dia-17) |
 
 ## Multimedia público
 
@@ -42,11 +42,11 @@ reconstruidos son ilustrativos.
 Render basado en dos fotografías del 19 de noviembre. Sus detalles
 reconstruidos son ilustrativos.
 
-- [Vista frontal de referencia del perfil B con valores PPFD](frontal-par.png) · [vista frontal del acuario](frontal.png)
-- [Vista superior de referencia del perfil B con valores PPFD](superior-par.png) · [vista superior del acuario](superior.png)
+- [Vista frontal de referencia del perfil Arrecife 75 con valores PPFD](frontal-par.png) · [vista frontal del acuario](frontal.png)
+- [Vista superior de referencia del perfil Arrecife 75 con valores PPFD](superior-par.png) · [vista superior del acuario](superior.png)
 
-Las vistas del perfil B representan la distribución aproximada de referencia
-descrita en el [plan de iluminación por etapas](../planes-y-procedimientos/maduracion/05_plan-iluminacion.md).
+Las vistas del perfil Arrecife 75 representan la distribución aproximada de referencia
+descrita en el [mapa de luz](../planes-y-procedimientos/maduracion/mapa-de-luz.md#exposición-por-zona-con-arrecife-75).
 
 [Inicio](../README.md)
 
@@ -55,3 +55,11 @@ descrita en el [plan de iluminación por etapas](../planes-y-procedimientos/madu
 - Zoas incorporados el 16 de diciembre de 2026: [vista frontal](2026-12-16-zoas-vista-frontal.jpg) · [vista con luz azul](2026-12-16-zoas-luz-azul.jpg). Fotografías del propietario de los cuatro frags fijados a la roca. Véase el [registro de posiciones iniciales](../sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-16.md).
 - [Vista de conjunto de los zoas abiertos](2026-12-16-zoas-abiertos/vista-de-conjunto.jpg) y detalles de [izquierda](2026-12-16-zoas-abiertos/liv-0010-izquierdo.jpg), [centro posterior](2026-12-16-zoas-abiertos/liv-0011-centro-posterior.jpg), [centro delantero](2026-12-16-zoas-abiertos/liv-0012-centro-delantero.jpg) y [derecha](2026-12-16-zoas-abiertos/liv-0013-derecho.jpg). Copias reducidas de fotos del propietario del 16 de diciembre, usadas para la [comparación comercial](../sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-16.md#identificación-comercial).
 - Imagen mejorada de la roca con los cuatro frags de zoas, aportada por el propietario. [Ver imagen](Arrecife%20de%20corales%20fluorescentes.png).
+
+## Zoas antes del encendido del 22 de diciembre de 2026
+
+[Diario del 22 de diciembre](../operaciones/2026/12.md#dia-22) · [Posición de las bases](../sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-16.md#identificación-comercial)
+
+Fotografías del propietario tomadas a las **09:49**, antes del periodo de iluminación. La posición corresponde a la vista frontal del acuario.
+
+[Izquierda](2026-12-22-zoas-antes-del-encendido/liv-0010-izquierdo.jpg) · [Centro posterior](2026-12-22-zoas-antes-del-encendido/liv-0011-centro-posterior.jpg) · [Centro delantero](2026-12-22-zoas-antes-del-encendido/liv-0012-centro-delantero.jpg) · [Derecha](2026-12-22-zoas-antes-del-encendido/liv-0013-derecho.jpg)

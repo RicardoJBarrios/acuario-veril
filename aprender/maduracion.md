@@ -9,7 +9,7 @@ El 18 de noviembre la pregunta era si el sistema había procesado la carga de pr
 | Fecha de 2026 | Qué se documentó | Qué podemos estudiar |
 | --- | --- | --- |
 | 19 de noviembre | [Ofelia](../sistema/03_biologia/04_unidades-incorporadas/liv-0004-ofelia.md) llegó asociada a una roca viva. [Stroll](../sistema/03_biologia/04_unidades-incorporadas/liv-0005-stroll.md) se observó en el cristal delantero | Diferencia entre conocer la vía de entrada y conocer el lugar de observación |
-| 20 de noviembre | [Inoculación de dos grupos de copépodos](microfauna.md) e inicio del [perfil de luz de maduración](../sistema/01_dimensiones/04_iluminacion.md#perfil-inicial-de-maduración) | Qué se puede atribuir a un cambio cuando coinciden varios |
+| 20 de noviembre | [Inoculación de dos grupos de copépodos](microfauna.md) e inicio del [perfil Azul 25](../sistema/01_dimensiones/04_iluminacion.md#azul-25-al-inicio-de-la-maduración) | Qué se puede atribuir a un cambio cuando coinciden varios |
 | 22 de noviembre | [Al menos diez organismos en los cristales](observar-organismos.md) | Qué rasgos permiten volver a reconocerlos |
 | 28 de noviembre | [Actividad de copépodos y retroceso visible de las algas en los cristales](../operaciones/2026/11.md#dia-28) | [Contrastar la explicación del pastoreo](../aprender/fitoplancton-y-cristales.md) |
 | 16 de diciembre | [Cuatro grupos de zoas en una roca](zoas-y-luz.md) | Cómo comparar los mismos grupos bajo condiciones distintas |

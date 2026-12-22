@@ -21,7 +21,7 @@ El [17 de diciembre](../operaciones/2026/12.md#dia-17) se observó buena apertur
 
 Corregir un recuento cambia el registro. Para medir crecimiento necesitas dos observaciones fechadas y comparables que permitan reconocer los pólipos anteriores y localizar los nuevos.
 
-El [20 de diciembre](../operaciones/2026/12.md#dia-20) destacó el estiramiento del Fruit Loops del centro posterior. Compara su perfil lateral a igual tiempo desde el encendido y con el mismo ángulo. Para contar, busca el contorno de cada pólipo en toda la base.
+El [20 de diciembre](../operaciones/2026/12.md#dia-20) destacó el estiramiento del Fruit Loops del centro posterior. La [foto del 22 a las 09:49](../multimedia/2026-12-22-zoas-antes-del-encendido/liv-0011-centro-posterior.jpg) muestra sus cuatro discos abiertos antes del encendido. Para estudiar la extensión, compara esa imagen con otras tomadas antes del encendido desde el mismo ángulo. Reserva una serie aparte para la meseta. Para contar, busca el contorno de cada pólipo en toda la base.
 
 </details>
 
@@ -49,6 +49,6 @@ En la izquierda se distingue uno más y en el centro posterior uno menos. El tot
 
 ## Cómo usar la serie al revisar la iluminación
 
-El [plan ZOAS](../planes-y-procedimientos/maduracion/05_plan-iluminacion.md#serie-zoas-hasta-el-perfil-b) propone al menos siete días por etapa y revisar la apertura habitual y el color. Una imagen aislada al séptimo día deja fuera la evolución de los seis anteriores. Para valorar el patrón, compara cada grupo en momentos equivalentes desde el encendido y con iluminación y exposición fotográfica similares.
+El [plan de aclimatación](../planes-y-procedimientos/maduracion/05_plan-iluminacion.md#progresión-de-azul-45-a-arrecife-75) propone revisar la apertura, la extensión y el color a los 5–7 días de cada ajuste. Una imagen aislada al final del intervalo deja fuera la evolución de los días anteriores. Para valorar el patrón, compara cada grupo en momentos equivalentes desde el encendido y con iluminación y exposición fotográfica similares.
 
 Si un grupo cambia mientras los demás conservan su aspecto, revisa [qué ocurre en esa zona](flujo-y-polipos.md). Si cambian todos, busca también qué condiciones compartían. En ambos casos conviene separar el seguimiento de la apertura del recuento de nuevos pólipos. [Cómo investigar un cierre](diagnostico.md).

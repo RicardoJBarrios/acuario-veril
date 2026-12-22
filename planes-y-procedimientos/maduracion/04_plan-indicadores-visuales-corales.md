@@ -2,8 +2,7 @@
 
 ## Estado y alcance
 
-Propuesta para observar colonias que se incorporen por una decisión independiente
-y estén aclimatadas. El 16 de diciembre se incorporaron [cuatro grupos de zoas](../../sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-16.md). El [ejercicio sobre iluminación](../../aprender/zoas-y-luz.md) muestra qué se puede comparar entre fotografías.
+Para colonias establecidas, comparar cada señal con su patrón habitual. Durante la [aclimatación lumínica](05_plan-iluminacion.md#cuándo-avanzar), observar cómo cambia ese patrón con cada ajuste. El 16 de diciembre se incorporaron [cuatro grupos de zoas](../../sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-16.md). El [ejercicio sobre iluminación](../../aprender/zoas-y-luz.md) muestra qué se puede comparar entre fotografías.
 
 La [propuesta inicial de candidatos](../../sistema/03_biologia/02_candidatos/02_corales-y-analogos.md) consideraba *Zoanthus* y GSP como candidatos, *Xenia* como opción condicional y dejaba *Acropora* y *Montipora* fuera de las opciones iniciales. Este plan no añade corales para utilizarlos como test.
 
@@ -17,6 +16,7 @@ medición. No identifica por sí solo una causa ni una deficiencia.
 | Observación | Comprobación prevista |
 | --- | --- |
 | *Zoanthus* o GSP con menos pólipos abiertos; LPS menos extendido | Comparar con su patrón diario y revisar luz, flujo, detrito, contactos, temperatura, salinidad y estado de la colonia |
+| Columnas de *Zoanthus* más largas | Comparar la misma base en la misma fase de luz. Revisar la corriente y el PPFD local. Durante la aclimatación, seguir los [criterios de avance](05_plan-iluminacion.md#cuándo-avanzar) |
 | SPS con menos crecimiento, puntas alteradas o recesión de tejido | Registrar el cambio y revisar KH, Ca, nutrientes, PAR, flujo, temperatura, salinidad y posibles plagas; no atribuirlo automáticamente a KH |
 | Dificultad para mantener Ca/KH o precipitación | Comprobar mediciones, dosificación y mezcla; medir Mg si hay una razón para investigarlo |
 | Cambios de color | Comparar con luz y exposición constantes y comprobar el contexto; no inferir ni dosificar I, K, Fe u otros trazas por color |

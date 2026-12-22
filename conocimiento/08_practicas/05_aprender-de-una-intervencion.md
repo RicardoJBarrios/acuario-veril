@@ -43,7 +43,7 @@ Usa solo las partes que ayuden a responder la pregunta. La primera tabla sirve p
 | Si la pregunta trata de… | Referencia útil | Error que conviene detectar |
 | --- | --- | --- |
 | [Cambio de agua del 16 de diciembre](../../aprender/cambio-del-16-de-diciembre.md) | Balance previsto y muestra tras la mezcla | Tratar un análisis de la noche como una medición inmediata. |
-| [Cuatro aportes de Easybooster](../../aprender/evaluar-aportes.md#cuatro-aportes-y-una-observación) | Hora de apertura, encendido y aporte | Atribuir la apertura al alimento sin conocer el orden de los hechos. |
+| [Cuatro aportes de Easybooster](../../aprender/evaluar-aportes.md#seis-aportes-y-una-observación) | Hora de apertura, encendido y aporte | Atribuir la apertura al alimento sin conocer el orden de los hechos. |
 | [Comunicación de la sonda](../../aprender/automatizacion.md#qué-reloj-estás-mirando) | Último mensaje y última actualización numérica | Interpretar una lectura retenida como pérdida de comunicación. |
 | [Apertura tras retirar detrito](../../aprender/diagnostico.md#qué-cambió-después-de-la-intervención) | Misma base, pólipos visibles y evolución de la base vecina | Atribuir toda la mejoría a una acción local cuando ambas bases cambiaron. |
 | [Material que vuelve a acumularse](../../aprender/hipotesis.md) | Zona vecina y foto inmediatamente posterior a la limpieza | Confundir restos iniciales con material nuevo. |

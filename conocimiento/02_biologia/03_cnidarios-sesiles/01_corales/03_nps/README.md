@@ -19,4 +19,4 @@ NPS significa **no fotosintético**. En estos organismos, aumentar la luz no cub
 3. **Captura.** Distingue la apertura del pólipo, el contacto y la retención. Una captura observada en un punto deja abierta la alimentación del resto de la colonia.
 4. **Destino del sobrante.** Parte puede ser consumida por otros habitantes, depositarse o salir durante el mantenimiento. Para estudiar la carga del conjunto, contrasta los aportes con la [retirada de materia](../../../../../aprender/filtracion.md).
 
-El [mapa de luz de Veril](../../../../../planes-y-procedimientos/maduracion/05_plan-iluminacion.md#mapa-de-ppfd) describe la exposición de cada zona. Para valorar un NPS también se necesita evidencia sobre el alimento que llega y la capacidad del sistema para procesar las entradas recurrentes.
+El [mapa de luz de Veril](../../../../../planes-y-procedimientos/maduracion/mapa-de-luz.md#mapa-de-ppfd) describe la exposición de cada zona. Para valorar un NPS también se necesita evidencia sobre el alimento que llega y la capacidad del sistema para procesar las entradas recurrentes.

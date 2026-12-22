@@ -17,7 +17,7 @@ Para evaluar una tarea, [prepara una comparación](../conocimiento/08_practicas/
 
 La [maduración](maduracion/README.md) es la fase actual. El plan reúne criterios para [incorporar microfauna](maduracion/03_plan-microfauna.md), [elegir el equipo de limpieza](maduracion/02_plan-equipo-limpieza.md) y [ubicar corales](maduracion/06_plan-ubicacion-corales.md).
 
-- [Iluminación por etapas](maduracion/05_plan-iluminacion.md). Compara perfiles medidos, estimaciones y la progresión propuesta.
+- [Iluminación por etapas](maduracion/05_plan-iluminacion.md#progresión-de-azul-45-a-arrecife-75). Consulta perfiles, rampas y dosis estimadas. [Criterios de avance](maduracion/05_plan-iluminacion.md#cuándo-avanzar) y [calendario orientativo](maduracion/05_plan-iluminacion.md#duración-prevista).
 - [Indicadores visuales de los corales](maduracion/04_plan-indicadores-visuales-corales.md). Propuesta para decidir cuándo medir a partir de una observación.
 - [Preparación de elementos decorativos](hardscape/01_preparacion-elementos-decorativos.md). Inspección y limpieza previstas para la cueva de loto marino púrpura.
 

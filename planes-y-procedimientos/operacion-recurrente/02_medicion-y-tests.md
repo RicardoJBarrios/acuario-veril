@@ -44,7 +44,7 @@ su caducidad comunicada es **02/2031**. El [Tetra Test 7 en 1](../../conocimient
 | Magnesio (Mg) | [Salifert Magnesium Profi Test](../../quimica/magnesio/salifert-magnesium-profi-test.md), versión de dos reactivos. | — | Antes de introducir carga calcificadora o iniciar dosificación. |
 | Salinidad | Refractómetro óptico D-D AQPR001. | Hanna HI98319, aprox. **100 €** | Antes, durante y después del ciclado; también al preparar o corregir agua. |
 | Temperatura | Sonda `off-sns-05` (telemetría); termómetro de cristal ICA KA21 para comprobación manual ([compra comunicada el 10/10/2026](../../operaciones/2026/10.md#dia-10)). | — | Seguimiento continuo; contrastar la lectura antes de una corrección relevante. |
-| PAR / PPFD | Medidor cuántico DanoPlus DP-414, según confirmación registrada. | Nada para la línea base actual. | Al crear o revisar el mapa de luz; Apogee queda como compra condicional. |
+| PAR / PPFD | Medidor cuántico DanoPlus DP-414, según confirmación registrada. | Nada para la línea base actual. | Al [comprobar una base o revisar el mapa](06_medicion-de-luz.md). El contraste externo es opcional. |
 | TDS del agua RO/DI | ARKA myAQUA In-Line TDS Meter (TDSIL), compra comunicada el 19/10/2026. | HM Digital TDS-3, aprox. **20 €**, como medidor portátil opcional | Cuando instales el RO/DI; especialmente para vigilar salida de membrana y agotamiento de la resina DI. La ficha ARKA documenta el rango y sus límites. |
 
 ### Alternativas MarineLab revisadas

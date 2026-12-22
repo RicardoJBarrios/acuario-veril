@@ -34,7 +34,7 @@ La temperatura objetivo del agua y su justificación se documentan en la [config
 
 ### Mueble superior y acceso de mantenimiento
 
-Sobre la urna habrá un mueble **BESTÅ de IKEA** de aproximadamente **20 cm de fondo**, del que se suspenderá la luminaria. El punto de suspensión estará a unos **70 cm sobre la mesa**. Como la urna tiene una altura exterior de **40 cm**, esta geometría equivale aproximadamente a **30 cm entre la parte superior de la urna y el punto de suspensión**. La cifra es una referencia derivada de esas medidas y se comprobará físicamente al instalar el conjunto. Los detalles de la luminaria y de su fijación se mantienen en la [ficha de la AI Prime 16HD Reef](../../conocimiento/04_hardware/ai-prime-16hd-reef/ai-prime-16hd-reef.md).
+El diseño prevé suspender la luminaria de un mueble **BESTÅ de IKEA** de unos **20 cm de fondo**. Un punto de suspensión a **70 cm sobre la mesa** quedaría unos 30 cm por encima de la urna de 40 cm. Esta cota de diseño corresponde al anclaje. Para interpretar la luz se utiliza la [distancia de los emisores al agua](04_iluminacion.md#luminaria-y-soporte).
 
 El mueble, la luminaria suspendida, el anclaje y el cableado condicionan el acceso vertical al display. Antes de comprar o fijar herramientas se comprobará que la longitud, el ángulo de uso y el recorrido de extracción de rasquetas, limpiacristales, pinzas y otras herramientas permiten realizar el mantenimiento sin golpear el mueble, la luminaria, el anclaje ni el hardscape. La accesibilidad no se evaluará únicamente por la profundidad de la urna, sino también por el espacio libre sobre ella y por la posibilidad de retirar los equipos sin desmontajes innecesarios.
 

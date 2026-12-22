@@ -23,16 +23,16 @@ Siete días a 0,75 mL/día de Easybooster Nano darían **5,25 mL** si se siguier
 
 </details>
 
-## Cuatro aportes y una observación
+## Seis aportes y una observación
 
-El diario recoge 0,75 mL de Easybooster Nano cada uno de los días [16](../operaciones/2026/12.md#dia-16), [17](../operaciones/2026/12.md#dia-17), [18](../operaciones/2026/12.md#dia-18) y [19 de diciembre](../operaciones/2026/12.md#dia-19). El [día 20](../operaciones/2026/12.md#dia-20) el propietario describió una buena apertura de los zoas al encenderse la luz.
+Del [16](../operaciones/2026/12.md#dia-16) al [21 de diciembre](../operaciones/2026/12.md#dia-21) se añadieron 0,75 mL diarios de Easybooster Nano. El [día 20](../operaciones/2026/12.md#dia-20) el propietario también describió una buena apertura de los zoas al encenderse la luz.
 
 ¿Cuánto producto se puede sumar? ¿La apertura demuestra que los pólipos respondieron al alimento?
 
 <details>
 <summary>Separar la cantidad administrada de la respuesta biológica</summary>
 
-Las cuatro entradas suman **3 mL**. La pauta semanal permite hacer una previsión para siete días. El día 20 aporta una observación sobre la luz, sin que debamos sumar otra dosis ni registrar un cero.
+Los seis aportes suman **6 × 0,75 mL = 4,50 mL**. La apertura y el aporte del día 20 coinciden en la fecha. Eso por sí solo no permite atribuir la apertura al alimento.
 
 Para estudiar si la apertura sigue al encendido o al aporte, anota ambos horarios en las próximas observaciones habituales. Si los pólipos ya están abiertos antes del aporte de ese día, esa dosis no pudo iniciar la apertura. Si ambos eventos coinciden siempre, la comparación queda abierta.
 

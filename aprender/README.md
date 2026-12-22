@@ -130,7 +130,7 @@ Sigue los cuatro grupos de zoas desde el mapa de luz hasta las fotografías de c
 | Caso | Qué aprenderás a hacer |
 | --- | --- |
 | [¿Cuánta luz recibe cada zoa?](zoas-y-luz.md) | Relacionar lecturas del sensor y estimaciones del mapa con la posición de cada grupo. |
-| [¿Cuánta luz se acumula entre las once y las cinco?](dosis-de-luz.md) | Calcular la dosis diaria de ZOAS 1 a partir de la intensidad y las rampas. |
+| [¿Cuánta luz se acumula entre las once y las cinco?](dosis-de-luz.md) | Calcular la dosis de Azul 45 y separar el efecto de subir la intensidad del de alargar las rampas. |
 | [¿El doble de luz produce el doble de crecimiento?](fotosintesis.md) | Explicar por qué la fotosíntesis puede dejar de aumentar en proporción a la luz. |
 | [¿Por qué dos zoas vecinos pueden recibir corrientes distintas?](flujo-y-polipos.md) | Contrastar el movimiento de partículas y tentáculos en dos alturas. |
 | [¿Hay más pólipos o se ven mejor?](crecimiento-zoas.md) | Separar apertura, visibilidad y aparición de nuevos pólipos. |

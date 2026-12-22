@@ -78,4 +78,4 @@ En noviembre merece más atención la diferencia entre cálculo y lectura. La re
 
 </details>
 
-[Estudiar el nitrato del 6 de noviembre](nitrato-y-cambio.md) · [Evaluar los aportes de esos días](evaluar-aportes.md#cuatro-aportes-y-una-observación)
+[Estudiar el nitrato del 6 de noviembre](nitrato-y-cambio.md) · [Evaluar los aportes de esos días](evaluar-aportes.md#seis-aportes-y-una-observación)

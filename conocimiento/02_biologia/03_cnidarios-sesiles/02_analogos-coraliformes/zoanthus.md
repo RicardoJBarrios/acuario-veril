@@ -69,7 +69,7 @@ Un *Zoanthus* sano suele abrir durante el fotoperiodo, mantener boca cerrada, te
 - **Ubicación**: Isla de roca, plug, roca satélite o zona que pueda retirarse. Evitar la roca estructural principal si se quiere conservar margen de diseño
 - **Luz**: Baja a moderada. Como referencia prudente, 60-150 PAR funciona para muchos morfos; algunas variedades toleran 180-220 PAR si vienen aclimatadas, pero no es necesario para Veril
 - **Exceso de luz**: Pólipos pequeños, cierre parcial, pérdida de color, blanqueamiento o retracción
-- **Luz insuficiente**: Pólipos estirados, columnas largas, color apagado y crecimiento lento
+- **Posible luz insuficiente.** El estiramiento de los pólipos y las columnas largas pueden coincidir con color apagado y crecimiento lento. Para valorar la causa, comparar cada grupo en la misma fase del día y revisar la luz y el flujo locales. La extensión por sí sola no determina la exposición.
 - **Flujo**: Moderado e indirecto. Debe mantener limpios los pólipos y evitar acumulación de detrito entre ellos, sin doblarlos ni impedir que abran
 - **Temperatura**: Objetivo práctico 24-26 °C; evitar oscilaciones bruscas
 - **Salinidad**: 1.024-1.026 Como rango prudente de arrecife

@@ -21,14 +21,14 @@ Compara el aspecto antes y después de homogeneizar, el tiempo almacenado, la sa
 
 ## Hora del cambio y luz
 
-El [calendario semanal](../planes-y-procedimientos/operacion-recurrente/calendario.md#cambio-de-agua) sitúa el cambio después del apagado. El [16 de diciembre](../operaciones/2026/12.md#dia-16) se cambiaron 7,5 L a las 13:00. El perfil inicial de noviembre tenía horario de 12:00 a 17:00 y la creación de ZOAS 1, con horario de 11:00 a 17:00, se comunicó el [día 17](../operaciones/2026/12.md#dia-17).
+El [calendario semanal](../planes-y-procedimientos/operacion-recurrente/calendario.md#cambio-de-agua) sitúa el cambio después del apagado. El [16 de diciembre](../operaciones/2026/12.md#dia-16) se cambiaron 7,5 L a las 13:00. El perfil Azul 25 de noviembre tenía horario de 12:00 a 17:00 y la creación de Azul 45, con horario de 11:00 a 17:00, se comunicó el [día 17](../operaciones/2026/12.md#dia-17).
 
 **¿Qué perfil estaba iluminando el acuario al empezar el cambio?**
 
 <details>
 <summary>Separar hora, programa y estado físico</summary>
 
-Las 13:00 caen dentro de ambos horarios. La programación de noviembre es un antecedente y la creación de ZOAS 1 es posterior. Ninguno de esos datos identifica por sí solo el perfil activo el día 16. El propietario comunicó que apagó los equipos para el cambio. Esa parada tampoco permite situar el final del fotoperiodo.
+Las 13:00 caen dentro de ambos horarios. La programación de noviembre es un antecedente y la creación de Azul 45 es posterior. Ninguno de esos datos identifica por sí solo el perfil activo el día 16. El propietario comunicó que apagó los equipos para el cambio. Esa parada tampoco permite situar el final del fotoperiodo.
 
 Para contrastar una jornada con el calendario, busca el programa aplicado en esa fecha, la hora efectiva de apagado y la hora de la intervención. Si solo tienes la hora del cambio, conserva ese dato sin deducir la iluminación previa.
 

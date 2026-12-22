@@ -1,6 +1,6 @@
 # Integración de la AI Prime™ 16HD Reef con Home Assistant
 
-Esta propuesta describe la alimentación eléctrica y el control previstos. Para identificar los perfiles documentados en myAI, consulta [la iluminación de Veril](../../../sistema/01_dimensiones/04_iluminacion.md#serie-zoas).
+Esta propuesta describe la alimentación eléctrica y el control previstos. Para identificar los perfiles documentados en myAI, consulta [la iluminación de Veril](../../../sistema/01_dimensiones/04_iluminacion.md#progresión-de-luz).
 
 ## Alcance
 

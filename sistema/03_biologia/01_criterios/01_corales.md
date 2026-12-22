@@ -125,4 +125,4 @@ En *Acropora latistella* comercializada como «Pikachu», el profesional documen
 - Tropical Fish & Products, [Especial Euphyllias, cuidados y parámetros](https://www.youtube.com/watch?v=f64AYS7IWmU)
 - Tropical Fish & Products, [Especial Acropora latistella «Pikachu»](https://www.youtube.com/watch?v=U3V434kBL7w)
 
-[Practicar con dos ubicaciones del perfil B](../../../aprender/ubicacion-corales.md)
+[Practicar con dos ubicaciones del perfil Arrecife 75](../../../aprender/ubicacion-corales.md)

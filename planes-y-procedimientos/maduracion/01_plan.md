@@ -25,9 +25,9 @@ cierre del ciclado.
 | Incorporación de un módulo | Procedencia, estado, compatibilidad, alimentación y carga añadida | Respuesta estable durante una ventana de observación sin nuevas incorporaciones |
 
 La [luminaria se colocó apagada el 17 de octubre](../../operaciones/2026/10.md#dia-17).
-El perfil inicial de maduración se activó el 20 de noviembre. El historial de programación figura en [iluminación de Veril](../../sistema/01_dimensiones/04_iluminacion.md).
+El perfil Azul 25 se activó el 20 de noviembre. El historial de programación figura en [iluminación de Veril](../../sistema/01_dimensiones/04_iluminacion.md).
 
-El [plan de iluminación por etapas](05_plan-iluminacion.md) reúne las mediciones y los criterios para ajustar la intensidad y el fotoperiodo durante esta fase.
+Para los cuatro grupos de zoas, el [plan de iluminación](05_plan-iluminacion.md#progresión-de-azul-45-a-arrecife-75) parte de Azul 45. La [revisión de cada ajuste](05_plan-iluminacion.md#cuándo-avanzar) tiene en cuenta la apertura, la extensión y el color de cada grupo.
 Microfauna, organismos sésiles y fauna móvil son módulos opcionales; esta tabla
 no fija una lista ni un orden obligatorio de habitantes.
 

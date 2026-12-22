@@ -2,7 +2,7 @@
 
 [Aprender con Veril · Nivel 2](README.md#luz-circulación-y-crecimiento-de-los-corales) · [Dosis diaria](dosis-de-luz.md) · [Fotosíntesis y limitación por luz](../conocimiento/01_dimensiones/04_iluminacion.md#fotosíntesis-y-limitación-por-luz)
 
-Para la roca baja de Veril, el modelo de ZOAS 1 estima algo más del doble de luz diaria que el perfil bajo de cinco horas. Para entender qué significa para un zoa, sigue los fotones desde la pantalla hasta el tejido.
+Para la roca baja de Veril, el modelo de Azul 45 estima algo más del doble de luz diaria que el perfil Azul 25 de cinco horas. Para entender qué significa para un zoa, sigue los fotones desde la pantalla hasta el tejido.
 
 ## Tres pasos entre la luz y el crecimiento
 

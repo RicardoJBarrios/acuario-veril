@@ -2,11 +2,11 @@
 
 [Estado del sistema](../../estado-del-sistema.md) · [Habitantes](../../sistema/03_biologia/04_unidades-incorporadas/README.md) · [Decisiones de incorporación](01_plan.md#incorporaciones-y-decisiones)
 
-## Evolución hasta el 20 de diciembre de 2026
+## Evolución hasta el 22 de diciembre de 2026
 
-El [16 de diciembre](../../operaciones/2026/12.md#dia-16) se incorporaron cuatro grupos de zoas. El [día 17](../../operaciones/2026/12.md#dia-17) el propietario comunicó buena apertura y la creación de ZOAS 1. El [día 20](../../operaciones/2026/12.md#dia-20) describió apertura al encender la luz, cierre de casi todos los pólipos al apagarla y estiramiento especialmente visible en Fruit Loops.
+El [16 de diciembre](../../operaciones/2026/12.md#dia-16) se incorporaron cuatro grupos de zoas. El [día 17](../../operaciones/2026/12.md#dia-17) el propietario comunicó buena apertura y la creación de Azul 45. El [día 20](../../operaciones/2026/12.md#dia-20) describió apertura al encender la luz, cierre de casi todos los pólipos al apagarla y estiramiento especialmente visible en Fruit Loops. El [día 22](../../operaciones/2026/12.md#dia-22) volvió a observar un estiramiento marcado y fotografió las cuatro bases antes del encendido.
 
-Para valorar otra incorporación, [compara la respuesta de los habitantes con las mediciones de agua y los cambios de montaje](../../aprender/valorar-una-incorporacion.md). La duración propuesta de cada etapa de luz se aplica a la revisión de ese perfil.
+Para valorar otra incorporación, [compara la respuesta de los habitantes con las mediciones de agua y los cambios de montaje](../../aprender/valorar-una-incorporacion.md). El intervalo de revisión de la luz se cuenta desde cada ajuste efectivo.
 
 ## Estado al 18 de noviembre de 2026
 
@@ -24,29 +24,32 @@ con amonio y nitrito en **0** en la ronda del 18 de noviembre. La [lección sobr
 | 16 de diciembre | [Cuatro grupos de zoas en la roca baja](../../sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-16.md) | [Interpretación de fotografías y mapas](../../aprender/zoas-y-luz.md) |
 | 17 de diciembre | [Apertura y recuentos por base](../../operaciones/2026/12.md#dia-17) | [Separar visibilidad y crecimiento](../../aprender/crecimiento-zoas.md#del-recuento-a-la-observación) |
 | 20 de diciembre | [Filamentos blancos sobre la roca con esponjas](../../operaciones/2026/12.md#dia-20) | [Distinguir expansión continua y manchas aisladas](../../aprender/filamentos-en-la-roca.md) |
+| 22 de diciembre | [Cuatro bases antes del encendido, a las 09:49](../../multimedia/README.md#zoas-antes-del-encendido-del-22-de-diciembre-de-2026) | [Comparar la extensión de los pólipos](../../aprender/crecimiento-zoas.md#del-recuento-a-la-observación) |
 
 ## Iluminación durante la maduración
 
-El [perfil ZOAS 1](../../sistema/01_dimensiones/04_iluminacion.md#serie-zoas) se creó el 17 de diciembre con horario de **11:00–17:00**. La [serie de perfiles](05_plan-iluminacion.md#serie-zoas-hasta-el-perfil-b) describe una progresión propuesta. Para interpretar las imágenes y el mapa, consulta [¿Cuánta luz recibe cada zoa?](../../aprender/zoas-y-luz.md).
+El [perfil Azul 45](../../sistema/01_dimensiones/04_iluminacion.md#progresión-de-luz) se creó el 17 de diciembre con horario de **11:00–17:00**. La [progresión de perfiles y horarios](05_plan-iluminacion.md#progresión-de-azul-45-a-arrecife-75) propone seis etapas. El [22 de diciembre a las 10:23](../../operaciones/2026/12.md#azul-55) el propietario cambió a **Azul 55** (etapa 2). Cada [revisión a los 5–7 días](05_plan-iluminacion.md#cuándo-avanzar) permite decidir si se mantiene el ajuste o se avanza hacia Arrecife 75 con diez horas de luz. Para interpretar las imágenes y el mapa, consulta [¿Cuánta luz recibe cada zoa?](../../aprender/zoas-y-luz.md).
 
 ### Perfil de arranque y pruebas de noviembre
 
-El perfil inicial de maduración se activó el **20 de noviembre de
+El perfil Azul 25 se activó el **20 de noviembre de
 2026**, con horario de **12:00–17:00** y rampas de 30 minutos.
 
-El **21 de noviembre** se midieron diez zonas con el DanoPlus: el perfil alto
+El **21 de noviembre** se midieron diez zonas con el DanoPlus: el perfil Azul 75
 dio **40–100 de PPFD directo** y **50–125 como referencia ×1,25**. El perfil
-B, propuesto como objetivo final pero todavía no identificado como perfil
+Arrecife 75, propuesto como objetivo final pero todavía no identificado como perfil
 activo, mantiene UV/Violet al 45 %, Royal Blue/Blue al 75 %, añade Green al
 5 % y Deep Red al 3 %, y usa Cool White al 24 % y Moonlight al 0 %. Su mapa
 de referencia alcanza **50–145 de PPFD**.
 
 Los valores completos, el modelo por zona y las vistas frontal y superior
-están en [Iluminación por etapas](05_plan-iluminacion.md).
+están en el [mapa de luz](mapa-de-luz.md).
 
 ## Documentos
 
-- [Iluminación por etapas](05_plan-iluminacion.md): mapa de PPFD, dosis diaria y criterios para preparar los primeros corales.
+- [Iluminación por etapas](05_plan-iluminacion.md). Espectro, dosis diaria, horarios y criterios para avanzar.
+- [Mapa de luz](mapa-de-luz.md). Lecturas, imágenes e interpolaciones por zona.
+- [Medir la luz](../operacion-recurrente/06_medicion-de-luz.md). Comprobación breve con el DP-414 y registro de resultados.
 - [Ubicación de corales](06_plan-ubicacion-corales.md): opciones principales y alternativas por zona, condicionadas al PPFD y la corriente en cada soporte.
 
 - [Plan de maduración](01_plan.md): entrada en la fase, seguimiento y condiciones para avanzar.

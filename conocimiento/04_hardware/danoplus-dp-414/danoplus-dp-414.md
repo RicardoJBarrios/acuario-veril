@@ -79,7 +79,7 @@ Estas diferencias no demuestran necesariamente que el instrumento sea inútil. S
 
 El fabricante publica una repetibilidad de ±1 µmol fotones m⁻² s⁻¹, pero la repetibilidad declarada no equivale a exactitud frente a un patrón. Las comparativas independientes muestran factores distintos según la unidad, el sensor, el espectro y la posición.
 
-No se utilizará un factor genérico como 1,25×, 1,35× o 1,7× sin justificarlo con una comparación de la unidad concreta. Para Veril, la prioridad será que el mapa sea repetible; si se obtiene una referencia externa, el factor se registrará con sus condiciones y no se extrapolará automáticamente a otra unidad.
+Para comparar zonas o cambios de perfil en Veril se conserva la escala directa del DP-414. Un factor tomado de otra unidad puede servir para explorar cómo cambiaría el resultado. Para adoptarlo como calibración de esta unidad haría falta una comparación bajo condiciones y espectro conocidos.
 
 ### Estimación orientativa del mapa de Veril
 
@@ -93,7 +93,7 @@ Por ejemplo, una lectura de 70 da **87,5 µmol fotones·m⁻²·s⁻¹**. El pun
 es una referencia de cálculo. La calibración de la unidad de Veril requeriría
 una comparación directa con un instrumento de referencia.
 
-El [plan de iluminación por etapas](../../../planes-y-procedimientos/maduracion/05_plan-iluminacion.md) reúne las lecturas directas y sus estimaciones, además de la comparación entre sesiones.
+El [mapa de luz](../../../planes-y-procedimientos/maduracion/mapa-de-luz.md) reúne las lecturas directas y sus estimaciones, además de la comparación entre sesiones.
 
 ### Respuesta espectral limitada
 
@@ -109,7 +109,7 @@ El mapa de Veril utilizará una orientación definida y repetible. Si una zona e
 
 ### Memoria y registro manual
 
-La memoria de 100 lecturas no conserva por sí sola coordenadas, profundidad, hora, programación de la luminaria ni condiciones hidráulicas. La memoria se utilizará como apoyo, pero el mapa definitivo se registrará fuera del instrumento con la plantilla de medición de Veril.
+La memoria de 100 lecturas no conserva por sí sola coordenadas, profundidad, hora, programación de la luminaria ni condiciones hidráulicas. La memoria se utilizará como apoyo, pero el mapa definitivo se registrará fuera del instrumento con la [plantilla de medición de Veril](../../../planes-y-procedimientos/operacion-recurrente/06_medicion-de-luz.md#qué-guardar).
 
 El apagado automático tras aproximadamente tres minutos puede interrumpir una sesión lenta. Se comprobará el estado del instrumento durante el muestreo y se evitará interpretar una lectura perdida como un cambio lumínico.
 

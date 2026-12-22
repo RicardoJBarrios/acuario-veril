@@ -4,6 +4,8 @@
 
 [Vuelta diaria](05_mantenimiento-preventivo.md#en-la-vuelta-diaria) · [Semana del cambio](05_mantenimiento-preventivo.md#durante-la-semana) · [Revisión de equipos](05_mantenimiento-preventivo.md#al-revisar-instrumentos-y-equipos) · [Revisión semestral](05_mantenimiento-preventivo.md#en-la-revisión-semestral)
 
+[Medir la luz junto a los zoas](06_medicion-de-luz.md) · [Comparar con el mapa](../maduracion/mapa-de-luz.md)
+
 ## Calendario de consulta
 
 El [calendario de mantenimiento](calendario.md) describe las frecuencias previstas. Para comprobar una ejecución, busca la actuación fechada en el diario.

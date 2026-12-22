@@ -71,4 +71,4 @@ Para estudiar **la película**, conserva el encuadre, el tiempo desde la limpiez
 
 Para estudiar **la población**, repite la búsqueda en la misma superficie, durante el mismo tiempo y en una fase de luz comparable. [Distingue actividad, persistencia y reproducción](microfauna.md#cuatro-preguntas-para-revisar-una-observación).
 
-Para estudiar **la alimentación**, sitúa cada observación respecto a la hora del aporte y del encendido. Si solo se dispone de fechas, conserva esa precisión. [Compara esta secuencia con los aportes de Easybooster de diciembre](evaluar-aportes.md#cuatro-aportes-y-una-observación).
+Para estudiar **la alimentación**, sitúa cada observación respecto a la hora del aporte y del encendido. Si solo se dispone de fechas, conserva esa precisión. [Compara esta secuencia con los aportes de Easybooster de diciembre](evaluar-aportes.md#seis-aportes-y-una-observación).

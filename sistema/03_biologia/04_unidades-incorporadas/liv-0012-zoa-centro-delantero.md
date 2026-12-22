@@ -7,7 +7,7 @@
 | Identificación | *Zoanthus* sp. |
 | Nombre comercial | **Smurf Blood** |
 
-[Posición, procedencia y recuento del grupo](zoas-2026-12-16.md#identificación-comercial)
+[Posición, procedencia y recuento del grupo](zoas-2026-12-16.md#identificación-comercial) · [22 de diciembre antes del encendido](../../../multimedia/2026-12-22-zoas-antes-del-encendido/liv-0012-centro-delantero.jpg)
 
 ## Descripción del pólipo
 

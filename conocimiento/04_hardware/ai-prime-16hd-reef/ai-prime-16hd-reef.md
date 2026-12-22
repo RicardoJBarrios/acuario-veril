@@ -4,7 +4,7 @@
 
 ## Descripción
 
-La **AI Prime™ 16HD Reef** será la luminaria principal del display de Veril. Es una luminaria LED compacta para arrecife, con control inalámbrico, siete grupos de color regulables y un canal lunar independiente. Su formato concentra los emisores en una zona circular central y utiliza lentes TIR con una salida difusa para mezclar los colores antes de que la luz llegue al acuario.
+La **AI Prime™ 16HD Reef** es la luminaria principal del display de Veril. Es una luminaria LED compacta para arrecife, con control inalámbrico, siete grupos de color regulables y un canal lunar independiente. Su formato concentra los emisores en una zona circular central y utiliza lentes TIR con una salida difusa para mezclar los colores antes de que la luz llegue al acuario.
 
 La Prime combina una banda azul-violeta dominante con aportes más pequeños de blanco, verde, amarillo, naranja y rojo. Esta combinación permite trabajar con una apariencia azul de arrecife, conservar una parte amplia del espectro visible y ajustar el aspecto final mediante la aplicación. El sistema HD redistribuye la potencia disponible entre los canales utilizados, de modo que el porcentaje mostrado por la aplicación sirve para programar la luz, pero no equivale directamente a vatios, lúmenes o PAR.
 
@@ -74,9 +74,9 @@ La misma serie de pruebas encontró que una Prime a 20,3 cm cubría un cubo de 3
 
 Como referencias de diseño, dos Primes sobre un acuario de 91,4 cm produjeron el 81 % de 150 puntos entre 75 y 150 PAR para LPS, mientras que tres unidades produjeron el 73 % de los puntos entre 200 y 350 PAR para SPS. En un acuario de 121,9 × 61 cm, tres Primes alcanzaron el 92 % de 198 puntos en el intervalo LPS; ocho unidades, distribuidas en dos filas, alcanzaron el 78 % del área en el intervalo SPS. Estos resultados muestran que la cobertura depende tanto de la altura y el espaciamiento como de la potencia.
 
-El diseño inicial para el display de aproximadamente **60 × 32 × 40 cm** contemplaba desplazar la luminaria hacia la derecha para seguir el relieve y comprobar la cobertura del extremo izquierdo y las sombras. La [colocación comunicada en octubre](../../../sistema/01_dimensiones/04_iluminacion.md#luminaria-y-soporte) fue centrada. Los **250 mm sobre el agua** eran la referencia de diseño. Para interpretar las distancias comunicadas importa distinguir el borde de la urna de la superficie del agua.
+El diseño inicial contemplaba desplazar la luminaria hacia la derecha y situarla a 250 mm sobre el agua. La [instalación de Veril](../../../sistema/01_dimensiones/04_iluminacion.md#luminaria-y-soporte) está centrada. Para valorar la cobertura del extremo izquierdo y las sombras se dispone del [mapa de cuatro perfiles](../../../planes-y-procedimientos/maduracion/mapa-de-luz.md).
 
-Para estudiar la cobertura real, compara los [dos perfiles medidos en diez puntos](../../../sistema/01_dimensiones/04_iluminacion.md#mapa-medido-y-revisión-por-etapas). BRS utilizó 25,4 cm en una superficie de 45,7 cm y encontró una distribución más abierta que a menor altura; su referencia de 33,0 cm para una superficie de 61 × 61 cm sirve únicamente como contexto de la prueba.
+En las pruebas de BRS, elevar la pantalla a 25,4 cm en una superficie de 45,7 cm abrió la distribución respecto a alturas menores. La referencia de 33 cm corresponde a una superficie de 61 × 61 cm. La cobertura de Veril se valora con sus propias mediciones.
 
 ## Montaje en Veril
 
@@ -84,11 +84,11 @@ El montaje proyectado contemplaba el [kit de suspensión AI](../ai-prime-hanging
 
 También se propuso un parasol frontal impreso en 3D para limitar reflejos y deslumbramiento. Los laterales y la parte trasera quedarán libres para conservar la ventilación, la dispersión lateral de la luz y el acceso al cableado y a los ajustes. El parasol no deberá tocar el ventilador, la carcasa caliente, la rótula ni los cables, ni proyectar sombras sobre la zona iluminada.
 
-Antes de dar por terminado el montaje se comprobarán la capacidad real del panel del BESTÅ, la fijación del anclaje, la nivelación a 250 mm, la alineación lateral, la estabilidad durante el mantenimiento y la ausencia de tensión en el cable de alimentación. La luminaria no es impermeable y el adaptador deberá mantenerse separado del agua.
+El diseño contemplaba comprobar la capacidad real del panel del BESTÅ, la fijación del anclaje, la nivelación, la alineación lateral, la estabilidad durante el mantenimiento y la ausencia de tensión en el cable de alimentación. La luminaria no es impermeable y el adaptador deberá mantenerse separado del agua.
 
 ## Integración y puesta en marcha
 
-La secuencia siguiente conserva la propuesta inicial de montaje e integración. Para consultar la programación posterior, véase la [serie ZOAS](../../../sistema/01_dimensiones/04_iluminacion.md#serie-zoas).
+La secuencia siguiente conserva la propuesta inicial de montaje e integración. Para consultar la programación posterior, véase la [progresión de luz](../../../sistema/01_dimensiones/04_iluminacion.md#progresión-de-luz).
 
 La alimentación se realizará mediante un [SONOFF S60ZBTPF](../sonoff-s60zbtpf/sonoff-iplug-s60zbtpf.md) independiente. Home Assistant y Zigbee2MQTT supervisarán la alimentación y el consumo; Mobius o myAI controlarán la intensidad, el espectro y el horario.
 

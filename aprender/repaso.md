@@ -63,12 +63,12 @@ En el modo estándar de 4 mL, la [fila de 0,52 mL](../quimica/alcalinidad/salife
 
 ## 6. ¿Qué luz recibe el zoa central posterior?
 
-Identifica su base entre las dos centrales. En el mapa aparece una referencia de ≈90 en la roca baja. ¿Se la asignarías a cada pólipo bajo ZOAS 1?
+Identifica su base entre las dos centrales. En el mapa aparece una referencia de ≈90 en la roca baja. ¿Se la asignarías a cada pólipo bajo Azul 45?
 
 <details>
 <summary>Contrastar la fotografía con el mapa</summary>
 
-La [base posterior liv-0011](../sistema/03_biologia/04_unidades-incorporadas/liv-0011-zoa-centro-posterior.md) tenía cuatro pólipos, tantos como la delantera. La posición permite distinguirlas. En la roca baja izquierda frontal, el [ensayo del perfil B](zoas-y-luz.md#leer-el-mapa) dio una lectura directa de 70. Aplicando el factor orientativo de 1,25 se obtienen 87,5, redondeados a ≈90 µmol de fotones·m⁻²·s⁻¹. Para estimar la exposición de esa base bajo ZOAS 1 habría que comprobar tanto el punto como el perfil de luz.
+La [base posterior liv-0011](../sistema/03_biologia/04_unidades-incorporadas/liv-0011-zoa-centro-posterior.md) tenía cuatro pólipos, tantos como la delantera. La posición permite distinguirlas. En la roca baja izquierda frontal, el [ensayo del perfil Arrecife 75](zoas-y-luz.md#leer-el-mapa) dio una lectura directa de 70. Aplicando el factor orientativo de 1,25 se obtienen 87,5, redondeados a ≈90 µmol de fotones·m⁻²·s⁻¹. Para estimar la exposición de esa base bajo Azul 45 habría que comprobar tanto el punto como el perfil de luz.
 
 </details>
 

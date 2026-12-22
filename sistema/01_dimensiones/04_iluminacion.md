@@ -4,18 +4,22 @@
 
 ## Luminaria y soporte
 
-El 17 de octubre de 2026 el propietario comunicó que la [AI Prime 16HD Reef](../../conocimiento/04_hardware/ai-prime-16hd-reef/ai-prime-16hd-reef.md) estaba centrada sobre el display y apagada. Estimó una altura de **30 cm sobre el agua** y **25 cm sobre el borde**. El [registro de colocación](../../operaciones/2026/10.md#dia-17) recoge las limitaciones de estas estimaciones.
+La [AI Prime 16HD Reef](../../conocimiento/04_hardware/ai-prime-16hd-reef/ai-prime-16hd-reef.md) está centrada sobre el display. La distancia vertical desde la superficie del agua hasta los **emisores** es de **26 cm**. El [22 de diciembre](../../operaciones/2026/12.md#dia-22) el propietario confirmó que la pantalla sigue en la posición del [17 de octubre](../../operaciones/2026/10.md#dia-17). Esta precisión sustituye las estimaciones iniciales para describir el montaje.
+
+El [display](01_infraestructura.md) mide 594 × 308 mm en planta interior. La urna tiene 400 mm de altura exterior. La [composición de roca](02_espacial.md#medidas-de-referencia-de-la-composición-instalada) y el [mapa de luz](../../planes-y-procedimientos/maduracion/mapa-de-luz.md) permiten relacionar el relieve con la cobertura.
 
 ## Estado de la decisión
 
-En noviembre se midieron [dos perfiles en diez puntos](#mapa-medido-y-revisión-por-etapas). El 17 de diciembre el propietario comunicó la creación de [ZOAS 1](#serie-zoas). El perfil B sigue como objetivo propuesto. Para interpretar la exposición de cada colonia, [compara el mapa con las fotografías](../../aprender/zoas-y-luz.md).
+Los [nombres de los perfiles](../../planes-y-procedimientos/maduracion/mapa-de-luz.md#perfiles-probados-en-myai) indican el espectro y el porcentaje máximo de Royal Blue y Blue.
+
+El 21 de noviembre se midieron [Azul 25 y Azul 75 en diez puntos](#mapa-medido-y-revisión-por-etapas). El [22 de diciembre a las 10:23](../../operaciones/2026/12.md#azul-55) el propietario cambió a **Azul 55**. El perfil Arrecife 75 sigue como objetivo propuesto. Para interpretar la exposición de cada colonia, [compara el mapa con las fotografías](../../aprender/zoas-y-luz.md).
 
 ### Diseño y colocación inicial
 
-| Aspecto | Diseño inicial | Qué permite afirmar el registro de octubre |
+| Aspecto | Diseño inicial | Montaje documentado |
 | --- | --- | --- |
 | Posición | Ligero desplazamiento a la derecha para cubrir la roca a lo largo de los 594 mm útiles del display | La luminaria se colocó en el centro geométrico. El mapa posterior permite evaluar la cobertura. |
-| Altura | 250 mm desde la cara inferior de la luminaria hasta el agua | Los 25 cm estimados se refieren al borde. Para comparar con el diseño hay que medir desde la cara inferior hasta el agua. |
+| Altura | 250 mm desde la cara inferior de la luminaria hasta el agua | La referencia actual se toma desde los emisores al agua. La carcasa y el borde de la urna son referencias distintas. |
 | Montaje | Suspensión y visera frontal impresa en 3D para limitar reflejos y deslumbramiento, con laterales y parte trasera libres para ventilar | La colocación comunicada deja sin verificar la orientación, la fijación definitiva, la visera, la conexión y la programación de ese día. |
 
 ## Cobertura prevista
@@ -46,22 +50,7 @@ La distribución final dependerá de la luminaria, la altura, el agua, la orient
 
 ## Medición y clasificación de zonas por PPFD
 
-El mapa de PPFD de Veril se mide con el [DanoPlus DP-414](../../conocimiento/04_hardware/danoplus-dp-414/danoplus-dp-414.md) sobre la geometría operativa del aquascape. El sensor se utiliza sumergido y unido a su varilla, manteniendo una orientación y un método de colocación constantes. La medición sirve para clasificar las diferentes zonas de luz disponibles en el display y no se sustituirá por estimaciones basadas únicamente en la posición o la altura de la luminaria.
-
-El DP-414 se utiliza como referencia de zonificación y comparación interna. El mapa conserva las lecturas directas y puede mostrar estimaciones orientativas por separado: si se consigue comparar la unidad con un medidor subacuático de referencia, el factor obtenido se documentará en la ficha del sensor y en el registro del mapa.
-
-El registro deberá conservar, como mínimo:
-
-- Condiciones de la medición
-- Puntos o zonas muestreadas
-- Valor de PPFD observado en cada punto
-- Altura o posición de la superficie medida
-- Relación entre cada zona medida y la roca, el sustrato o los espacios previstos
-- Fecha y equipo utilizado
-- Estado de los canales de la AI Prime 16HD Reef y programación activa
-- Orientación del sensor y factor de corrección aplicado, si existe
-
-Para elegir una ubicación, cruza el valor de la zona bajo el perfil ensayado con las necesidades del organismo. Si cambia el perfil, revisa qué mediciones siguen siendo comparables.
+El [DanoPlus DP-414](../../conocimiento/04_hardware/danoplus-dp-414/danoplus-dp-414.md) permite comparar zonas y perfiles. El [procedimiento](../../planes-y-procedimientos/operacion-recurrente/06_medicion-de-luz.md) explica cómo repetir una lectura y qué registrar. El mapa conserva las lecturas directas, las interpolaciones y el escenario ×1,25 por separado.
 
 ## Criterios de aceptación
 
@@ -79,17 +68,16 @@ La configuración deberá conservar:
 ### Mapa medido y revisión por etapas
 
 El [registro del 21 de noviembre](../../operaciones/2026/11.md#dia-21)
-recoge dos perfiles medidos en diez puntos. El perfil alto de prueba dio
+recoge dos perfiles medidos en diez puntos. El perfil Azul 75 de prueba dio
 **40–100 µmol fotones·m⁻²·s⁻¹** en lectura directa y **50–125** como
-PPFD de referencia para planificar (×1,25 y redondeo a múltiplos de 5). El [plan de iluminación por etapas](../../planes-y-procedimientos/maduracion/05_plan-iluminacion.md)
-reúne la comparación de los cuatro perfiles, las mediciones repetidas y la
-propuesta de ajustes para los primeros corales. El
-[modelo de PPFD por zona](../../planes-y-procedimientos/maduracion/05_plan-iluminacion.md#modelo-de-ppfd-por-zona)
+PPFD de referencia para planificar (×1,25 y redondeo a múltiplos de 5). El [mapa de luz](../../planes-y-procedimientos/maduracion/mapa-de-luz.md)
+reúne la comparación de los cuatro perfiles y las mediciones repetidas. El
+[modelo de PPFD por zona](../../planes-y-procedimientos/maduracion/mapa-de-luz.md#modelo-de-ppfd-por-zona)
 permite estimar intensidades intermedias y calcular dosis diarias teóricas. El
-[perfil B es el objetivo final propuesto](../../planes-y-procedimientos/maduracion/05_plan-iluminacion.md#perfil-b-como-objetivo-final-propuesto)
+[perfil Arrecife 75 es el objetivo final propuesto](../../planes-y-procedimientos/maduracion/05_plan-iluminacion.md#arrecife-75-como-objetivo-final-propuesto)
 y su mapa se usa para planificar ubicaciones.
 
-## Perfil inicial de maduración
+## Azul 25 al inicio de la maduración
 
 Inicio comunicado el **20 de noviembre de 2026**. El propietario eligió una
 ventana diaria de **12:00–17:00** (hora canaria), incluidas las rampas de
@@ -114,16 +102,22 @@ muestra estos canales y rampas, con *Sunrise* a las **12:00 p. m.**
 Es el perfil de arranque del [plan de maduración](../../planes-y-procedimientos/maduracion/01_plan.md).
 Los porcentajes son valores de canal de myAI. Para comparar mapas se toma como referencia el tramo estable de la luminaria.
 
-## Serie ZOAS
+## Progresión de luz
 
 [Calcular el aporte de las rampas y la meseta](../../aprender/dosis-de-luz.md) · [Interpretar la respuesta de los pólipos](../../aprender/crecimiento-zoas.md)
 
-El propietario comunicó la creación de **ZOAS 1** el 17 de diciembre de
-2026. La [captura del preset](../../multimedia/2026-12-17-myai-zoas-1.jpg)
+El propietario comunicó la creación de **Azul 45** el 17 de diciembre de
+2026. La [captura del preset](../../multimedia/2026-12-17-myai-azul-45.jpg)
 muestra **11:00–17:00** con rampas de **30 min**. El propietario desactivó
-Moonlight después de la captura y el canal queda al **0 %**. El
-[plan de maduración](../../planes-y-procedimientos/maduracion/05_plan-iluminacion.md#serie-zoas-hasta-el-perfil-b)
-recoge las consignas para la progresión hasta el perfil B.
+Moonlight después de la captura y el canal queda al **0 %**.
+
+El [cambio a Azul 55](../../operaciones/2026/12.md#azul-55) del 22 de diciembre a las 10:23 corresponde a la etapa 2.
+
+La [progresión de seis etapas](../../planes-y-procedimientos/maduracion/05_plan-iluminacion.md#progresión-de-azul-45-a-arrecife-75)
+mantiene **6 h** al pasar de Azul 45 a Azul 55. Después amplía la jornada
+a **8 h** con Azul 55, de 10:00 a 18:00 con rampas de 1 h 20 min. Azul 65 y Arrecife 75 conservan ese horario en las etapas 4 y 5.
+El objetivo final es Arrecife 75 durante **10 h**, de **09:00 a 19:00**,
+con dos rampas de 2 h y una meseta de 11:00 a 17:00.
 
 ## Relaciones con otras decisiones de Veril
 

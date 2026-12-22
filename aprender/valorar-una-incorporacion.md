@@ -12,7 +12,7 @@ Imagina que el 20 de diciembre de 2026 alguien propone incorporar otro animal po
 | [20 de noviembre](../operaciones/2026/11.md#dia-20) | Inicio de la luz, cambio de agua e inoculación de dos grupos de copépodos | ¿Qué cambió a la vez al comenzar la maduración? |
 | [30 de noviembre](../operaciones/2026/11.md#dia-30) | Colocación de las biobolas en su soporte, incorporación de Life Bio Fil y ajuste del calentador | ¿Qué diferencias de montaje hay entre la prueba de ciclado y las observaciones posteriores? |
 | [16 de diciembre](../operaciones/2026/12.md#dia-16) | Cambio de agua, limpieza, aporte de alimento y entrada de cuatro bases de zoas | ¿Qué otras intervenciones coincidieron con la incorporación? |
-| [17 de diciembre](../operaciones/2026/12.md#dia-17) | Buena apertura comunicada y creación del programa ZOAS 1 | ¿Qué se observó en los pólipos y qué se programó? |
+| [17 de diciembre](../operaciones/2026/12.md#dia-17) | Buena apertura comunicada y creación del programa Azul 45 | ¿Qué se observó en los pólipos y qué se programó? |
 | [20 de diciembre](../operaciones/2026/12.md#dia-20) | Apertura al encender la luz, cierre de casi todos al apagarla y estiramiento más visible en Fruit Loops | ¿Qué comportamiento se repite según el propietario y qué grupo conviene distinguir? |
 
 **Elige una afirmación que puedas defender.** ¿Se procesó la carga de prueba hasta alcanzar las lecturas de cierre? ¿Se mantuvo estable la química después de incorporar los zoas? ¿El estiramiento demuestra que falta luz?
@@ -30,7 +30,7 @@ Para la tercera, el propietario se planteó si convenía subir la luz. El mayor 
 
 ## 2. ¿Cuándo empieza la comparación?
 
-La entrada de los zoas fue el día 16 y la creación de ZOAS 1 se comunicó el 17. El [plan de iluminación](../planes-y-procedimientos/maduracion/05_plan-iluminacion.md#serie-zoas-hasta-el-perfil-b) propone al menos siete días por etapa. ¿Qué fecha tomarías para estudiar la adaptación al transporte, la exposición a un perfil y la respuesta a una nueva carga?
+La entrada de los zoas fue el día 16 y la creación de Azul 45 se comunicó el 17. El [plan de iluminación](../planes-y-procedimientos/maduracion/05_plan-iluminacion.md#progresión-de-azul-45-a-arrecife-75) propone revisar cada ajuste a los 5–7 días. ¿Qué fecha tomarías para estudiar la adaptación al transporte, la exposición a un perfil y la respuesta a una nueva carga?
 
 <details>
 <summary>Elegir la referencia según el proceso</summary>
@@ -39,7 +39,7 @@ La entrada de los zoas fue el día 16 y la creación de ZOAS 1 se comunicó el 1
 - **Exposición a la luz.** Usa el periodo durante el que se pueda identificar el perfil en funcionamiento. La fecha de creación de un programa por sí sola no acredita cuántas horas se aplicó.
 - **Respuesta del sistema.** Toma como referencia la última incorporación y sitúa los cambios de agua, alimentación, equipos y limpieza entre las muestras. El plan de maduración pide observar la respuesta sin sumar otra incorporación durante esa ventana.
 
-Los siete días propuestos corresponden a la revisión de una etapa de iluminación. La decisión sobre otro habitante depende de su finalidad, los recursos disponibles y la evolución del sistema. El plan no establece un plazo universal.
+Los 5–7 días propuestos corresponden a la revisión de una etapa de iluminación. La decisión sobre otro habitante depende de su finalidad, los recursos disponibles y la evolución del sistema. El plan no establece un plazo universal.
 
 </details>
 

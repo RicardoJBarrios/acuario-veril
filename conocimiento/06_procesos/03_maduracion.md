@@ -34,7 +34,7 @@ Una sucesión es un cambio en la composición de una comunidad a lo largo del ti
 | Lo que cambió en 2026 | Qué dificulta la comparación | Cómo conservar una referencia |
 | --- | --- | --- |
 | El 19 de noviembre entró [roca viva con esponjas](../../sistema/03_biologia/04_unidades-incorporadas/liv-0008-esponjas.md). | Ahora hay una superficie que antes no estaba en la urna. | Sigue por separado la roca nueva y una cara reconocible de la roca anterior. |
-| El 20 se incorporaron [dos grupos de copépodos](../../aprender/microfauna.md) y comenzó el perfil de luz de maduración. | Cambian a la vez los organismos introducidos y la iluminación de la escena. | Compara los mismos refugios, con igual duración de observación y fase de luz. |
+| El 20 se incorporaron [dos grupos de copépodos](../../aprender/microfauna.md) y comenzó el perfil Azul 25. | Cambian a la vez los organismos introducidos y la iluminación de la escena. | Compara los mismos refugios, con igual duración de observación y fase de luz. |
 | El 22 se describieron [al menos diez organismos en los cristales](../../aprender/observar-organismos.md). | El mínimo visible en varios cristales depende del recorrido del observador. | Distingue el recuento por superficie de la identificación de cada grupo. |
 | El 16 de diciembre se incorporaron [cuatro bases de zoas](../../sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-16.md). | La apertura de los pólipos modifica cuántos se ven. | [Compara cada base consigo misma](../../aprender/crecimiento-zoas.md) antes de sumar los recuentos. |
 
@@ -46,7 +46,7 @@ Las incorporaciones durante la maduración deben tener una finalidad definida y 
 
 Una ventana de observación sin nuevas incorporaciones permite relacionar mejor la respuesta del sistema con el cambio realizado. La secuencia concreta depende de la configuración y no constituye una receta universal.
 
-El [plan de iluminación por etapas](../../planes-y-procedimientos/maduracion/05_plan-iluminacion.md) de Veril muestra cómo usar el mapa de luz para preparar las primeras incorporaciones de corales.
+El [plan de iluminación por etapas](../../planes-y-procedimientos/maduracion/05_plan-iluminacion.md) de Veril muestra cómo usar el mapa de luz para planificar ubicaciones y cómo comparar la respuesta de una misma base de zoas al cambiar el perfil o el horario.
 
 ## Límites de interpretación
 

@@ -11,7 +11,7 @@ El [registro del 16 de diciembre](../../sistema/03_biologia/04_unidades-incorpor
 Para valorar nuevas ubicaciones se comprobarán el PPFD y la corriente
 en el soporte de cada pieza, con el perfil y las bombas que se usarán durante
 la introducción. Los valores de la tabla son referencias aproximadas del
-[perfil B propuesto](05_plan-iluminacion.md#perfil-b-como-objetivo-final-propuesto), en µmol fotones·m⁻²·s⁻¹. La luz inicial se ajustará a la
+[mapa de Arrecife 75 con el factor provisional ×1,25](mapa-de-luz.md#exposición-por-zona-con-arrecife-75), en µmol fotones·m⁻²·s⁻¹. La luz inicial se ajustará a la
 procedencia del ejemplar. La [observación de partículas en superficie](../../sistema/01_dimensiones/03_hidraulica.md)
 documenta un recorrido circular. Para decidir cada ubicación queda por observar
 la corriente junto al soporte, bajo la terraza y detrás de la torre.
@@ -19,7 +19,7 @@ la corriente junto al soporte, bajo la terraza y detrás de la torre.
 Las alternativas permiten adaptar la elección al flujo local, el tamaño adulto
 y el espacio de mantenimiento. El diseño inicial planteaba una pieza por ubicación colonizada. La roca de los zoas ilustra la diferencia entre contar ubicaciones, bases y pólipos.
 
-| Zona | PPFD con B (≈) | Principal | Alternativas | Por qué y qué comprobar |
+| Zona | PPFD ×1,25 con Arrecife 75 (≈) | Principal | Alternativas | Por qué y qué comprobar |
 | --- | ---: | --- | --- | --- |
 | Roca baja izquierda frontal | 90 | *Zoanthus* (zoas) | *Ricordea florida*, *Discosoma* | La roca independiente permite montar un jardín de zoas en un soporte separable y controlar el avance del tapiz. Comprobar que los pólipos quedan fuera del chorro directo y que la base se puede retirar. |
 | Roca izquierda trasera | 100 | GSP en soporte separable | *Clavularia*, xenia pulsante | La discontinuidad con la masa principal permite vigilar y recortar el crecimiento. Mantener el soporte separado del cristal y de las rocas vecinas y comprobar si la corriente de paso incide directamente sobre él. |

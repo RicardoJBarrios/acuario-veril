@@ -2,15 +2,15 @@
 
 [Aprender con Veril · Nivel 3](README.md#elegir-habitantes-y-estudiar-una-incorporación) · [Propuesta para las diez zonas](../planes-y-procedimientos/maduracion/06_plan-ubicacion-corales.md) · [Cómo leer el mapa](zoas-y-luz.md)
 
-La roca baja izquierda frontal y la terraza tienen una referencia aproximada de **90 µmol·m⁻²·s⁻¹** de densidad de flujo de fotones fotosintéticos (PPFD) con el perfil B propuesto. Sin embargo, el plan contempla *Zoanthus* en una y *Micromussa lordhowensis* en la otra. ¿Qué diferencias puedes ver antes de buscar otra cifra?
+La roca baja izquierda frontal y la terraza tienen una referencia aproximada de **90 µmol·m⁻²·s⁻¹** de densidad de flujo de fotones fotosintéticos (PPFD) con el perfil Arrecife 75 propuesto. Sin embargo, el plan contempla *Zoanthus* en una y *Micromussa lordhowensis* en la otra. ¿Qué diferencias puedes ver antes de buscar otra cifra?
 
-![Vista frontal con las referencias de PPFD del perfil B](../multimedia/frontal-par.png)
+![Vista frontal con las referencias de PPFD del perfil Arrecife 75](../multimedia/frontal-par.png)
 
 Abre también la [vista superior](../multimedia/superior-par.png). Localiza la roca independiente, la terraza y el escalón central. Imagina el tamaño de cada colonia al expandirse y el recorrido que tendría que seguir una herramienta para acceder a la base.
 
 ## Compara el espacio que ocupa cada pieza
 
-| Punto del plan | Referencia con B | Qué condiciona la elección |
+| Punto del plan | Referencia con Arrecife 75 | Qué condiciona la elección |
 | --- | ---: | --- |
 | Roca baja izquierda frontal | ≈90 | La separación de la roca facilita observar el avance de los zoas y conservar acceso al soporte. |
 | Masa terraza | ≈90 | El plan contempla una [*Micromussa*](../conocimiento/02_biologia/03_cnidarios-sesiles/01_corales/02_lps/acanthastrea.md) compacta. Importan la expansión del tejido, la renovación de agua y la distancia al escalón vecino. |
