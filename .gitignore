@@ -36,30 +36,24 @@ temp/
 **/*.m4v
 **/*.avi
 
-# Desarrollo 3D privado; sólo se exponen las ediciones expresamente autorizadas
-/03_pendientes/disenos-3d/*
-!/03_pendientes/disenos-3d/README.md
-!/03_pendientes/disenos-3d/soporte-biobolas-cradle/
-/03_pendientes/disenos-3d/soporte-biobolas-cradle/*
-!/03_pendientes/disenos-3d/soporte-biobolas-cradle/README.md
-!/03_pendientes/disenos-3d/soporte-biobolas-cradle/soporte-biobolas.FCStd
-!/03_pendientes/disenos-3d/soporte-biobolas-cradle/*.3mf
-!/03_pendientes/disenos-3d/soporte-biobolas-cradle/modelo-colores.png
-/03_pendientes/reconstruccion-espacial/
-
-# Edición pública del rebosadero autorizada por el propietario
-!/03_pendientes/disenos-3d/rebosadero/
-/03_pendientes/disenos-3d/rebosadero/*
-!/03_pendientes/disenos-3d/rebosadero/README.md
-!/03_pendientes/disenos-3d/rebosadero/rebosadero.FCStd
-!/03_pendientes/disenos-3d/rebosadero/estructura.3mf
-!/03_pendientes/disenos-3d/rebosadero/placa-20mm.3mf
-!/03_pendientes/disenos-3d/rebosadero/modelo-colores.png
-
-# Edición pública de AI-16 Shade autorizada por el propietario
-!/03_pendientes/disenos-3d/ai-16-shade/
-/03_pendientes/disenos-3d/ai-16-shade/*
-!/03_pendientes/disenos-3d/ai-16-shade/README.md
-!/03_pendientes/disenos-3d/ai-16-shade/ai-16-shade.FCStd
-!/03_pendientes/disenos-3d/ai-16-shade/ai-16-shade.3mf
-!/03_pendientes/disenos-3d/ai-16-shade/modelo.png
+# Desarrollo local y ediciones instaladas de Veril
+/planes-y-procedimientos/reconstruccion-espacial/
+/planes-y-procedimientos/disenos-3d/*
+!/planes-y-procedimientos/disenos-3d/README.md
+!/planes-y-procedimientos/disenos-3d/rejilla-dc650/
+/planes-y-procedimientos/disenos-3d/rejilla-dc650/*
+!/planes-y-procedimientos/disenos-3d/rejilla-dc650/README.md
+!/planes-y-procedimientos/disenos-3d/rejilla-dc650/modelo.png
+!/planes-y-procedimientos/disenos-3d/rejilla-dc650/rejilla-dc-650-v05.3mf
+!/planes-y-procedimientos/disenos-3d/rejilla-dc650/rejilla-dc-650-v05.FCStd
+!/planes-y-procedimientos/disenos-3d/soporte-biobolas-cradle/
+/planes-y-procedimientos/disenos-3d/soporte-biobolas-cradle/*
+!/planes-y-procedimientos/disenos-3d/soporte-biobolas-cradle/README.md
+!/planes-y-procedimientos/disenos-3d/soporte-biobolas-cradle/asas-2.3mf
+!/planes-y-procedimientos/disenos-3d/soporte-biobolas-cradle/columnas-8.3mf
+!/planes-y-procedimientos/disenos-3d/soporte-biobolas-cradle/hotel-inferior.3mf
+!/planes-y-procedimientos/disenos-3d/soporte-biobolas-cradle/modelo-colores.png
+!/planes-y-procedimientos/disenos-3d/soporte-biobolas-cradle/separador.3mf
+!/planes-y-procedimientos/disenos-3d/soporte-biobolas-cradle/soporte-biobolas.FCStd
+!/planes-y-procedimientos/disenos-3d/soporte-biobolas-cradle/tapa.3mf
+!/planes-y-procedimientos/disenos-3d/soporte-biobolas-cradle/tuercas-4.3mf

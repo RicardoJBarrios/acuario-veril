@@ -1,65 +1,41 @@
-# Documentación de Veril
+# Veril · Un arrecife en casa
 
-<div align="center" style="text-align: center; padding: 20px">
-  <a href="06_Logo/README.md">
-    <img src="06_Logo/png/imagotipo-vertical-con-descriptor-negativo-color.png" alt="Logotipo de Veril — Nano Reef" width="420">
-  </a>
-</div>
+Veril es un acuario marino de arrecife mixto con el compartimento técnico integrado en la urna. Está en **maduración**. El [ciclado](planes-y-procedimientos/ciclado/README.md) terminó el 18 de noviembre de 2026 tras dos cargas de prueba. En la ronda de cierre, los tests de amonio y nitrito marcaron cero.
 
-Veril es un **nano reef de arrecife mixto de aproximadamente 75 litros (20 US gallons)**, pensado para mantener peces, corales e invertebrados en una urna con compartimento técnico integrado. Se estiman **60 litros en la zona visible** y **75 litros reales en todo el sistema**.
+![Veril con iluminación azul el 20 de noviembre de 2026](multimedia/2026-11-20-acuario-iluminacion-azul.jpg)
 
-<div align="center">
-  <img src="05_multimedia/2026-11-20-acuario-iluminacion-azul.jpg" alt="Veril con la iluminación azul del 20 de noviembre de 2026" width="720">
-</div>
+*Vista del 20 de noviembre, anterior a la incorporación de los [cuatro grupos de zoas](sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-16.md) del 16 de diciembre.*
 
-Con esta documentación comparto el aprendizaje y la evolución del acuario Veril: sus decisiones, motivos, actuaciones y dificultades. Se publica para ayudar y dar contexto, aunque reconozco que puede contener errores y recomiendo contrastar la información, ya que se ha hecho uso de IA con revisión humana.
+## Controlar Veril
 
-## Estado
-
-Veril está en fase de [maduración](03_pendientes/maduracion/README.md). El objetivo ahora es desarrollar una **base trófica diversa y estable**. Esto incluye favorecer el biofilm y la microfauna, como los copépodos, que forman parte de la red alimentaria del acuario. Los peces y corales forman parte del proyecto de arrecife mixto.
-
-El [ciclado](03_pendientes/ciclado/README.md) se desarrolló del **12/10/2026** al **18/11/2026**. Se hicieron dos cargas de prueba y, al cierre, los tests de amonio y nitrito marcaron **0**.
-
-He observado que las algas y el biofilm aparecen y retroceden. En la observación más reciente, los cristales, la arena y la roca estaban prácticamente limpios.
-
-### Equipo y habitantes
-
-La tabla reúne el equipo instalado, la pauta de aditivos y la fauna registrada.
-
-| Aspecto | Estado conocido |
+| Quiero… | Por dónde empezar |
 | --- | --- |
-| Espumador | **Sicce Shark Skimmer 300**. |
-| Bombas | **Jebao DC-650**; **Mantis Tourbon 60**. |
-| Control de temperatura | **ICA Temperamatic Pro 100 W** y aire acondicionado de la habitación. |
-| Reposición automática | **D-D Compact ATO Gen 2** con barril de 15 L de agua de ósmosis y desionización (RODI). |
-| Fauna y microfauna | Copépodos *Tisbe* sp. y *Tigriopus* sp., una microofiura, un caracol (posible *Trochus*), esponja y organismos del cristal sin identificar (posibles *Stomatella*). [Registro de habitantes](02_configuracion/03_biologia/04_unidades-incorporadas/README.md) |
-| Luz | **AI Prime 16HD Reef**; [Perfil de iluminación](03_pendientes/maduracion/05_plan-iluminacion.md). |
-| Filtración | Roca **D-D Marco Coraline Rock**; Arena **AF Bio Sand**; Biobolas **Mantis Bio-Filter Sphere**; Roca madura cedida; **AF Life Bio Fil**. |
-| Aditivos | **AF Life Source** (5 ml/semana). **Easy Reefs Easybooster Nano** (0,75 mL/día) |
+| Saber cómo está el acuario | [Estado y mediciones fechadas](estado-del-sistema.md) · [Habitantes](sistema/03_biologia/04_unidades-incorporadas/README.md) |
+| Valorar una incorporación | [Revisar la evolución de Veril](aprender/valorar-una-incorporacion.md) · [Candidatos y evaluaciones](sistema/03_biologia/02_candidatos/README.md#resumen-de-candidatos) · [Escenarios](sistema/03_biologia/03_escenarios/README.md) · [Ubicación de corales](planes-y-procedimientos/maduracion/06_plan-ubicacion-corales.md) |
+| Preparar una tarea | [Cambio de agua](cambios-de-agua.md#antes-de-retirar-agua) · [Rutinas](planes-y-procedimientos/operacion-recurrente/README.md) |
+| Revisar un equipo | [Mantenimiento preventivo](planes-y-procedimientos/operacion-recurrente/05_mantenimiento-preventivo.md) · [Fichas de equipos](conocimiento/04_hardware/README.md) |
+| Hacer un test o interpretar una lectura | [Química del agua](quimica/README.md) · [Qué anotar](quimica/README.md#cómo-registrar-una-medición) |
+| Interpretar una alerta o una observación | [Supervisión e incidencias](planes-y-procedimientos/operacion-recurrente/04_supervision-e-incidencias.md) · [Diagnóstico y bioseguridad](conocimiento/08_practicas/04_diagnostico-y-bioseguridad/README.md) |
+| Revisar decisiones | [Configuración del sistema](sistema/README.md) · [Planes e historial](planes-y-procedimientos/README.md) |
+| Consultar lo que se hizo | [Diario por fechas y procesos](operaciones/README.md) |
 
-### Últimas mediciones registradas
+## Aprender con Veril
 
-| Parámetro | Resultado en Veril | Objetivo o referencia | Fecha |
-| --- | --- | --- | --- |
-| Temperatura del agua | **25,1 °C** | 24,5–26,5 °C | 16/12/2026 |
-| Salinidad | **35,5 ppt** | 35 ppt | 16/12/2026 |
-| Amoníaco y amonio (NH₃ + NH₄⁺) | **0,0 mg/L** | No detectable | 12/12/2026 |
-| Nitrito (NO₂) | **0,0 mg/L** | No detectable | 12/12/2026 |
-| Nitrato (NO₃) | **16 mg/L** | 5–25 mg/L | 16/12/2026 |
-| Alcalinidad (KH) | **7,3 dKH** | 7–8 dKH | 16/12/2026 |
-| Calcio (Ca) | **≈419 mg/L** | 380–450 mg/L | 16/12/2026 |
-| Magnesio (Mg) | **≈1.381 mg/L** | 1.250–1.400 mg/L | 16/12/2026 |
-| pH | **8,0** | 7,8–8,4 | 16/12/2026 |
-| Fosfato (PO₄) | **≈0,083 mg/L** | 0,03–0,10 mg/L | 16/12/2026 |
+El **[índice de casos prácticos](aprender/README.md)** ofrece tres puntos de partida. Puedes [observar y describir](aprender/README.md#nivel-1), [medir y comparar](aprender/README.md#nivel-2) o [investigar y decidir](aprender/README.md#nivel-3).
 
-[Registro del 16 de diciembre](04_operaciones/2026/12/2026-12-16.md#mediciones-después-del-cambio-de-agua-a-las-2145) · [Objetivos y referencias químicas de Veril](02_configuracion/01_dimensiones/05_quimica.md#referencias-químicas-para-la-maduración)
+| Si hoy quieres… | Prueba este recorrido |
+| --- | --- |
+| Conocer el acuario | [Seguir el agua entre cámaras](aprender/urna.md) → [Dar una vuelta diaria](aprender/observacion-diaria.md) |
+| Entender el montaje | [Leer el paisaje de roca](aprender/rocas.md) → [Seguir la corriente](aprender/circulacion.md) → [Elegir sitio para un coral](aprender/ubicacion-corales.md) |
+| Preparar un cambio de agua | [Revisar la ósmosis](aprender/osmosis.md) → [Calcular cuánto entrega el barril](aprender/mezcla.md) → [Predecir la dilución](aprender/dilucion.md) |
+| Interpretar la vida que aparece | [Revisar el ciclado](aprender/ciclado.md) → [Entender la maduración](aprender/maduracion.md) → [Describir un organismo](aprender/observar-organismos.md) |
+| Seguir la alimentación y la vida en las superficies | [Identificar el alimento](aprender/alimentacion.md) → [Investigar el pastoreo en los cristales](aprender/fitoplancton-y-cristales.md) → [Comparar cambios en la roca](aprender/filamentos-en-la-roca.md) |
+| Investigar una incidencia | [Reconstruir tres episodios del retorno](aprender/incidencias-del-retorno.md) → [Comprobar qué activó una orden](aprender/automatizacion.md#por-qué-se-envió-la-orden) → [Delimitar la recuperación](aprender/incidencias.md#cómo-dejar-una-incidencia-comprensible) |
+| Aprender de una intervención | [Preparar la comparación](conocimiento/08_practicas/05_aprender-de-una-intervencion.md#ficha-para-copiar) → [Predecir el efecto del cambio del 16 de diciembre](aprender/cambio-del-16-de-diciembre.md) → [Investigar otra pregunta](aprender/README.md#cómo-investigar-una-pregunta) |
+| Investigar una lectura inesperada | [Comparar dos tests](aprender/tests-discrepantes.md) → [Interpretar la serie](quimica/interpretar-una-serie.md) → [Valorar una corrección](aprender/valorar-correccion.md) |
 
-Los valores de química y el estado de los equipos se amplían en [Operaciones](04_operaciones/README.md), [Configuración](02_configuracion/README.md), [seguimiento del ciclado](03_pendientes/ciclado/README.md) y [maduración](03_pendientes/maduracion/README.md).
+[Tres recorridos guiados por el agua, el alimento y el control térmico](aprender/recorridos.md) · [Repaso en ocho preguntas](aprender/repaso.md)
 
-## Índice
+## Biblioteca
 
-- [Verilpedia](01_verilpedia/README.md): conocimiento general y reutilizable
-- [Configuración](02_configuracion/README.md): estado vigente y decisiones de diseño de Veril
-- [Pendientes](03_pendientes/README.md): actuaciones todavía no ejecutadas, incluidos el plan de maduración y los procedimientos recurrentes, junto con el historial del ciclado
-- [Operaciones](04_operaciones/README.md): actuaciones ejecutadas, ordenadas por fecha y documentadas con sus resultados
-- [Multimedia](05_multimedia/README.md): recursos visuales con su contexto y límites de interpretación
+[Verilpedia](conocimiento/README.md) · [Las siete dimensiones](conocimiento/01_dimensiones/README.md) · [Organismos](conocimiento/02_biologia/README.md) · [Equipos](conocimiento/04_hardware/README.md) · [Productos](conocimiento/05_productos/README.md) · [Fotografías y mapas](multimedia/README.md) · [Piezas 3D instaladas](planes-y-procedimientos/disenos-3d/README.md) · [Identidad visual](identidad-visual/README.md)
