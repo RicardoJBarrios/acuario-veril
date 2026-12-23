@@ -2,7 +2,7 @@
 
 [Aprender con Veril · Nivel 2](README.md#relacionar-biología-y-química) · [Test de alcalinidad](alcalinidad.md) · [Sistema carbonato](../quimica/sistema-carbonato.md#cambios-característicos-del-sistema)
 
-El [resumen del 16 de diciembre](../estado-del-sistema.md#mediciones-fechadas) reúne **7,3 dKH**, **≈419 mg/L de calcio** y **pH 8,0**. Para hablar de consumo hace falta otra medida comparable y saber qué entró o salió del acuario entre ambas.
+El [diario del 16 de diciembre](../operaciones/2026/12.md#dia-16) reúne **7,3 dKH**, **≈419 mg/L de calcio** y **pH 8,0**. Para hablar de consumo hace falta otra medida comparable y saber qué entró o salió del acuario entre ambas.
 
 ## La primera pregunta es si las medidas se pueden comparar
 

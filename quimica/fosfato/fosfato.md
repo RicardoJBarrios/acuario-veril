@@ -125,7 +125,7 @@ La [síntesis anterior](../../estado-del-sistema.md#mediciones-fechadas) expresa
 <details>
 <summary>Contrastar la respuesta</summary>
 
-En el [diario del 16 de diciembre](../../operaciones/2026/12.md#dia-16), busca la columna de Veril de las 21:45. La fila de fósforo contiene la lectura del HI736. La de fosfato contiene el resultado redondeado de la [conversión a ppm](../../aprender/fosforo-y-fosfato.md). Que coincidan los decimales con el resumen anterior no demuestra una conversión a mg/L.
+En el [diario del 16 de diciembre](../../operaciones/2026/12.md#dia-16), busca la columna de Veril de las 21:45. La fila de fósforo contiene la lectura del HI736. La de fosfato contiene el resultado redondeado de la [conversión a ppm](../../aprender/fosforo-y-fosfato.md). Que coincidan los decimales con el resumen anterior no demuestra una conversión a mg/L. El [23 de diciembre](../../operaciones/2026/12.md#dia-23) se leyeron 26 ppb de P, equivalentes a ≈0,080 ppm de PO₄. La [comparación semanal](../interpretar-una-serie.md#entre-los-cambios-del-16-y-el-23) conserva ambas escalas.
 
 </details>
 

@@ -8,7 +8,7 @@
 | --- | --- |
 | Pauta ordinaria | **7,5 L semanales**, equivalentes al 10 % nominal. La recoge la configuración de Veril. |
 | Agua nueva | **RO/DI y Tropic Marin Pro-Reef** en las preparaciones del [11](operaciones/2026/12.md#dia-11) y del [15 de diciembre](operaciones/2026/12.md#dia-15). El procedimiento anterior conserva la receta de Aquaforest Reef Salt. |
-| Salinidad | El objetivo vigente es **35 ppt**. El cambio del 11/12 se preparó a **35 ppt** y se midieron **35 ppt a 25,4 °C** en el acuario tras el cambio. |
+| Salinidad | El objetivo vigente es **35 ppt**. El [23/12](operaciones/2026/12.md#dia-23), antes del cambio de 7,5 L, tanto el acuario como el agua preparada marcaron **35 ppt**. El cambio del 11/12 se preparó a **35 ppt** y se midieron **35 ppt a 25,4 °C** en el acuario tras el cambio. |
 | Mezcla | El 11/12 se prepararon y cambiaron **10 L**. La **Sicce Micra** circuló durante 8 h en esa preparación. El tiempo y la cantidad de aquella tanda sirven como antecedentes del lote. |
 | Estación de mezcla | Diseño con barril de **30 L nominales**, llenado previsto de **27 L** y reserva de **4,5 L**. La entrega real depende del nivel mínimo de la bomba y del recorrido de la manguera. |
 | Límite de retirada en el acuario | Lo determina el nivel que mantiene cubierta la roca y respeta los niveles de trabajo del equipo. Compruébalo durante la primera retirada de ese tamaño. |
@@ -73,6 +73,8 @@ el volumen alcanzado y el motivo.
 [Practicar las comprobaciones del barril, los equipos y los utensilios](aprender/revisar-el-cambio.md).
 
 ## Comparar las muestras
+
+La [serie del 16 al 23 de diciembre](quimica/interpretar-una-serie.md#entre-los-cambios-del-16-y-el-23) permite seguir el intervalo entre dos cambios de 7,5 L. Para evaluar el efecto del segundo cambio hace falta una muestra posterior.
 
 El [calendario de mantenimiento](planes-y-procedimientos/operacion-recurrente/calendario.md#medición-posterior) propone una medición a los **30–60 minutos**. La [versión anterior del procedimiento](planes-y-procedimientos/operacion-recurrente/01_cambios-agua.md#decisiones-pendientes) dejaba el momento abierto. Distingue la pauta publicada de la hora real de cada toma.
 

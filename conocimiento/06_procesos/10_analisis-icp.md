@@ -94,7 +94,7 @@ se contrastarán con la configuración, la biología y el historial local.
 
 ## ¿De qué agua habla el informe?
 
-El [informe del lote 4502148 de Aquaforest Reef Salt](../05_productos/02_aquaforest-reef-salt/aquaforest-reef-salt.md#análisis-icp-oes-del-lote-4502148) recoge **7.8 dKH** y **35 ppt**. El [resumen de Veril del 16 de diciembre](../../estado-del-sistema.md#mediciones-fechadas) recoge **7,3 dKH** y **35,5 ppt**. ¿Se consumieron 0,5 dKH?
+El [informe del lote 4502148 de Aquaforest Reef Salt](../05_productos/02_aquaforest-reef-salt/aquaforest-reef-salt.md#análisis-icp-oes-del-lote-4502148) recoge **7.8 dKH** y **35 ppt**. El [diario de Veril del 16 de diciembre](../../operaciones/2026/12.md#dia-16) recoge **7,3 dKH** y **35,5 ppt**. ¿Se consumieron 0,5 dKH?
 
 <details>
 <summary>Reconstruir el origen de cada muestra</summary>

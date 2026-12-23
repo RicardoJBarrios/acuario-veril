@@ -87,12 +87,12 @@ Un nitrato bajo puede requerir menos exportación, no una adición automática.
 
 **¿Cómo interpretar los 16 mg/L de diciembre?**
 
-El [resumen del 16 de diciembre](../../estado-del-sistema.md#mediciones-fechadas) recoge 16 mg/L. Compara esa cifra con las dos referencias disponibles.
+El [diario del 16 de diciembre](../../operaciones/2026/12.md#dia-16) recoge 16 mg/L. Compara esa cifra con las dos referencias disponibles.
 
 <details>
 <summary>Contrastar la respuesta</summary>
 
-El resultado supera en 1 mg/L el extremo alto del intervalo general de 1–15 mg/L citado en este capítulo. Entra en la banda local de 5–25 mg/L para la maduración. Para determinar si se está acumulando nitrato, reconstruye la serie con el mismo método y sitúa los cambios de agua entre las muestras.
+El resultado supera en 1 mg/L el extremo alto del intervalo general de 1–15 mg/L citado en este capítulo. Entra en la banda local de 5–25 mg/L para la maduración. Antes del siguiente cambio, el [23 de diciembre](../../operaciones/2026/12.md#dia-23), se estimaron ≈17 mg/L. La [serie de esa semana](../interpretar-una-serie.md#entre-los-cambios-del-16-y-el-23) muestra por qué esa diferencia aislada aporta poca evidencia de acumulación.
 
 </details>
 

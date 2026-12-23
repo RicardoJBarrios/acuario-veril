@@ -2,7 +2,7 @@
 
 [Aprender con Veril · Nivel 3](README.md#investigar-una-discrepancia) · [Referencias químicas de Veril](../sistema/01_dimensiones/05_quimica.md#referencias-químicas-para-la-maduración) · [Unidades de calcio y magnesio](calcio-y-magnesio.md)
 
-El [resumen del 16 de diciembre](../estado-del-sistema.md#mediciones-fechadas) recoge aproximadamente **419 mg/L de calcio**. La referencia de Veril para la maduración abarca **380–450 mg/L**. ¿Por qué una hoja de cálculo podría sugerir un ajuste incluso con un resultado dentro del intervalo?
+El [diario del 16 de diciembre](../operaciones/2026/12.md#dia-16) recoge aproximadamente **419 mg/L de calcio**. La referencia de Veril para la maduración abarca **380–450 mg/L**. ¿Por qué una hoja de cálculo podría sugerir un ajuste incluso con un resultado dentro del intervalo?
 
 Si la hoja resta la lectura de un único valor elegido como objetivo, casi siempre encontrará alguna diferencia. Para interpretar esa diferencia interesa saber por qué se eligió el objetivo, qué precisión tiene el método y si existe un consumo medido. El [escenario de Veril](../sistema/03_biologia/03_escenarios/01_escenario-unificado-veril.md#parámetros-y-criterios-de-diseño) vincula la valoración de aportes de calcio, magnesio y potasio al consumo observado.
 

@@ -14,10 +14,16 @@ En la [tabla de mediciones de diciembre de 2026](../estado-del-sistema.md#medici
 | Muestra | Qué puedes comparar |
 | --- | --- |
 | [12 de diciembre](../operaciones/2026/12.md#dia-12) | Localiza amoníaco total y nitrito. Comprueba qué resultado de nitrito procede del diario. |
+| [23 de diciembre, antes del cambio](../operaciones/2026/12.md#dia-23) | Las otras ocho filas proceden de esta muestra. El acuario y el agua preparada dieron 35 ppt por separado. |
+
+Para reconstruir la semana anterior al cambio del 23, consulta también las dos muestras del día 16.
+
+| Muestra | Qué puedes comparar |
+| --- | --- |
 | [16 de diciembre, 10:00](../operaciones/2026/12.md#dia-16) | Lee juntos pH, alcalinidad, calcio y magnesio. Distingue la muestra de Veril de la mezcla del barril. |
 | 16 de diciembre, 21:45 | Contrasta temperatura, salinidad, alcalinidad, nitrato y fósforo con la ronda de la mañana. El fosfato se calcula a partir del fósforo. |
 
-La [proporción de NH₃ dentro del total](amonio/amonio.md) depende del pH, la temperatura y la salinidad de la muestra. Los valores del día 16 no reconstruyen las condiciones del 12. Además, el 0,0 comunicado conserva la resolución del ensayo. Atribuirle una concentración exacta de NH₃ libre excedería lo que aporta el test.
+La [proporción de NH₃ dentro del total](amonio/amonio.md) depende del pH, la temperatura y la salinidad de la muestra. Los valores del día 23 no reconstruyen las condiciones del 12. Además, el 0,0 comunicado conserva la resolución del ensayo. Atribuirle una concentración exacta de NH₃ libre excedería lo que aporta el test.
 
 </details>
 
@@ -30,6 +36,26 @@ Las [referencias de maduración](../sistema/01_dimensiones/05_quimica.md#referen
 | Salinidad frente al objetivo | 35,5 − 35 = +0,5 ppt | Describe la distancia al objetivo. Para investigar una posible concentración del agua interesa conocer el nivel, la reposición y la escala del instrumento. |
 | KH frente a la banda de comparación | 7 ≤ 7,3 ≤ 8 dKH | El resultado cae dentro de la banda local. Para estimar una variación diaria hace falta otra fecha comparable. |
 | Calcio frente al nominal | ≈419 − 420 ≈ −1 mg/L | El resultado está dentro de 380–450 mg/L. La resta compara con una referencia aproximada. El [ejercicio de corrección](../aprender/valorar-correccion.md) explica por qué importa la unidad. |
+
+## Entre los cambios del 16 y el 23
+
+Compara las muestras de Veril del [16](../operaciones/2026/12.md#dia-16) y del [23 de diciembre](../operaciones/2026/12.md#dia-23). Las columnas de los extremos corresponden al agua del acuario antes de cada cambio de 7,5 L. La central recoge la primera ronda disponible después del cambio del 16.
+
+| Parámetro | 16 · 10:00 | 16 · 21:45 | 23 · Antes del cambio |
+| --- | --- | --- | --- |
+| Temperatura (°C) | 25 | 25,1 | 24,8 |
+| Salinidad (ppt) | 35 | 35,5 | 35 |
+| NO₃ (mg/L) | ≈18 | 16 | ≈17 |
+| P (ppb) | 30 | 27 | 26 |
+| PO₄ calculado (ppm) | 0,092 | 0,083 | 0,080 |
+| pH | 8,0 | — | 8,0 |
+| KH (dKH) | 7,3 | 7,3 | 7,3 |
+| Ca (ppm) | 410 | — | 430 |
+| Mg (ppm) | 1.350 | — | 1.380 |
+
+**Nutrientes.** El nitrato del 23 queda entre las dos lecturas del 16. Las estimaciones de 17 y 18 mg/L caen entre los mismos parches de 10 y 25 mg/L. La diferencia entre 27 y 26 ppb de fósforo equivale a un solo paso de pantalla del [HI736](fosfato/hanna-hi736.md#especificaciones). Estas diferencias aportan poca evidencia de acumulación o descenso sostenido.
+
+**Alcalinidad, calcio y magnesio.** El KH se repite en las tres tomas. Entre las muestras previas a los cambios, ambas a 35 ppt, el calcio subió 20 ppm y el magnesio 30 ppm. Falta una medida de ambos tras el cambio del 16 para separar el efecto de la mezcla de la evolución posterior. El KH coincidente tampoco permite calcular el consumo diario.
 
 ## Separar el efecto de la mezcla
 
