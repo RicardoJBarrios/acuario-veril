@@ -4,6 +4,24 @@
 
 [Cómo se mide](#cómo-se-mide) · [Ejercicio resuelto](#interpretar-una-lectura) · [Referencias de Veril](../../sistema/01_dimensiones/05_quimica.md#referencias-químicas-para-la-maduración)
 
+## Evolución en Veril
+
+![Fosfato en Veril durante 2026. Datos en la tabla desplegable.](evolucion-fosfato.svg)
+
+La banda aplica la [exactitud del HI736 a 25 °C](hanna-hi736.md#especificaciones) de ±(5 ppb + 5 % de la lectura de P). [Hanna](https://hannainst.de/phosphor-checker-hc-salzwasser-meerwasser-ultra-niedrig) expresa los ppb de P en µg/L. Tanto la lectura como el margen se multiplican por 3,066 y se dividen entre 1.000 para obtener mg/L de PO₄. Los intervalos de las dos lecturas del 16 y la del 23 de diciembre se solapan.
+
+<details>
+<summary>Consultar las lecturas del acuario y sus registros de origen</summary>
+
+| Fecha de 2026 | Serie | Resultado (mg/L de PO₄) | Detalle |
+| --- | --- | ---: | --- |
+| [12 dic](../../operaciones/2026/12.md#dia-12) | Hanna HI736 | 0,291 | 95 ppb de P · Veril |
+| [16 dic](../../operaciones/2026/12.md#dia-16) | Hanna HI736 | 0,092 | 30 ppb de P · 10:00 |
+| [16 dic](../../operaciones/2026/12.md#dia-16) | Hanna HI736 | 0,083 | 27 ppb de P · 21:45 |
+| [23 dic](../../operaciones/2026/12.md#dia-23) | Hanna HI736 | 0,080 | 26 ppb de P · Antes del cambio |
+
+</details>
+
 ## Qué es y qué mide
 
 El fósforo se encuentra en el agua marina en distintas formas inorgánicas y orgánicas, disueltas y particuladas. En acuariofilia, el parámetro denominado habitualmente «fosfato» se refiere principalmente al ortofosfato inorgánico disuelto que responde al método analítico utilizado. Los tests domésticos colorimétricos no miden necesariamente el fósforo total ni toda la fracción potencialmente disponible para los organismos.

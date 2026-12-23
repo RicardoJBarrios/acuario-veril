@@ -4,6 +4,48 @@
 
 [Cómo se mide](#cómo-se-mide) · [Ejercicio resuelto](#interpretar-una-lectura) · [Referencias de Veril](../../sistema/01_dimensiones/05_quimica.md#referencias-químicas-para-la-maduración)
 
+## Evolución en Veril
+
+![pH en Veril durante 2026. Datos en la tabla desplegable.](evolucion-ph.svg)
+
+Las áreas muestran el intervalo de la tira del 5 de septiembre, la revisión fotográfica del 19 de octubre y la lectura posterior al cambio del 6 de noviembre. La [carta de pH](salifert-ph-profi-test.md) tiene pasos desiguales. Los puntos sin intervalo conservan el valor comunicado.
+
+<details>
+<summary>Consultar las lecturas del acuario y sus registros de origen</summary>
+
+| Fecha de 2026 | Serie | Resultado (sin unidad) | Detalle |
+| --- | --- | ---: | --- |
+| [5 sep](../../operaciones/2026/09.md#dia-05) | Tetra 7in1 | ≈7,6–8,0 | — |
+| [20 sep](../../operaciones/2026/09.md#dia-20) | Tetra 7in1 | 7,6 | — |
+| [12 oct](../../operaciones/2026/10.md#dia-12) | Tetra 7in1 | 7,6 | — |
+| [13 oct](../../operaciones/2026/10.md#dia-13) | Tetra 7in1 | 8 | — |
+| [14 oct](../../operaciones/2026/10.md#dia-14) | Tetra 7in1 | 7,2 | — |
+| [15 oct](../../operaciones/2026/10.md#dia-15) | Tetra 7in1 | 7,2 | — |
+| [16 oct](../../operaciones/2026/10.md#dia-16) | Tetra 7in1 | 6,8 | — |
+| [17 oct](../../operaciones/2026/10.md#dia-17) | Tetra 7in1 | 6,8 | — |
+| [19 oct](../../operaciones/2026/10.md#dia-19) | Tetra 7in1 | 6,8 | Descartado por el propietario para tomar decisiones |
+| [19 oct](../../operaciones/2026/10.md#dia-19) | Salifert | 8,15 | Revisión fotográfica ≈8,0–8,15 |
+| [21 oct](../../operaciones/2026/10.md#dia-21) | Tetra 7in1 | 6,8 | — |
+| [21 oct](../../operaciones/2026/10.md#dia-21) | Salifert | 8,15 | — |
+| [25 oct](../../operaciones/2026/10.md#dia-25) | Salifert | 8,15 | — |
+| [3 nov](../../operaciones/2026/11.md#dia-03) | Salifert | 8 | — |
+| [6 nov](../../operaciones/2026/11.md#dia-06) | Tetra 7in1 | 7,6 | — |
+| [6 nov](../../operaciones/2026/11.md#dia-06) | Salifert | 8 | Antes del cambio |
+| [6 nov](../../operaciones/2026/11.md#dia-06) | Salifert | 8,15–8,3 | Después del cambio |
+| [7 nov](../../operaciones/2026/11.md#dia-07) | Salifert | 8,15 | Antes de la carga |
+| [8 nov](../../operaciones/2026/11.md#dia-08) | Salifert | 8 | — |
+| [9 nov](../../operaciones/2026/11.md#dia-09) | Salifert | 8 | — |
+| [10 nov](../../operaciones/2026/11.md#dia-10) | Salifert | 8 | — |
+| [18 nov](../../operaciones/2026/11.md#dia-18) | Salifert | 8 | — |
+| [20 nov](../../operaciones/2026/11.md#dia-20) | Salifert | 8 | — |
+| [28 nov](../../operaciones/2026/11.md#dia-28) | Salifert | 8 | — |
+| [5 dic](../../operaciones/2026/12.md#dia-05) | Salifert | 8 | — |
+| [12 dic](../../operaciones/2026/12.md#dia-12) | Salifert | 8 | — |
+| [16 dic](../../operaciones/2026/12.md#dia-16) | Salifert | 8 | 10:00 |
+| [23 dic](../../operaciones/2026/12.md#dia-23) | Salifert | 8 | Antes del cambio |
+
+</details>
+
 ## Qué es y qué mide
 
 El pH es una magnitud logarítmica que describe el estado ácido-base del agua a partir de la actividad del ion hidrógeno, según la escala de pH utilizada. No mide directamente la alcalinidad, el CO₂ ni la cantidad total de ácido presente.

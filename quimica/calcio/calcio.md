@@ -4,6 +4,26 @@
 
 [Cómo se mide](#cómo-se-mide) · [Ejercicio resuelto](#interpretar-una-lectura) · [Referencias de Veril](../../sistema/01_dimensiones/05_quimica.md#referencias-químicas-para-la-maduración)
 
+## Evolución en Veril
+
+![Calcio en Veril durante 2026. Datos en la tabla desplegable.](evolucion-calcio.svg)
+
+La banda ilustra medio paso de la [tabla impresa](salifert-calcium-profi-test.md#tabla-de-lectura) a cada lado de la lectura (±5 ppm, equivalentes a ±5,115 mg/L). Es una referencia visual de resolución, sin garantía de exactitud. Para pasar de ppm a mg/L se usa la densidad de referencia de 1,023 kg/L. La muestra del 16 de diciembre es la de las 10:00.
+
+<details>
+<summary>Consultar las lecturas del acuario y sus registros de origen</summary>
+
+| Fecha de 2026 | Serie | Resultado (mg/L) | Detalle |
+| --- | --- | ---: | --- |
+| [20 nov](../../operaciones/2026/11.md#dia-20) | Salifert | 398,97 | 390 ppm · Jeringa 2,2 (lectura original sin unidad) |
+| [28 nov](../../operaciones/2026/11.md#dia-28) | Salifert | 378,51 | 370 ppm · Jeringa 0,26 mL |
+| [5 dic](../../operaciones/2026/12.md#dia-05) | Salifert | 409,20 | 400 ppm · Jeringa 0,20 mL |
+| [12 dic](../../operaciones/2026/12.md#dia-12) | Salifert | 409,20 | 400 ppm · Jeringa 0,20 mL |
+| [16 dic](../../operaciones/2026/12.md#dia-16) | Salifert | 419,43 | 410 ppm · Jeringa 0,18 mL |
+| [23 dic](../../operaciones/2026/12.md#dia-23) | Salifert | 439,89 | 430 ppm · Jeringa 0,14 mL |
+
+</details>
+
 ## Qué es y qué mide
 
 El calcio es uno de los iones mayoritarios del agua de mar. Este parámetro describe la concentración de calcio disuelto, presente mayoritariamente como Ca²⁺ libre y también asociado en complejos iónicos. En el sistema carbonato participa en los equilibrios de saturación, precipitación y disolución de minerales de carbonato cálcico.

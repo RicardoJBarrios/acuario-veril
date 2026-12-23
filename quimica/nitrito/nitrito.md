@@ -4,6 +4,62 @@
 
 [Cómo se mide](#cómo-se-mide) · [Ejercicio resuelto](#interpretar-una-lectura) · [Referencias de Veril](../../sistema/01_dimensiones/05_quimica.md#referencias-químicas-para-la-maduración)
 
+## Evolución en Veril
+
+![Nitrito en Veril durante 2026. Datos en la tabla desplegable.](evolucion-nitrito.svg)
+
+Las flechas marcan lecturas en el límite de la [carta Salifert](salifert-nitrite-profi-test.md) o por encima. Las diluciones se expresan como concentración estimada en el acuario. Sus puntos siguen las referencias del diario y el área muestra los intervalos. El 1 de noviembre se usa la intersección de las dos estimaciones. El 10 de noviembre se conserva «0,1–0» sin asignar un valor central.
+
+<details>
+<summary>Consultar las lecturas del acuario y sus registros de origen</summary>
+
+| Fecha de 2026 | Serie | Resultado (mg/L de NO₂⁻) | Detalle |
+| --- | --- | ---: | --- |
+| [5 sep](../../operaciones/2026/09.md#dia-05) | Tetra 7in1 | ≈0 | — |
+| [20 sep](../../operaciones/2026/09.md#dia-20) | Tetra 7in1 | 0 | — |
+| [12 oct](../../operaciones/2026/10.md#dia-12) | Tetra 7in1 | 5 | — |
+| [12 oct](../../operaciones/2026/10.md#dia-12) | Salifert | 4 | Antes de la carga |
+| [12 oct](../../operaciones/2026/10.md#dia-12) | Salifert | 4 | 21:59 |
+| [13 oct](../../operaciones/2026/10.md#dia-13) | Tetra 7in1 | 10 | — |
+| [13 oct](../../operaciones/2026/10.md#dia-13) | Salifert | 4 | — |
+| [14 oct](../../operaciones/2026/10.md#dia-14) | Tetra 7in1 | 10 | — |
+| [14 oct](../../operaciones/2026/10.md#dia-14) | Salifert | >4 | — |
+| [15 oct](../../operaciones/2026/10.md#dia-15) | Tetra 7in1 | 10 | — |
+| [15 oct](../../operaciones/2026/10.md#dia-15) | Salifert | >4 | — |
+| [16 oct](../../operaciones/2026/10.md#dia-16) | Tetra 7in1 | 10 | — |
+| [16 oct](../../operaciones/2026/10.md#dia-16) | Salifert | >4 | — |
+| [17 oct](../../operaciones/2026/10.md#dia-17) | Tetra 7in1 | 10 | — |
+| [17 oct](../../operaciones/2026/10.md#dia-17) | Salifert | >4 | — |
+| [19 oct](../../operaciones/2026/10.md#dia-19) | Tetra 7in1 | 10 | — |
+| [19 oct](../../operaciones/2026/10.md#dia-19) | Salifert | 4+ | — |
+| [21 oct](../../operaciones/2026/10.md#dia-21) | Tetra 7in1 | 10 | — |
+| [21 oct](../../operaciones/2026/10.md#dia-21) | Salifert | ≥4 | — |
+| [23 oct](../../operaciones/2026/10.md#dia-23) | Salifert | ≥4 | — |
+| [25 oct](../../operaciones/2026/10.md#dia-25) | Salifert | ≥4 | Fuera de escala también a 1/5 |
+| [25 oct](../../operaciones/2026/10.md#dia-25) | Dilución | ≈40 | 1/20 |
+| [26 oct](../../operaciones/2026/10.md#dia-26) | Dilución | ≈20–40 | Referencia 30 |
+| [28 oct](../../operaciones/2026/10.md#dia-28) | Dilución | ≈20–40 | Referencia 30 |
+| [31 oct](../../operaciones/2026/10.md#dia-31) | Salifert | ≥4 | Sin diluir |
+| [31 oct](../../operaciones/2026/10.md#dia-31) | Dilución | ≈10–20 | 1/20 y 1/10 · Referencia ≈15 |
+| [1 nov](../../operaciones/2026/11.md#dia-01) | Dilución | ≈10–15 | ≈10–20 y ≈7,5–15 · Referencia 12,5 |
+| [2 nov](../../operaciones/2026/11.md#dia-02) | Dilución | ≈5 | 1/5 ≈5 y 1/2,5 ≈2,5–5 |
+| [3 nov](../../operaciones/2026/11.md#dia-03) | Salifert | 0–0,1 | — |
+| [6 nov](../../operaciones/2026/11.md#dia-06) | Tetra 7in1 | 0 | — |
+| [6 nov](../../operaciones/2026/11.md#dia-06) | Salifert | 0–0,1 | Antes del cambio, cerca de 0 |
+| [6 nov](../../operaciones/2026/11.md#dia-06) | Salifert | 0 | Después del cambio |
+| [7 nov](../../operaciones/2026/11.md#dia-07) | Salifert | 0–0,1 | Antes de la carga, cerca de 0 |
+| [7 nov](../../operaciones/2026/11.md#dia-07) | Salifert | 0–0,1 | Después de la carga |
+| [8 nov](../../operaciones/2026/11.md#dia-08) | Salifert | 0,25 | — |
+| [9 nov](../../operaciones/2026/11.md#dia-09) | Salifert | 0,1 | — |
+| [10 nov](../../operaciones/2026/11.md#dia-10) | Salifert | 0,1–0 | — |
+| [18 nov](../../operaciones/2026/11.md#dia-18) | Salifert | 0 | — |
+| [20 nov](../../operaciones/2026/11.md#dia-20) | Salifert | 0 | — |
+| [28 nov](../../operaciones/2026/11.md#dia-28) | Salifert | 0 | — |
+| [5 dic](../../operaciones/2026/12.md#dia-05) | Salifert | 0 | — |
+| [12 dic](../../operaciones/2026/12.md#dia-12) | Salifert | 0,05 | — |
+
+</details>
+
 ## Qué es y qué mide
 
 El nitrito (NO₂⁻) es una forma intermedia de nitrógeno inorgánico que puede producirse durante la oxidación del nitrógeno amoniacal y durante otras transformaciones del ciclo del nitrógeno. Los resultados analíticos pueden expresarse como NO₂⁻ o como nitrógeno de nitrito (NO₂-N); ambas escalas no son intercambiables sin conversión. Como aproximación estequiométrica, **NO₂⁻ = NO₂-N × 3,29** y **NO₂-N = NO₂⁻ ÷ 3,29**.

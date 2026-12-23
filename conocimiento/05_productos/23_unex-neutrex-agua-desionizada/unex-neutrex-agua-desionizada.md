@@ -31,25 +31,20 @@ concreta. La etiqueta especifica que la conductividad es a la salida de
 fábrica. No detalla el método de ensayo, la incertidumbre ni qué especies
 químicas comprende la expresión «contenido en sales».
 
-## Aplicación considerada en Veril
+## Uso en Veril y mediciones del propietario
 
-Se considera como agua de reserva para reponer la evaporación cuando no haya
-agua RODI disponible. La etiqueta declara su uso en acuarios y los valores de
-baja conductividad y contenido en sales respaldan esta aplicación de emergencia.
-No consta una medición independiente de esta garrafa ni una operación de uso
-registrada en Veril.
+El [23 de diciembre de 2026](../../../operaciones/2026/12.md#dia-23) el propietario confirmó que utiliza UNEX-NEUTREX mientras termina el sistema RO/DI. El ATO repone la evaporación con agua desionizada sin sal. Para los cambios se prepara agua salada con Tropic Marin Pro-Reef.
 
-Para reponer evaporación, añadir el agua sin sal: la evaporación retira agua y
-deja las sales en el sistema. Reponer gradualmente si el nivel ha descendido
-mucho y comprobar la salinidad después de recuperar el nivel. No usar agua
-desionizada sola para un cambio de agua marina; para ello debe prepararse agua
-salada con sal específica para acuario y comprobarse la salinidad antes del
-cambio.
+El [15 de diciembre](../../../operaciones/2026/12.md#dia-15) el propietario analizó el agua de partida antes de añadir la sal.
 
-La idoneidad descrita es para esta función de emergencia. Los límites impresos
-no equivalen a una caracterización completa de contaminantes ni a una
-verificación analítica del lote. Mantener la garrafa cerrada y evitar
-contaminar el contenido durante el vertido.
+| Parámetro | Resultado |
+| --- | --- |
+| Nitrato (NO₃) | <0,5 ppm |
+| Amoníaco | 0 mg/L |
+| Salinidad | 0 ppt |
+| TDS | 11 ppm |
+
+Los 11 ppm de TDS corresponden a esa muestra. La etiqueta declara la conductividad en fábrica y el contenido en sales. Sin conocer el factor de conversión del medidor y el método del fabricante, la lectura de TDS por sí sola no permite verificar esos límites.
 
 ## Precio observado
 

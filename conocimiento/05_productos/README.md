@@ -27,7 +27,7 @@ Para las próximas preparaciones se eligió [Tropic Marin Pro-Reef](../../quimic
 
 | Producto | Qué estudiar | Ejercicio |
 | --- | --- | --- |
-| [23 — UNEX-NEUTREX Agua desionizada](23_unex-neutrex-agua-desionizada/unex-neutrex-agua-desionizada.md) | Agua desionizada en garrafa. Separa la conductividad declarada a la salida de fábrica de una medición en el recipiente. | [¿Qué cuenta cada lectura del agua de ósmosis?](../../aprender/osmosis.md) |
+| [23 — UNEX-NEUTREX Agua desionizada](23_unex-neutrex-agua-desionizada/unex-neutrex-agua-desionizada.md) | Agua de garrafa para reposición y mezclas mientras se termina el sistema RO/DI. Incluye las mediciones del 15 de diciembre. | [¿Qué cuenta cada lectura del agua de ósmosis?](../../aprender/osmosis.md) |
 | [02 — Aquaforest Reef Salt](02_aquaforest-reef-salt/aquaforest-reef-salt.md) | Sal de la receta anterior. Distingue el informe del lote 4502148 del análisis de una mezcla preparada en casa. | [¿Alcanza un barril para tres cambios de agua?](../../aprender/mezcla.md) |
 | [25 — Easy-Life AquaMaker](25_easy-life-aquamaker/easy-life-aquamaker.md) | Acondicionador. ¿Qué problema del agua de partida se pretende resolver y qué puede detectar el test después? | [¿Cuándo hay que dividir la lectura entre diez?](../../aprender/leer-colores.md) |
 | [07 — Eheim 4005843](07_eheim-4005843/eheim-4005843.md) | Manguera auxiliar de trasvase. Distingue la capacidad del recipiente del volumen que se consigue extraer. | [¿Alcanza un barril para tres cambios de agua?](../../aprender/mezcla.md) |

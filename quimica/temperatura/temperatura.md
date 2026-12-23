@@ -4,6 +4,87 @@
 
 [Cómo se mide](#cómo-se-mide) · [Ejercicio resuelto](#interpretar-una-lectura) · [Referencias de Veril](../../sistema/01_dimensiones/05_quimica.md#referencias-químicas-para-la-maduración)
 
+## Evolución en Veril
+
+![Temperatura en Veril durante 2026. Datos en la tabla desplegable.](evolucion-temperatura.svg)
+
+La banda muestra la [tolerancia declarada de la sonda](sonoff-snzb-02ld.md) de ±0,5 °C donde el diario identifica la sonda de agua o la telemetría de Home Assistant (HA). La franja del 17 de septiembre representa el intervalo observado durante la ola de calor. La serie «Diario» conserva las lecturas comunicadas sin asignarles un instrumento. Las coincidencias entre series pueden corresponder a la misma toma. Se muestran las muestras documentadas en el diario, sin reconstruir el historial continuo de HA.
+
+<details>
+<summary>Consultar las lecturas del acuario y sus registros de origen</summary>
+
+| Fecha de 2026 | Serie | Resultado (°C) | Detalle |
+| --- | --- | ---: | --- |
+| [5 sep](../../operaciones/2026/09.md#dia-05) | Diario | 28,1 | Muestra |
+| [17 sep](../../operaciones/2026/09.md#dia-17) | Diario | 26–30 | Intervalo durante la ola de calor |
+| [20 sep](../../operaciones/2026/09.md#dia-20) | Sonda HA | 27,8 | 18:35 WEST |
+| [22 sep](../../operaciones/2026/09.md#dia-22) | Sonda HA | 27,8 | 05:42 WEST · dato antiguo |
+| [23 sep](../../operaciones/2026/09.md#dia-23) | Sonda HA | 26,4 | 14:48 WEST |
+| [23 sep](../../operaciones/2026/09.md#dia-23) | Sonda HA | 26,3 | Extremo alto de las trazas revisadas |
+| [23 sep](../../operaciones/2026/09.md#dia-23) | Sonda HA | 25,6 | Extremo bajo de las trazas revisadas |
+| [24 sep](../../operaciones/2026/09.md#dia-24) | Sonda HA | 26,6 | 06:51 y 07:22 UTC |
+| [24 sep](../../operaciones/2026/09.md#dia-24) | Sonda HA | 26,7 | 07:24 y 07:34 UTC |
+| [26 sep](../../operaciones/2026/09.md#dia-26) | Sonda HA | 28,2 | 17:14 WEST |
+| [26 sep](../../operaciones/2026/09.md#dia-26) | Sonda HA | 28,4 | Final del tramo del 24 al 26 |
+| [27 sep](../../operaciones/2026/09.md#dia-27) | Sonda HA | 28,9 | 16:23 WEST |
+| [27 sep](../../operaciones/2026/09.md#dia-27) | Sonda HA | 28,8 | 17:11 WEST |
+| [29 sep](../../operaciones/2026/09.md#dia-29) | Sonda HA | 26,6 | 19:14 UTC |
+| [12 oct](../../operaciones/2026/10.md#dia-12) | Sonda | 26,3 | — |
+| [12 oct](../../operaciones/2026/10.md#dia-12) | Sonda | 26,4 | 18:54 |
+| [13 oct](../../operaciones/2026/10.md#dia-13) | Sonda | 27 | 19:42 |
+| [14 oct](../../operaciones/2026/10.md#dia-14) | Diario | 27,1 | — |
+| [15 oct](../../operaciones/2026/10.md#dia-15) | Diario | 26,9 | — |
+| [16 oct](../../operaciones/2026/10.md#dia-16) | Diario | 26,5 | — |
+| [17 oct](../../operaciones/2026/10.md#dia-17) | Diario | 27,2 | — |
+| [19 oct](../../operaciones/2026/10.md#dia-19) | Diario | 26,6 | — |
+| [19 oct](../../operaciones/2026/10.md#dia-19) | Sonda HA | 26,6 | 19:43 WEST |
+| [21 oct](../../operaciones/2026/10.md#dia-21) | Sonda | 25,9 | 18:30 |
+| [31 oct](../../operaciones/2026/10.md#dia-31) | Diario | 26,6 | — |
+| [31 oct](../../operaciones/2026/10.md#dia-31) | Sonda HA | 26,6 | 10:39 WET |
+| [1 nov](../../operaciones/2026/11.md#dia-01) | Diario | 26,6 | — |
+| [1 nov](../../operaciones/2026/11.md#dia-01) | Sonda HA | 26,6 | 15:33 |
+| [2 nov](../../operaciones/2026/11.md#dia-02) | Diario | 26 | — |
+| [2 nov](../../operaciones/2026/11.md#dia-02) | Sonda HA | 26 | 17:41 |
+| [3 nov](../../operaciones/2026/11.md#dia-03) | Diario | 26,2 | — |
+| [3 nov](../../operaciones/2026/11.md#dia-03) | Sonda HA | 26,2 | 16:38 |
+| [6 nov](../../operaciones/2026/11.md#dia-06) | Diario | 26,6 | Antes del cambio |
+| [6 nov](../../operaciones/2026/11.md#dia-06) | Diario | 26,3 | Después del cambio |
+| [6 nov](../../operaciones/2026/11.md#dia-06) | Sonda HA | 26,7 | 16:51 |
+| [6 nov](../../operaciones/2026/11.md#dia-06) | Sonda HA | 26,3 | 18:10 y 18:25 |
+| [7 nov](../../operaciones/2026/11.md#dia-07) | Diario | 26,6 | Antes de la carga |
+| [7 nov](../../operaciones/2026/11.md#dia-07) | Sonda HA | 26,6 | 16:50 |
+| [8 nov](../../operaciones/2026/11.md#dia-08) | Diario | 26,1 | — |
+| [8 nov](../../operaciones/2026/11.md#dia-08) | Sonda HA | 26,1 | 18:52 |
+| [9 nov](../../operaciones/2026/11.md#dia-09) | Diario | 26,6 | — |
+| [9 nov](../../operaciones/2026/11.md#dia-09) | Sonda HA | 26,6 | 17:57 |
+| [10 nov](../../operaciones/2026/11.md#dia-10) | Diario | 26,4 | — |
+| [10 nov](../../operaciones/2026/11.md#dia-10) | Sonda HA | 26,4 | 21:11 |
+| [17 nov](../../operaciones/2026/11.md#dia-17) | Diario | 25,4 | — |
+| [18 nov](../../operaciones/2026/11.md#dia-18) | Diario | 25,7 | — |
+| [20 nov](../../operaciones/2026/11.md#dia-20) | Diario | 26,1 | — |
+| [20 nov](../../operaciones/2026/11.md#dia-20) | Sonda HA | 26,3 | 18:18 |
+| [23 nov](../../operaciones/2026/11.md#dia-23) | Diario | 25,8 | — |
+| [23 nov](../../operaciones/2026/11.md#dia-23) | Sonda HA | 25,8 | 19:12 |
+| [24 nov](../../operaciones/2026/11.md#dia-24) | Diario | 25,6 | — |
+| [25 nov](../../operaciones/2026/11.md#dia-25) | Diario | 24,8 | — |
+| [28 nov](../../operaciones/2026/11.md#dia-28) | Diario | 23,8 | — |
+| [30 nov](../../operaciones/2026/11.md#dia-30) | Diario | 25,7 | — |
+| [1 dic](../../operaciones/2026/12.md#dia-01) | Diario | 25,3 | — |
+| [2 dic](../../operaciones/2026/12.md#dia-02) | Diario | 25,3 | — |
+| [5 dic](../../operaciones/2026/12.md#dia-05) | Diario | 25,2 | — |
+| [11 dic](../../operaciones/2026/12.md#dia-11) | Diario | 25,4 | Tras el cambio |
+| [12 dic](../../operaciones/2026/12.md#dia-12) | Diario | 25,3 | — |
+| [12 dic](../../operaciones/2026/12.md#dia-12) | Sonda HA | 25,3 | 17:42 |
+| [16 dic](../../operaciones/2026/12.md#dia-16) | Sonda HA | 25,1 | 09:59 |
+| [16 dic](../../operaciones/2026/12.md#dia-16) | Diario | 25 | 10:00 |
+| [16 dic](../../operaciones/2026/12.md#dia-16) | Sonda HA | 25,1 | 13:00 |
+| [16 dic](../../operaciones/2026/12.md#dia-16) | Sonda HA | 25,2 | 13:36 |
+| [16 dic](../../operaciones/2026/12.md#dia-16) | Sonda HA | 25,2 | 21:38 |
+| [16 dic](../../operaciones/2026/12.md#dia-16) | Diario | 25,1 | 21:45 |
+| [23 dic](../../operaciones/2026/12.md#dia-23) | Diario | 24,8 | Antes del cambio |
+
+</details>
+
 ## Qué es y qué mide
 
 La temperatura describe el estado térmico del agua en un momento y una ubicación determinados. Condiciona la velocidad de muchas reacciones químicas, el metabolismo de los organismos, la actividad microbiana y la solubilidad de los gases.

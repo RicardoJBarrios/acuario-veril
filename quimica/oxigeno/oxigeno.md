@@ -4,6 +4,10 @@
 
 [Cómo se mide](#cómo-se-mide) · [Ejercicio resuelto](#interpretar-una-lectura) · [Condiciones de la muestra](../condiciones-del-agua.md#una-lectura-de-oxígeno-tiene-dos-referencias)
 
+## Seguimiento en Veril
+
+Hasta el [23 de diciembre de 2026](../../operaciones/2026/12.md#dia-23) el diario no recoge mediciones de oxígeno disuelto en Veril. La serie comenzará con la primera lectura. Las concentraciones en mg/L y los porcentajes de saturación requieren escalas separadas.
+
 ## Qué es y qué mide
 
 El oxígeno disuelto (OD) es la concentración de oxígeno molecular (O₂) presente en el agua. Se expresa habitualmente en **mg/L** o como **porcentaje de saturación**. La concentración que puede mantenerse en el agua depende de la temperatura, la salinidad y la presión atmosférica; por ello, un mismo valor en mg/L no representa necesariamente la misma proximidad a la saturación en dos condiciones distintas.

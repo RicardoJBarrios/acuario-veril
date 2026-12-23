@@ -4,6 +4,26 @@
 
 [Cómo se mide](#cómo-se-mide) · [Ejercicio resuelto](#interpretar-una-lectura) · [Referencias de Veril](../../sistema/01_dimensiones/05_quimica.md#referencias-químicas-para-la-maduración)
 
+## Evolución en Veril
+
+![Magnesio en Veril durante 2026. Datos en la tabla desplegable.](evolucion-magnesio.svg)
+
+La banda ilustra medio paso de la [tabla impresa](salifert-magnesium-profi-test.md#tabla-de-lectura) a cada lado de la lectura (±15 ppm, equivalentes a ±15,345 mg/L). Es una referencia visual de resolución, sin garantía de exactitud. Para pasar de ppm a mg/L se usa la densidad de referencia de 1,023 kg/L. La muestra del 16 de diciembre es la de las 10:00.
+
+<details>
+<summary>Consultar las lecturas del acuario y sus registros de origen</summary>
+
+| Fecha de 2026 | Serie | Resultado (mg/L) | Detalle |
+| --- | --- | ---: | --- |
+| [20 nov](../../operaciones/2026/11.md#dia-20) | Salifert | 1288,98 | 1260 ppm · Jeringa 15 (lectura original sin unidad) |
+| [28 nov](../../operaciones/2026/11.md#dia-28) | Salifert | 1319,67 | 1290 ppm · Jeringa 0,14 mL |
+| [5 dic](../../operaciones/2026/12.md#dia-05) | Salifert | 1411,74 | 1380 ppm · Jeringa 0,08 mL |
+| [12 dic](../../operaciones/2026/12.md#dia-12) | Salifert | 1442,43 | 1410 ppm · Jeringa 0,06 mL |
+| [16 dic](../../operaciones/2026/12.md#dia-16) | Salifert | 1381,05 | 1350 ppm · Jeringa 0,10 mL |
+| [23 dic](../../operaciones/2026/12.md#dia-23) | Salifert | 1411,74 | 1380 ppm · Jeringa 0,08 mL |
+
+</details>
+
 ## Qué es y qué mide
 
 El magnesio es uno de los iones mayoritarios del agua marina. Este parámetro describe la concentración de magnesio disuelto, presente como Mg²⁺ libre y en distintas especies complejadas. Su elevada concentración influye en la composición iónica del agua y en diversos equilibrios y procesos minerales.

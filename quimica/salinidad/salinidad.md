@@ -4,6 +4,51 @@
 
 [Cómo se mide](#cómo-se-mide) · [Ejercicio resuelto](#interpretar-una-lectura) · [Referencias de Veril](../../sistema/01_dimensiones/05_quimica.md#referencias-químicas-para-la-maduración)
 
+## Evolución en Veril
+
+![Salinidad en Veril durante 2026. Datos en la tabla desplegable.](evolucion-salinidad.svg)
+
+La primera gráfica conserva los intervalos en ppt del 5 de septiembre y del 31 de octubre. La segunda recoge la densidad relativa (SG) sin convertirla a ppt. El 26 de septiembre el refractómetro quedó fuera de escala y el monitor mostró 1,067. Se conservan ambas lecturas por separado. El 19 de octubre se citó la salinidad anterior sin una nueva toma.
+
+<details>
+<summary>Consultar las lecturas del acuario y sus registros de origen</summary>
+
+| Fecha de 2026 | Serie | Resultado (ppt o SG) | Detalle |
+| --- | --- | ---: | --- |
+| [5 sep](../../operaciones/2026/09.md#dia-05) | Salinidad | ≈35,5–36 | Provisional |
+| [13 sep](../../operaciones/2026/09.md#dia-13) | Salinidad | ≈36 | — |
+| [20 sep](../../operaciones/2026/09.md#dia-20) | SG | ≈1,031 | — |
+| [26 sep](../../operaciones/2026/09.md#dia-26) | SG | ≈1,032 | Fuera de escala |
+| [26 sep](../../operaciones/2026/09.md#dia-26) | Monitor | 1,067 | SG · off-sns-09 |
+| [3 oct](../../operaciones/2026/10.md#dia-03) | Salinidad | ≈35 | — |
+| [11 oct](../../operaciones/2026/10.md#dia-11) | Salinidad | 35 | Agua retirada de Veril |
+| [12 oct](../../operaciones/2026/10.md#dia-12) | Salinidad | 35,5 | — |
+| [13 oct](../../operaciones/2026/10.md#dia-13) | Salinidad | 35 | — |
+| [14 oct](../../operaciones/2026/10.md#dia-14) | Salinidad | 35 | — |
+| [16 oct](../../operaciones/2026/10.md#dia-16) | Salinidad | 35 | — |
+| [21 oct](../../operaciones/2026/10.md#dia-21) | Salinidad | 35 | — |
+| [21 oct](../../operaciones/2026/10.md#dia-21) | SG | 1,025 | Anotado como 1025 |
+| [31 oct](../../operaciones/2026/10.md#dia-31) | Salinidad | 35–36 | Referencia 35,5 |
+| [3 nov](../../operaciones/2026/11.md#dia-03) | Salinidad | 35,5 | — |
+| [6 nov](../../operaciones/2026/11.md#dia-06) | Salinidad | 35 | Antes del cambio |
+| [6 nov](../../operaciones/2026/11.md#dia-06) | SG | 1,0265 | Antes del cambio |
+| [6 nov](../../operaciones/2026/11.md#dia-06) | Salinidad | 35 | Después del cambio |
+| [6 nov](../../operaciones/2026/11.md#dia-06) | SG | 1,026 | Después del cambio |
+| [7 nov](../../operaciones/2026/11.md#dia-07) | Salinidad | 35 | Antes de la carga |
+| [7 nov](../../operaciones/2026/11.md#dia-07) | SG | 1,026 | Antes de la carga |
+| [8 nov](../../operaciones/2026/11.md#dia-08) | Salinidad | 35 | — |
+| [9 nov](../../operaciones/2026/11.md#dia-09) | Salinidad | 35 | — |
+| [20 nov](../../operaciones/2026/11.md#dia-20) | SG | 1,025 | — |
+| [28 nov](../../operaciones/2026/11.md#dia-28) | SG | 1,025 | — |
+| [5 dic](../../operaciones/2026/12.md#dia-05) | Salinidad | ≈34 | — |
+| [5 dic](../../operaciones/2026/12.md#dia-05) | SG | ≈1,026 | — |
+| [11 dic](../../operaciones/2026/12.md#dia-11) | Salinidad | 35 | Tras el cambio |
+| [16 dic](../../operaciones/2026/12.md#dia-16) | Salinidad | 35 | 10:00 |
+| [16 dic](../../operaciones/2026/12.md#dia-16) | Salinidad | 35,5 | 21:45 |
+| [23 dic](../../operaciones/2026/12.md#dia-23) | Salinidad | 35 | Antes del cambio |
+
+</details>
+
 ## Qué es y qué mide
 
 La salinidad describe el contenido salino del agua. Condiciona el

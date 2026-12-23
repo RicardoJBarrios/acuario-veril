@@ -6,7 +6,7 @@ Elige una pregunta. En cada parada abre la fuente, anota tu respuesta y compára
 
 ## Agua · ¿Qué parte del barril llegó al acuario?
 
-1. **Agua de partida.** En el [registro del 15 de diciembre](../operaciones/2026/12.md#dia-15), separa los 11 ppm de TDS de las lecturas de 30,5 y 35 ppt. ¿Qué muestra se midió cada vez? Si necesitas localizar la sonda, revisa [los puntos de medida de la ósmosis](osmosis.md).
+1. **Agua de partida.** En el [registro del 15 de diciembre](../operaciones/2026/12.md#dia-15), separa los 11 ppm de TDS de las lecturas de 30,5 y 35 ppt. ¿Qué muestra se midió cada vez?
 2. **Preparación.** Reconstruye cuánto volumen de sal se utilizó hasta las 22:10. ¿Qué dato necesitarías para expresar el resultado en gramos? [Cómo comparar preparaciones](mezcla.md).
 3. **Intercambio.** En la [jornada del día 16](../operaciones/2026/12.md#dia-16), busca cuánto se cambió a las 13:00 y cuánto quedó. ¿Qué fracción representa el cambio respecto a la mezcla preparada y respecto al sistema?
 4. **Resultado.** Compara los [análisis de la mañana y de la noche](cambio-del-16-de-diciembre.md). Si el KH terminó en la misma fila de la tabla Salifert, ¿cómo averiguarías si eso era esperable?
@@ -14,7 +14,7 @@ Elige una pregunta. En cada parada abre la fuente, anota tu respuesta y compára
 <details>
 <summary>Reconstruir las dos fracciones y el resultado del test</summary>
 
-Los 11 ppm de TDS corresponden al agua RO/DI de partida. Las otras dos lecturas son de la mezcla salada. Se utilizaron 500 mL de sal al principio y 30 mL más tras medir 30,5 ppt. Para pasar esos 530 mL a gramos haría falta una pesada o una relación masa-volumen aplicable a esa sal y forma de medirla.
+Los 11 ppm de TDS corresponden al agua desionizada UNEX-NEUTREX antes de añadir la sal. Las otras dos lecturas son de la mezcla salada. Se utilizaron 500 mL de sal al principio y 30 mL más tras medir 30,5 ppt. Para pasar esos 530 mL a gramos haría falta una pesada o una relación masa-volumen aplicable a esa sal y forma de medirla.
 
 De los 15 L preparados se cambiaron 7,5 L y quedaron aproximadamente 7,5 L. Se usó **la mitad de la preparación** y se renovó **el 10 % del volumen nominal de Veril**. La mezcla de 8,0 dKH con el agua de 7,3 dKH daría 7,37 dKH bajo el modelo ideal. La diferencia de 0,07 dKH es menor que el paso de 0,3 dKH del test.
 

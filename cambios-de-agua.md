@@ -7,7 +7,7 @@
 | Aspecto | Referencia y alcance |
 | --- | --- |
 | Pauta ordinaria | **7,5 L semanales**, equivalentes al 10 % nominal. La recoge la configuración de Veril. |
-| Agua nueva | **RO/DI y Tropic Marin Pro-Reef** en las preparaciones del [11](operaciones/2026/12.md#dia-11) y del [15 de diciembre](operaciones/2026/12.md#dia-15). El procedimiento anterior conserva la receta de Aquaforest Reef Salt. |
+| Agua nueva | [UNEX-NEUTREX Agua desionizada](conocimiento/05_productos/23_unex-neutrex-agua-desionizada/unex-neutrex-agua-desionizada.md) mientras se termina el sistema RO/DI. Se utilizó **Tropic Marin Pro-Reef** en las preparaciones del [11](operaciones/2026/12.md#dia-11) y del [15 de diciembre](operaciones/2026/12.md#dia-15). El procedimiento anterior conserva la receta de Aquaforest Reef Salt. |
 | Salinidad | El objetivo vigente es **35 ppt**. El [23/12](operaciones/2026/12.md#dia-23), antes del cambio de 7,5 L, tanto el acuario como el agua preparada marcaron **35 ppt**. El cambio del 11/12 se preparó a **35 ppt** y se midieron **35 ppt a 25,4 °C** en el acuario tras el cambio. |
 | Mezcla | El 11/12 se prepararon y cambiaron **10 L**. La **Sicce Micra** circuló durante 8 h en esa preparación. El tiempo y la cantidad de aquella tanda sirven como antecedentes del lote. |
 | Estación de mezcla | Diseño con barril de **30 L nominales**, llenado previsto de **27 L** y reserva de **4,5 L**. La entrega real depende del nivel mínimo de la bomba y del recorrido de la manguera. |
@@ -22,7 +22,7 @@
    cuánto queda en el fondo y en la manguera cuando la bomba llega a
    su nivel mínimo. Para un cambio por tandas, ten preparada el agua
    de reposición de cada tanda antes de retirar la del acuario.
-2. **Prepara la mezcla.** Mide el agua RO/DI y añade la sal poco a
+2. **Prepara la mezcla.** Mide el volumen de agua desionizada y añade la sal poco a
    poco con el agua en circulación. Usa la cantidad de la
    [ficha de Pro-Reef](quimica/salinidad/tropic-marin-pro-reef-sal-marina.md)
    como referencia de partida y ajusta según la salinidad medida

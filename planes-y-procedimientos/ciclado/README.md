@@ -18,7 +18,7 @@
 [Revisar el cambio de método de KH](../../aprender/cambio-de-metodo.md) · [Comparar dos lecturas de nitrato de la misma ronda](../../aprender/tests-discrepantes.md)
 
 La tabla reúne las lecturas desde el inicio. `—` indica que no hay lectura
-registrada. Las columnas químicas corresponden a Salifert hasta el 9 de noviembre; el método de las lecturas del 10 y del 18 no se ha especificado.
+registrada. Las columnas químicas corresponden a Salifert hasta el 9 de noviembre. Para el 10 y el 18 de noviembre, el propietario confirmó el uso de Salifert para el nitrato.
 
 | Fecha y registro | Temperatura | Salinidad | Amonio / NH₃ (mg/L) | NO₂ (mg/L) | NO₃ (mg/L) | KH (dKH) / pH | Tetra 7in1: NO₃ / NO₂ (mg/L) | Tetra 7in1: GH / KH (°dH), pH, Cl₂ (mg/L) |
 | --- | ---: | ---: | ---: | ---: | ---: | --- | --- | --- |

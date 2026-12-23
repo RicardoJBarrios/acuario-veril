@@ -2,6 +2,14 @@
 
 [Practicar la lectura de KH](../aprender/alcalinidad.md) · [Predecir el efecto de un cambio de agua](../aprender/dilucion.md) · [Mediciones de Veril](../estado-del-sistema.md#mediciones-fechadas)
 
+## Gráficas de Veril
+
+Cada gráfica reúne las muestras del acuario. Despliega la tabla de la ficha para consultar las lecturas originales y abrir el día correspondiente. Las líneas orientan la lectura entre tomas. Las áreas representan el intervalo, la resolución o la tolerancia que se explica en cada ficha. Un punto sin banda carece de margen cuantificado.
+
+- **Condiciones del agua** · [Temperatura](temperatura/temperatura.md#evolución-en-veril) · [Salinidad y densidad relativa](salinidad/salinidad.md#evolución-en-veril) · [Oxígeno disuelto, pendiente de primera lectura](oxigeno/oxigeno.md#seguimiento-en-veril)
+- **Sistema carbonato** · [pH](ph/ph.md#evolución-en-veril) · [Alcalinidad](alcalinidad/alcalinidad.md#evolución-en-veril) · [Calcio](calcio/calcio.md#evolución-en-veril) · [Magnesio](magnesio/magnesio.md#evolución-en-veril)
+- **Nutrientes y ciclo del nitrógeno** · [Amoníaco total](amonio/amonio.md#evolución-en-veril) · [Nitrito](nitrito/nitrito.md#evolución-en-veril) · [Nitrato](nitrato/nitrato.md#evolución-del-nitrato-en-veril) · [Fosfato](fosfato/fosfato.md#evolución-en-veril)
+
 ## Interpretar una serie
 
 [Reconstruye las mediciones de diciembre](interpretar-una-serie.md#reconstruir-dos-fechas) y comprueba qué filas puedes comparar. Después [simula un cambio de agua](interpretar-una-serie.md#separar-el-efecto-de-la-mezcla) para separar lo que explica la mezcla de lo que sucede durante las 48 horas siguientes.

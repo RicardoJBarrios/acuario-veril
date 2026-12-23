@@ -9,7 +9,7 @@ Este calendario recoge tareas previstas. Para distinguir las pautas de cada etap
 ## Mantenimiento diario
 
 - Comprobar la temperatura.
-- Comprobar el nivel del depósito de agua RO/DI.
+- Comprobar el nivel del depósito de agua de reposición.
 - Comprobar el funcionamiento de los equipos.
 - Observar el estado y comportamiento de la fauna.
 - Aditar 3 mL de fitoplancton vivo.
@@ -34,7 +34,7 @@ calentador con 12 L.
 | Semana 3 | 12 L | 4,5 L |
 
 Después del tercer cambio, reponer **22,5 L de agua salada** hasta la marca de
-27 L y circular durante **8 horas**. Preparar con RO/DI comprobada, registrar
+27 L y circular durante **8 horas**. Preparar con [agua de partida comprobada](../../cambios-de-agua.md#referencias-para-cambios-de-agua), registrar
 la sal y el lote, y verificar claridad, salinidad y KH tras homogeneizar.
 La referencia vigente para el agua de cambio es **35 ppt**,
 según la [química de Veril](../../sistema/01_dimensiones/05_quimica.md).
@@ -166,9 +166,9 @@ Priorizar la estabilidad de los parámetros frente a la consecución de valores 
 
 - Verificar la calibración del refractómetro con una solución de referencia de 35 ppt.
 - Limpiar los sensores del ATO.
-- Inspeccionar el depósito de agua RO/DI.
+- Inspeccionar el depósito de agua de reposición.
 - Inspeccionar las bombas y sus impulsores.
-- Comprobar el rendimiento del sistema RO/DI.
+- Comprobar el rendimiento del sistema RO/DI cuando esté operativo.
 - Revisar las conexiones eléctricas y tuberías.
 
 ## Mantenimiento cada 6 semanas

@@ -4,6 +4,47 @@
 
 [Cómo se mide](#cómo-se-mide) · [Ejercicio resuelto](#interpretar-una-lectura) · [Referencias de Veril](../../sistema/01_dimensiones/05_quimica.md#referencias-químicas-para-la-maduración)
 
+## Evolución del nitrato en Veril
+
+![Nitrato en el acuario de septiembre a diciembre de 2026. Las últimas tres lecturas son ≈18, 16 y ≈17 mg/L, entre los parches de 10 y 25 mg/L.](evolucion-nitrato.svg)
+
+El **área violeta** muestra los intervalos de 25–50 mg/L anotados el 6 y el 7 de noviembre. El **área azul claro** abarca los dos colores de la [carta Salifert](salifert-nitrate-profi-test.md#tabla-de-lectura) entre los que cae cada estimación intermedia. Las tres últimas lecturas quedan entre 10 y 25 mg/L.
+
+El manual no cuantifica un margen de error para cada lectura. Las áreas representan intervalos de lectura y la ausencia de sombreado indica que no se dispone de un intervalo. Las líneas unen muestras para facilitar la comparación. Solo se representa agua del acuario.
+
+<details>
+<summary>Consultar todas las lecturas del acuario en mg/L de NO₃⁻</summary>
+
+| Fecha de 2026 | Tetra 7in1 | Salifert |
+| --- | ---: | ---: |
+| [5 sep.](../../operaciones/2026/09.md#dia-05) | ≈0 | — |
+| [20 sep.](../../operaciones/2026/09.md#dia-20) | 0 | — |
+| [12 oct.](../../operaciones/2026/10.md#dia-12) | 50 | — |
+| [13 oct.](../../operaciones/2026/10.md#dia-13) | 50 | — |
+| [14 oct.](../../operaciones/2026/10.md#dia-14) | 100 | — |
+| [15 oct.](../../operaciones/2026/10.md#dia-15) | 100 | — |
+| [16 oct.](../../operaciones/2026/10.md#dia-16) | 250 | — |
+| [17 oct.](../../operaciones/2026/10.md#dia-17) | 250 | — |
+| [19 oct.](../../operaciones/2026/10.md#dia-19) | 250 | 100+ |
+| [21 oct.](../../operaciones/2026/10.md#dia-21) | 200 | ≥100 |
+| [3 nov.](../../operaciones/2026/11.md#dia-03) | — | 50 |
+| [6 nov. antes del cambio](../../operaciones/2026/11.md#dia-06) | 1 | 50 |
+| [6 nov. después del cambio](../../operaciones/2026/11.md#dia-06) | — | 25–50 |
+| [7 nov.](../../operaciones/2026/11.md#dia-07) | — | 25–50 |
+| [10 nov.](../../operaciones/2026/11.md#dia-10) | — | 50 |
+| [18 nov.](../../operaciones/2026/11.md#dia-18) | — | 25 |
+| [20 nov.](../../operaciones/2026/11.md#dia-20) | — | 25 |
+| [28 nov.](../../operaciones/2026/11.md#dia-28) | — | 50 |
+| [5 dic.](../../operaciones/2026/12.md#dia-05) | — | 25 |
+| [12 dic.](../../operaciones/2026/12.md#dia-12) | — | 35 |
+| [16 dic. · 10:00](../../operaciones/2026/12.md#dia-16) | — | ≈18 |
+| [16 dic. · 21:45](../../operaciones/2026/12.md#dia-16) | — | 16 |
+| [23 dic. antes del cambio](../../operaciones/2026/12.md#dia-23) | — | ≈17 |
+
+El propietario consideró poco fiable la tira del 6 de noviembre. El [resumen del ciclado](../../planes-y-procedimientos/ciclado/README.md#seguimiento-y-resumen-de-mediciones) aporta las unidades de las tiras cuando se omitieron en el diario.
+
+</details>
+
 ## Qué es y qué mide
 
 El nitrato (NO₃⁻) es una forma oxidada del nitrógeno inorgánico. En los tests y métodos analíticos puede expresarse como concentración de NO₃⁻ o como nitrógeno de nitrato (NO₃-N); ambas escalas no son intercambiables sin conversión. Como aproximación estequiométrica, **NO₃⁻ = NO₃-N × 4,43** y **NO₃-N = NO₃⁻ ÷ 4,43**.

@@ -4,6 +4,54 @@
 
 [Cómo se mide](#cómo-se-mide) · [Ejercicio resuelto](#interpretar-una-lectura) · [Referencias de Veril](../../sistema/01_dimensiones/05_quimica.md#referencias-químicas-para-la-maduración)
 
+## Evolución en Veril
+
+![Alcalinidad en Veril durante 2026. Datos en la tabla desplegable.](evolucion-alcalinidad.svg)
+
+El 25 de octubre se corrigió el procedimiento Salifert. Las tiras Tetra expresan la dureza de carbonatos en °dH, con el mismo valor numérico que en dKH. Las lecturas anteriores se conservan aparte. La franja del 5 de septiembre corresponde al intervalo de la tira Tetra. En el detalle se representa la [variación típica de Salifert](salifert-carbonate-hardness-alcalinity-profi-test.md) de ±0,2 dKH o menos solo en el tramo estudiado de 6,5 a 12 dKH. El 18 de noviembre hubo dos rondas, antes y después de añadir bicarbonato.
+
+<details>
+<summary>Consultar las lecturas del acuario y sus registros de origen</summary>
+
+| Fecha de 2026 | Serie | Resultado (dKH) | Detalle |
+| --- | --- | ---: | --- |
+| [5 sep](../../operaciones/2026/09.md#dia-05) | Tetra 7in1 | ≈6–19 | — |
+| [20 sep](../../operaciones/2026/09.md#dia-20) | Tetra 7in1 | 6 | — |
+| [12 oct](../../operaciones/2026/10.md#dia-12) | Tetra 7in1 | 10 | — |
+| [12 oct](../../operaciones/2026/10.md#dia-12) | Método anterior | 7,7 | — |
+| [13 oct](../../operaciones/2026/10.md#dia-13) | Tetra 7in1 | 10 | — |
+| [13 oct](../../operaciones/2026/10.md#dia-13) | Método anterior | 8,9 | — |
+| [14 oct](../../operaciones/2026/10.md#dia-14) | Tetra 7in1 | 10 | — |
+| [15 oct](../../operaciones/2026/10.md#dia-15) | Tetra 7in1 | 6 | — |
+| [16 oct](../../operaciones/2026/10.md#dia-16) | Tetra 7in1 | 6 | — |
+| [17 oct](../../operaciones/2026/10.md#dia-17) | Tetra 7in1 | 6 | — |
+| [17 oct](../../operaciones/2026/10.md#dia-17) | Método anterior | 7 | — |
+| [19 oct](../../operaciones/2026/10.md#dia-19) | Tetra 7in1 | 6 | — |
+| [19 oct](../../operaciones/2026/10.md#dia-19) | Método anterior | 6,7 | — |
+| [21 oct](../../operaciones/2026/10.md#dia-21) | Tetra 7in1 | 6 | — |
+| [21 oct](../../operaciones/2026/10.md#dia-21) | Método anterior | 6,1 | — |
+| [25 oct](../../operaciones/2026/10.md#dia-25) | Salifert | 6,1 | Método corregido |
+| [3 nov](../../operaciones/2026/11.md#dia-03) | Salifert | 5,4 | Dos pruebas |
+| [6 nov](../../operaciones/2026/11.md#dia-06) | Tetra 7in1 | 6 | — |
+| [6 nov](../../operaciones/2026/11.md#dia-06) | Salifert | 5,7 | Antes del cambio |
+| [6 nov](../../operaciones/2026/11.md#dia-06) | Salifert | 5,7 | Después del cambio |
+| [7 nov](../../operaciones/2026/11.md#dia-07) | Salifert | 5,7 | Antes de la carga |
+| [8 nov](../../operaciones/2026/11.md#dia-08) | Salifert | 5,7 | — |
+| [9 nov](../../operaciones/2026/11.md#dia-09) | Salifert | 5,4 | — |
+| [10 nov](../../operaciones/2026/11.md#dia-10) | Salifert | 5,1 | — |
+| [18 nov](../../operaciones/2026/11.md#dia-18) | Salifert | 6,1 | Antes del bicarbonato |
+| [18 nov](../../operaciones/2026/11.md#dia-18) | Salifert | 7,3 | Después del bicarbonato |
+| [20 nov](../../operaciones/2026/11.md#dia-20) | Salifert | 7 | Jeringa «5,4» sin unidad |
+| [28 nov](../../operaciones/2026/11.md#dia-28) | Salifert | 6,7 | 0,56 mL |
+| [5 dic](../../operaciones/2026/12.md#dia-05) | Salifert | 6,1 | 0,60 mL |
+| [9 dic](../../operaciones/2026/12.md#dia-09) | Salifert | 7 | Tras bicarbonato |
+| [12 dic](../../operaciones/2026/12.md#dia-12) | Salifert | 7,3 | 0,52 mL |
+| [16 dic](../../operaciones/2026/12.md#dia-16) | Salifert | 7,3 | 10:00 · 0,52 mL |
+| [16 dic](../../operaciones/2026/12.md#dia-16) | Salifert | 7,3 | 21:45 · 0,52 mL |
+| [23 dic](../../operaciones/2026/12.md#dia-23) | Salifert | 7,3 | 0,52 mL |
+
+</details>
+
 ## Qué es y qué mide
 
 La alcalinidad es la capacidad del agua para neutralizar ácidos. En agua marina procede principalmente del sistema carbonato, con contribuciones de borato, hidróxido, fosfato y otras especies.

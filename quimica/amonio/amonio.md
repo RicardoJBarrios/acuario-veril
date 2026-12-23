@@ -4,6 +4,43 @@
 
 [Cómo se mide](#cómo-se-mide) · [Ejercicio resuelto](#interpretar-una-lectura) · [Referencias de Veril](../../sistema/01_dimensiones/05_quimica.md#referencias-químicas-para-la-maduración)
 
+## Evolución en Veril
+
+![Amoníaco total en Veril durante 2026. Datos en la tabla desplegable.](evolucion-amonio.svg)
+
+El [test Salifert](salifert-ammonia-profi-test.md) mide amoníaco total. Las áreas bajo 0,15 mg/L conservan el límite superior abierto. La flecha del 8 de noviembre indica una lectura superior a 0,15 mg/L. Los ceros son lecturas de la carta. El 14 de octubre se representa en cero la observación «más cerca de 0».
+
+<details>
+<summary>Consultar las lecturas del acuario y sus registros de origen</summary>
+
+| Fecha de 2026 | Serie | Resultado (mg/L de NH₃ + NH₄⁺) | Detalle |
+| --- | --- | ---: | --- |
+| [12 oct](../../operaciones/2026/10.md#dia-12) | Salifert | <0,15 | Antes de la primera carga |
+| [12 oct](../../operaciones/2026/10.md#dia-12) | Salifert | 0,25 | 21:48 |
+| [13 oct](../../operaciones/2026/10.md#dia-13) | Salifert | <0,15 | — |
+| [14 oct](../../operaciones/2026/10.md#dia-14) | Salifert | ≈0 | Más cerca de 0 que de <0,15 |
+| [15 oct](../../operaciones/2026/10.md#dia-15) | Salifert | 0 | — |
+| [16 oct](../../operaciones/2026/10.md#dia-16) | Salifert | 0 | — |
+| [17 oct](../../operaciones/2026/10.md#dia-17) | Salifert | 0 | — |
+| [19 oct](../../operaciones/2026/10.md#dia-19) | Salifert | 0 | — |
+| [21 oct](../../operaciones/2026/10.md#dia-21) | Salifert | 0 | — |
+| [3 nov](../../operaciones/2026/11.md#dia-03) | Salifert | 0 | — |
+| [6 nov](../../operaciones/2026/11.md#dia-06) | Salifert | 0–<0,15 | Antes del cambio, cerca de 0 |
+| [6 nov](../../operaciones/2026/11.md#dia-06) | Salifert | 0 | Después del cambio |
+| [7 nov](../../operaciones/2026/11.md#dia-07) | Salifert | 0–<0,15 | Antes de la carga |
+| [7 nov](../../operaciones/2026/11.md#dia-07) | Salifert | 0–<0,15 | Después de la carga |
+| [7 nov](../../operaciones/2026/11.md#dia-07) | Salifert | <0,15 | Repetición |
+| [8 nov](../../operaciones/2026/11.md#dia-08) | Salifert | >0,15 | — |
+| [9 nov](../../operaciones/2026/11.md#dia-09) | Salifert | 0,25 | — |
+| [10 nov](../../operaciones/2026/11.md#dia-10) | Salifert | 0 | — |
+| [18 nov](../../operaciones/2026/11.md#dia-18) | Salifert | 0 | — |
+| [20 nov](../../operaciones/2026/11.md#dia-20) | Salifert | 0 | — |
+| [28 nov](../../operaciones/2026/11.md#dia-28) | Salifert | 0 | — |
+| [5 dic](../../operaciones/2026/12.md#dia-05) | Salifert | 0 | — |
+| [12 dic](../../operaciones/2026/12.md#dia-12) | Salifert | 0,0 | — |
+
+</details>
+
 ## Qué es y qué mide
 
 El amoníaco total disuelto comprende principalmente dos formas en equilibrio:

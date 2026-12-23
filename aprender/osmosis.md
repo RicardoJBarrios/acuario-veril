@@ -4,6 +4,8 @@
 
 El agua de reposición y el agua que se usa para preparar una mezcla salada comparten un punto de partida. En el diseño de Veril, la ósmosis inversa (RO) produce un agua filtrada llamada *permeado*. Una derivación anterior a la remineralización conduce parte de ese permeado a dos etapas de desionización (DI). Las resinas retienen iones del agua.
 
+El [23 de diciembre de 2026](../operaciones/2026/12.md#dia-23) el sistema aún estaba en montaje. Los [11 ppm de TDS del día 15](../operaciones/2026/12.md#dia-15) se midieron en agua desionizada UNEX-NEUTREX de garrafa. Esa lectura queda fuera de los tres puntos del esquema.
+
 ## De la entrada a la salida
 
 ```mermaid

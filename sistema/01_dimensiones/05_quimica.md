@@ -8,7 +8,7 @@ La química de Veril se seguirá mediante las [fichas de parámetros](../../quim
 
 El agua tiene como zona preferida **25–26 °C** y como objetivo normal **24,5–26,5 °C**. Las bandas y respuestas operativas están en [Régimen térmico adoptado](../README.md#régimen-térmico-adoptado). Aquí la temperatura se interpreta como variable química y contexto de medición.
 
-El agua de reposición por evaporación será agua RO/DI mediante el [ATO Gen 2 instalado](../../conocimiento/04_hardware/dd-h2ocean-compact-ato-gen-2/dd-h2ocean-compact-ato-gen-2.md#aplicación-en-veril), sin añadir sal: la evaporación retira agua, no sal. El llenado inicial del ciclado utilizó agua de mar filtrada con UV de Elite Reef Kanarias. Para las próximas preparaciones, la [guía de cambio](../../cambios-de-agua.md) recoge RO/DI y [Tropic Marin Pro-Reef](../../quimica/salinidad/tropic-marin-pro-reef-sal-marina.md), con un objetivo de **35 ppt**. La [receta anterior](../../planes-y-procedimientos/operacion-recurrente/01_cambios-agua.md) corresponde a Aquaforest Reef Salt.
+Mientras se termina el sistema RO/DI, se utiliza [UNEX-NEUTREX Agua desionizada](../../conocimiento/05_productos/23_unex-neutrex-agua-desionizada/unex-neutrex-agua-desionizada.md). La evaporación se repone mediante el [ATO Gen 2 instalado](../../conocimiento/04_hardware/dd-h2ocean-compact-ato-gen-2/dd-h2ocean-compact-ato-gen-2.md#aplicación-en-veril), sin añadir sal: la evaporación retira agua, no sal. El llenado inicial del ciclado utilizó agua de mar filtrada con UV de Elite Reef Kanarias. Para las próximas preparaciones, la [guía de cambio](../../cambios-de-agua.md) recoge agua desionizada de garrafa y [Tropic Marin Pro-Reef](../../quimica/salinidad/tropic-marin-pro-reef-sal-marina.md), con un objetivo de **35 ppt**. La [receta anterior](../../planes-y-procedimientos/operacion-recurrente/01_cambios-agua.md) corresponde a Aquaforest Reef Salt.
 
 Para los cálculos de cambios de agua de Veril se toma como base nominal **75 L para el sistema completo** y **60 L para el display**. Se adopta un cambio semanal de **7,5 L**, el **10 %** del sistema nominal. La cantidad inicial de sal y la verificación del agua preparada se recogen en el [procedimiento de cambios de agua](../../cambios-de-agua.md).
 
@@ -71,7 +71,7 @@ composición en sus propias escalas. Véase la [ficha de salinidad](../../quimic
 
 ## Estado de la decisión
 
-**Adoptado:** La reposición por evaporación utilizará agua RO/DI mediante el ATO. El llenado inicial del ciclado utilizó agua de mar filtrada con UV suministrada por Elite Reef Kanarias con `S_P = 35` como referencia de esa fase. La elección de sal para la próxima mezcla figura en [las referencias del cambio de agua](../../cambios-de-agua.md#referencias-para-cambios-de-agua).
+**Adoptado:** El ATO utiliza agua desionizada de garrafa hasta que esté operativo el sistema RO/DI. El llenado inicial del ciclado utilizó agua de mar filtrada con UV suministrada por Elite Reef Kanarias con `S_P = 35` como referencia de esa fase. La elección de sal para la próxima mezcla figura en [las referencias del cambio de agua](../../cambios-de-agua.md#referencias-para-cambios-de-agua).
 
 **Previsto:** La química se interpretará mediante parámetros individuales, relaciones entre variables y tendencias temporales, teniendo en cuenta la fase del sistema y la carga existente.
 

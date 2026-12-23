@@ -20,7 +20,7 @@ Imagina un recipiente con 10 L de agua homogénea. Usa diez fichas para represen
 
 Después de la evaporación vuelven a quedar 10 fichas en 10 L. Tras retirar mezcla y añadir agua sin sal quedan 9 fichas en 10 L. En este modelo, esa segunda concentración es el 90 % de la inicial.
 
-La [configuración química](../sistema/01_dimensiones/05_quimica.md#aplicación-adoptada) reserva agua de ósmosis y desionización (RO/DI) sin sal para la evaporación. El [procedimiento de cambio de agua](../cambios-de-agua.md#retirada-y-reposición) distingue la retirada deliberada de agua salada y su reposición con mezcla preparada.
+La [configuración química](../sistema/01_dimensiones/05_quimica.md#aplicación-adoptada) indica que se repone la evaporación con agua desionizada UNEX-NEUTREX sin sal mientras se termina el sistema RO/DI. El [procedimiento de cambio de agua](../cambios-de-agua.md#retirada-y-reposición) distingue la retirada deliberada de agua salada y su reposición con mezcla preparada.
 
 </details>
 

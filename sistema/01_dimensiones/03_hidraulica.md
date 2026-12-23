@@ -111,7 +111,7 @@ La aceptación de estos niveles y del volumen de parada pertenece a la [dimensi�
 
 ## Reposición automática y consecuencias hidráulicas
 
-El 31 de octubre de 2026 se instaló el [D-D H2Ocean Compact ATO Gen 2 (DDATO2)](../../conocimiento/04_hardware/dd-h2ocean-compact-ato-gen-2/dd-h2ocean-compact-ato-gen-2.md), con un [depósito GRAF de 15 litros](../../conocimiento/04_hardware/dd-h2ocean-compact-ato/graf-barril-agroalimentario-15l.md) reservado para agua RO/DI. La posición prevista para el sensor es la cámara de retorno, donde la evaporación modifica directamente el nivel que condiciona la bomba de retorno.
+El 31 de octubre de 2026 se instaló el [D-D H2Ocean Compact ATO Gen 2 (DDATO2)](../../conocimiento/04_hardware/dd-h2ocean-compact-ato-gen-2/dd-h2ocean-compact-ato-gen-2.md), con un [depósito GRAF de 15 litros](../../conocimiento/04_hardware/dd-h2ocean-compact-ato/graf-barril-agroalimentario-15l.md) reservado para [agua de reposición sin sal](05_quimica.md#aplicación-adoptada). La posición prevista para el sensor es la cámara de retorno, donde la evaporación modifica directamente el nivel que condiciona la bomba de retorno.
 
 La función del ATO es mantener el nivel operativo de la cámara de retorno dentro del rango del que dependen la aspiración de la bomba y la continuidad del retorno. Las funciones y especificaciones de la unidad DDATO2 se documentan en su [ficha Gen 2](../../conocimiento/04_hardware/dd-h2ocean-compact-ato-gen-2/dd-h2ocean-compact-ato-gen-2.md); la ficha del Compact ATO anterior conserva los datos de esa generación. La [infraestructura de Veril](01_infraestructura.md#estado-de-la-decisión) recoge la comprobación comunicada y el volumen aproximado del primer llenado descrito.
 
