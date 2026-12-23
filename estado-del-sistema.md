@@ -18,7 +18,8 @@ La diferencia importa. Un cambio de 7,5 L equivale al 10 % del sistema nominal. 
 | Reposición | D-D Compact ATO Gen 2 con agua de ósmosis y desionización. [Capacidad del depósito](conocimiento/04_hardware/dd-h2ocean-compact-ato-gen-2/dd-h2ocean-compact-ato-gen-2.md#aplicación-en-veril) de 15 L | [Diferenciar evaporación y cambio de agua](aprender/reposicion.md) |
 | Luz | AI Prime 16HD Reef. [Cambio a Azul 55](operaciones/2026/12.md#azul-55) el 22/12/2026 a las 10:23 | [Plan de seis etapas](planes-y-procedimientos/maduracion/05_plan-iluminacion.md#progresión-de-azul-45-a-arrecife-75) · [Luz en la roca de los zoas](aprender/zoas-y-luz.md) |
 | Habitantes de noviembre | Observaciones de Ofelia, Stroll, esponjas y organismos del cristal. Inoculación de copépodos | [Cronología de noviembre](planes-y-procedimientos/maduracion/README.md#primeras-observaciones-e-incorporaciones) |
-| Corales | Incorporación de [cuatro grupos de zoas](sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-16.md) el 16/12/2026. [Estiramiento y fotos antes del encendido](operaciones/2026/12.md#dia-22) del 22/12/2026 | [Identificaciones y fechas por unidad](sistema/03_biologia/04_unidades-incorporadas/README.md) |
+| Caracoles del 23 de diciembre | [*Trochus* tricolor](sistema/03_biologia/04_unidades-incorporadas/liv-0017-trochus.md) de ≈19 mm y [*Astraea*](sistema/03_biologia/04_unidades-incorporadas/liv-0018-astraea.md) de ≈28 mm | [Incorporación a Veril](operaciones/2026/12.md#dia-23) |
+| Corales | **Siete frags de zoas**. Se incorporaron [los cuatro primeros](sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-16.md) el 16/12/2026 y [otros tres](sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-23.md) el 23/12/2026 con ubicación provisional. [Estiramiento y fotos antes del encendido](operaciones/2026/12.md#dia-22) del 22/12/2026 | [Identificaciones y fechas por unidad](sistema/03_biologia/04_unidades-incorporadas/README.md) |
 
 ## Pautas de aportes
 

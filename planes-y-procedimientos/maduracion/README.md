@@ -27,6 +27,8 @@ con amonio y nitrito en **0** en la ronda del 18 de noviembre. La [lección sobr
 | 17 de diciembre | [Apertura y recuentos por base](../../operaciones/2026/12.md#dia-17) | [Separar visibilidad y crecimiento](../../aprender/crecimiento-zoas.md#del-recuento-a-la-observación) |
 | 20 de diciembre | [Filamentos blancos sobre la roca con esponjas](../../operaciones/2026/12.md#dia-20) | [Distinguir expansión continua y manchas aisladas](../../aprender/filamentos-en-la-roca.md) |
 | 22 de diciembre | [Cuatro bases antes del encendido, a las 09:49](../../multimedia/README.md#zoas-antes-del-encendido-del-22-de-diciembre-de-2026) | [Comparar la extensión de los pólipos](../../aprender/crecimiento-zoas.md#del-recuento-a-la-observación) |
+| 23 de diciembre | [Incorporación de los dos caracoles](../../operaciones/2026/12.md#dia-23) | [*Trochus* tricolor](../../sistema/03_biologia/04_unidades-incorporadas/liv-0017-trochus.md) y [*Astraea*](../../sistema/03_biologia/04_unidades-incorporadas/liv-0018-astraea.md) |
+| 23 de diciembre | [Colocación provisional de tres frags de zoas](../../operaciones/2026/12.md#dia-23) | [Identificación de las tres bases](../../sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-23.md#identificación-por-base) |
 
 ## Iluminación durante la maduración
 

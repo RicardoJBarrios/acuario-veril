@@ -63,3 +63,13 @@ descrita en el [mapa de luz](../planes-y-procedimientos/maduracion/mapa-de-luz.m
 Fotografías del propietario tomadas a las **09:49**, antes del periodo de iluminación. La posición corresponde a la vista frontal del acuario.
 
 [Izquierda](2026-12-22-zoas-antes-del-encendido/liv-0010-izquierdo.jpg) · [Centro posterior](2026-12-22-zoas-antes-del-encendido/liv-0011-centro-posterior.jpg) · [Centro delantero](2026-12-22-zoas-antes-del-encendido/liv-0012-centro-delantero.jpg) · [Derecha](2026-12-22-zoas-antes-del-encendido/liv-0013-derecho.jpg)
+
+## Aclimatación del 23 de diciembre de 2026
+
+[Diario del 23 de diciembre](../operaciones/2026/12.md#dia-23) · Fotografías del propietario entre las 19:22 y las 19:23. Los tamaños proceden de su descripción.
+
+[Ambos caracoles](2026-12-23-aclimatacion/caracoles.jpg) · [Perfil del grande](2026-12-23-aclimatacion/caracol-grande.jpg) · [Pequeño 1](2026-12-23-aclimatacion/caracol-pequeno-1.jpg) · [Pequeño 2](2026-12-23-aclimatacion/caracol-pequeno-2.jpg) · [Estrella 1](2026-12-23-aclimatacion/estrella-1.jpg) · [Estrella 2](2026-12-23-aclimatacion/estrella-2.jpg) · [Tres bases de zoas](2026-12-23-aclimatacion/zoas.jpg)
+
+En la foto de los zoas se distinguen tres bases. Para comparar con las fotos tras la apertura, se pueden identificar por su posición en esta imagen (izquierda, superior derecha e inferior derecha).
+
+[Fichas de los tres frags y los dos caracoles](../sistema/03_biologia/04_unidades-incorporadas/README.md#llegada-del-23-de-diciembre-de-2026)

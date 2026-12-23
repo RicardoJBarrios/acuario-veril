@@ -30,7 +30,7 @@ Cada mes reúne las actuaciones y observaciones por día. El selector de fechas 
 | ¿Cuándo conviene volver a revisar la entrada? | [Limpieza del filtro](2026/12.md#dia-05) → [Limpieza junto con otras tareas](2026/12.md#dia-16) → [Limpieza de la entrada del sump](2026/12.md#dia-23) | [Comparar el paso del agua](../aprender/revisar-una-limpieza.md) |
 | ¿Cuánta agua salió del depósito del ATO? | [Llenado a 15 L](2026/11.md#dia-05) → [Recarga](2026/11.md#dia-21) → [Llenado a 13,5 L](2026/12.md#dia-04) | [Reconstruir el balance](../aprender/reposicion.md#se-pueden-restar-dos-llenados) |
 | ¿Cómo influyen las pausas del espumador? | [Parada tras el cambio](2026/12.md#dia-11) → [Encendido](2026/12.md#dia-12) | [Calcular cuánto recoge por hora](../aprender/filtracion.md#cuánto-recogió-la-copa-por-día) |
-| ¿Qué dosis se administraron realmente? | [Día 16](2026/12.md#dia-16) · [17](2026/12.md#dia-17) · [18](2026/12.md#dia-18) · [19](2026/12.md#dia-19) · [20](2026/12.md#dia-20) · [21](2026/12.md#dia-21) | [Evaluar aportes](../aprender/evaluar-aportes.md#seis-aportes-y-una-observación) |
+| ¿Qué dosis se administraron realmente? | [Día 16](2026/12.md#dia-16) · [17](2026/12.md#dia-17) · [18](2026/12.md#dia-18) · [19](2026/12.md#dia-19) · [20](2026/12.md#dia-20) · [21](2026/12.md#dia-21) · [22](2026/12.md#dia-22) · [23](2026/12.md#dia-23) | [Evaluar aportes](../aprender/evaluar-aportes.md#seis-aportes-y-una-observación) |
 
 ## Cómo leer los datos
 
