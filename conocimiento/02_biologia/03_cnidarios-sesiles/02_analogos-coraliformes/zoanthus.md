@@ -18,6 +18,7 @@ La advertencia principal es doble: puede colonizar roca con rapidez si queda sin
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../README.md#madurez-recomendada)** · Inicio estable. Para variedades resistentes con luz aclimatada y nutrientes disponibles.
 - **Grupo**: Zoántido colonial fotosintético
 - **Dificultad**: Baja a media
 - **Tamaño / crecimiento**: Pólipos normalmente de 0,5-2 cm; algunas formas pueden acercarse a 2,5-3 cm de columna. Crecimiento medio a rápido por expansión del estolón y gemación

@@ -18,6 +18,7 @@ Las gorgonias sin identificar quedan como no iniciales en Veril. No se descartan
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro. Para especies fotosintéticas identificadas. Las no fotosintéticas requieren además alimentación especializada.
 - **Grupo**: Octocorales ramificados / gorgonias
 - **Dificultad**: Media si es fotosintética; alta o especializada si es NPS
 - **Tamaño / crecimiento**: 15-40 cm o más según especie; crecimiento lento a medio

@@ -16,6 +16,7 @@ En Veril queda como posibilidad posterior, no como coral de arranque. Es una SPS
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro. Con crecimiento calcáreo sostenido y capacidad para mantener el aporte mineral al ramificarse.
 - **Grupo**: SPS calcificador fotosintético
 - **Dificultad**: Alta para Veril
 - **Tamaño / crecimiento**: Ramificado y compacto; crecimiento medio a rápido si se adapta

@@ -14,6 +14,7 @@ La diferencia visual más útil es que en *R. yuma* las vesículas suelen rodear
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../README.md#madurez-recomendada)** · Maduro. Con condiciones sostenidas y un ejemplar sano que tolere la aclimatación.
 - **Grupo**: Coralimorfario fotosintético tipo mushroom
 - **Dificultad**: Media
 - **Tamaño / crecimiento**: Normalmente 5-10 cm; algunos ejemplares pueden llegar a 12-15 cm; crecimiento lento

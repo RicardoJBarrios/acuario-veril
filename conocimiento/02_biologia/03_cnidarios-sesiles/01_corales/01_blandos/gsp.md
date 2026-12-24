@@ -16,6 +16,7 @@ La advertencia principal es que ese mismo crecimiento es el problema. Si alcanza
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Inicio estable. Reservar un soporte aislado y accesible antes de que se extienda el tapiz.
 - **Grupo**: Coral blando colonial / octocoral incrustante
 - **Dificultad**: Baja a media
 - **Tamaño / crecimiento**: Tapiz expansivo; crecimiento medio-rápido a rápido si se adapta

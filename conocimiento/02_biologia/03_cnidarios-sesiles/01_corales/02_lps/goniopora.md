@@ -16,6 +16,7 @@ La advertencia principal para Veril es que su éxito depende de varios factores 
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro. Con nutrientes disponibles de forma sostenida y alimentación compatible con la exportación.
 - **Grupo**: LPS de pólipo largo
 - **Dificultad**: Media-alta
 - **Tamaño / crecimiento**: Colonia media; pólipos largos, crecimiento medio

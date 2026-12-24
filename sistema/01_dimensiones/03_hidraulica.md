@@ -18,7 +18,11 @@ La superficie deberá presentar un movimiento amplio y continuo, con ondulacione
 
 **Observado:** La [prueba dinámica del 17 de septiembre](../../operaciones/2026/09.md#dia-17), con la Tourbon entonces al 40 %, mostró partículas finas en superficie recorriendo un circuito circular alrededor de la roca.
 
-**Pendiente:** La distribución real en huecos, corredor trasero y zonas inferiores, el tiempo de renovación, la respuesta del sustrato, el volumen de retrosifonado y el reinicio tras una parada deben validarse con la composición instalada.
+### Circulación comprobada
+
+Con la configuración actual, el propietario ha observado repetidamente que las partículas dan **varias vueltas alrededor de la masa central** antes de caer en puntos aleatorios. **No se observan zonas de acumulación.** Esta [confirmación del 23 de diciembre](../../operaciones/2026/12.md#dia-23) es la referencia para todo el display. La comprobación está cerrada. La intensidad local puede variar entre zonas.
+
+La seguridad del reinicio y el volumen de retrosifonado se tratan por separado.
 
 ### Identificación y caudal del retorno
 
@@ -37,29 +41,22 @@ La Mantis Tourbon 60 está instalada con esta disposición y ajuste vigente:
 
 El 17 de septiembre se documentó el ajuste anterior de 40 % y el 18 de septiembre se cambió el porcentaje al 50 %. Los demás valores de esta lista son los últimos comunicados y no se han vuelto a comprobar durante ese cambio.
 
-La salida del retorno se describe como situada en la parte superior derecha del display, en continuidad con la cámara Retorno. El efecto conjunto de las bombas se ha observado en superficie, pero la aceptación de renovación de todas las zonas sigue pendiente de pruebas específicas.
+La salida del retorno se describe como situada en la parte superior derecha del display, en continuidad con la cámara Retorno.
 
 Para describir la escala del display se adopta la referencia redondeada de **unos 60 L con arena** (cálculo geométrico detallado: aproximadamente 59,86 L bajo la hipótesis de 3 cm de arena y 2 cm de margen libre). El volumen nominal del sistema completo se estima en **unos 75 L**, incluidas las cámaras técnicas. Son referencias aproximadas, no mediciones exactas. Esta cifra del display sirve para interpretar la escala del movimiento interno, pero no convierte el caudal nominal en una renovación uniforme de todo el volumen. El cálculo y sus límites constan en la [operación del 23 de septiembre](../../operaciones/2026/09.md#dia-23).
 
-Con la composición instalada, la trayectoria esperada será:
+El circuito observado rodea la masa central. Las [separaciones entre rocas y cristales](02_espacial.md) permiten interpretar el recorrido junto a las islas.
+
+### Antecedentes del diseño
+
+El esquema inicial proponía este recorrido aproximado.
 
 ```text
 retorno superior derecho → zona superior y abierta → lateral izquierdo
       → descenso y zona frontal → lateral derecho → retorno técnico
 ```
 
-Este esquema es una simulación cualitativa basada en la geometría disponible y no un cálculo CFD. Puede funcionar como circulación circular si las boquillas se orientan tangencialmente y no enfrentadas entre sí. La orientación final deberá evitar que el retorno cree un cortocircuito inmediato hacia la entrada técnica y que la Tourbon proyecte todo su caudal contra una cara rocosa.
-
-La masa rocosa deja un corredor perimetral mínimo de **40 mm** en frontal y trasera y de **30 mm** en los laterales. Estos márgenes son suficientes para conservar una ruta potencial de circulación, pero no demuestran por sí solos que el agua se renueve. La terraza central y la torre derecha son los puntos con mayor probabilidad de producir zonas de baja velocidad debajo, detrás o en sus encuentros con la base.
-
-Como referencia para futuras pruebas, una orientación alternativa podría:
-
-- Retorno dirigido a lo largo de la zona abierta, con una ligera componente hacia la superficie
-- Tourbon dirigida desde el lateral izquierdo hacia la zona derecha, con una ligera inclinación hacia el frente o hacia abajo
-- Evitar un chorro perpendicular contra la pared rocosa principal
-- Mantener libre el paso bajo la terraza central y el corredor trasero
-
-La orientación exacta podrá invertirse durante la prueba si el movimiento observado demuestra que el giro se cierra en la superficie pero deja sin renovación el corredor, el arco o la base de la torre.
+El diseño contemplaba orientar el retorno a lo largo de la superficie y, como alternativa, la Tourbon hacia la derecha con ligera inclinación frontal o descendente. El objetivo era mantener libres el paso bajo la terraza y el corredor trasero y evitar chorros directos sobre la roca y la arena. La orientación instalada figura arriba.
 
 ### Escenarios de caudal para el display de 60 L
 
@@ -75,17 +72,17 @@ La Tourbon 60 declara hasta **4.000 L/h**. Como referencia de ajuste, los porcen
 
 La bomba de retorno aporta un caudal real inferior a su máximo nominal cuando se consideran altura, tubo, curvas y restricciones. La cifra final no se sumará como si todo el caudal atravesara cada punto del display: la Tourbon produce movimiento interno y la bomba de retorno aporta renovación desde el compartimento técnico.
 
-El ajuste inicial recomendado para la prueba será **40–50 % de la Tourbon**. Se podrá explorar el entorno de **50–60 %** si no se desplaza la arena y las zonas inferiores necesitan más renovación. No se utilizará el 80–100 % como punto de partida.
+El diseño partía del 40–50 % de la Tourbon y contemplaba un 50–60 % como alternativa. Desaconsejaba empezar al 80–100 %.
 
-### Riesgos que deben comprobarse
+### Corriente en las islas
 
-- La plataforma central puede desviar el flujo por arriba y dejar una zona protegida debajo
-- La torre derecha puede formar una bolsa de baja renovación en su parte posterior
-- El corredor trasero de 40 mm puede transportar el agua, pero también concentrar detritos si no recibe suficiente velocidad
-- La salida del retorno puede crear un circuito corto hacia la entrada técnica si apunta hacia el separador
-- La Tourbon puede desplazar la cama de arena de 3 cm si apunta directamente al sustrato o a una salida del arco
+En [La Baja](../../planes-y-procedimientos/proliferacion/zonas/z01-la-baja.md#corriente), el [23 de diciembre](../../operaciones/2026/12.md#dia-23) el propietario observó corriente baja por el movimiento de los tentáculos de los zoas. La Tourbon queda detrás y por encima de la isla. El propietario plantea que su corriente podría atravesar La Baja transversalmente.
 
-La aceptación hidráulica requerirá comprobar el movimiento en superficie, el paso bajo la terraza, el corredor trasero, la cara posterior de la torre y las zonas alrededor de la isla. Se utilizará una pequeña cantidad de partículas inertes y se observará si quedan suspendidas, avanzan hacia la entrada o se depositan repetidamente en el mismo punto.
+[El Islote](../../planes-y-procedimientos/proliferacion/zonas/z02-el-islote.md#corriente) queda debajo de la Tourbon. El [23 de diciembre](../../operaciones/2026/12.md#dia-23) el propietario estimó un flujo bajo o moderado con una contribución atenuada del retorno desde el frontal.
+
+### Corriente en la masa izquierda
+
+El [24 de diciembre](../../operaciones/2026/12.md#dia-24) el propietario estimó un flujo medio a alto en [El Lomo](../../planes-y-procedimientos/proliferacion/zonas/z03-el-lomo.md#corriente), creciente hacia la derecha. Es una apreciación cualitativa por la posición relativa de las bombas.
 
 ## Nivel, retorno y seguridad
 
@@ -135,7 +132,7 @@ La bomba principal generará circulación global y turbulencias distribuidas. El
 
 La Jebao DC-650 tiene instalada la [rejilla de aspiración impresa](../../planes-y-procedimientos/disenos-3d/rejilla-dc650/README.md). La salida utilizará una boquilla plana y ensanchada, formada por varias secciones orientables, cuya función será distribuir el flujo sin crear una corriente dominante.
 
-El comportamiento final depende de la resistencia real del circuito, la disposición de la estructura y la relación entre ambas bombas. El ajuste actual de la Mantis está documentado, pero la aceptación de la regulación hidráulica sigue pendiente de pruebas que cubran todas las zonas del conjunto.
+El caudal nominal de las bombas y el recorrido observado de las partículas describen aspectos distintos del movimiento del agua.
 
 ## Rutas que deben mantenerse funcionales
 
@@ -163,7 +160,7 @@ La estructura deberá conservar rutas potenciales de renovación alrededor y, cu
 
 Una zona protegida puede tener flujo bajo, pero no deberá convertirse en un depósito permanente de agua estancada o detritos.
 
-Estas condiciones son objetivos de diseño, no resultados demostrados. Su cumplimiento queda pendiente de las pruebas realizadas con la composición rocosa y el sustrato instalados.
+La tabla recoge objetivos de diseño. La [observación del conjunto](#circulación-comprobada) es cualitativa.
 
 ## Adaptación al crecimiento
 
@@ -173,7 +170,7 @@ La posición de la roca y la forma de la playa y el canal se documentan en la [d
 
 ## Criterios de aceptación
 
-Durante el montaje y las pruebas se comprobará:
+La lista recoge los criterios de diseño del montaje. El resultado actual figura en [Circulación comprobada](#circulación-comprobada).
 
 - Movimiento superficial continuo sin aspiración persistente de aire
 - Renovación alrededor y debajo de las masas

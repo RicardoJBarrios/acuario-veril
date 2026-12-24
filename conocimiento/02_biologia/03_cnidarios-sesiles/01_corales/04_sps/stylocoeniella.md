@@ -16,6 +16,7 @@ En Veril no debe entrar al principio. Puede ser interesante más adelante como i
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro. Con estabilidad mineral sostenida y exposición adecuada en la superficie de incrustación.
 - **Grupo**: SPS calcificador fotosintético
 - **Dificultad**: Media-alta
 - **Tamaño / crecimiento**: Incrustante; puede cubrir roca con rapidez si se adapta

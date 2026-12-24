@@ -16,6 +16,7 @@ La advertencia principal para Veril es la forma adulta. No es solo cuánto mide 
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Consolidado. Prever el aumento de consumo mineral y la sombra al crecer la copa.
 - **Grupo**: Coral pétreo de copa/placa
 - **Dificultad**: Media
 - **Tamaño / crecimiento**: Copa o placa variable; crecimiento medio

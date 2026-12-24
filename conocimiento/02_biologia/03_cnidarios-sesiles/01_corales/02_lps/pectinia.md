@@ -14,6 +14,7 @@ Para Veril queda como condicional. Puede funcionar si se reserva una zona aislad
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro. Con estabilidad mineral sostenida y margen suficiente para la expansión nocturna.
 - **Grupo**: LPS laminar agresivo
 - **Dificultad**: Media
 - **Luz**: Baja a media

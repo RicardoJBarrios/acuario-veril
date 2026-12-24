@@ -4,6 +4,8 @@
 
 ## Criterio de composición
 
+[Mapa de las trece zonas del display](../../planes-y-procedimientos/proliferacion/zonas.svg) · [Nombres y límites](../../planes-y-procedimientos/proliferacion/zonas.md)
+
 La composición combinará estructura rocosa, espacio negativo y sustrato libre para crear masas, refugios, superficies de crecimiento, una playa y un canal reconocibles. La geometría final podrá adaptarse a las piezas disponibles y a la superficie real del display, siempre que conserve estas relaciones funcionales y visuales.
 
 ## Estado de la decisión
@@ -166,6 +168,18 @@ La capa adoptada de arena es de aproximadamente **30 mm**. Por tanto, la altura 
 
 Estas medidas de referencia sitúan el punto más alto ligeramente por debajo del rango preferido de 220–240 mm, con una reserva superior amplia. La composición instalada es **compatible con los criterios espaciales observados**. La aceptación operativa queda condicionada a comprobar los márgenes sobre la urna real, la estabilidad sin arena, la base de 2 mm de Basterglass y la circulación con las bombas en funcionamiento.
 
+### Isla frontal izquierda
+
+El [23 de diciembre](../../operaciones/2026/12.md#dia-23) el propietario identificó [La Baja](../../planes-y-procedimientos/proliferacion/zonas/z01-la-baja.md#relieve-y-ocupación) como la roca 06. En planta, la roca está girada unos grados en sentido horario respecto a la [vista superior del inventario](../02_hardscape/rocas/roca-06-vista-superior.jpg). Las dos «playas» laterales apenas sobresalen de la arena. Entre ambas se eleva la meseta central, unos 15 mm de media. En la derecha destaca un pico de unos 30 mm. La arena rodea la isla, con al menos 20 mm hasta los cristales y 40 mm hasta las otras rocas. Estas separaciones observadas se distinguen de los márgenes de la plantilla.
+
+### Isla trasera izquierda
+
+El [23 de diciembre](../../operaciones/2026/12.md#dia-23) el propietario identificó [El Islote](../../planes-y-procedimientos/proliferacion/zonas/z02-el-islote.md#relieve-y-ocupación) como la roca 01. Tiene forma casi cúbica y una pendiente suave. Según el propietario, la separación entre la roca y la Tourbon es de unos 135 mm. La arena la rodea y mantiene una separación de al menos 50 mm respecto a los cristales y las demás rocas.
+
+### Masa izquierda
+
+El [24 de diciembre](../../operaciones/2026/12.md#dia-24) el propietario confirmó la disposición de [El Lomo](../../planes-y-procedimientos/proliferacion/zonas/z03-el-lomo.md#relieve-y-ocupación). La roca 10 forma la base y sostiene la roca 07, inclinada hacia el frente.
+
 ## Sustrato integrado en la composición
 
 El sustrato instalado es **Aquaforest AF Bio Sand**, con aproximadamente **8 kg** incorporados el 12 de octubre y granulometría de referencia de **1–2 mm**. La cantidad no se pesó. La ejecución y la profundidad observada aproximada se registran en la [operación de incorporación](../../operaciones/2026/10.md#dia-12).
@@ -188,7 +202,7 @@ El vídeo [Aquascaping Regret Is Real! Don’t Do What We Did...Avoid These Top 
 
 | Criterio extraído del vídeo | Estado consignado en la revisión |
 | --- | --- |
-| Diseñar la circulación junto con la roca y evitar zonas muertas | Cubierto como objetivo en la ficha hidráulica; pendiente de prueba con la estructura real |
+| Diseñar la circulación junto con la roca y evitar zonas muertas | [Circulación circular comprobada, sin zonas de acumulación observadas](03_hidraulica.md#circulación-comprobada) |
 | No formar una pared continua contra el cristal trasero | Cubierto en la composición instalada; se han marcado 40 mm de separación frontal y trasera |
 | No construir demasiado alto pensando solo en el primer día | Parcial; la composición desciende hacia el centro, pero falta fijar una altura máxima respecto a la comunidad futura |
 | Reservar separación respecto a los cristales para limpiar y permitir el crecimiento | Cubierto como criterio; pendiente de comprobar con las herramientas de limpieza y las piezas reales |

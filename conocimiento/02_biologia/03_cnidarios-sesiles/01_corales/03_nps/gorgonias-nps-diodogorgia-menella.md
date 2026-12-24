@@ -14,6 +14,7 @@ La especie comercial mejor reconocible es ***Diodogorgia nodulifera***, gorgonia
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro con cuidados especializados. Sostener aportes frecuentes de partículas adecuadas y retirar el excedente sin desestabilizar los nutrientes.
 - **Grupo**: Octocorales ramificados no fotosintéticos
 - **Géneros incluidos**: *Diodogorgia* y *Menella*
 - **Dificultad**: Alta o especializada

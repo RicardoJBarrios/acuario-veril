@@ -16,6 +16,7 @@ No es no inicial por agresividad extrema, sino porque conviene conocer primero e
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Consolidado. Con consumo mineral conocido y una exposición adecuada para la placa.
 - **Grupo**: Coral pétreo laminar/incrustante
 - **Dificultad**: Media
 - **Tamaño / crecimiento**: Laminar o incrustante variable; crecimiento medio

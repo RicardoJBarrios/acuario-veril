@@ -16,6 +16,7 @@ En Veril no debe entrar como primer SPS. Puede tener sentido más adelante si el
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro. Con consumo de KH y calcio conocido y exposición estable durante el crecimiento.
 - **Grupo**: SPS calcificador fotosintético
 - **Dificultad**: Alta para Veril; media-alta en sistemas maduros y medidos
 - **Tamaño / crecimiento**: Incrustante, laminar, foliosa, digitada o ramificada; crecimiento medio a rápido si se adapta

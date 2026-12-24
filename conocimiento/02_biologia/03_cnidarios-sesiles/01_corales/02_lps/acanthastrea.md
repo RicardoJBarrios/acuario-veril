@@ -15,6 +15,7 @@ La advertencia principal es no dejarse llevar por la apariencia compacta: el tej
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Consolidado. Mantener KH y calcio estables y reservar espacio para la expansión del tejido de Acanthastrea o Micromussa.
 - **Grupo**: LPS carnoso colonial
 - **Dificultad**: Baja-media a media
 - **Tamaño / crecimiento**: Colonia baja; pólipos de 2-4 cm en muchos morfos, mayor en *M. lordhowensis* que en *M. amakusensis*

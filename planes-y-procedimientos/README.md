@@ -15,6 +15,8 @@ Para evaluar una tarea, [prepara una comparación](../conocimiento/08_practicas/
 
 ## Maduración y propuestas
 
+[Plan de proliferación de Veril](proliferacion/README.md) · Mapa de zonas y seguimiento de corales y habitantes móviles.
+
 La [maduración](maduracion/README.md) es la fase actual. El plan reúne criterios para [incorporar microfauna](maduracion/03_plan-microfauna.md), [elegir el equipo de limpieza](maduracion/02_plan-equipo-limpieza.md) y [ubicar corales](maduracion/06_plan-ubicacion-corales.md).
 
 - [Iluminación por etapas](maduracion/05_plan-iluminacion.md#progresión-de-azul-45-a-arrecife-75). Consulta perfiles, rampas y dosis estimadas. [Criterios de avance](maduracion/05_plan-iluminacion.md#cuándo-avanzar) y [calendario orientativo](maduracion/05_plan-iluminacion.md#duración-prevista).

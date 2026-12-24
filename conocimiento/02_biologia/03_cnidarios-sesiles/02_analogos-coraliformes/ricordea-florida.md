@@ -14,6 +14,7 @@ Se distingue por su tamaño contenido, gran variedad cromática, buena resistenc
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../README.md#madurez-recomendada)** · Inicio estable. Para una pieza sana y adherida con aclimatación gradual a la luz.
 - **Grupo**: Coralimorfario fotosintético tipo mushroom
 - **Dificultad**: Baja
 - **Tamaño / crecimiento**: Normalmente 3-6 cm, ocasionalmente hasta 7-8 cm; crecimiento medio por división o laceración pedal

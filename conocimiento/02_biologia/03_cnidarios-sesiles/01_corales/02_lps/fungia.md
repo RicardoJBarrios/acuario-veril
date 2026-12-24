@@ -14,6 +14,7 @@ Su atractivo es claro: color, forma limpia y ubicación en arena. Su problema pa
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Consolidado. Con estabilidad mineral y una zona de arena libre para el disco expandido.
 - **Grupo**: LPS solitario de sustrato
 - **Dificultad**: Media
 - **Luz**: Baja-media a media

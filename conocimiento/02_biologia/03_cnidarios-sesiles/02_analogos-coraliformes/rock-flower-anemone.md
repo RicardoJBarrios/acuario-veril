@@ -14,6 +14,7 @@ Siguen siendo anémonas. No deben evaluarse como coral fijo ni como mushroom: pu
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../README.md#madurez-recomendada)** · Maduro. Con salinidad estable y espacio para que el pie se fije sin poner en riesgo a los vecinos.
 - **Grupo**: Anémona ornamental fotosintética
 - **Dificultad**: Media
 - **Tamaño**: Disco de varios cm; muy variable según ejemplar

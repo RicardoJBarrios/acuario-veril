@@ -14,6 +14,7 @@ Para Veril queda como condicional. Es un blando arborescente que requiere espaci
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Consolidado. Para una pieza fotosintética identificada y aclimatada al régimen de luz.
 - **Grupo**: Coral blando arborescente
 - **Dificultad**: Media por identificación y adaptación
 - **Tamaño / crecimiento**: Medio; variable según especie

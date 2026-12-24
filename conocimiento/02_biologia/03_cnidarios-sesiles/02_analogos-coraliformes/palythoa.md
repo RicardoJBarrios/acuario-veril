@@ -16,6 +16,7 @@ La advertencia principal es clara: no debe elegirse solo porque sea resistente. 
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../README.md#madurez-recomendada)** · Consolidado. La madurez del acuario no sustituye el protocolo de seguridad de manipulación.
 - **Grupo**: Zoántido colonial fotosintético
 - **Dificultad**: Baja a media para mantenerlo; media-alta por control y seguridad
 - **Tamaño / crecimiento**: Pólipos medianos a grandes; colonia expansiva; crecimiento medio a rápido según morfo

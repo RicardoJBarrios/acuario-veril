@@ -16,6 +16,7 @@ La advertencia principal para Veril es la incertidumbre. Un chalice necesita ide
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro. Con consumo mineral previsible y exposición adaptada al ejemplar antes de que la placa se expanda.
 - **Grupo**: LPS laminar/incrustante comercial
 - **Dificultad**: Media
 - **Tamaño / crecimiento**: Placa o incrustante variable; crecimiento medio

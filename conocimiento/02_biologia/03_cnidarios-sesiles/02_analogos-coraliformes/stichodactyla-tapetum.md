@@ -14,6 +14,7 @@ Su tamaño puede encajar en Veril, pero no debe confundirse con un coralimorfari
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../README.md#madurez-recomendada)** · Maduro. Con estabilidad sostenida y una zona reservada para una anémona móvil y urticante.
 - **Grupo**: Anémona alfombra pequeña
 - **Dificultad**: Media
 - **Tamaño / crecimiento**: Habitualmente 4-6 cm, pero puede acercarse a 15 cm

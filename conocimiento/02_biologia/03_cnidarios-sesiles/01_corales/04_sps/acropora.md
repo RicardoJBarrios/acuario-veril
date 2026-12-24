@@ -14,6 +14,7 @@ Para Veril queda como no inicial. No por imposibilidad absoluta, sino porque exi
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro. Con consumo mineral previsible, variaciones pequeñas de KH y nutrientes disponibles de forma sostenida.
 - **Grupo**: SPS ramificado exigente
 - **Dificultad**: Alta
 - **Luz**: Media-alta a alta, normalmente con PAR medido

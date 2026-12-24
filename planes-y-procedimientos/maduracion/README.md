@@ -4,6 +4,8 @@
 
 ## Evolución hasta el 23 de diciembre de 2026
 
+[Plan de proliferación por zonas](../proliferacion/README.md) · [Mapa del display](../proliferacion/zonas.svg)
+
 El [16 de diciembre](../../operaciones/2026/12.md#dia-16) se incorporaron cuatro grupos de zoas. El [día 17](../../operaciones/2026/12.md#dia-17) el propietario comunicó buena apertura y la creación de Azul 45. El [día 20](../../operaciones/2026/12.md#dia-20) describió apertura al encender la luz, cierre de casi todos los pólipos al apagarla y estiramiento especialmente visible en Fruit Loops. El [día 22](../../operaciones/2026/12.md#dia-22) volvió a observar un estiramiento marcado y fotografió las cuatro bases antes del encendido.
 
 El [23 de diciembre](../../operaciones/2026/12.md#dia-23), antes del cambio de 7,5 L, se midieron 7,3 dKH, ≈17 mg/L de nitrato y 26 ppb de fósforo (≈0,080 ppm de fosfato). En la [comparación con el día 16](../../quimica/interpretar-una-serie.md#entre-los-cambios-del-16-y-el-23) se repite el KH y apenas varían los nutrientes.

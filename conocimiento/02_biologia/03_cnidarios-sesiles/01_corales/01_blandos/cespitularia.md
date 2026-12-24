@@ -15,6 +15,7 @@ En Veril queda como no inicial. Puede aportar movimiento y color frío, pero sol
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro. Con nutrientes y luz estables y una isla que permita controlar la expansión.
 - **Grupo**: Coral blando xénido / octocoral fotosintético
 - **Dificultad**: Media en la práctica por identificación, adaptación y control
 - **Tamaño / crecimiento**: Colonia blanda variable; crecimiento medio a rápido según pieza

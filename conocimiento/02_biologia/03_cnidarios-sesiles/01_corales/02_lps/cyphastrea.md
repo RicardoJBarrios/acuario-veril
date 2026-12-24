@@ -14,6 +14,7 @@ Su valor en Veril está en ocupar zonas de luz baja o media-baja con color, sin 
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Consolidado. Controlar el consumo mineral y reservar una superficie delimitada para la incrustación.
 - **Grupo**: Coral pétreo incrustante, tratado aquí como LPS práctico
 - **Dificultad**: Baja-media
 - **Tamaño / crecimiento**: Incrustante variable; crecimiento medio sobre roca o plug

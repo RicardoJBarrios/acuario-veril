@@ -16,6 +16,7 @@ La advertencia principal es no tratarlo como un "Favia cualquiera": necesita ide
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Consolidado. Con consumo mineral conocido y espacio para el alcance nocturno de los pólipos.
 - **Grupo**: LPS tipo cerebro / moon coral
 - **Dificultad**: Media
 - **Tamaño / crecimiento**: Colonia masiva variable; crecimiento lento

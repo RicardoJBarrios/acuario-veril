@@ -16,6 +16,7 @@ En Veril queda como condicional. Puede ser viable si se reserva espacio para su 
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Consolidado. Reservar espacio para el tejido extendido y mantener una rutina de exportación estable.
 - **Grupo**: Coral blando tipo cuero / octocoral
 - **Dificultad**: Baja a media
 - **Tamaño / crecimiento**: 15-30 cm o más según especie y poda

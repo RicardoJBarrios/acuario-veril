@@ -1,6 +1,6 @@
 # Análogos coraliformes
 
-[Cnidarios](../README.md) · [Corales](../01_corales/README.md) · [Evaluaciones de Veril](../../../../sistema/03_biologia/02_candidatos/02_corales-y-analogos.md)
+[Cnidarios](../README.md) · [Corales](../01_corales/README.md) · [Evaluaciones de Veril](../../../../sistema/03_biologia/02_candidatos/02_corales-y-analogos.md) · [Madurez recomendada](../README.md#madurez-recomendada)
 
 Esta sección reúne organismos que en un arrecife doméstico pueden ocupar posiciones parecidas a las de los corales. Para comparar su compatibilidad interesa distinguir tres maneras de ocupar espacio. Una colonia puede extender su base, un disco puede ensancharse y una anémona puede cambiar de posición.
 

@@ -14,6 +14,7 @@ Sus pólipos amarillos, naranjas o negros pueden abrir con gran contraste en som
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro con cuidados especializados. Poder alimentar los pólipos de forma dirigida y mantener la calidad del agua entre tomas.
 - **Grupo**: Scleractinia no fotosintética de pólipo grande
 - **Dificultad**: Alta o especializada
 - **Tamaño / crecimiento**: Colonia incrustante o ramificada según especie, con regeneración y reproducción eficaces

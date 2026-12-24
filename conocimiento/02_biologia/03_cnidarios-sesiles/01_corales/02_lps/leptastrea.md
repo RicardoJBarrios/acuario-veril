@@ -14,6 +14,7 @@ Es fotosintético, calcificador y de crecimiento moderado. Su interés para Veri
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Consolidado. Con KH estable y un soporte donde se pueda controlar el crecimiento incrustante.
 - **Grupo**: Coral pétreo incrustante/submasivo, tratado como LPS práctico
 - **Dificultad**: Baja-media
 - **Tamaño / crecimiento**: Incrustante variable; crecimiento medio

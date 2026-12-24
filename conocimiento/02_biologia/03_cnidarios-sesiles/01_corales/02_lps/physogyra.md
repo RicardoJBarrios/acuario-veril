@@ -14,6 +14,7 @@ Un fragmento pequeño puede vivir en Veril, pero sigue siendo un coral burbuja a
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro. Mantener la alcalinidad estable y proteger las vesículas expandidas del roce.
 - **Grupo**: Coral duro fotosintético de pólipo carnoso
 - **Dificultad**: Media
 - **Tamaño / crecimiento**: Colonia compacta al inicio, potencialmente masiva o extendida

@@ -16,6 +16,7 @@ La advertencia principal para Veril es el margen nocturno. No conviene como piez
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Consolidado. Con KH estable y espacio para los tentáculos barredores.
 - **Grupo**: LPS tipo cerebro
 - **Dificultad**: Media
 - **Tamaño / crecimiento**: Colonia compacta variable; crecimiento lento a medio

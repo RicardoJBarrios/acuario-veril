@@ -14,6 +14,7 @@ Para Veril queda como no inicial. Puede ser una buena primera prueba de SPS cuan
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro. Con capacidad para mantener el KH al crecer rápidamente la ramificación.
 - **Grupo**: SPS ramificado
 - **Dificultad**: Media-alta
 - **Tamaño / crecimiento**: Ramificado; puede crecer rápido si se adapta

@@ -14,6 +14,7 @@ Para Veril queda como condicional. Puede ser un blando resistente si se reserva 
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Inicio estable. Para un fragmento pequeño con margen de crecimiento y separación de otras colonias.
 - **Grupo**: Coral blando tipo cuero
 - **Dificultad**: Baja a media
 - **Tamaño / crecimiento**: Medio a grande según especie

@@ -16,6 +16,7 @@ La advertencia principal es la identificación y el margen físico: en foto pued
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Consolidado. Con crecimiento calcáreo sostenido y margen de separación nocturna.
 - **Grupo**: LPS cerebro / coral masivo
 - **Dificultad**: Media
 - **Tamaño / crecimiento**: Colonia masiva variable; crecimiento lento a medio

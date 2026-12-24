@@ -109,10 +109,10 @@ incidencia oblicua y la distancia a la fuente.
 | --- | ---: | --- |
 | Arena derecha frontal | 65 | En el extremo de la cobertura y parcialmente sombreada por la masa principal. El propietario identifica el saliente de la terraza como origen de la sombra. Sirve de referencia para la transición entre arena abierta y sombra. |
 | Arena central frontal | 130 | Casi en la vertical de la lámpara según el propietario. Es el punto de arena más iluminado del mapa y la referencia para comparar el centro con los extremos. |
-| Roca baja izquierda frontal | 90 | Punto bajo y despejado según el propietario, con luz oblicua. Referencia del perfil Arrecife 75 para la zona de los zoas. |
+| Roca baja izquierda frontal | 90 | Punto bajo y despejado según el propietario, con luz oblicua. Referencia de [La Baja](../proliferacion/zonas/z01-la-baja.md#relieve-y-ocupación). Las dos «playas», la meseta central y el pico derecho carecen de lecturas diferenciadas. |
 | Arena derecha trasera | 50 | Punto trasero del lado derecho. Queda en el mismo tramo de luz baja que la arena derecha frontal. Es útil para comprobar el alcance lateral del haz en la parte trasera. |
 | Arena central trasera | 95 | Punto central de la franja trasera. Recibe más luz que la arena derecha trasera y menos que el centro frontal. Ofrece una referencia intermedia para reservar una ubicación en arena. |
-| Roca izquierda trasera | 100 | El propietario describe una llegada oblicua y sin obstáculos, similar a la roca izquierda frontal. Es el punto de partida para valorar GSP o xenia en un soporte aislado. |
+| Roca izquierda trasera | 100 | El propietario describe una llegada oblicua y sin obstáculos, similar a la roca izquierda frontal. Es el punto de partida para valorar GSP o xenia en la propia isla. |
 | Masa izquierda | 115 | Tramo bajo del cuerpo rocoso principal. Sirve para contrastar una superficie baja de la masa con las rocas separadas y la arena. |
 | Masa centro | 125 | Tramo de altura media del mismo cuerpo. Con Arrecife 75 queda un escalón por encima de la masa izquierda. |
 | Masa top | 145 | Cima de la torre posterior derecha, el punto alto documentado del hardscape. Es una referencia para comprobar los máximos sobre roca al ajustar la Prime. |

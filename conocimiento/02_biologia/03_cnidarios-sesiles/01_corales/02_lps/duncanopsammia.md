@@ -16,6 +16,7 @@ La advertencia principal para Veril es la expansión abierta. Una colonia de var
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Consolidado. Con alcalinidad estable y capacidad para absorber el aumento de demanda al crecer las cabezas.
 - **Grupo**: LPS ramificado
 - **Dificultad**: Baja-media
 - **Tamaño / crecimiento**: Cabezas de 2-5 cm, con tentáculos que aumentan diámetro visual; crecimiento medio si se alimenta

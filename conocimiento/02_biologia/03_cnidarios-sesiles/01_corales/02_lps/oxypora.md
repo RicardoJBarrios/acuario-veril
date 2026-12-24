@@ -16,6 +16,7 @@ La advertencia principal para Veril es que no aporta suficiente previsibilidad p
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro. Mantener estables la exposición y la química durante el crecimiento del borde.
 - **Grupo**: LPS laminar / chalice
 - **Dificultad**: Media
 - **Tamaño / crecimiento**: Laminar variable; crecimiento medio

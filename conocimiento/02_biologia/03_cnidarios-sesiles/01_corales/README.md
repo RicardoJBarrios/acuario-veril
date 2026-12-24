@@ -1,6 +1,6 @@
 # Corales
 
-[Cnidarios y referencias de medición](../README.md) · [Análogos coraliformes](../02_analogos-coraliformes/README.md) · [Criterios de Veril](../../../../sistema/03_biologia/01_criterios/01_corales.md)
+[Cnidarios y referencias de medición](../README.md) · [Análogos coraliformes](../02_analogos-coraliformes/README.md) · [Criterios de Veril](../../../../sistema/03_biologia/01_criterios/01_corales.md) · [Madurez recomendada](../README.md#madurez-recomendada)
 
 ¿Dónde buscarías un coral pétreo que depende de capturar alimento? Podrías reconocer su esqueleto y aun así equivocarte al elegir la ficha. Las categorías de acuariofilia mezclan rasgos de estructura y nutrición. *Tubastraea*, por ejemplo, tiene esqueleto calcáreo y aparece entre los corales no fotosintéticos.
 

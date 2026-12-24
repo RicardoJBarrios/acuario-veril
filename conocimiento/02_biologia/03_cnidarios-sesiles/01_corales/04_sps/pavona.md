@@ -16,6 +16,7 @@ En Veril puede quedar como posibilidad futura si se confirma la pieza real y el 
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro. Mantener la estabilidad mineral al aumentar la superficie calcificada.
 - **Grupo**: SPS calcificador fotosintético
 - **Dificultad**: Media-alta
 - **Tamaño / crecimiento**: Incrustante, laminar, vertical o compacto; crecimiento medio

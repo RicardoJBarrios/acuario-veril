@@ -16,6 +16,7 @@ En Veril queda como opción posterior, posiblemente de las SPS más razonables c
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro. Mantener KH y calcio estables durante la expansión de la base calcificada.
 - **Grupo**: SPS calcificador fotosintético
 - **Dificultad**: Media-alta
 - **Tamaño / crecimiento**: Incrustante o compacto; crecimiento medio, a veces rápido si se adapta

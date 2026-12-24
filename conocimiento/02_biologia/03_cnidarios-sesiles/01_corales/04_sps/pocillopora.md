@@ -14,6 +14,7 @@ Para Veril queda como no inicial. No es coral de arranque, pero puede servir com
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro. Con KH y calcio estables y capacidad para absorber el aumento de consumo al ramificarse.
 - **Grupo**: SPS ramificado
 - **Dificultad**: Media-alta
 - **Tamaño / crecimiento**: Colonia compacta ramificada

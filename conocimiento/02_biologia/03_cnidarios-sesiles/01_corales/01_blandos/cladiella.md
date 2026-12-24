@@ -16,6 +16,7 @@ En Veril queda como condicional. Puede encajar como blando carnoso si se reserva
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Inicio estable. Dejar espacio para el crecimiento de los lóbulos y la retirada de la colonia.
 - **Grupo**: Coral blando lobulado / leather coral
 - **Dificultad**: Baja a media
 - **Tamaño / crecimiento**: 10-25 cm según pieza y poda; crecimiento medio

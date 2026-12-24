@@ -16,6 +16,7 @@ La advertencia principal para Veril es la madurez del sistema. No es un descarte
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro. Con nutrientes y alcalinidad estables y una rutina de alimentación compatible con la colonia.
 - **Grupo**: LPS de pólipo largo
 - **Dificultad**: Media-alta
 - **Tamaño / crecimiento**: Colonia media; pólipos largos y expansivos, crecimiento medio

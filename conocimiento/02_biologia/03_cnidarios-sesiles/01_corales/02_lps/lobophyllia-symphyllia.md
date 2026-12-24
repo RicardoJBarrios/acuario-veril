@@ -14,6 +14,7 @@ Para Veril son descarte práctico. Pueden ser resistentes en acuarios adecuados,
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro. Mantener el equilibrio mineral y nutricional y reservar espacio para la expansión completa del tejido.
 - **Grupo**: LPS carnoso / cerebro
 - **Dificultad**: Media
 - **Luz**: Baja-media a media

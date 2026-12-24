@@ -16,6 +16,7 @@ La advertencia principal para Veril es el territorio. Una cabeza puede parecer p
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro. Con KH y nutrientes sostenidos y margen para los tentáculos de Euphyllia o Fimbriaphyllia.
 - **Grupo**: LPS de pólipos largos
 - **Dificultad**: Media
 - **Tamaño / crecimiento**: Pólipos de 10-25 cm abiertos según tipo; crecimiento medio

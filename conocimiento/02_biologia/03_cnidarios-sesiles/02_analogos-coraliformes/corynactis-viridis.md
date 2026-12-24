@@ -14,6 +14,7 @@ Forma agrupaciones de pólipos intensamente coloreados sobre roca. Carece de zoo
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../README.md#madurez-recomendada)** · Maduro con cuidados especializados. Requiere compatibilidad térmica y una rutina de alimentación para pólipos sin fotosíntesis.
 - **Grupo**: Coralimorfario colonial no fotosintético
 - **Dificultad**: Media a alta
 - **Tamaño / crecimiento**: Pólipos de aproximadamente 1 cm de diámetro con expansión colonial

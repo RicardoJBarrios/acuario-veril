@@ -16,6 +16,7 @@ La advertencia principal es que cada cabeza se expande, puede sacar tentáculos 
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Consolidado. Seguir el consumo de KH y calcio conforme se dividen las cabezas.
 - **Grupo**: LPS ramificado
 - **Dificultad**: Baja-media
 - **Tamaño / crecimiento**: Cabezas de 2-4 cm; crecimiento por división de cabezas

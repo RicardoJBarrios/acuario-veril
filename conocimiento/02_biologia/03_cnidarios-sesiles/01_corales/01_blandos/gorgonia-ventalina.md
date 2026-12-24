@@ -16,6 +16,7 @@ Para Veril resulta interesante porque aporta altura, movimiento y una estructura
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro. La estabilidad del acuario no resuelve la limitación de espacio para el abanico adulto.
 - **Grupo**: Gorgonia fotosintética / octocoral de abanico
 - **Dificultad**: Media
 - **Tamaño / crecimiento**: Puede superar ampliamente la escala de Veril; en estudios naturales son comunes colonias de varias decenas de centímetros

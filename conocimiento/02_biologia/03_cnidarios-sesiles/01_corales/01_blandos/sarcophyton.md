@@ -16,6 +16,7 @@ En Veril queda como condicional. Requiere elegir una pieza proporcionada y reser
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Inicio estable. Para un frag pequeño con espacio para desplegar el sombrero y completar las mudas.
 - **Grupo**: Coral blando tipo cuero / octocoral
 - **Dificultad**: Baja a media
 - **Tamaño / crecimiento**: 15-40 cm o más según especie y tiempo; disco expansivo

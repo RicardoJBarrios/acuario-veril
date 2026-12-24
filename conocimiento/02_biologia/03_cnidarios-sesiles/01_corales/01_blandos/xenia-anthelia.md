@@ -10,12 +10,13 @@
 
 **Xenia** y **Anthelia** son corales blandos xénidos de crecimiento rápido. En acuariofilia se venden por movimiento: la *Xenia* puede pulsar activamente y la *Anthelia* suele formar una pradera de pólipos largos que se ondulan con la corriente. También aparecen bajo nombres comerciales como **pulsing xenia**, **red sea xenia**, **waving hand anthelia**, **glove coral**, **blue xenia** o **pseudo xenia**.
 
-No son corales imposibles para Veril. Si se colocan sobre roca continua pueden convertirse en una especie dominante, por lo que su encaje es **condicional**. Solo tienen sentido como colonia contenida, en una isla o soporte separable, y con un plan real de poda.
+No son corales imposibles para Veril. Si se colocan sobre roca continua pueden convertirse en una especie dominante, por lo que su encaje es **condicional**. Solo tienen sentido como colonia contenida, en una isla aislada, y con un plan real de poda.
 
 La ficha agrupa *Xenia* y *Anthelia* porque el criterio de mantenimiento para Veril es el mismo: xénidos blandos, fotosintéticos, de movimiento visible, crecimiento rápido y control físico obligatorio. La ficha recoge las diferencias estéticas.
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Inicio estable. Con nutrientes estables y acceso para controlar el crecimiento en la isla.
 - **Grupo**: Coral blando xénido / octocoral fotosintético
 - **Dificultad**: Baja para mantener; media por control y poda
 - **Tamaño / crecimiento**: Colonia expansiva; crecimiento rápido si se adapta
@@ -23,7 +24,7 @@ La ficha agrupa *Xenia* y *Anthelia* porque el criterio de mantenimiento para Ve
 - **Flujo**: Bajo a moderado, indirecto; suficiente para mover pólipos sin plegar la colonia
 - **Alimentación**: Principalmente fotosintético; aprovecha nutrientes disueltos y partículas finas
 - **Agresividad / riesgo**: Baja picadura directa, alto riesgo de expansión física
-- **Apto para nano**: Sí, solo en isla, roca separable o soporte retirable
+- **Apto para nano**: Sí, en una isla con acceso para la poda
 - **Apto para principiantes**: Sí en montaje controlado; mala idea sobre roca principal
 
 ## Biología y comportamiento
@@ -65,7 +66,7 @@ Para Veril importan más estos indicadores:
 
 Una pared vertical puede acentuar su profundidad y movimiento, pero no elimina su comportamiento expansivo. La afirmación observada en vídeo de que *Anthelia* no se dispersa por el acuario no debe generalizarse: puede avanzar por la base y cualquier fragmento desprendido debe tratarse como material capaz de fijarse en otra superficie.
 
-En ambos casos, el nombre de tienda no basta. Un coral vendido como "blue xenia" puede ser *Cespitularia*, *Xenia*, *Anthelia*, *Heteroxenia*, *Efflatounaria*, *Unomia* u otro xénido. Para Veril se decide por comportamiento: crecimiento, soporte, facilidad de retirada y riesgo de colonizar roca.
+En ambos casos, el nombre de tienda no basta. Un coral vendido como "blue xenia" puede ser *Cespitularia*, *Xenia*, *Anthelia*, *Heteroxenia*, *Efflatounaria*, *Unomia* u otro xénido. Para Veril se decide por comportamiento: crecimiento, soporte, acceso para la poda y riesgo de colonizar roca.
 
 ## Parámetros de mantenimiento medibles
 
@@ -74,7 +75,7 @@ En ambos casos, el nombre de tienda no basta. Un coral vendido como "blue xenia"
 [Medición de luz, corriente y alimentación](../../README.md#cómo-interpretar-las-cifras) · [Condiciones del agua y límites de los datos](../../../README.md#condiciones-comunes-de-mantenimiento)
 
 ## Requisitos de mantenimiento
-- **Ubicación**: Isla, roca separable, plug grande, placa o soporte que pueda retirarse entero
+- **Ubicación**: Isla aislada por arena y accesible para el mantenimiento
 - **Separación**: Dejar arena, cristal o hueco físico entre la colonia y la roca principal
 - **Luz**: Baja-media a media. Evitar cambios bruscos de intensidad
 - **Flujo**: Bajo a moderado e indirecto. Debe mover los pólipos sin mantenerlos cerrados ni arrancar tejido
@@ -95,8 +96,6 @@ La colocación decide si es una pieza atractiva o un problema.
 Opciones razonables:
 
 - Roca pequeña aislada sobre arena
-- Isla lateral que pueda sacarse completa
-- Soporte cerámico o placa independiente
 - Zona de bajo impacto visual donde se acepte poda
 - Roca separada del GSP, zoanthus y estructura principal
 
@@ -108,7 +107,7 @@ Opciones que evitaría:
 - Grietas entre rocas
 - Zona alta donde pueda sombrear
 - Contacto con zoanthus, clavularia, mushrooms o LPS bajos
-- Cualquier soporte que no pueda retirarse sin desmontar el acuario
+- Zonas sin acceso para controlar el avance de la colonia
 
 ## Compatibilidad y riesgos
 
@@ -137,11 +136,10 @@ Riesgos concretos:
 
 ## Control y poda
 
-Antes de introducirla debe estar claro cómo se retirará.
+Antes de introducirla debe estar claro cómo se controlará su expansión.
 
 Métodos razonables:
 
-- Sacar la roca/isla entera y podar fuera del acuario
 - Cortar o pelar tejido en el borde de avance
 - Retirar fragmentos sueltos inmediatamente
 - Mantener un margen de arena alrededor del soporte
@@ -188,7 +186,7 @@ Señales de estrés:
 
 Xénido de movimiento característico. Puede aportar una lectura muy viva al acuario, especialmente en zonas de flujo suave. Su punto fuerte es también su problema: si crece bien, puede crecer demasiado.
 
-Para Veril no la pondría como sustituto de GSP ni como pieza de fondo. Si entra, debe ser una colonia pequeña en isla retirable.
+Para Veril no la pondría como sustituto de GSP ni como pieza de fondo. Si entra, debe ser una colonia pequeña en una isla accesible.
 
 ### Anthelia
 
@@ -222,7 +220,6 @@ medir, siguiendo el [plan de observación biológica de corales](../../../../../
 - Confirmar si pulsa, se ondula solo con el flujo o permanece más estática
 - Confirmar color bajo luz blanca y azul
 - Confirmar soporte real de la pieza
-- Confirmar si puede retirarse entera del acuario
 - Confirmar velocidad de crecimiento observada en tienda
 - Confirmar que no hay continuidad con roca principal, GSP, zoanthus o clavularia
 - Confirmar ausencia de algas, cianobacteria, Aiptasia, majano y planarias en la base

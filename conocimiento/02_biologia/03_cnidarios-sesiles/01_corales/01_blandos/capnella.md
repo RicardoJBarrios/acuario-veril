@@ -16,6 +16,7 @@ En Veril puede encajar si se busca una pieza arborescente y se elige un fragment
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Consolidado. Prever cómo retirar las ramas desprendidas antes de que se fijen en otras rocas.
 - **Grupo**: Coral blando arborescente / octocoral fotosintético
 - **Dificultad**: Baja para mantener, media para controlar en nano
 - **Tamaño / crecimiento**: 10-30 cm según especie, poda y espacio; crecimiento medio a rápido

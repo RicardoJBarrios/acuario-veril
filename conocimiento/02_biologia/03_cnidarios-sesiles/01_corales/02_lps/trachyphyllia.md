@@ -14,6 +14,7 @@ Para Veril queda como condicional. Ocupa una superficie de arena considerable, s
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro. Con estabilidad mineral y nutricional y espacio de arena para el tejido expandido.
 - **Grupo**: LPS carnoso de sustrato
 - **Dificultad**: Media
 - **Luz**: Baja-media a media

@@ -16,6 +16,7 @@ En Veril encaja como candidato fuerte para zonas bajas, laterales o parcialmente
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../README.md#madurez-recomendada)** · Inicio estable. Reservar una superficie aislada donde controlar la expansión de los discos.
 - **Grupo**: Coralimorfario fotosintético tipo mushroom
 - **Dificultad**: Baja
 - **Tamaño / crecimiento**: Normalmente 3-10 cm por disco; crecimiento medio a rápido en sistemas estables, por división, laceración pedal o nuevos discos

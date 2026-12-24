@@ -66,6 +66,8 @@ En futuras propuestas de aquascape, cada indicación de montaje deberá especifi
 
 ### Roca 01
 
+El propietario confirmó el 23 de diciembre de 2026 que esta pieza forma la isla trasera izquierda, [Z02 · El Islote](../../../planes-y-procedimientos/proliferacion/zonas/z02-el-islote.md).
+
 [Superior](roca-01-vista-superior.jpg) · [Inferior](roca-01-vista-inferior.jpg) · [Lateral A](roca-01-vista-lateral-a.jpg) · [Lateral B](roca-01-vista-lateral-b.jpg)
 
 Pieza de tamaño medio, con una huella irregular y un punto de mayor altura desplazado hacia un lateral. Presenta varias superficies y relieves que pueden servir para apoyar piezas encima o crear una transición de altura.
@@ -131,6 +133,8 @@ Pieza ancha y baja, con una superficie superior extensa y una forma que recuerda
 
 ### Roca 06
 
+El propietario confirmó el 23 de diciembre de 2026 que esta pieza forma la isla frontal izquierda, [Z01 · La Baja](../../../planes-y-procedimientos/proliferacion/zonas/z01-la-baja.md). En la urna conserva casi la orientación de la vista superior, con un giro de unos grados en sentido horario.
+
 [Superior](roca-06-vista-superior.jpg) · [Inferior](roca-06-vista-inferior.jpg) · [Lateral A](roca-06-vista-lateral-a.jpg) · [Lateral B](roca-06-vista-lateral-b.jpg)
 
 Masa grande, ancha y voluminosa, con una forma compacta y múltiples relieves. Tiene capacidad para constituir una base importante de la composición principal, pero también puede consumir rápidamente espacio y volumen útil.
@@ -143,6 +147,8 @@ Masa grande, ancha y voluminosa, con una forma compacta y múltiples relieves. T
 - Riesgo: Puede crear una gran zona de sombra y reducir el paso inferior si se coloca demasiado baja
 
 ### Roca 07
+
+El [24 de diciembre de 2026](../../../operaciones/2026/12.md#dia-24) el propietario identificó esta pieza como la pieza superior de [Z03 · El Lomo](../../../planes-y-procedimientos/proliferacion/zonas/z03-el-lomo.md).
 
 [Superior](roca-07-vista-superior.jpg) · [Inferior](roca-07-vista-inferior.jpg) · [Lateral A](roca-07-vista-lateral-a.jpg) · [Lateral B](roca-07-vista-lateral-b.jpg)
 
@@ -182,6 +188,8 @@ Pieza alargada y estratificada, con una silueta de placa y una altura relativame
 - Riesgo: Puede bascular si los apoyos quedan demasiado próximos a un solo extremo
 
 ### Roca 10
+
+El [24 de diciembre de 2026](../../../operaciones/2026/12.md#dia-24) el propietario identificó esta pieza como la base que sostiene la roca 07 en [Z03 · El Lomo](../../../planes-y-procedimientos/proliferacion/zonas/z03-el-lomo.md).
 
 [Superior](roca-10-vista-superior.jpg) · [Inferior](roca-10-vista-inferior.jpg) · [Lateral A](roca-10-vista-lateral-a.jpg) · [Lateral B](roca-10-vista-lateral-b.jpg)
 

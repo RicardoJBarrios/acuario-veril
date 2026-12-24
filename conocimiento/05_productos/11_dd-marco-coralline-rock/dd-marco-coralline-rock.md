@@ -71,7 +71,7 @@ El color púrpura de la variante Coralline es una característica estética del 
 
 Los aproximadamente 7,25 kg incorporados inicialmente y las piezas adquiridas posteriormente forman la base rocosa del hardscape instalado. La composición final utiliza piezas de esta mezcla de variantes para crear una estructura estable por encaje mecánico, una losa central con la cara plana orientada hacia la trasera, una masa alta derecha, terrazas naturales y dos islas independientes.
 
-La Roca 05 se reserva parcialmente para obtener fragmentos destinados a la terraza media del pie derecho, hacia el cristal frontal. No es necesario utilizarla para revestir la losa central, porque la orientación actual deja expuesta su cara texturizada y oculta la cara plana contra la trasera.
+En el diseño se contempló reservar parte de la roca 05 para obtener fragmentos destinados a la terraza media del pie derecho. No es necesario utilizarla para revestir la losa central, porque la orientación actual deja expuesta su cara texturizada y oculta la cara plana contra la trasera.
 
 La ficha de inventario fotográfico mantiene las medidas, volúmenes aparentes, caras de apoyo, caras expuestas y usos candidatos de cada pieza concreta:
 

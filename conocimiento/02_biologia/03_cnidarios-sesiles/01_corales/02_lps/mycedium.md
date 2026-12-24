@@ -16,6 +16,7 @@ En Veril no es pieza inicial porque requiere más definición de espacio, luz y 
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro. Con estabilidad mineral sostenida y espacio para el desarrollo de la placa.
 - **Grupo**: LPS laminar / chalice
 - **Dificultad**: Media
 - **Tamaño / crecimiento**: Placa variable; crecimiento medio

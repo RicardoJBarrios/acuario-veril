@@ -16,6 +16,7 @@ En Veril debe quedar como opción posterior. No se descarta como género, pero s
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro. Con estabilidad mineral prolongada y luz adecuada a la especie identificada.
 - **Grupo**: SPS calcificador fotosintético
 - **Dificultad**: Alta para Veril
 - **Tamaño / crecimiento**: Incrustante, masivo o ramificado según especie; crecimiento lento a medio

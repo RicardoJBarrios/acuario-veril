@@ -16,6 +16,7 @@ La advertencia principal para Veril es la agresividad nocturna. Puede dañar vec
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Consolidado. Con consumo mineral conocido y separación suficiente para la actividad nocturna.
 - **Grupo**: LPS cerebro / maze coral
 - **Dificultad**: Media
 - **Tamaño / crecimiento**: Colonia cerebro variable; crecimiento lento

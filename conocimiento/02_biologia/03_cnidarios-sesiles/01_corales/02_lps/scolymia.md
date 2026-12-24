@@ -14,6 +14,7 @@ En Veril queda como no inicial. Puede funcionar como pieza de acento, pero una s
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro. Con estabilidad sostenida y un emplazamiento que evite lesiones del tejido al expandirse.
 - **Grupo**: LPS solitario carnoso
 - **Dificultad**: Media
 - **Luz**: Baja-media a media

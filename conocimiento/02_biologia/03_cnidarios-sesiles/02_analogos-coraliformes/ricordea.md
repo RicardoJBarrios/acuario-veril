@@ -16,6 +16,7 @@ En Veril la decisión práctica debe hacerse desde la especie concreta: *R. flor
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../README.md#madurez-recomendada)** · Inicio estable para R. florida · Maduro para R. yuma. Identificar la especie antes de elegir.
 - **Grupo**: Coralimorfario fotosintético tipo mushroom
 - **Dificultad**: Variable; baja en *R. florida*, media en *R. yuma*
 - **Tamaño / crecimiento**: 3-10 cm según especie; crecimiento medio en *R. florida* y más lento en *R. yuma*

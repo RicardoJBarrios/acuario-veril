@@ -14,6 +14,7 @@ Puede aportar una colonia baja y texturizada, pero no es un coral para introduci
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Consolidado. Mantener el KH y el calcio estables durante el crecimiento del esqueleto tubular.
 - **Grupo**: Octocoral fotosintético calcificador
 - **Dificultad**: Media
 - **Tamaño / crecimiento**: Colonia de crecimiento lento a medio; puede alcanzar varias decenas de centímetros

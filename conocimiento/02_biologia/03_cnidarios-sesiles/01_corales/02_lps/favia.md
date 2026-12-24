@@ -16,6 +16,7 @@ La advertencia principal es la agresividad nocturna. Puede parecer compacto de d
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Consolidado. Con estabilidad mineral y distancia suficiente para la extensión nocturna.
 - **Grupo**: LPS tipo cerebro / coral masivo compacto
 - **Dificultad**: Media
 - **Tamaño / crecimiento**: Frag o colonia compacta variable; crecimiento lento a medio

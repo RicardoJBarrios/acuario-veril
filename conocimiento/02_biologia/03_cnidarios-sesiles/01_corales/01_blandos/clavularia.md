@@ -16,6 +16,7 @@ La advertencia principal es el crecimiento por estolón. Si cruza a la roca prin
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Inicio estable. Mantener estable la iluminación y aislar la base para controlar los estolones.
 - **Grupo**: Coral blando colonial / octocoral incrustante
 - **Dificultad**: Baja a media
 - **Tamaño / crecimiento**: Tapiz colonial variable; pólipos pequeños a medios; crecimiento medio-rápido si se adapta

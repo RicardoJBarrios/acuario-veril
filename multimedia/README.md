@@ -8,6 +8,12 @@ registros de operación.
 
 Las imágenes de [organismos](organismos/) ilustran las [fichas de biología](../conocimiento/02_biologia/README.md). Cada ficha identifica la imagen, su autor cuando se conoce, la página de origen en Wikimedia Commons y la licencia correspondiente. Se conservan las fotografías originales o las versiones a menor resolución servidas por Commons, sin retoque. Para reutilizarlas, consulta los créditos de la imagen concreta.
 
+## Planos de las zonas de Veril
+
+[Mapa completo](../planes-y-procedimientos/proliferacion/zonas.svg) · [Planta](../planes-y-procedimientos/proliferacion/planta.svg) · [Vista frontal](../planes-y-procedimientos/proliferacion/frontal.svg)
+
+Esquemas vectoriales del 23 de diciembre de 2026 para el [plan de proliferación](../planes-y-procedimientos/proliferacion/README.md). La numeración identifica las trece zonas. Los contornos son orientativos. Para consultar las lecturas de luz, abre el [mapa de PPFD](../planes-y-procedimientos/maduracion/mapa-de-luz.md#mapa-de-ppfd).
+
 ## Evidencias del diario
 
 | Fecha | Imágenes | Registro |

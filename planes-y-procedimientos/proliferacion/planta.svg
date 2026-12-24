@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="545" viewBox="0 0 1100 545" role="img" aria-labelledby="tit desc">
+<title id="tit">Veril · Vista superior</title>
+<desc id="desc">Las islas quedan a la izquierda, el separador técnico a la derecha y el frente abajo.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#123749;font-size:19px;font-weight:600}.small{font-size:15px;letter-spacing:1.6px}.light{fill:white}.num{font-size:16px;fill:white;text-anchor:middle}.rock{stroke:#f8faf8;stroke-width:3;stroke-linejoin:round}</style>
+<rect width="1100" height="545" rx="18" fill="#f7faf9"/>
+<text x="40" y="46" style="font-size:28px">Veril · Vista superior</text>
+<text x="1060" y="44" text-anchor="end" class="small">23 DIC 2026  /  SIN ESCALA</text>
+<rect x="40" y="82" width="940" height="409" fill="#f6e8cd" stroke="#799397" stroke-width="2"/>
+<path d="M40 82H980V491" stroke="#446679" stroke-width="12" fill="none"/>
+<rect x="986" y="76" width="74" height="416" fill="#dce7eb"/>
+<text transform="translate(1031 285) rotate(-90)" text-anchor="middle" class="small">COMPARTIMENTO TÉCNICO</text>
+
+<text x="510" y="516" text-anchor="middle" class="small">FRENTE DEL ACUARIO</text>
+<path class="rock" d="M96 328L125 284 191 276 213 312 280 333 356 341 378 377 320 429 208 455 117 431 80 385Z" fill="#438b83"/>
+<path class="rock" d="M86 181L114 139 193 129 260 155 284 191 237 225 157 235 99 211Z" fill="#367c79"/>
+<path class="rock" d="M254 258L306 237 357 173 401 202 468 215 529 303 487 352 369 330 292 305Z" fill="#287571"/>
+<path class="rock" d="M427 224L514 188 599 134 676 155 735 205 699 294 598 333 541 311 488 325Z" fill="#206762"/>
+<path class="rock" d="M687 204L751 158 810 166 890 140 944 207 931 282 873 321 759 316 679 268Z" fill="#125452"/>
+<path class="rock" d="M715 301L781 278 865 293 912 344 876 393 771 376 729 351Z" fill="#478f86"/>
+<circle cx="145" cy="376" r="16" fill="#173f4e" stroke="white" stroke-width="1.5"/><text x="145" y="381.5" class="num">01</text>
+<text x="168" y="382" class="light">La Baja</text>
+<circle cx="123" cy="181" r="16" fill="#173f4e" stroke="white" stroke-width="1.5"/><text x="123" y="186.5" class="num">02</text>
+<text x="146" y="187" class="light">El Islote</text>
+<circle cx="329" cy="266" r="16" fill="#173f4e" stroke="white" stroke-width="1.5"/><text x="329" y="271.5" class="num">03</text>
+<text x="352" y="272" class="light">El Lomo</text>
+<circle cx="515" cy="245" r="16" fill="#173f4e" stroke="white" stroke-width="1.5"/><text x="515" y="250.5" class="num">04</text>
+<text x="538" y="251" class="light">El Puente</text>
+<circle cx="749" cy="227" r="16" fill="#173f4e" stroke="white" stroke-width="1.5"/><text x="749" y="232.5" class="num">05</text>
+<text x="772" y="233" class="light">El Roque</text>
+<circle cx="746" cy="335" r="16" fill="#173f4e" stroke="white" stroke-width="1.5"/><text x="746" y="340.5" class="num">06</text>
+<text x="769" y="341" class="light">La Cornisa</text>
+<circle cx="776" cy="444" r="16" fill="#99541f" stroke="white" stroke-width="1.5"/><text x="776" y="449.5" class="num">07</text>
+<text x="799" y="450" class="">La Cala</text>
+<circle cx="475" cy="416" r="16" fill="#99541f" stroke="white" stroke-width="1.5"/><text x="475" y="421.5" class="num">08</text>
+<text x="498" y="422" class="">La Playa</text>
+<circle cx="744" cy="116" r="16" fill="#99541f" stroke="white" stroke-width="1.5"/><text x="744" y="121.5" class="num">09</text>
+<text x="767" y="122" class="">La Ensenada</text>
+<circle cx="393" cy="130" r="16" fill="#99541f" stroke="white" stroke-width="1.5"/><text x="393" y="135.5" class="num">10</text>
+<text x="416" y="136" class="">El Canal</text>
+<rect x="480" y="62" width="205" height="39" rx="18" fill="#446679"/>
+<circle cx="500" cy="81" r="16" fill="#173f4e" stroke="white" stroke-width="1.5"/><text x="500" y="86.5" class="num">11</text>
+<text x="523" y="87" class="light">El Acantilado</text>
+<g transform="translate(980 346) rotate(-90)"><rect x="-18" y="-19" width="137" height="38" rx="18" fill="#446679"/>
+<circle cx="1" cy="0" r="16" fill="#173f4e" stroke="white" stroke-width="1.5"/><text x="1" y="5.5" class="num">12</text>
+<text x="24" y="6" class="light">El Muro</text>
+</g></svg>

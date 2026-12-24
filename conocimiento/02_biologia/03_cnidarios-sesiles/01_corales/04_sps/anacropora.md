@@ -14,6 +14,7 @@ Puede vivir en Veril como fragmento propagado y bien asentado, pero no es un SPS
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro. Mantener estable el aporte mineral durante el crecimiento de las ramas.
 - **Grupo**: SPS ramificado fotosintético
 - **Dificultad**: Media-alta
 - **Tamaño / crecimiento**: Colonia ramificada y potencialmente densa; crecimiento medio-rápido

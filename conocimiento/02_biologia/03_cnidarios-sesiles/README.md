@@ -4,6 +4,20 @@
 
 Un organismo **sésil** vive fijado a una superficie. Sus pólipos pueden abrirse, retraerse y oscilar con el agua. La colonia también puede extenderse sobre el soporte. Esta sección incluye anémonas capaces de cambiar de lugar, una diferencia importante al estudiar el contacto entre vecinos.
 
+## Madurez recomendada
+
+La primera línea de «Lectura rápida» indica desde qué etapa conviene valorar cada organismo en Veril. Es una orientación conservadora basada en los requisitos de cada ficha y en el [plan de maduración](../../../planes-y-procedimientos/maduracion/01_plan.md#secuencia-prevista). Las etapas son acumulativas y se reconocen por la evolución del acuario. No tienen una duración fija en meses.
+
+| Etapa | Qué debe mostrar el acuario |
+| --- | --- |
+| **Inicio estable** | Ciclado cerrado, amonio y nitrito sin repuntes detectables, temperatura y salinidad regulares, nutrientes conocidos y rutina de mantenimiento estable. |
+| **Consolidado** | Las series de mediciones muestran cómo responden el KH, el calcio y los nutrientes entre cambios de agua. Los habitantes mantienen su comportamiento habitual tras los ajustes y la iluminación es previsible. |
+| **Maduro** | La estabilidad se mantiene durante varios ciclos de mantenimiento y al aumentar la carga o el crecimiento. Se conoce el consumo y se puede compensar sin oscilaciones bruscas. |
+
+**Maduro con cuidados especializados** añade una condición independiente de la edad. Por ejemplo, para un coral no fotosintético hay que poder mantener la alimentación y retirar los sobrantes de forma sostenida.
+
+La escala sirve para ordenar decisiones. Un coral de inicio estable puede ser difícil de contener. Consulta también el [estado de cada candidato](../../../sistema/03_biologia/02_candidatos/02_corales-y-analogos.md) y la [evolución de Veril](../../../planes-y-procedimientos/maduracion/README.md). Las fichas de grupo indican las excepciones cuando cambia la exigencia según la especie.
+
 ## Fichas disponibles
 
 | Pregunta | Dónde empezar |

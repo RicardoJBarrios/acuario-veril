@@ -14,6 +14,7 @@ Para mantenimiento deben presumirse **no fotosintéticos (NPS)** salvo identific
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Maduro con cuidados especializados. Mantener el suministro de alimento en suspensión y la exportación de sobrantes a largo plazo.
 - **Grupo**: Octocorales de abanico no fotosintéticos
 - **Géneros incluidos**: *Annella*, *Melithaea* y *Subergorgia*
 - **Dificultad**: Alta o especializada

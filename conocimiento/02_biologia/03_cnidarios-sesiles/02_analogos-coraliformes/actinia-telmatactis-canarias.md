@@ -14,6 +14,7 @@ En Veril quedan como **condicionales** a una zona urticante dedicada y a una ide
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../README.md#madurez-recomendada)** · Maduro. Confirmar la especie y su compatibilidad con la temperatura del sistema.
 - **Grupo**: Anémonas de roca
 - **Clase**: Anthozoa
 - **Función**: Ornamental, biotopo y observación; no limpieza

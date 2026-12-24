@@ -16,6 +16,7 @@ En Veril puede aportar mucho color y volumen visual con pocos ejemplares. La adv
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../README.md#madurez-recomendada)** · Inicio estable. Prever el diámetro del disco abierto y el contacto con vecinos.
 - **Grupo**: Coralimorfario fotosintético tipo mushroom
 - **Dificultad**: Baja a media
 - **Tamaño / crecimiento**: Habitual 8-15 cm; algunas formas grandes pueden superar 20 cm y las tipo Elephant Ear pueden alcanzar tamaños incompatibles con un nano

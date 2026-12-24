@@ -16,6 +16,7 @@ La advertencia principal es proteger el tejido. En Veril puede ser un candidato 
 
 ## Lectura rápida
 
+- **[Madurez recomendada](../../README.md#madurez-recomendada)** · Consolidado. Con KH estable y un emplazamiento protegido para el tejido expandido.
 - **Grupo**: LPS carnoso colonial
 - **Dificultad**: Baja-media
 - **Tamaño / crecimiento**: Cabezas de 2-5 cm según especie y expansión; crecimiento lento a medio
