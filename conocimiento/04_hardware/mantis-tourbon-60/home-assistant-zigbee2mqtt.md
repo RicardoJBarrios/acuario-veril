@@ -4,6 +4,9 @@
 
 La Mantis Tourbon 60 se alimentará mediante una unidad independiente del [SONOFF S60ZBTPF](../sonoff-s60zbtpf/sonoff-iplug-s60zbtpf.md), integrada en Home Assistant a través de Zigbee2MQTT.
 
+Identificadores asignados por el propietario el 26/12/2026: bomba
+`ver-pmp-02`, alimentada por el enchufe `off-act-03`.
+
 El enchufe permitirá cortar la alimentación, registrar el consumo y generar avisos si el patrón eléctrico deja de ser compatible con el funcionamiento esperado. No sustituirá al controlador de la bomba ni confirmará el caudal, la orientación, la limpieza o el movimiento real del agua.
 
 ## Recorrido eléctrico

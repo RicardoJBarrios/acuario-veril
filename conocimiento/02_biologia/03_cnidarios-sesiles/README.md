@@ -29,7 +29,7 @@ La escala sirve para ordenar decisiones. Un coral de inicio estable puede ser di
 
 ## Responsabilidad documental
 
-Las fichas generales reúnen información sobre identidad, alimentación, crecimiento, compatibilidad y riesgos. Para evaluar una incorporación a Veril, contrasta los [criterios de selección](../../../sistema/03_biologia/01_criterios/01_corales.md) con el [espacio previsto](../../../planes-y-procedimientos/maduracion/06_plan-ubicacion-corales.md). El [registro de unidades](../../../sistema/03_biologia/04_unidades-incorporadas/README.md) identifica los ejemplares y grupos documentados.
+Las fichas generales reúnen información sobre identidad, alimentación, crecimiento, compatibilidad y riesgos. Para evaluar una incorporación a Veril, contrasta los [criterios de selección](../../../sistema/03_biologia/01_criterios/01_corales.md) con el [espacio previsto](../../../planes-y-procedimientos/proliferacion/resumen-zonas.md). El [registro de unidades](../../../sistema/03_biologia/04_unidades-incorporadas/README.md) identifica los ejemplares y grupos documentados.
 
 ## Fotografías y nombres comerciales
 

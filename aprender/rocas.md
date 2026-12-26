@@ -10,7 +10,7 @@ Imagina que quieres pasar el limpiacristales entre la roca y el vidrio. La vista
 
 ## Tres preguntas para la roca 01
 
-El inventario describe diez piezas. La primera tiene un pico lateral y una envolvente aproximada de 160 × 130 × 100 mm. Prueba a imaginar la caja que la contendría.
+El inventario describe diez piezas. La roca 01 forma [Z02 · El Islote](../planes-y-procedimientos/proliferacion/zonas/z02-el-islote.md). La pieza suelta tiene un pico lateral y una envolvente aproximada de 160 × 130 × 100 mm. Prueba a imaginar la caja que la contendría.
 
 - **¿Cuánto abarca la caja?** Al multiplicar sus dimensiones obtenemos 2.080.000 mm³, unos 2,08 L. La caja incluye los huecos alrededor del pico.
 - **¿Cuánto ocupa la forma irregular?** El inventario estima un volumen aparente de 0,9–1,4 L. Conserva el intervalo al comparar piezas.

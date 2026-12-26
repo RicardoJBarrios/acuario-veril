@@ -4,8 +4,6 @@
 
 Los corales de Veril son parte de la vida visible del arrecife, pero su selección final queda pendiente. Las fichas ya reúnen candidatos, condiciones y descartes; este documento define cómo trasladar esa información al acuario sin convertir una ficha general en una decisión de compra.
 
-Este documento define criterios de selección y compatibilidad. Las combinaciones concretas o escenarios futuros quedan fuera de esta ficha y, si hacen falta, se tratan en los escenarios opcionales.
-
 En Veril aportarán varias funciones prácticas:
 
 - Dar lectura biológica al estado de luz, flujo y estabilidad
@@ -18,13 +16,11 @@ El objetivo no es llenar todas las terrazas desde el arranque, sino introducir p
 
 ## Decisión actual
 
-La composición final sigue abierta. El [plan por zonas](../../../planes-y-procedimientos/maduracion/06_plan-ubicacion-corales.md) mantiene opciones para cada ubicación. La [ficha de los zoas](../04_unidades-incorporadas/zoas-2026-12-16.md) documenta cuatro bases ya incorporadas sobre una misma roca.
+La [propuesta para las trece zonas](../../../planes-y-procedimientos/proliferacion/resumen-zonas.md) está pendiente de validación por el distribuidor. En [Z01 · La Baja](../../../planes-y-procedimientos/proliferacion/zonas/z01-la-baja.md) se siguen siete bases de zoas.
 
-- Estado: **Candidatos documentados; selección final pendiente**
 - Criterio principal: compatibilidad con volumen, luz, flujo, madurez y mantenimiento
 - Proveedor previsto: **Elite Reef Kanarias**
 - Sistema asociado: Display de **60 × 32 × 40 cm**, roca con terrazas y arena frontal libre
-- Restricción documental: Los escenarios opcionales exploran combinaciones, pero no sustituyen la validación de cada ficha ni la observación del ejemplar real
 
 La decisión final deberá apoyarse en el estado biológico del sistema, piezas sanas concretas, consejo de **Elite Reef Kanarias** y respuesta real de luz, flujo y nutrientes.
 
@@ -101,7 +97,7 @@ Los directos especializados de Tropical Fish & Products añaden tres criterios o
 - Mantener flujo amplio y pulsante que mueva y limpie el tejido sin aplicar un chorro continuo sobre una sola cara
 - Inspeccionar tejido, esqueleto expuesto, unión del perisarco, plagas y respuesta posterior al transporte antes de atribuir una retracción a los parámetros generales
 
-En *Euphyllia*, la experiencia mostrada corrige la pauta simplificada de «poco flujo»: el profesional mantiene ejemplares con movimiento continuo y pulsos definidos. Eso no elimina su alcance agresivo ni el espacio que ocupa al extenderse, de modo que sigue fuera de la incorporación inicial del escenario unificado por geometría, no porque el género sea incompatible con un mantenimiento profesional.
+El profesional mantiene *Euphyllia* con movimiento continuo y pulsos definidos. En [Z06 · La Cornisa](../../../planes-y-procedimientos/proliferacion/zonas/z06-la-cornisa.md) se reserva la repisa para una sola torch con Veril maduro. Importan la incidencia de la corriente y el espacio disponible con los tentáculos extendidos.
 
 En *Acropora latistella* comercializada como «Pikachu», el profesional documenta piezas cultivadas a profundidad y con luz relativamente contenida, nutrientes bajos y KH próximo a 6,5 dKH. La lección aplicable es solicitar origen, profundidad o condiciones de cultivo y luz previa; no asumir que toda *Acropora* necesita recibir inmediatamente la máxima intensidad disponible.
 

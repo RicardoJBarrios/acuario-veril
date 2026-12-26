@@ -26,6 +26,9 @@ Las alturas y caudales máximos son límites publicados y no describen el rendim
 
 El propietario comunicó la compra de un **D-D Compact ATO Automatic Top-Up Unit (DDATO2)** el 19/10/2026. El 31/10/2026 comunicó que instaló el sistema y comprobó y validó su funcionamiento. La bomba quedó en un barril de 15 L con aproximadamente 10 L de agua RODI. La instalación y esta comprobación se registran en la [operación del 31 de octubre](../../../operaciones/2026/10.md#dia-31); no se atribuye a esa comprobación una autonomía medida ni una duración observada de ciclo.
 
+Identificadores asignados por el propietario el 26/12/2026: bomba del ATO
+`ver-pmp-03`, alimentada por el enchufe `off-act-02`.
+
 ## Fuentes
 
 - [D-D The Aquarium Solution: Compact ATO](https://www.theaquariumsolution.com/product/8389/488) — descripción y especificaciones generales del fabricante; incluye enlace al manual Compact ATO.

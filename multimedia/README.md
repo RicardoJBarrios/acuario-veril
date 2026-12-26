@@ -10,9 +10,41 @@ Las imágenes de [organismos](organismos/) ilustran las [fichas de biología](..
 
 ## Planos de las zonas de Veril
 
-[Mapa completo](../planes-y-procedimientos/proliferacion/zonas.svg) · [Planta](../planes-y-procedimientos/proliferacion/planta.svg) · [Vista frontal](../planes-y-procedimientos/proliferacion/frontal.svg)
+[Mapa de zonas en planta y alzado](../planes-y-procedimientos/proliferacion/zonas.svg)
 
 Esquemas vectoriales del 23 de diciembre de 2026 para el [plan de proliferación](../planes-y-procedimientos/proliferacion/README.md). La numeración identifica las trece zonas. Los contornos son orientativos. Para consultar las lecturas de luz, abre el [mapa de PPFD](../planes-y-procedimientos/maduracion/mapa-de-luz.md#mapa-de-ppfd).
+
+[Veril maduro · vista frontal](../planes-y-procedimientos/proliferacion/veril-maduro-frontal.png) · Render de referencia del plan de corales. Incluye la Duncan y el martillo si se confirman las condiciones de sus emplazamientos. El render sitúa una *Stylophora* ramificada en la minirrepisa frontal de Z04, sobre Z03. Sigue en reserva para Veril maduro.
+
+## Vista cenital de los zoas de La Baja
+
+**Referencia de las posiciones y del color de los zoas del 24 de diciembre de 2026.** [Vista cenital editada con el ZOI azul](2026-12-24-zoas-z01/vista-editada-zoi-azul.png). La versión elegida incluye un retoque localizado de color y un aclarado suave. Las tomas fusionadas de abajo conservan la referencia fotográfica.
+
+Serie fotográfica del 24 de diciembre de 2026 de [Z01 · La Baja](../planes-y-procedimientos/proliferacion/zonas/z01-la-baja.md#relieve-y-ocupación). Se usaron cuatro tomas, desde `IMG20261224130955.jpg` hasta `IMG20261224131000.jpg`. La última conserva el encuadre y aporta la mayor parte del detalle. Las otras tres contribuyen donde la alineación coincide a pesar del movimiento del agua.
+
+| Versión | Imagen |
+| --- | --- |
+| Fusión con reducción de ruido y ajuste de nitidez | [PNG · 3072 × 4080](2026-12-24-zoas-z01/fusion-nitida.png) |
+| Simulación del filtro de 20.000 K | [PNG · 3072 × 4080](2026-12-24-zoas-z01/filtro-20000k.png) |
+| Simulación del filtro de 15.000 K | [PNG · 3072 × 4080](2026-12-24-zoas-z01/filtro-15000k.png) |
+
+Los filtros simulan dos intensidades de corrección de la dominante azul, de menor a mayor. Son ajustes de color sobre las tomas de cámara.
+
+[Segunda serie del 24 de diciembre](2026-12-24-zoas-z01/segunda-serie/README.md). Incluye primeros planos y un recorte cenital para comparar el detalle y el color en los dos filtros. También están disponibles las [20 tomas procesadas](2026-12-24-zoas-z01/segunda-serie/tomas-procesadas/README.md).
+
+### Detalles de la vista editada
+
+Recortes directos de la [imagen de referencia](2026-12-24-zoas-z01/vista-editada-zoi-azul.png), con los colores y la resolución por píxel de esa imagen.
+
+| Base | Recorte |
+| --- | --- |
+| liv-0010 | [Ver detalle](2026-12-24-zoas-z01/detalles-vista-editada/liv-0010-rasta.png) |
+| liv-0011 | [Ver detalle](2026-12-24-zoas-z01/detalles-vista-editada/liv-0011-fruit-loops.png) |
+| liv-0012 | [Ver detalle](2026-12-24-zoas-z01/detalles-vista-editada/liv-0012-smurf-blood.png) |
+| liv-0013 | [Ver detalle](2026-12-24-zoas-z01/detalles-vista-editada/liv-0013-corona.png) |
+| liv-0014 | [Ver detalle](2026-12-24-zoas-z01/detalles-vista-editada/liv-0014-starscream-candidato.png) |
+| liv-0015 | [Ver detalle](2026-12-24-zoas-z01/detalles-vista-editada/liv-0015-zoi.png) |
+| liv-0016 | [Ver detalle](2026-12-24-zoas-z01/detalles-vista-editada/liv-0016-laser-demon.png) |
 
 ## Evidencias del diario
 
@@ -48,8 +80,8 @@ reconstruidos son ilustrativos.
 Render basado en dos fotografías del 19 de noviembre. Sus detalles
 reconstruidos son ilustrativos.
 
-- [Vista frontal de referencia del perfil Arrecife 75 con valores PPFD](frontal-par.png) · [vista frontal del acuario](frontal.png)
-- [Vista superior de referencia del perfil Arrecife 75 con valores PPFD](superior-par.png) · [vista superior del acuario](superior.png)
+- [Vista frontal de referencia del perfil Arrecife 75 con valores PPFD](frontal-par.svg) · [vista frontal del acuario](frontal.png)
+- [Vista superior de referencia del perfil Arrecife 75 con valores PPFD](superior-par.svg) · [vista superior del acuario](superior.png)
 
 Las vistas del perfil Arrecife 75 representan la distribución aproximada de referencia
 descrita en el [mapa de luz](../planes-y-procedimientos/maduracion/mapa-de-luz.md#exposición-por-zona-con-arrecife-75).

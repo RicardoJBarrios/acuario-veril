@@ -12,7 +12,7 @@ Este directorio reúne la aplicación de las fichas biológicas de Veril: criter
 | Comparar una población completa | [Escenario de fauna](03_escenarios/01_escenario-unificado-veril.md#fauna) | [Territorio y alimentación](../../aprender/compatibilidad.md) |
 | Entender el equipo de limpieza | [Plan y cantidades propuestas](../../planes-y-procedimientos/maduracion/02_plan-equipo-limpieza.md) | [Qué come cada grupo](../../aprender/equipo-limpieza.md) |
 | Reconstruir una llegada | [Unidades registradas](04_unidades-incorporadas/README.md) | [Recepción y cuarentena](../../aprender/cuarentena.md) |
-| Comparar dos zonas del arrecife | [Plano de ubicación](../../planes-y-procedimientos/maduracion/06_plan-ubicacion-corales.md) | [Luz, espacio y corriente](../../aprender/ubicacion-corales.md) |
+| Comparar dos zonas del arrecife | [Plano de ubicación](../../planes-y-procedimientos/proliferacion/resumen-zonas.md) | [Luz, espacio y corriente](../../aprender/ubicacion-corales.md) |
 
 ## Orden de lectura
 

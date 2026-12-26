@@ -34,13 +34,12 @@ La composición no deberá convertirse en una montaña compacta ni en un conjunt
 
 El registro de la [operación de montaje](../../operaciones/2026/09.md#dia-05) describe la estructura colocada dentro de la urna y con agua. Estas observaciones se conservan como descripción del estado instalado, no como una medición fotogramétrica ni como una prueba completa de estabilidad o circulación.
 
-En el estado documentado se distinguen:
+La [correspondencia entre rocas y zonas](../02_hardscape/README.md#del-montaje-a-las-zonas-actuales) permite leer el montaje desde el frente.
 
-- Una masa principal conectada en la zona central y derecha
-- Una terraza horizontal central con un paso inferior
-- Una elevación posterior derecha que concentra el punto más alto
-- Una masa o isla independiente en la zona frontal izquierda
-- Una playa y espacios negativos alrededor de las masas
+- A la izquierda, Z01 · La Baja y Z02 · El Islote están rodeadas de arena.
+- Z03 · El Lomo y Z05 · El Roque sostienen Z04 · El Puente. Z13 · El Túnel comunica el frente con la parte trasera bajo la losa.
+- Z06 · La Cornisa sobresale de la masa derecha sobre Z07 · La Cala. Z08 · La Playa ocupa el frente central.
+- Z09 · La Ensenada y Z10 · El Canal conservan el paso trasero frente a Z11 · El Acantilado. Z12 · El Muro separa el display del compartimento técnico.
 
 Las observaciones del montaje deben interpretarse junto con las medidas registradas más abajo y con la ficha específica de la composición final. La fijación ya realizada no sustituye la comprobación de la placa protectora, la arena, la posición definitiva de las bombas ni el acceso de mantenimiento.
 
@@ -158,11 +157,11 @@ En la composición montada sobre la plantilla del display se han marcado los má
 | Separación frontal mínima | 40 mm |
 | Separación trasera mínima | 40 mm |
 | Separación lateral mínima | 30 mm |
-| Base superior | 210 mm |
+| Z05 · El Roque, cima (base superior) | 210 mm |
 | Terraza media, extremo izquierdo | 150 mm |
 | Terraza media, extremo derecho | 100 mm |
 | Pata izquierda | 100 mm |
-| Isla independiente | 80 mm |
+| Isla independiente, sin distinguir entre Z01 y Z02 | 80 mm |
 
 La capa adoptada de arena es de aproximadamente **30 mm**. Por tanto, la altura visible de la base superior será de unos **180 mm sobre el sustrato**, y las de la terraza media, la pata izquierda y la isla serán aproximadamente de **120–70 mm**, **70 mm** y **50 mm**, respectivamente, según la distribución final de la arena.
 
@@ -170,7 +169,7 @@ Estas medidas de referencia sitúan el punto más alto ligeramente por debajo de
 
 ### Isla frontal izquierda
 
-El [23 de diciembre](../../operaciones/2026/12.md#dia-23) el propietario identificó [La Baja](../../planes-y-procedimientos/proliferacion/zonas/z01-la-baja.md#relieve-y-ocupación) como la roca 06. En planta, la roca está girada unos grados en sentido horario respecto a la [vista superior del inventario](../02_hardscape/rocas/roca-06-vista-superior.jpg). Las dos «playas» laterales apenas sobresalen de la arena. Entre ambas se eleva la meseta central, unos 15 mm de media. En la derecha destaca un pico de unos 30 mm. La arena rodea la isla, con al menos 20 mm hasta los cristales y 40 mm hasta las otras rocas. Estas separaciones observadas se distinguen de los márgenes de la plantilla.
+El [23 de diciembre](../../operaciones/2026/12.md#dia-23) el propietario identificó [Z01 · La Baja](../../planes-y-procedimientos/proliferacion/zonas/z01-la-baja.md#relieve-y-ocupación) como la roca 06. En planta, la roca está girada unos grados en sentido horario respecto a la [vista superior del inventario](../02_hardscape/rocas/roca-06-vista-superior.jpg). Las dos «playas» laterales apenas sobresalen de la arena. Entre ambas se eleva la meseta central, unos 15 mm de media. En la derecha destaca un pico de unos 30 mm. La arena rodea la isla, con al menos 20 mm hasta los cristales y 40 mm hasta las otras rocas. Estas separaciones observadas se distinguen de los márgenes de la plantilla.
 
 ### Isla trasera izquierda
 
@@ -234,7 +233,7 @@ La composición instalada **no presenta en las fotografías un incumplimiento ev
 
 - La masa principal debe quedar separada del cristal trasero y permitir limpieza y renovación del agua
 - La altura máxima debe dejar margen para el crecimiento de los corales y no bloquear el espacio superior
-- Los huecos, el canal, las islas y el corredor deben demostrar circulación real, no solo una apariencia de apertura
+- La [circulación observada](03_hidraulica.md#circulación-comprobada) rodea la estructura sin zonas de acumulación detectadas
 - Las uniones y apoyos deben resistir manipulación, llenado, mantenimiento y posibles movimientos del sustrato
 - La composición debe fotografiarse desde frente, arriba y laterales antes de aplicar las uniones definitivas
 

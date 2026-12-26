@@ -1,6 +1,6 @@
 # Mapa de luz de Veril
 
-[Plan y horarios](05_plan-iluminacion.md) · [Medir con el DanoPlus](../operacion-recurrente/06_medicion-de-luz.md) · [Ubicación de corales](06_plan-ubicacion-corales.md)
+[Plan y horarios](05_plan-iluminacion.md) · [Medir con el DanoPlus](../operacion-recurrente/06_medicion-de-luz.md) · [Ubicación de corales](../proliferacion/resumen-zonas.md)
 
 El [21 de noviembre](../../operaciones/2026/11.md#dia-21) se compararon Azul 25 y Azul 75 en diez puntos. Las pruebas de espectro completaron cuatro perfiles y se repitió la comparación de Azul 75 y Arrecife 75 en tres zonas. Las medidas preceden a la incorporación de los zoas.
 
@@ -34,6 +34,8 @@ redistribuye potencia entre canales.
 
 ## Mapa de PPFD
 
+Los puntos se identifican con el código y el nombre de su zona. Cada lectura corresponde a una posición concreta del sensor.
+
 Cada celda muestra **lectura directa / estimación ×1,25**, en µmol
 fotones·m⁻²·s⁻¹. El ×1,25 es el punto medio del intervalo ×1,2–×1,3
 comunicado por usuarios que compararon otras unidades con Apogee. Sirve como
@@ -43,16 +45,16 @@ reflejan la aritmética del multiplicador.
 
 | Zona | Azul 25 | Azul 75 | Azul 75 sin blanco | Arrecife 75 |
 | --- | ---: | ---: | ---: | ---: |
-| Arena derecha frontal | 19 / 23,75 | 45 / 56,25 | 31 / 38,75 | 50 / 62,5 |
-| Arena central frontal | 32 / 40 | 100 / 125 | 95 / 118,75 | 100 / 125 |
-| Roca baja izquierda frontal | 25 / 31,25 | 70 / 87,5 | 65 / 81,25 | 70 / 87,5 |
-| Arena derecha trasera | 15 / 18,75 | 40 / 50 | 35 / 43,75 | 40 / 50 |
-| Arena central trasera | 29 / 36,25 | 75 / 93,75 | 70 / 87,5 | 75 / 93,75 |
-| Roca izquierda trasera | 25 / 31,25 | 70 / 87,5 | 65 / 81,25 | 85 / 106,25 |
-| Masa izquierda | 33 / 41,25 | 90 / 112,5 | 85 / 106,25 | 90 / 112,5 |
-| Masa centro | 38 / 47,5 | 90 / 112,5 | 90 / 112,5 | 100 / 125 |
-| Masa top | 48 / 60 | 100 / 125 | 105 / 131,25 | 130 / 162,5 |
-| Masa terraza | 22 / 27,5 | 70 / 87,5 | 60 / 75 | 70 / 87,5 |
+| Z07 · La Cala | 19 / 23,75 | 45 / 56,25 | 31 / 38,75 | 50 / 62,5 |
+| Z08 · La Playa | 32 / 40 | 100 / 125 | 95 / 118,75 | 100 / 125 |
+| Z01 · La Baja | 25 / 31,25 | 70 / 87,5 | 65 / 81,25 | 70 / 87,5 |
+| Z09 · La Ensenada | 15 / 18,75 | 40 / 50 | 35 / 43,75 | 40 / 50 |
+| Z10 · El Canal | 29 / 36,25 | 75 / 93,75 | 70 / 87,5 | 75 / 93,75 |
+| Z02 · El Islote | 25 / 31,25 | 70 / 87,5 | 65 / 81,25 | 85 / 106,25 |
+| Z03 · El Lomo | 33 / 41,25 | 90 / 112,5 | 85 / 106,25 | 90 / 112,5 |
+| Z04 · El Puente | 38 / 47,5 | 90 / 112,5 | 90 / 112,5 | 100 / 125 |
+| Z05 · El Roque | 48 / 60 | 100 / 125 | 105 / 131,25 | 130 / 162,5 |
+| Z06 · La Cornisa | 22 / 27,5 | 70 / 87,5 | 60 / 75 | 70 / 87,5 |
 
 Las medias de los diez puntos, con lecturas directas, fueron **28,6 / 75,0 /
 70,1 / 81,0** para Azul 25, Azul 75, Azul 75 sin blanco y Arrecife 75 respectivamente. Son medias de los
@@ -62,15 +64,15 @@ iguales y la cima pasó de 100 a 130, el máximo observado.
 
 ### Vista frontal del perfil Arrecife 75
 
-![Vista frontal del perfil Arrecife 75 con el PPFD de referencia por zonas](../../multimedia/frontal-par.png)
+![Vista frontal del perfil Arrecife 75 con el PPFD de referencia por zonas](../../multimedia/frontal-par.svg)
 
 La vista frontal muestra el perfil Arrecife 75 sobre el acuario, con los valores
 de PPFD de referencia aproximados en las superficies medibles del
-hardscape y la arena.
+hardscape y la arena. Las placas identifican cada punto con el código de su zona. Z09 y Z10 quedan detrás de la roca en la vista frontal.
 
 ### Vista superior del perfil Arrecife 75
 
-![Vista superior del perfil Arrecife 75 con el PPFD de referencia por zonas](../../multimedia/superior-par.png)
+![Vista superior del perfil Arrecife 75 con el PPFD de referencia por zonas](../../multimedia/superior-par.svg)
 
 La vista superior muestra la distribución del perfil Arrecife 75 sobre la composición
 de roca y sustrato.
@@ -107,16 +109,16 @@ incidencia oblicua y la distancia a la fuente.
 
 | Zona | PPFD ×1,25 de Arrecife 75 | Geometría y utilidad |
 | --- | ---: | --- |
-| Arena derecha frontal | 65 | En el extremo de la cobertura y parcialmente sombreada por la masa principal. El propietario identifica el saliente de la terraza como origen de la sombra. Sirve de referencia para la transición entre arena abierta y sombra. |
-| Arena central frontal | 130 | Casi en la vertical de la lámpara según el propietario. Es el punto de arena más iluminado del mapa y la referencia para comparar el centro con los extremos. |
-| Roca baja izquierda frontal | 90 | Punto bajo y despejado según el propietario, con luz oblicua. Referencia de [La Baja](../proliferacion/zonas/z01-la-baja.md#relieve-y-ocupación). Las dos «playas», la meseta central y el pico derecho carecen de lecturas diferenciadas. |
-| Arena derecha trasera | 50 | Punto trasero del lado derecho. Queda en el mismo tramo de luz baja que la arena derecha frontal. Es útil para comprobar el alcance lateral del haz en la parte trasera. |
-| Arena central trasera | 95 | Punto central de la franja trasera. Recibe más luz que la arena derecha trasera y menos que el centro frontal. Ofrece una referencia intermedia para reservar una ubicación en arena. |
-| Roca izquierda trasera | 100 | El propietario describe una llegada oblicua y sin obstáculos, similar a la roca izquierda frontal. Es el punto de partida para valorar GSP o xenia en la propia isla. |
-| Masa izquierda | 115 | Tramo bajo del cuerpo rocoso principal. Sirve para contrastar una superficie baja de la masa con las rocas separadas y la arena. |
-| Masa centro | 125 | Tramo de altura media del mismo cuerpo. Con Arrecife 75 queda un escalón por encima de la masa izquierda. |
-| Masa top | 145 | Cima de la torre posterior derecha, el punto alto documentado del hardscape. Es una referencia para comprobar los máximos sobre roca al ajustar la Prime. |
-| Masa terraza | 90 | Repisa que sobresale hacia delante. El propietario la sitúa a la altura lateral de la torre y a una elevación entre la masa izquierda y la media. Es a la vez una superficie candidata para corales y el saliente que sombrea parte de la arena derecha frontal. |
+| Z07 · La Cala | 65 | En el extremo de la cobertura y parcialmente sombreada por la masa principal. El propietario identifica el saliente de la terraza como origen de la sombra. Sirve de referencia para la transición entre arena abierta y sombra. |
+| Z08 · La Playa | 130 | Casi en la vertical de la lámpara según el propietario. Es el punto de arena más iluminado del mapa y la referencia para comparar el centro con los extremos. |
+| Z01 · La Baja | 90 | Punto bajo y despejado según el propietario, con luz oblicua. Referencia de [Z01 · La Baja](../proliferacion/zonas/z01-la-baja.md#relieve-y-ocupación). Las dos «playas», la meseta central y el pico derecho carecen de lecturas diferenciadas. |
+| Z09 · La Ensenada | 50 | Punto trasero del lado derecho. Queda en el mismo tramo de luz baja que Z07 · La Cala. Es útil para comprobar el alcance lateral del haz en la parte trasera. |
+| Z10 · El Canal | 95 | Punto central de la franja trasera. Recibe más luz que Z09 · La Ensenada y menos que Z08 · La Playa. Ofrece una referencia intermedia para reservar una ubicación en arena. |
+| Z02 · El Islote | 100 | El propietario describe una llegada oblicua y sin obstáculos, similar a Z01 · La Baja. Sirve de referencia para la xenia compacta. |
+| Z03 · El Lomo | 115 | Tramo bajo del cuerpo rocoso principal. Sirve para contrastar una superficie baja de la masa con las rocas separadas y la arena. |
+| Z04 · El Puente | 125 | Tramo de altura media del mismo cuerpo. Con Arrecife 75 queda un escalón por encima de Z03 · El Lomo. |
+| Z05 · El Roque | 145 | Cima de la torre posterior derecha, el punto alto documentado del hardscape. Es una referencia para comprobar los máximos sobre roca al ajustar la Prime. |
+| Z06 · La Cornisa | 90 | Repisa que sobresale hacia delante. El propietario la sitúa a la altura lateral de la torre y a una elevación entre los puntos de Z03 · El Lomo y Z04 · El Puente. Es a la vez una superficie candidata para corales y el saliente que sombrea parte de Z07 · La Cala. |
 
 La documentación del montaje respalda el relieve general. Sus alturas de
 referencia corresponden a elementos de la composición y no fijan las
@@ -147,9 +149,9 @@ La tabla muestra el **PPFD aproximado de referencia** en cada sesión.
 
 | Zona | Azul 75 inicial | Azul 75 repetido | Arrecife 75 inicial | Arrecife 75 repetido |
 | --- | ---: | ---: | ---: | ---: |
-| Masa top | 125 | 120 | 165 | 130 |
-| Roca izquierda trasera | 90 | 95 | 105 | 95 |
-| Arena central frontal | 125 | 130 | 125 | 140 |
+| Z05 · El Roque | 125 | 120 | 165 | 130 |
+| Z02 · El Islote | 90 | 95 | 105 | 95 |
+| Z08 · La Playa | 125 | 130 | 125 | 140 |
 
 Con lecturas directas, el perfil Azul 75 varió 5 PAR en valor absoluto en los tres
 puntos y Arrecife 75 varió entre 10 y 25. La diferencia Arrecife 75 menos Azul 75 en la cima pasó
@@ -170,23 +172,23 @@ Las dos últimas columnas estiman la dosis de la pantalla en la [etapa 6](05_pla
 
 | Zona | DP-414, lectura o media | PPFD ×1,25 redondeado | DLI sin factor | DLI ×1,25 |
 | --- | ---: | ---: | ---: | ---: |
-| Arena derecha frontal | 50 | 65 | 1,44 | 1,80 |
-| Arena central frontal | 105 | 130 | 3,02 | 3,78 |
-| Roca baja izquierda frontal | 70 | 90 | 2,02 | 2,52 |
-| Arena derecha trasera | 40 | 50 | 1,15 | 1,44 |
-| Arena central trasera | 75 | 95 | 2,16 | 2,70 |
-| Roca izquierda trasera | 80 | 100 | 2,30 | 2,88 |
-| Masa izquierda | 90 | 115 | 2,59 | 3,24 |
-| Masa centro | 100 | 125 | 2,88 | 3,60 |
-| Masa top | 117,5 | 145 | 3,38 | 4,23 |
-| Masa terraza | 70 | 90 | 2,02 | 2,52 |
+| Z07 · La Cala | 50 | 65 | 1,44 | 1,80 |
+| Z08 · La Playa | 105 | 130 | 3,02 | 3,78 |
+| Z01 · La Baja | 70 | 90 | 2,02 | 2,52 |
+| Z09 · La Ensenada | 40 | 50 | 1,15 | 1,44 |
+| Z10 · El Canal | 75 | 95 | 2,16 | 2,70 |
+| Z02 · El Islote | 80 | 100 | 2,30 | 2,88 |
+| Z03 · El Lomo | 90 | 115 | 2,59 | 3,24 |
+| Z04 · El Puente | 100 | 125 | 2,88 | 3,60 |
+| Z05 · El Roque | 117,5 | 145 | 3,38 | 4,23 |
+| Z06 · La Cornisa | 70 | 90 | 2,02 | 2,52 |
 
 En los puntos repetidos se toma la media de las dos lecturas directas de Arrecife 75.
 A esa media se le aplica ×1,25 y se redondea a múltiplos de cinco.
 En particular, la cima dio 130 en la primera pasada y 105 al repetir.
 La media sirve como referencia provisional para ese punto.
 
-Para cruzar estos valores con el movimiento del agua y el espacio disponible, consultar las [propuestas por zona](06_plan-ubicacion-corales.md#propuestas-por-zona).
+Para cruzar estos valores con el movimiento del agua y el espacio disponible, consultar las [propuestas por zona](../proliferacion/resumen-zonas.md).
 
 ## Modelo de PPFD por zona
 
@@ -208,16 +210,16 @@ realmente aplicados al registrar una medición.
 
 | Zona | Referencia prevista ×1,25 (≈) |
 | --- | ---: |
-| Arena derecha frontal | 35 |
-| Arena central frontal | 75 |
-| Roca baja izquierda frontal | 55 |
-| Arena derecha trasera | 30 |
-| Arena central trasera | 60 |
-| Roca izquierda trasera | 55 |
-| Masa izquierda | 70 |
-| Masa centro | 75 |
-| Masa top | 85 |
-| Masa terraza | 50 |
+| Z07 · La Cala | 35 |
+| Z08 · La Playa | 75 |
+| Z01 · La Baja | 55 |
+| Z09 · La Ensenada | 30 |
+| Z10 · El Canal | 60 |
+| Z02 · El Islote | 55 |
+| Z03 · El Lomo | 70 |
+| Z04 · El Puente | 75 |
+| Z05 · El Roque | 85 |
+| Z06 · La Cornisa | 50 |
 
 Valores en µmol fotones·m⁻²·s⁻¹. Si solo se dispone de la lectura del perfil
 Azul 75, se puede aproximar con `PPFD(Azul 75) × (0,071 + 0,929 × s)`. Este

@@ -24,14 +24,13 @@ El 21 de noviembre se midieron [Azul 25 y Azul 75 en diez puntos](#mapa-medido-y
 
 ## Cobertura prevista
 
-Se mantiene el criterio de una luminaria LED de amplio espectro, con zonificación posterior mediante PPFD.
+El [mapa de luz](../../planes-y-procedimientos/maduracion/mapa-de-luz.md#exposición-por-zona-con-arrecife-75) recoge diez puntos de referencia.
 
-La cobertura deberá alcanzar:
+- **Islas** · Z01 · La Baja y Z02 · El Islote.
+- **Estructura central** · Z03 · El Lomo, Z04 · El Puente, Z05 · El Roque y Z06 · La Cornisa.
+- **Arena frontal y trasera** · Z07 · La Cala, Z08 · La Playa, Z09 · La Ensenada y Z10 · El Canal.
 
-- La masa principal
-- La masa secundaria
-- Las islas
-- Las superficies de sustrato que formen parte de la composición visual
+Z11 · El Acantilado, Z12 · El Muro y Z13 · El Túnel carecen de lectura propia. La orientación de las paredes y la sombra bajo el puente impiden trasladarles directamente los valores de la arena.
 
 La zona técnica lateral no forma parte de la superficie principal de iluminación.
 

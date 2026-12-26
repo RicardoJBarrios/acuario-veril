@@ -4,7 +4,7 @@
 
 ## Comprobación breve en la roca de los zoas
 
-**Pregunta.** ¿Qué lectura da el mismo punto al pasar de Azul 45 a Azul 55? El mapa ya caracteriza diez zonas. Para esta comparación basta con volver a un punto que puedas identificar junto a los pólipos.
+**Pregunta.** ¿Qué lectura da el mismo punto al pasar de Azul 45 a Azul 55? El mapa recoge diez puntos de Z01 a Z10. Para los zoas se usa [Z01 · La Baja](../proliferacion/zonas/z01-la-baja.md). Para esta comparación basta con volver a un punto que puedas identificar junto a los pólipos.
 
 1. Elige un momento estable de la meseta, por ejemplo a las 14:00. Anota el perfil aplicado y si hay luz de la ventana o del despacho. Conserva el nivel habitual del agua y la circulación.
 2. Mantén fuera del agua la unidad de lectura. Con la varilla, sitúa el sensor sumergible horizontal, mirando hacia arriba, junto a la base y cerca de la altura de los discos. Evita tocar o sombrear los pólipos. Una foto lateral ayuda a repetir la posición.

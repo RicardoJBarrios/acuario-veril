@@ -49,6 +49,9 @@ apoyo y para preparar el agua. La unidad no se ha caracterizado aquí en cuanto
 a ajuste, consumo, precisión, potencia térmica efectiva ni control integrado
 con Home Assistant.
 
+Identificadores asignados por el propietario el 26/12/2026: calentador
+`ver-htg-01`, alimentado por el enchufe `off-act-06`.
+
 ## Fuentes
 
 La transcripción siguiente recoge la información legible de la caja enviada

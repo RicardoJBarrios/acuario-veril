@@ -11,8 +11,8 @@ Estas diferencias proceden de las **lecturas directas** recogidas en el plan. Ca
 | Punto | Arrecife 75 menos Azul 75 en la primera sesión | Arrecife 75 menos Azul 75 al repetir |
 | --- | ---: | ---: |
 | Cima de la roca | +30 | +10 |
-| Roca izquierda trasera | +15 | 0 |
-| Arena central frontal | 0 | +5 |
+| Z02 · El Islote | +15 | 0 |
+| Z08 · La Playa | 0 | +5 |
 
 La tabla del mapa también muestra cifras de referencia multiplicadas por 1,25 y redondeadas. Si restas en la cima 165 − 125 obtienes 40. Para reconstruir la primera diferencia directa hay que volver al [mapa de lecturas originales](../planes-y-procedimientos/maduracion/mapa-de-luz.md#mapa-de-ppfd), donde figuran 130 − 100 = 30.
 

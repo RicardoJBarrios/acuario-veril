@@ -1,6 +1,6 @@
 # Corales LPS
 
-[Comparar grupos](../README.md) · [Plan de ubicación](../../../../../planes-y-procedimientos/maduracion/06_plan-ubicacion-corales.md) · [Signos visibles](../06_salud/README.md)
+[Comparar grupos](../README.md) · [Plan de ubicación](../../../../../planes-y-procedimientos/proliferacion/resumen-zonas.md) · [Signos visibles](../06_salud/README.md)
 
 LPS agrupa corales pétreos de pólipo grande. En una fotografía de una pieza retraída es fácil subestimar su tamaño habitual. Compara el espacio que ocupa el esqueleto, el tejido expandido y el alcance de los tentáculos en distintos momentos.
 

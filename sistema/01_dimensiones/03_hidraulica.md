@@ -84,11 +84,21 @@ En [La Baja](../../planes-y-procedimientos/proliferacion/zonas/z01-la-baja.md#co
 
 El [24 de diciembre](../../operaciones/2026/12.md#dia-24) el propietario estimó un flujo medio a alto en [El Lomo](../../planes-y-procedimientos/proliferacion/zonas/z03-el-lomo.md#corriente), creciente hacia la derecha. Es una apreciación cualitativa por la posición relativa de las bombas.
 
+### Corriente en El Puente
+
+El propietario describe corriente alta en Z04 · El Puente, con influencia de ambas bombas. La zona queda algo a la derecha del centro del display y el retorno apunta ligeramente hacia el frontal. [Observación del 24 de diciembre](../../operaciones/2026/12.md#dia-24) · [Ficha de Z04](../../planes-y-procedimientos/proliferacion/zonas/z04-el-puente.md#corriente).
+
+### Corriente en La Cornisa
+
+El propietario describe corriente media a baja en Z06 · La Cornisa. La repisa está en el mismo plano horizontal que la salida del sump y recibe corriente de la Mantis tras su rebote en el cristal derecho. [Observaciones del 24 de diciembre](../../operaciones/2026/12.md#dia-24).
+
 ## Nivel, retorno y seguridad
 
 ### Alimentación y protección eléctrica del retorno
 
-La toma SONOFF S60ZBTPF `off-act-02`, integrada mediante Zigbee2MQTT, está asociada en Home Assistant a la bomba de retorno Jebao DC-650 desde el 31/10/2026. La toma apareció `ON` y comunicó 9,74 W ese día; esta lectura no mide el caudal. La configuración local vigente del enchufe es:
+El propietario asignó el 26/12/2026 la bomba de retorno Jebao DC-650 (`ver-pmp-01`) al SONOFF S60ZBTPF `off-act-04`. La correspondencia fue comunicada por el propietario; no se ha verificado mediante una lectura en Home Assistant. El registro del 31/10/2026 había asociado la Jebao a `off-act-02` y anotado 9,74 W. Se conserva como observación histórica de esa toma y no se atribuye al `off-act-04`.
+
+La configuración que sigue se leyó en Zigbee2MQTT el 29/09/2026 en `off-act-02`. Ese enchufe está asignado actualmente a la bomba del ATO (`ver-pmp-03`), así que la lectura antigua no acredita la configuración vigente de la toma del retorno (`off-act-04`):
 
 - `inching_control`: `DISABLE`; `inching_mode`: `OFF`.
 - Protección de la toma (`outlet_control_protect`): activada.
@@ -96,9 +106,9 @@ La toma SONOFF S60ZBTPF `off-act-02`, integrada mediante Zigbee2MQTT, está asoc
 - Protección por máximo de corriente: activada, **0,3 A**.
 - Límites mínimos de potencia/corriente y límites de tensión mínimo/máximo: desactivados.
 
-Estos máximos se eligieron a partir del histórico de la bomba anterior en Veril, no son especificaciones del fabricante ni umbrales universalmente seguros: se observaron 6,50 W de potencia mediana, 7,27 W de máximo y 0,05–0,06 A en las muestras positivas de corriente. Tras la sustitución por la DC-650, los límites de 20 W y 0,3 A siguen configurados, pero su adecuación a la nueva bomba no se ha establecido con la lectura aislada de 9,74 W. No se ha probado deliberadamente el disparo de la protección. La protección eléctrica tampoco confirma caudal, nivel, cebado o funcionamiento hidráulico.
+Estos máximos se eligieron a partir del histórico de la bomba anterior en Veril, no son especificaciones del fabricante ni umbrales universalmente seguros: se observaron 6,50 W de potencia mediana, 7,27 W de máximo y 0,05–0,06 A en las muestras positivas de corriente. La asociación documentada en octubre con la DC-650 fue sustituida por la asignación comunicada el 26/12/2026. No consta si los límites se trasladaron o configuraron en `off-act-04`, por lo que su estado actual en la toma del retorno queda sin confirmar. No se ha probado deliberadamente el disparo de la protección. La protección eléctrica tampoco confirma caudal, nivel, cebado o funcionamiento hidráulico.
 
-La configuración fue aplicada y leída de vuelta en Zigbee2MQTT el 29/09/2026; en esa lectura el enchufe aparecía `OFF`, 0 W y 0 A. El registro describe el momento, la telemetría y sus límites: [ajuste de protección del enchufe del retorno](../../operaciones/2026/09.md#dia-29). La correspondencia física de la etiqueta sigue pendiente, según el inventario de `off-act-02`.
+La configuración fue aplicada y leída de vuelta en Zigbee2MQTT el 29/09/2026; en esa lectura `off-act-02` aparecía `OFF`, 0 W y 0 A. El registro describe el momento, la telemetría y sus límites: [ajuste de protección del enchufe](../../operaciones/2026/09.md#dia-29). La correspondencia actual de las seis tomas y los equipos consta en el [inventario de hardware](../../conocimiento/04_hardware/README.md#identificadores-físicos-y-tomas-asignadas).
 
 El display tendrá un margen libre suficiente para admitir el movimiento del agua sin salpicaduras ni desbordamientos. La evaporación se compensará en la cámara de retorno mediante el ATO.
 

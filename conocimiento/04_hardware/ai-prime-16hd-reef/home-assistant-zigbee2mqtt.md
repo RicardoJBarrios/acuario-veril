@@ -6,6 +6,9 @@ Esta propuesta describe la alimentación eléctrica y el control previstos. Para
 
 La AI Prime 16HD Reef se alimentará mediante una unidad independiente del [SONOFF S60ZBTPF](../sonoff-s60zbtpf/sonoff-iplug-s60zbtpf.md), integrada en Home Assistant a través de Zigbee2MQTT.
 
+Identificadores asignados por el propietario el 26/12/2026: luminaria
+`ver-lgt-01`, alimentada por el enchufe `off-act-01`.
+
 El enchufe será una capa externa de alimentación, supervisión y corte. Mobius seguirá controlando la intensidad, el espectro y la programación de la luminaria; el enchufe no sustituirá esas funciones.
 
 ## Recorrido eléctrico

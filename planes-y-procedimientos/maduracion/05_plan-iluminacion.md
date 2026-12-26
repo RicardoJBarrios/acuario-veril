@@ -20,7 +20,7 @@ incorporación se ven pólipos retraídos. El [17 de diciembre](../../operacione
 el propietario comunicó buena apertura y una exposición previa de
 90 µmol·m⁻²·s⁻¹.
 
-En la roca baja izquierda frontal, el [mapa](mapa-de-luz.md#mapa-de-ppfd) recoge lecturas
+En Z01 · La Baja, el [mapa](mapa-de-luz.md#mapa-de-ppfd) recoge lecturas
 directas de 25 con Azul 25 y 70 con Azul 75 y Arrecife 75. Para Arrecife 75,
 el factor orientativo de 1,25 da 87,5, redondeado a **≈90 µmol·m⁻²·s⁻¹**.
 La coincidencia con la cifra de procedencia no permite igualar las dosis
@@ -111,7 +111,7 @@ El estiramiento aislado no obliga a subir la luz y una columna más corta con el
 - **Cuatro bases.** Seguir [Rasta, Fruit Loops, Smurf Blood y la base derecha](../../sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-16.md#identificación-comercial) desde el mismo ángulo. Registrar apertura, extensión y color por separado. Dejar el recuento de nuevos pólipos para comparaciones a más largo plazo.
 - **Circulación.** En las bases centrales, comprobar si los tentáculos se mueven y si hay inclinación constante, detrito o sombras. Conservar durante la comparación el ajuste habitual de la [Mantis y el retorno](../../sistema/01_dimensiones/03_hidraulica.md). Si se modifica el flujo, anotar cuándo.
 - **Agua y maduración.** Aprovechar las [mediciones habituales](../../estado-del-sistema.md#mediciones-fechadas). Revisar máxima térmica, salinidad y tendencia de KH, nitrato y fosfato junto con cambios de agua, alimentación y evolución de algas o biopelículas. Si se estudia el pH, comparar antes del encendido y al final de la meseta en días similares. Una coincidencia con el cambio de luz no identifica la causa.
-- **Nuevos habitantes.** Usar el [mapa de la etapa final](mapa-de-luz.md#exposición-por-zona-con-arrecife-75) para elegir ubicaciones candidatas. Comprobar la exposición del soporte con el perfil realmente aplicado, la corriente y el espacio adulto según el [plan de ubicación](06_plan-ubicacion-corales.md). Si se incorpora una pieza, establecer su propia referencia.
+- **Nuevos habitantes.** Usar el [mapa de la etapa final](mapa-de-luz.md#exposición-por-zona-con-arrecife-75) para elegir ubicaciones candidatas. Comprobar la exposición del soporte con el perfil realmente aplicado, la corriente y el espacio adulto según el [plan de ubicación](../proliferacion/resumen-zonas.md). Si se incorpora una pieza, establecer su propia referencia.
 
 **Mantenimiento.** Al llegar a un horario que funcione, conservarlo durante 2–4 semanas como periodo de seguimiento propuesto. Revisar si la apertura y el color son estables, si aparecen problemas en otras zonas y si la rutina resulta sostenible. El crecimiento aporta información adicional. Mantener el horario que cumpla estos objetivos aunque sea anterior a la etapa 6.
 
@@ -229,7 +229,7 @@ sustituye esa secuencia para los zoas de Veril.
 
 Para el primer LPS se proponía comprobar la estabilidad de KH, salinidad,
 temperatura y nutrientes, revisar el flujo y el espacio disponible y comparar
-la terraza con la arena en el [plan de ubicación](06_plan-ubicacion-corales.md).
+Z06 · La Cornisa con la arena de Z07 · La Cala en el [plan de proliferación](../proliferacion/resumen-zonas.md).
 
 El borrador anterior contemplaba una prueba al 60 % relativo de myAI y referencias iniciales de PPFD de ≈75–90 para zoas y ≈65–90 para GSP si se desconocía la luz de procedencia. Esas cifras eran opciones de trabajo del borrador.
 

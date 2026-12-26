@@ -27,6 +27,22 @@ Para elegir una ficha, empieza por la función que quieres comprobar. El modelo 
 
 Estas fichas reúnen manuales, referencias comerciales y observaciones del proyecto. Consulta la fuente de cada cifra antes de aplicarla a otra variante.
 
+## Identificadores físicos y tomas asignadas
+
+Los códigos `ver-…` identifican el equipo de Veril. Los códigos `off-act-…`
+identifican cada enchufe SONOFF de forma independiente. La correspondencia
+siguiente fue comunicada por el propietario el 26/12/2026; no implica una
+lectura de verificación en Home Assistant.
+
+| Equipo de Veril | Código del equipo | Enchufe SONOFF |
+| --- | --- | --- |
+| AI Prime 16HD Reef | `ver-lgt-01` | `off-act-01` |
+| Bomba del ATO D-D Gen 2 | `ver-pmp-03` | `off-act-02` |
+| Mantis Tourbon 60 | `ver-pmp-02` | `off-act-03` |
+| Bomba de retorno Jebao DC-650 | `ver-pmp-01` | `off-act-04` |
+| Sicce Shark Skimmer 300 | `ver-skm-01` | `off-act-05` |
+| Calentador ICA Temperamatic Pro 100 W | `ver-htg-01` | `off-act-06` |
+
 ## Urna
 
 - [Urna de Veril](urna/README.md): fabricación, display y compartimento técnico

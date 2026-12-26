@@ -1,10 +1,12 @@
 # Seguimiento quincenal y mensual
 
-[Resumen](README.md) · [Zonas](zonas.md) · [Diario de operaciones](../../operaciones/README.md)
+[Inicio](README.md) · [Resumen para el distribuidor](resumen-zonas.md) · [Zonas](zonas.md) · [Diario de operaciones](../../operaciones/README.md)
 
-## Punto de partida del 23 de diciembre de 2026
+La [secuencia de la evaluación del 25 de diciembre](evaluacion-integral.md#secuencia-de-incorporación) es la referencia provisional para las incorporaciones. La validación del proveedor está pendiente. Las revisiones quincenales y mensuales ayudan a decidir cuándo se cumplen las condiciones de cada ficha.
 
-El [grupo del 16 de diciembre](../../sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-16.md) reúne cuatro bases en una roca baja frontal. Los [tres frags del 23](../../sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-23.md) tienen ubicación provisional. Para completar la [distribución en La Baja](zonas/z01-la-baja.md#relieve-y-ocupación), contrastar las bases en las fotos frontal y superior. La posición en el recipiente de aclimatación solo sirve para identificar cada frag.
+## Punto de partida · 23 y 24 de diciembre de 2026
+
+El [grupo del 16 de diciembre](../../sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-16.md) reúne cuatro bases en Z01 · La Baja. Los [tres frags del 23](../../sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-23.md) se incorporaron con ubicación provisional. Sus posiciones observadas el 24 de diciembre figuran en la [distribución de La Baja](zonas/z01-la-baja.md#relieve-y-ocupación). La posición en el recipiente de aclimatación solo sirve para identificar cada frag.
 
 El [*Trochus* y el *Astraea*](../../sistema/03_biologia/04_unidades-incorporadas/README.md#llegada-del-23-de-diciembre-de-2026) ya están en Veril. Para compararlos con Stroll, Ofelia y los demás habitantes interesa anotar dónde se observan, a qué hora y qué hacen.
 
@@ -14,7 +16,7 @@ El [*Trochus* y el *Astraea*](../../sistema/03_biologia/04_unidades-incorporadas
 | --- | --- |
 | Localización | Código, cara, dimensiones útiles, altura, inclinación, fecha y foto desde una posición repetible. |
 | Luz | Perfil, fotoperiodo, sombras, hora, posición y orientación del sensor, PPFD directo en µmol de fotones·m⁻²·s⁻¹. Identificar por separado las estimaciones. |
-| Corriente | Partir de la [circulación comprobada](README.md#circulación-común-a-las-13-zonas). Registrar solo novedades relevantes. La prueba de partículas queda fuera de las revisiones periódicas. |
+| Corriente | Partir de la [circulación comprobada](../../sistema/01_dimensiones/03_hidraulica.md#circulación-comprobada). Registrar solo novedades relevantes. La prueba de partículas queda fuera de las revisiones periódicas. |
 | Corales | Bases presentes, candidatos, alternativas, expansión del tejido y compatibilidad con los vecinos. |
 | Fauna móvil | Identificador del inventario, recorridos, refugios, alimentación y conducta observada. |
 | Espacio disponible | Expansión, sombra, contacto entre colonias, paso de animales y acceso para limpiar o sifonar. |
@@ -22,7 +24,7 @@ El [*Trochus* y el *Astraea*](../../sistema/03_biologia/04_unidades-incorporadas
 | Evolución | Comparación con la foto anterior, crecimiento visible y cambios de ocupación o comportamiento. |
 | Decisión | Mantener, dejar libre, observar de nuevo o valorar un cambio. Anotar motivo y fecha de revisión. |
 
-Para elegir ubicaciones a largo plazo se usa [Arrecife 75 con todos sus canales y el horario de la etapa 6](README.md#luz-para-planificar-las-ubicaciones). Para evaluar la respuesta de los habitantes se registra el perfil realmente aplicado. El perfil comunicado el [22 de diciembre](../../operaciones/2026/12.md#dia-22) es Azul 55. El [mapa de noviembre](../maduracion/mapa-de-luz.md) distingue lecturas directas, estimaciones y perfiles. Las ilustraciones de Arrecife 75 no acreditan el PPFD actual con Azul 55.
+Para elegir ubicaciones a largo plazo se usa [Arrecife 75 con todos sus canales y el horario de la etapa 6](../maduracion/05_plan-iluminacion.md#arrecife-75-como-objetivo-final-propuesto). Para evaluar la respuesta de los habitantes se registra el perfil realmente aplicado. El perfil comunicado el [22 de diciembre](../../operaciones/2026/12.md#dia-22) es Azul 55. El [mapa de noviembre](../maduracion/mapa-de-luz.md) distingue lecturas directas, estimaciones y perfiles. Las ilustraciones de Arrecife 75 no acreditan el PPFD actual con Azul 55.
 
 ## Ritmo de revisión
 

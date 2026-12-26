@@ -2,6 +2,8 @@
 
 La plantilla de cartón reproduce las medidas interiores reales del display de Veril y sirve para probar el hardscape en seco. Las marcas no representan piezas de roca: son límites espaciales y referencias geométricas para evaluar la composición desde arriba y desde las paredes.
 
+Para comparar el ensayo con el [montaje instalado](../README.md#del-montaje-a-las-zonas-actuales), sitúa Z01 · La Baja delante de Z02 · El Islote, a la izquierda. Z04 · El Puente une Z03 · El Lomo con Z05 · El Roque sobre Z13 · El Túnel. Z06 · La Cornisa sobresale hacia el frontal derecho. Los márgenes de la plantilla son referencias de diseño.
+
 ## Leyenda de las marcas
 
 | Marca | Significado | Aplicación |

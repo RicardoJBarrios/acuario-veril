@@ -14,7 +14,7 @@ Comprueba tu identificación en la [tabla de posiciones y nombres](../sistema/03
 
 ## Leer el mapa
 
-La densidad de flujo de fotones fotosintéticos (PPFD) expresa cuántos fotones del intervalo considerado llegan por unidad de superficie y tiempo. Localiza la roca baja izquierda frontal en las vistas [frontal](../multimedia/frontal-par.png) y [superior](../multimedia/superior-par.png). El [mapa de PPFD](../planes-y-procedimientos/maduracion/mapa-de-luz.md#mapa-de-ppfd) conserva cuatro pruebas en ese punto. Compara los perfiles dentro de una misma columna. Todas las cifras de luz de la tabla están en µmol de fotones·m⁻²·s⁻¹.
+La densidad de flujo de fotones fotosintéticos (PPFD) expresa cuántos fotones del intervalo considerado llegan por unidad de superficie y tiempo. Localiza [Z01 · La Baja](../planes-y-procedimientos/proliferacion/zonas/z01-la-baja.md) en las vistas [frontal](../multimedia/frontal-par.svg) y [superior](../multimedia/superior-par.svg). El [mapa de PPFD](../planes-y-procedimientos/maduracion/mapa-de-luz.md#mapa-de-ppfd) conserva cuatro pruebas en ese punto. Compara los perfiles dentro de una misma columna. Todas las cifras de luz de la tabla están en µmol de fotones·m⁻²·s⁻¹.
 
 | Perfil probado | Lectura directa del DanoPlus | Estimación al multiplicar por 1,25 |
 | --- | ---: | ---: |
@@ -29,7 +29,7 @@ El factor 1,25 procede de comparaciones de otras unidades con equipos de referen
 
 ## Reconstruye otro punto del mapa
 
-En la cima de la roca, el perfil Arrecife 75 dio 130 y después 105 al repetir. ¿Cómo se obtuvo la referencia de 145? ¿Qué perderías al conservar solo ese número?
+En la cima de Z05 · El Roque, el perfil Arrecife 75 dio 130 y después 105 al repetir. ¿Cómo se obtuvo la referencia de 145? ¿Qué perderías al conservar solo ese número?
 
 <details>
 <summary>Rehacer el cálculo de la cima</summary>
@@ -76,7 +76,7 @@ mezclaría el cambio de perfil con la fase del día.
 
 [Comparar la apertura de los pólipos](diagnostico.md)
 
-[Comparar la terraza con la roca baja](ubicacion-corales.md)
+[Comparar Z06 · La Cornisa con Z01 · La Baja](ubicacion-corales.md)
 
 [Del mapa a la dosis diaria](dosis-de-luz.md) · [Distinguir apertura y crecimiento](crecimiento-zoas.md)
 

@@ -155,14 +155,13 @@ No hay una variante concreta de tienda en esta ficha. Para Veril la diferencia i
 - Confirmar ausencia de Aiptasia, majano, planarias, nudibranquios y algas invasivas
 - Confirmar cómo se separará físicamente de la roca principal
 - Confirmar acceso real para poda o retirada parcial
-- Confirmar si se usará como pared viva en el escenario unificado o solo como referencia visual
 - Confirmar si se quiere usar como pared viva y no como coral sobre la estructura principal
 
 ## Notas de vídeo
 
 En varias referencias de 20 galones, el GSP aparece como un paño trasero que enmarca la roca y deja libres el frente y las terrazas. Los recorridos de un mismo nano muestran que el efecto funciona mejor como fondo continuo o zona amplia que como pequeños parches dispersos por la roca principal.
 
-Para Veril se mantiene la lectura ya definida: si se usa, será sobre una superficie trasera controlable y físicamente separada de la roca principal. La elección entre cristal, panel o roca vertical aislada queda pendiente de una propuesta constructiva que priorice poda y reversibilidad.
+En Veril, el GSP queda en reserva para [Z11 · El Acantilado](../../../../../planes-y-procedimientos/proliferacion/zonas/z11-el-acantilado.md). La propuesta actual deja el cristal libre con coralina espontánea.
 
 ## Fuentes
 
@@ -170,7 +169,6 @@ Para Veril se mantiene la lectura ya definida: si se usa, será sobre una superf
 - Transcripción adjunta, **Que CORALES son los mas RECOMENDABLES cuando vas a iniciar un REEF**, bloque sobre pólipo estrella
 - Reef Chasers, guía de Green Star Polyps, usada para contrastar crecimiento expansivo y contención
 - Referencias taxonómicas generales de Octocorallia y octocorales incrustantes
-- Documentación interna del escenario unificado como referencia visual de pared viva
 - World Wide Corals, [Big Impact, Small Size: How to Master a 20-Gallon Tank](https://www.youtube.com/watch?v=ZK_tN5gA-KE)
 - DALUA, [The Best 20g Nano Reef Tank In The World / MK Reefs](https://www.youtube.com/shorts/CzLnMQ9El98)
 - DALUA, [Crazy 20g Nano Reef Tank BEST In The World?](https://www.youtube.com/shorts/Obx3lLTm9U0)

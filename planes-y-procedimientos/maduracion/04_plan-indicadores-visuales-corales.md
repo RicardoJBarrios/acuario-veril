@@ -1,10 +1,10 @@
-# Plan de observación biológica de corales
+# Indicadores visuales de los corales
 
 ## Estado y alcance
 
 Para colonias establecidas, comparar cada señal con su patrón habitual. Durante la [aclimatación lumínica](05_plan-iluminacion.md#cuándo-avanzar), observar cómo cambia ese patrón con cada ajuste. El 16 de diciembre se incorporaron [cuatro grupos de zoas](../../sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-16.md). El [ejercicio sobre iluminación](../../aprender/zoas-y-luz.md) muestra qué se puede comparar entre fotografías.
 
-La [propuesta inicial de candidatos](../../sistema/03_biologia/02_candidatos/02_corales-y-analogos.md) consideraba *Zoanthus* y GSP como candidatos, *Xenia* como opción condicional y dejaba *Acropora* y *Montipora* fuera de las opciones iniciales. Este plan no añade corales para utilizarlos como test.
+El [seguimiento de las zonas](../proliferacion/seguimiento.md) indica cuándo comparar imágenes. En [Z01 · La Baja](../proliferacion/zonas/z01-la-baja.md) se siguen las cuatro bases originales y los tres frags incorporados el 23 de diciembre. Se observan los ejemplares presentes sin introducir animales como prueba.
 
 ## Señales y comprobaciones
 

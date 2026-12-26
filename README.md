@@ -10,10 +10,10 @@ Veril es un acuario marino de arrecife mixto con el compartimento técnico integ
 
 | Quiero… | Por dónde empezar |
 | --- | --- |
-| Planificar el crecimiento y la población | [Plan de proliferación](planes-y-procedimientos/proliferacion/README.md) · [Mapa de zonas](planes-y-procedimientos/proliferacion/zonas.svg) |
+| Planificar el crecimiento y la población | [Plan de proliferación](planes-y-procedimientos/proliferacion/README.md) · [Resumen para el distribuidor](planes-y-procedimientos/proliferacion/resumen-zonas.md) · [Mapa de zonas](planes-y-procedimientos/proliferacion/zonas.svg) |
 | Saber cómo está el acuario | [Estado y mediciones fechadas](estado-del-sistema.md) · [Evolución entre cambios de agua](quimica/interpretar-una-serie.md#entre-los-cambios-del-16-y-el-23) · [Habitantes](sistema/03_biologia/04_unidades-incorporadas/README.md) |
 | Seguir la aclimatación de los zoas | [Fotografías por base](sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-16.md#fotografías) · [Mapa de luz](planes-y-procedimientos/maduracion/mapa-de-luz.md) · [Perfiles y horarios](planes-y-procedimientos/maduracion/05_plan-iluminacion.md#progresión-de-azul-45-a-arrecife-75) · [Cuándo avanzar](planes-y-procedimientos/maduracion/05_plan-iluminacion.md#cuándo-avanzar) |
-| Valorar una incorporación | [Revisar la evolución de Veril](aprender/valorar-una-incorporacion.md) · [Candidatos y evaluaciones](sistema/03_biologia/02_candidatos/README.md#resumen-de-candidatos) · [Escenarios](sistema/03_biologia/03_escenarios/README.md) · [Ubicación de corales](planes-y-procedimientos/maduracion/06_plan-ubicacion-corales.md) |
+| Valorar una incorporación | [Revisar la evolución de Veril](aprender/valorar-una-incorporacion.md) · [Candidatos y evaluaciones](sistema/03_biologia/02_candidatos/README.md#resumen-de-candidatos) · [Escenarios](sistema/03_biologia/03_escenarios/README.md) |
 | Preparar una tarea | [Cambio de agua](cambios-de-agua.md#antes-de-retirar-agua) · [Rutinas](planes-y-procedimientos/operacion-recurrente/README.md) |
 | Revisar un equipo | [Mantenimiento preventivo](planes-y-procedimientos/operacion-recurrente/05_mantenimiento-preventivo.md) · [Fichas de equipos](conocimiento/04_hardware/README.md) |
 | Hacer un test o interpretar una lectura | [Química del agua](quimica/README.md) · [Qué anotar](quimica/README.md#cómo-registrar-una-medición) |

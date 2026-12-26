@@ -1,58 +1,67 @@
 # Z08 · La Playa
 
-[← Z07 · La Cala](z07-la-cala.md) · [Todas las zonas](../README.md#fichas-por-zona) · [Z09 · La Ensenada →](z09-la-ensenada.md)
+[← Z07 · La Cala](z07-la-cala.md) · [Índice](../README.md#fichas-por-zona) · [Resumen](../resumen-zonas.md) · [Mapa en planta y alzado](../zonas.svg) · [Z09 · La Ensenada →](z09-la-ensenada.md)
 
-**Primera revisión pendiente.** ¿Qué anchura de playa se quiere conservar despejada frente al túnel?
+**Propuesta.** Mantener abierta la playa, incluidos el centro y el acceso a El Túnel. Se reconsiderará el *Cycloseris* naranja cuando madure la composición.
 
-## Localización y uso
+## Relieve y ocupación
 
-Arena del frente central, entre La Baja y La Cala, hasta la boca del túnel. Incluye la franja libre delante de La Baja.
+Arena frontal central desde La Baja hasta La Cala, con continuidad hacia la entrada de El Túnel. El tramo abierto se estima en **unos 25 × 9 cm**. La franja delantera junto al cristal es más estrecha y el espacio útil depende del diámetro del coral desplegado. [Estimación de zonas](../zonas.md#tamaño-de-las-zonas).
 
-Uso pendiente de decidir. Se valorará también la opción de mantener el espacio libre.
-
-![Z08 · La Playa en el mapa de Veril](../planta.svg)
-
-[Planta](../planta.svg) · [Vista frontal](../frontal.svg) · [Límites y zonas vecinas](../zonas.md)
-
-## Tamaño orientativo
-
-**≈250 × 90 mm** (ancho × fondo). Frente central hasta la boca de Z13.
-
-Se estima el tramo central abierto. La franja más estrecha que continúa por delante de La Baja queda fuera de esta cifra.
-
-[Comparación de zonas y método de estimación](../zonas.md#tamaño-de-las-zonas)
-
-## Luz
-
-**Arrecife 75 · ≈130 µmol de fotones·m⁻²·s⁻¹** en «Arena central frontal» como referencia para elegir ubicaciones.
-
-El [perfil final propuesto](../../maduracion/05_plan-iluminacion.md#canales-de-cada-perfil) combina UV y Violet al 45 %, Royal Blue y Blue al 75 %, Green al 5 %, Deep Red al 3 %, Cool White al 24 % y Moonlight al 0 %.
-
-| [Prueba con Arrecife 75](../../maduracion/mapa-de-luz.md#exposición-por-zona-con-arrecife-75) | Sin factor | Estimación ×1,25 |
-| --- | ---: | ---: |
-| PPFD en el pico (µmol de fotones·m⁻²·s⁻¹) | 105 | ≈130 |
-| Dosis diaria prevista en la etapa 6 (mol de fotones·m⁻²·día⁻¹) | 3,02 | 3,78 |
-
-El PPFD sin factor es la media de las lecturas de 100 y 110. La dosis supone ocho horas equivalentes al pico y se calcula antes de redondear el PPFD.
-
-### Comparación con Azul 55, etapa actual
-
-El punto «Arena central frontal» del [21 de noviembre](../../maduracion/mapa-de-luz.md#mapa-de-ppfd) sirve de referencia para esta zona. Los valores de PPFD se expresan en µmol de fotones·m⁻²·s⁻¹.
-
-| Azul 25 · medido | Azul 75 · medido | Azul 55 · interpolado | Azul 55 · estimación ×1,25 |
-| ---: | ---: | ---: | ---: |
-| 32 | 100 | 72,8 | ≈90 |
-
-El [modelo de luz](../../maduracion/mapa-de-luz.md#modelo-de-ppfd-por-zona) interpola el 60 % del recorrido entre las dos lecturas del DanoPlus. La última columna aplica el factor provisional y redondea al múltiplo de cinco. Falta medir aquí con Azul 55.
-
-## Qué comprobar en la zona
-
-| Aspecto | Primera observación |
+| Sector | Uso y espacio que conservar |
 | --- | --- |
-| Luz y sombras | Comparar el centro abierto con los dos extremos. Es el punto de arena más iluminado del mapa histórico. |
-| Habitantes y recorridos | Anotar cruces entre las islas y la masa principal, así como actividad en el sustrato. |
-| Crecimiento y mantenimiento | Comprobar el recorrido del limpiacristales y el acceso al frente de La Baja. |
+| Centro frente al túnel | Dejar arena abierta para mantener la vista por el arco y el paso. |
+| Extremo visible hacia Z07 | Sitio candidato para un coral plato bajo si queda fuera del alcance de la torch y del Bugatti. |
+| Junto al cristal y a La Baja | Conservar la franja de sifonado y la separación del jardín de zoas. |
+
+### Localización en las tres vistas
+
+[![Mapa de Veril en planta y alzado con Z08 · La Playa resaltada](../vistas/z08-mapa.svg)](../vistas/z08-mapa.svg)
+
+[![Vista frontal de Veril con Z08 · La Playa resaltada](../vistas/z08-frontal.svg)](../vistas/z08-frontal.svg)
+
+[![Vista cenital de Veril con Z08 · La Playa resaltada](../vistas/z08-cenital.svg)](../vistas/z08-cenital.svg)
+
+Los contornos son orientativos.
+
+## Condiciones locales
+
+### Luz
+
+El [mapa de luz](../../maduracion/mapa-de-luz.md#exposición-por-zona-con-arrecife-75) toma la referencia en **Z08 · La Playa**. Es el punto de arena más iluminado. La lectura corresponde al centro abierto, no al extremo lateral propuesto.
+
+| Perfil | PPFD directo o interpolado (µmol·m⁻²·s⁻¹) | PPFD estimado ×1,25 (µmol·m⁻²·s⁻¹) |
+| --- | ---: | ---: |
+| Arrecife 75 · perfil final propuesto | 100 y 110 medidos, media 105 | ≈130 |
+| Azul 55 | 72,8 interpolado | ≈90 |
+
+Con el horario final propuesto, la dosis diaria estimada es de **3,78 mol·m⁻²·día⁻¹** en el punto de referencia.
+
+### Corriente
+
+La [circulación de Veril](../../../sistema/01_dimensiones/03_hidraulica.md#circulación-comprobada) rodea la masa central. En el punto elegido importa ver si la arena se desplaza sobre el tejido y si se mantiene la pieza asentada. La corriente de la repisa Z06 no caracteriza este nivel.
+
+## Valoración biológica
+
+La [evaluación del 25 de diciembre de 2026](../evaluacion-integral.md) puntúa La Playa libre con **10/10**. Los **25 × 9 cm** de arena central aportan superficie para microfauna bentónica y fauna de arena, entrada a El Túnel, circulación entre masas y acceso para retirar acumulaciones puntuales. La franja clara entre zonas de color añade profundidad desde el despacho.
+
+La *Cycloseris* naranja se considera atractiva como opción futura si la composición madura pide una pieza en este plano. Los ≈130 µmol·m⁻²·s⁻¹ se valoran según el ejemplar, el porte adulto y el desplazamiento del disco sobre el sustrato. La evaluación daría prioridad a conservar la arena abierta antes de incorporar el plato.
+
+### Opciones en reserva
+
+Si se introduce una pieza, el disco completo debe poder expandirse con acceso para limpiar. Un coral plano aquí se verá mejor desde el escritorio que en las zonas traseras.
+
+| Opción | [Madurez recomendada](../../../conocimiento/02_biologia/03_cnidarios-sesiles/README.md#madurez-recomendada) o condición | Criterio para Veril |
+| --- | --- | --- |
+| [*Cycloseris* naranja o coral plato pequeño](../../../conocimiento/02_biologia/03_cnidarios-sesiles/01_corales/02_lps/fungia.md) | Consolidado | Primera opción si se quiere coral. Buscar un ejemplar de disco pequeño y porte adulto conocido, aclimatado a una luz parecida a los ≈130 µmol·m⁻²·s⁻¹ de referencia. Dejar arena limpia alrededor y el centro abierto. Algunos corales plato pueden desplazarse sobre el sustrato. [Guía de corales plato](https://tidalgardens.com/articles/coral-care-articles/fungia-coral-care.html) |
+| [*Trachyphyllia geoffroyi*](../../../conocimiento/02_biologia/03_cnidarios-sesiles/01_corales/02_lps/trachyphyllia.md) | Maduro | Preferible en la transición lateral si hay espacio suficiente para todo el tejido inflado y la luz encaja con la de procedencia. Es una alternativa al plato. [Guía de Trachyphyllia](https://tidalgardens.com/articles/coral-care-articles/trachyphyllia-coral-care.html). |
+| [*Lobophyllia*](../../../conocimiento/02_biologia/03_cnidarios-sesiles/01_corales/02_lps/lobophyllia-symphyllia.md) | Maduro | Reserva para un punto menos expuesto donde quepan la colonia adulta y sus tentáculos. Si se retrae, revisar luz y flujo del punto antes de atribuirlo a la iluminación. [Guía de *Lobophyllia*](https://tidalgardens.com/articles/coral-care-articles/lobophyllia-coral-care.html) |
 
 ## Seguimiento
 
-En la [revisión quincenal](../seguimiento.md) se anotarán la fecha, las fotos y los cambios observados. Al cierre mensual se recogerá la decisión sobre el uso de la zona y su motivo.
+| Momento | Qué observar |
+| --- | --- |
+| Antes de elegir | Comparar el diámetro expandido con el fondo útil y el margen real hacia Z06 y Z07. |
+| Tras incorporar | Observar si el disco se desplaza, queda cubierto de arena o invade el paso. |
+
+[Seguimiento común](../seguimiento.md) · [Volver al índice](../README.md#fichas-por-zona)

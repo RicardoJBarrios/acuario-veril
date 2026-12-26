@@ -2,7 +2,7 @@
 
 [Practicar con combinaciones de habitantes](../../../aprender/compatibilidad.md) · [Comparar con las unidades registradas](../04_unidades-incorporadas/README.md)
 
-Este directorio reúne combinaciones posibles de organismos, distribución visual, compatibilidades y secuencias de introducción. Un escenario ayuda a evaluar una composición completa, pero no sustituye los criterios, la revisión del candidato real ni una operación ejecutada.
+Este directorio reúne propuestas de convivencia de fauna móvil. Para los corales y las macroalgas se aplica el [plan de proliferación](../../../planes-y-procedimientos/proliferacion/README.md). Un escenario ayuda a evaluar una composición completa, pero no sustituye los criterios, la revisión del candidato real ni una operación ejecutada.
 
 ## Documentos
 

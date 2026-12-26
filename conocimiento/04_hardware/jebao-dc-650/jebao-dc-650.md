@@ -52,6 +52,9 @@ Medidas comunicadas el **19/10/2026**, recogidas en la [operación del día](../
 
 La DC-650 fue instalada como bomba de retorno el 31/10/2026; el propietario comunicó que comprobó y validó su funcionamiento. El [plan de sustitución del retorno](../../../planes-y-procedimientos/01_sustitucion-bomba-retorno-jebao-dc-650.md) conserva el seguimiento técnico de su caudal y ajuste. La [configuración hidráulica](../../../sistema/01_dimensiones/03_hidraulica.md) documenta su aplicación en Veril. No se han atribuido a esta bomba las mediciones realizadas con la Sicce Micra.
 
+Identificadores asignados por el propietario el 26/12/2026: bomba
+`ver-pmp-01`, alimentada por el enchufe `off-act-04`.
+
 ## Fuentes y estado
 
 - Embalaje y manual físico asociados a la unidad identificada como **JJ-DC650**, fotografías facilitadas por el propietario el **19/10/2026**; transcripción y figuras recortadas en [manual-transcripcion.md](manual-transcripcion.md)

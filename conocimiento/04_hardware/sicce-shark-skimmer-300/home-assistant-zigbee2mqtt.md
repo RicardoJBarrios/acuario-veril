@@ -4,6 +4,9 @@
 
 El Sicce Shark SKIMMER 300 se alimentará mediante una unidad independiente del [SONOFF S60ZBTPF](../sonoff-s60zbtpf/sonoff-iplug-s60zbtpf.md), integrada en Home Assistant a través de Zigbee2MQTT.
 
+Identificadores asignados por el propietario el 26/12/2026: skimmer
+`ver-skm-01`, alimentado por el enchufe `off-act-05`.
+
 El Sonoff permitirá cortar la alimentación, registrar el consumo y aplicar políticas de funcionamiento. No medirá el nivel de agua, la producción de espuma, el caudal, el aire ni el llenado de la copa.
 
 ## Recorrido eléctrico

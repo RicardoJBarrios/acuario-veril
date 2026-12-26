@@ -1,45 +1,49 @@
 # Z13 · El Túnel
 
-[← Z12 · El Muro](z12-el-muro.md) · [Todas las zonas](../README.md#fichas-por-zona) · [Seguimiento](../seguimiento.md)
+[← Z12 · El Muro](z12-el-muro.md) · [Índice](../README.md#fichas-por-zona) · [Resumen](../resumen-zonas.md) · [Mapa en planta y alzado](../zonas.svg)
 
-**Primera revisión pendiente.** ¿Qué cambia entre las dos bocas y el interior del paso?
+**Decisión del propietario.** Conservar despejados el interior y las dos bocas de El Túnel para el paso y el refugio de la fauna.
 
-## Localización y uso
+## Relieve y ocupación
 
-Paso bajo El Puente, desde la boca frontal hasta la salida trasera. Incluye techo, caras interiores de los apoyos y fondo del paso.
+Paso bajo El Puente desde la boca frontal hasta la salida trasera. Incluye la cara inferior de la [roca 09](../../../sistema/02_hardscape/rocas/README.md#roca-09), las caras interiores de los apoyos y el fondo de arena. La boca frontal se estima en **unos 80 × 50 mm** (ancho × alto). La sección mínima interior y la longitud siguen pendientes. [Límites y medidas orientativas](../zonas.md#tamaño-de-las-zonas).
 
-Uso pendiente de decidir. Se valorará también la opción de mantener el espacio libre.
-
-![Z13 · El Túnel en el mapa de Veril](../frontal.svg)
-
-[Planta](../planta.svg) · [Vista frontal](../frontal.svg) · [Límites y zonas vecinas](../zonas.md)
-
-## Tamaño orientativo
-
-**≈80 × 50 mm** (ancho × alto). Cara inferior de la 09 entre los apoyos.
-
-Ancho y alto de la boca frontal. La arena y los salientes interiores pueden reducir el paso. Falta medir la sección más estrecha y la longitud hasta la salida trasera.
-
-Referencias del montaje según las fotos del 5 de septiembre. Las dimensiones corresponden a cada pieza suelta (largo × ancho × alto).
-
-- [Roca 09](../../../sistema/02_hardscape/rocas/README.md#roca-09) · ≈230 × 130 × 70 mm
-
-[Comparación de zonas y método de estimación](../zonas.md#tamaño-de-las-zonas)
-
-## Luz
-
-**Arrecife 75** es el [perfil final propuesto](../../maduracion/05_plan-iluminacion.md#canales-de-cada-perfil) para elegir ubicaciones. Sus máximos son UV y Violet al 45 %, Royal Blue y Blue al 75 %, Green al 5 %, Deep Red al 3 %, Cool White al 24 % y Moonlight al 0 %.
-
-**PPFD y dosis diaria pendientes de medición y cálculo.** El [mapa del 21 de noviembre](../../maduracion/mapa-de-luz.md#mapa-de-ppfd) carece de una lectura propia para esta zona. La lectura de El Puente corresponde a la cara superior de la losa.
-
-## Qué comprobar en la zona
-
-| Aspecto | Primera observación |
+| Sector | Uso y espacio que conservar |
 | --- | --- |
-| Luz y sombras | Medir por separado la entrada, el centro y la salida. Indicar si el sensor mira hacia arriba o hacia el techo. |
-| Habitantes y recorridos | Distinguir tránsito y refugio mediante observaciones durante la luz y después del apagado. |
-| Crecimiento y mantenimiento | Medir altura y anchura libres en la sección más estrecha. |
+| Interior y techo | Conservar libres para el paso y el uso de refugio. |
+| Boca frontal | Conservar despejada toda la sección y su acceso desde el frente. |
+| Salida trasera | Mantener libre la conexión con el corredor de Z10. |
+
+### Localización en las tres vistas
+
+[![Mapa de Veril en planta y alzado con Z13 · El Túnel resaltada](../vistas/z13-mapa.svg)](../vistas/z13-mapa.svg)
+
+[![Vista frontal de Veril con Z13 · El Túnel resaltada](../vistas/z13-frontal.svg)](../vistas/z13-frontal.svg)
+
+[![Vista cenital de Veril con Z13 · El Túnel resaltada](../vistas/z13-cenital.svg)](../vistas/z13-cenital.svg)
+
+Los contornos son orientativos. En planta, la línea discontinua indica el recorrido bajo la losa. En alzado se distingue la boca del túnel.
+
+## Condiciones locales
+
+### Luz
+
+El [mapa de luz](../../maduracion/mapa-de-luz.md#exposición-por-zona-con-arrecife-75) no tiene una lectura de Z13. El valor de El Puente corresponde a la cara superior de la losa. La penumbra del interior mantiene visible la forma del arco.
+
+### Corriente
+
+El [recorrido general](../../../sistema/01_dimensiones/03_hidraulica.md#circulación-comprobada) consta en hidráulica. No hay un valor de corriente propia dentro del paso. El objetivo es preservar la abertura y su función actual.
+
+## Valoración biológica
+
+La boca oscura crea contraste entre las dos masas de roca.
+
+La [evaluación del 25 de diciembre de 2026](../evaluacion-integral.md) puntúa El Túnel con **10/10** y cita su boca frontal de **8 × 5 cm** como referencia. Mantendría despejados interior y bocas para conservar la circulación, la penumbra, el refugio, los microhábitats de sombra y la profundidad visual del alzado. Se admite la colonización espontánea por esponjas y otros filtradores compatibles mientras el paso siga abierto.
 
 ## Seguimiento
 
-En la [revisión quincenal](../seguimiento.md) se anotarán la fecha, las fotos y los cambios observados. Al cierre mensual se recogerá la decisión sobre el uso de la zona y su motivo.
+| Momento | Qué observar |
+| --- | --- |
+| Durante el seguimiento | Observar desde el frente el acceso y el uso que hace la fauna del hueco. |
+
+[Seguimiento común](../seguimiento.md) · [Volver al índice](../README.md#fichas-por-zona)

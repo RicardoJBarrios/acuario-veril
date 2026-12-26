@@ -25,4 +25,4 @@
 
 Localiza primero la base. Después estima el espacio que ocuparía el tejido desplegado, el alcance de los tentáculos y la dirección de crecimiento. Repite la comprobación desde el punto de vista del vecino. Una placa que crece sobre otra colonia puede quitarle luz incluso sin tocarla.
 
-En Veril puedes [comparar dos zonas con luz parecida](../../../../aprender/ubicacion-corales.md) y consultar el [plan de ubicación](../../../../planes-y-procedimientos/maduracion/06_plan-ubicacion-corales.md). Si lo que ha cambiado es el aspecto de una pieza, distingue [signos visibles](06_salud/README.md) de [organismos asociados](05_plagas/README.md).
+En Veril puedes [comparar dos zonas con luz parecida](../../../../aprender/ubicacion-corales.md) y consultar el [plan de ubicación](../../../../planes-y-procedimientos/proliferacion/resumen-zonas.md). Si lo que ha cambiado es el aspecto de una pieza, distingue [signos visibles](06_salud/README.md) de [organismos asociados](05_plagas/README.md).

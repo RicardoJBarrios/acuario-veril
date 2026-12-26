@@ -112,7 +112,7 @@ En Veril es una alternativa temprana a *Astraea* o *Tectus* cuando exista biofil
 - **Estado**: Condicional
 - **Motivo**: Requiere diseñar arena y roca para la madriguera y, si procede, elegir un gobio simbionte compatible
 
-En Veril solo tendría sentido si se decide explícitamente crear una escena gobio-gamba. No la sumaría a una selección centrada en pared de GSP, LPS bajos y arena frontal limpia.
+En Veril solo tendría sentido si se decide explícitamente crear una escena gobio-gamba. Habría que preservar el acceso a Z07 · La Cala y el paso por Z08 · La Playa.
 
 <a id="invertebrados--equinodermos--asterina-canaria"></a>
 ## Asterina canaria

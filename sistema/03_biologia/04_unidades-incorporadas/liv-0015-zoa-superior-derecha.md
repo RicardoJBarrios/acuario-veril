@@ -1,23 +1,33 @@
 # liv-0015 — Zoa de la base superior derecha
 
-[Grupo del 23 de diciembre](zoas-2026-12-23.md) · [Llegada del 23 de diciembre](README.md#llegada-del-23-de-diciembre-de-2026) · [Diario](../../../operaciones/2026/12.md#dia-23)
-
 | Campo | Valor |
 | --- | --- |
 | Identificador | `liv-0015` |
-| Tipo de unidad | Frag de zoas en base circular |
-| Identificación provisional | [*Zoanthus* sp.](../../../conocimiento/02_biologia/03_cnidarios-sesiles/02_analogos-coraliformes/zoanthus.md) |
-| Incorporación a Veril | 23/12/2026, con ubicación provisional |
-| Posición en la fotografía de llegada | Arriba a la derecha |
-| Nombre comercial | Pendiente de identificación |
-| Recuento de pólipos | Pendiente de observación con los pólipos abiertos |
+| Zona | [Z01 · La Baja](../../../planes-y-procedimientos/proliferacion/zonas/z01-la-baja.md#relieve-y-ocupación) |
+| Tipo de unidad | Frag |
+| Identificación | *Zoanthus* sp. |
+| Nombre comercial | **ZOI** (identificado por el propietario) |
 
-## Cómo reconocer la base
-
-Es la base de mayor diámetro aparente. Un relieve alargado cruza el centro en diagonal. Se distinguen dos zonas de tejido claro a ambos lados del relieve.
-
-![Frag de referencia, arriba a la derecha en el recipiente de aclimatación](../../../multimedia/2026-12-23-aclimatacion/zoas.jpg)
+[Referencia de posición del 24 de diciembre](../../../multimedia/2026-12-24-zoas-z01/vista-editada-zoi-azul.png) · [Procedencia y recuento del grupo](zoas-2026-12-23.md#ubicación-actual-en-veril) · [Identificación por base](zoas-2026-12-23.md#identificación-por-base)
 
 ## Descripción del pólipo
 
-Queda pendiente describir el centro del disco oral, los anillos y la falda bajo la iluminación de Veril.
+| Zona del pólipo | Color observado por el propietario |
+| --- | --- |
+| Boca | Amarilla |
+| Centro del disco oral | De azul oscuro a azul brillante |
+| Tentáculos del borde del disco oral (falda) | Amarillos |
+
+## Fotografías de Veril
+
+[![Detalle de la base en la vista cenital de La Baja](../../../multimedia/2026-12-24-zoas-z01/detalles-vista-editada/liv-0015-zoi.png)](../../../multimedia/2026-12-24-zoas-z01/detalles-vista-editada/liv-0015-zoi.png)
+
+*Recorte directo de la vista cenital de referencia del 24 de diciembre de 2026.* [Primer plano de la segunda serie](../../../multimedia/2026-12-24-zoas-z01/segunda-serie/liv-0015-zoi-15000k.jpg).
+
+![Frag de referencia, arriba a la derecha en el recipiente de aclimatación](../../../multimedia/2026-12-23-aclimatacion/zoas.jpg)
+
+## Referencia comercial
+
+El propietario identifica este frag como **ZOI**.
+
+[ZOI en Tidal Gardens](https://tidalgardens.com/stock-zoi-zoanthids.html)

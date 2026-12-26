@@ -4,7 +4,7 @@
 
 [Candidato](#cnidarios-sesiles--corales--lps--acanthastrea) · [Condicional](#cnidarios-sesiles--corales--lps--physogyra) · [No inicial](#cnidarios-sesiles--corales--sps--anacropora) · [No propuesto](#cnidarios-sesiles--corales--nps--tubastraea) · [Zoas incorporados](../04_unidades-incorporadas/zoas-2026-12-16.md)
 
-Antes de elegir un ejemplar, consulta el motivo de la evaluación y la comprobación específica de su ficha. La decisión se contrasta con **Elite Reef Kanarias**. El estado indica la decisión para Veril. La [madurez recomendada](../../../conocimiento/02_biologia/03_cnidarios-sesiles/README.md#madurez-recomendada) indica desde qué etapa se puede valorar el organismo, incluso si su incorporación se ha descartado por otros motivos.
+Antes de elegir un ejemplar, consulta el motivo de la evaluación y la comprobación específica de su ficha. La decisión se contrasta con **Elite Reef Kanarias**. El estado expresa la idoneidad general para Veril. La [selección por zonas](../../../planes-y-procedimientos/proliferacion/resumen-zonas.md) distingue los ejemplares propuestos de los que quedan en reserva. La [madurez recomendada](../../../conocimiento/02_biologia/03_cnidarios-sesiles/README.md#madurez-recomendada) indica desde qué etapa se puede valorar el organismo, incluso si su incorporación se ha descartado por otros motivos.
 
 <a id="cnidarios-sesiles--corales--lps--acanthastrea"></a>
 ## Acanthastrea / Micromussa
@@ -103,7 +103,7 @@ Es un LPS útil para nanos por movimiento, resistencia relativa y lectura visual
 
 - **Estado**: Candidato
 - **Madurez recomendada** · Inicio estable
-- **Motivo**: Puede servir para la pared viva del escenario unificado, pero solo si se diseña como superficie controlada y separada de la roca principal
+- **Motivo**: En reserva para [Z11 · El Acantilado](../../../planes-y-procedimientos/proliferacion/zonas/z11-el-acantilado.md), que se prevé dejar libre. Solo se estudiaría una parcela aislada y accesible
 
 En Veril no lo trataría como un coral de relleno. Si se usa, tendría sentido como GSP sobre el cristal trasero, un panel controlable o un soporte vertical independiente. Una roca porosa pegada al cristal mantiene una lectura más mineral, pero retiene tejido en sus irregularidades y dificulta retirar completamente la colonia.
 

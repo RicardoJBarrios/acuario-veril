@@ -35,7 +35,7 @@ Cada mes reúne las actuaciones y observaciones por día. El selector de fechas 
 ## Cómo leer los datos
 
 - Las actuaciones, observaciones y lecturas proceden del relato del propietario salvo indicación de otra fuente. Las horas son de Canarias salvo mención expresa de UTC.
-- **HA** indica telemetría de Home Assistant. La sonda de agua es off-sns-05 y la toma del retorno es off-act-02. La hora de consulta puede ser posterior a la última actualización.
+- **HA** indica telemetría de Home Assistant. La sonda de agua es `off-sns-05` y la toma asignada actualmente al retorno es `off-act-04`, según la correspondencia comunicada por el propietario el 26/12/2026. La hora de consulta puede ser posterior a la última actualización.
 - **≈** indica aproximación. Un intervalo conserva los límites comunicados. Una raya en una tabla indica que esa casilla carece de dato. Cuando la observación omite la unidad, se indica la escala de referencia por separado.
 - La posición final del émbolo y el resultado del test ocupan campos distintos. El [Hanna HI736](../quimica/fosfato/README.md) mide fósforo en ppb. El fosfato en ppm se calcula aparte.
 - Una compra, una instalación y una comprobación pueden tener fechas diferentes. Las observaciones de cada fecha conservan el conocimiento de ese momento. Para consultar las identificaciones y recuentos revisados, abre el [inventario de habitantes](../sistema/03_biologia/04_unidades-incorporadas/README.md).

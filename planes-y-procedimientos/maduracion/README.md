@@ -41,7 +41,7 @@ El [perfil Azul 45](../../sistema/01_dimensiones/04_iluminacion.md#progresión-d
 El perfil Azul 25 se activó el **20 de noviembre de
 2026**, con horario de **12:00–17:00** y rampas de 30 minutos.
 
-El **21 de noviembre** se midieron diez zonas con el DanoPlus: el perfil Azul 75
+El **21 de noviembre** se midieron diez puntos de las actuales Z01–Z10 con el DanoPlus: el perfil Azul 75
 dio **40–100 de PPFD directo** y **50–125 como referencia ×1,25**. El perfil
 Arrecife 75, propuesto como objetivo final pero todavía no identificado como perfil
 activo, mantiene UV/Violet al 45 %, Royal Blue/Blue al 75 %, añade Green al
@@ -56,7 +56,7 @@ están en el [mapa de luz](mapa-de-luz.md).
 - [Iluminación por etapas](05_plan-iluminacion.md). Espectro, dosis diaria, horarios y criterios para avanzar.
 - [Mapa de luz](mapa-de-luz.md). Lecturas, imágenes e interpolaciones por zona.
 - [Medir la luz](../operacion-recurrente/06_medicion-de-luz.md). Comprobación breve con el DP-414 y registro de resultados.
-- [Ubicación de corales](06_plan-ubicacion-corales.md): opciones principales y alternativas por zona, condicionadas al PPFD y la corriente en cada soporte.
+- [Ubicación de corales](../proliferacion/resumen-zonas.md): selección provisional para las trece zonas y cuestiones para el distribuidor.
 
 - [Plan de maduración](01_plan.md): entrada en la fase, seguimiento y condiciones para avanzar.
 - [Equipo de limpieza](02_plan-equipo-limpieza.md): secuencia por recurso, capacidad de consumo, recepción y alimentación posterior.

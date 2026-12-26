@@ -24,6 +24,8 @@ Las vistas inferior y lateral A de la roca 01 presentan una zona incompleta que 
 
 ## Resumen
 
+La última columna recoge usos considerados antes del montaje. Consulta la [correspondencia con las zonas instaladas](../README.md#del-montaje-a-las-zonas-actuales) para identificar cada pieza en la urna. El propietario ha advertido que las medidas de la roca 06 son incorrectas. Su huella en Z01 está pendiente de revisión.
+
 | Pieza | Referencia | Envolvente aproximada | Volumen aparente de trabajo | Rasgo principal | Función candidata |
 | --- | --- | ---: | ---: | --- | --- |
 | Roca 01 | <img src="roca-01-vista-superior.jpg" alt="Roca 01, vista superior" width="100"> | 160 × 130 × 100 mm | 0,9–1,4 L | Masa irregular con un pico lateral | Base o transición elevada |
@@ -31,7 +33,7 @@ Las vistas inferior y lateral A de la roca 01 presentan una zona incompleta que 
 | Roca 03 | <img src="roca-03-vista-superior.jpg" alt="Roca 03, vista superior" width="100"> | 220 × 150 × 70 mm | 1,2–1,8 L | Placa ancha y relativamente plana | Terraza o techo |
 | Roca 04 | <img src="roca-04-vista-superior.jpg" alt="Roca 04, vista superior" width="100"> | 140 × 160 × 100 mm | 0,9–1,4 L | Pieza triangular con relieve | Base secundaria o volumen de transición |
 | Roca 05 | <img src="roca-05-vista-superior.jpg" alt="Roca 05, vista superior" width="100"> | 210 × 160 × 90 mm | 1,4–2,1 L | Losa ancha con superficies utilizables | Plataforma y separación |
-| Roca 06 | <img src="roca-06-vista-superior.jpg" alt="Roca 06, vista superior" width="100"> | 220 × 180 × 110 mm | 2,0–3,0 L | Masa grande y voluminosa | Base de la masa principal |
+| Roca 06 | <img src="roca-06-vista-superior.jpg" alt="Roca 06, vista superior" width="100"> | En revisión | En revisión | Masa grande y voluminosa | Base de la masa principal |
 | Roca 07 | <img src="roca-07-vista-superior.jpg" alt="Roca 07, vista superior" width="100"> | 220 × 160 × 80 mm | 1,4–2,1 L | Bloque ancho, plano y bajo | Base o terraza baja |
 | Roca 08 | <img src="roca-08-vista-superior.jpg" alt="Roca 08, vista superior" width="100"> | 240 × 180 × 120 mm | 2,4–3,6 L | Gran masa irregular con relieve | Masa principal o fragmentación |
 | Roca 09 | <img src="roca-09-vista-superior.jpg" alt="Roca 09, vista superior" width="100"> | 230 × 130 × 70 mm | 1,1–1,7 L | Placa alargada y estratificada | Puente, terraza o plataforma |
@@ -94,6 +96,8 @@ Es la pieza más pequeña del inventario. Tiene una forma compacta, con saliente
 
 ### Roca 03
 
+Base atribuida a Z05 · El Roque, junto a Z06 · La Cornisa. [Referencia fotográfica del montaje](../../../operaciones/2026/09.md#dia-05).
+
 [Superior](roca-03-vista-superior.jpg) · [Inferior](roca-03-vista-inferior.jpg) · [Lateral A](roca-03-vista-lateral-a.jpg) · [Lateral B](roca-03-vista-lateral-b.jpg)
 
 Pieza ancha y relativamente plana, con una silueta alargada y una cara superior aprovechable. Es una de las mejores candidatas para formar una terraza o un techo sobre apoyos separados.
@@ -106,6 +110,8 @@ Pieza ancha y relativamente plana, con una silueta alargada y una cara superior 
 - Riesgo: Si se apoya completamente sobre el fondo puede cerrar la circulación; conviene sostenerla sobre apoyos estables
 
 ### Roca 04
+
+La identificación de esta pieza en una terraza queda pendiente de contraste con Z06 · La Cornisa. [Referencia fotográfica del montaje](../../../operaciones/2026/09.md#dia-05).
 
 [Superior](roca-04-vista-superior.jpg) · [Inferior](roca-04-vista-inferior.jpg) · [Lateral A](roca-04-vista-lateral-a.jpg) · [Lateral B](roca-04-vista-lateral-b.jpg)
 
@@ -139,8 +145,7 @@ El propietario confirmó el 23 de diciembre de 2026 que esta pieza forma la isla
 
 Masa grande, ancha y voluminosa, con una forma compacta y múltiples relieves. Tiene capacidad para constituir una base importante de la composición principal, pero también puede consumir rápidamente espacio y volumen útil.
 
-- Envolvente aproximada: **220 × 180 × 110 mm**
-- Volumen aparente estimado: **2,0–3,0 L**
+- Datos iniciales en revisión por indicación del propietario. La envolvente de 220 × 180 × 110 mm y el volumen estimado de 2,0–3,0 L quedan excluidos del cálculo de espacio disponible en Z01.
 - Base: Amplia, aunque debe comprobarse la continuidad del apoyo
 - Superficie útil: Elevada y diversa
 - Uso preferente: Base de la masa central o pieza principal de una estructura
@@ -163,6 +168,8 @@ Bloque ancho y relativamente plano, de altura moderada. Tiene una silueta adecua
 
 ### Roca 08
 
+Cima atribuida a Z05 · El Roque. [Referencia fotográfica del montaje](../../../operaciones/2026/09.md#dia-05).
+
 [Superior](roca-08-vista-superior.jpg) · [Inferior](roca-08-vista-inferior.jpg) · [Lateral A](roca-08-vista-lateral-a.jpg) · [Lateral B](roca-08-vista-lateral-b.jpg)
 
 Una de las piezas de mayor tamaño. Su forma es irregular, con una gran superficie y relieves que pueden crear volumen, pero también con riesgo de convertirse en una masa demasiado compacta para el display.
@@ -175,6 +182,8 @@ Una de las piezas de mayor tamaño. Su forma es irregular, con una gran superfic
 - Riesgo: Puede reducir demasiado la playa, el corredor o el espacio negativo si se utiliza completa
 
 ### Roca 09
+
+Losa atribuida a Z04 · El Puente. Su cara inferior forma el techo de Z13 · El Túnel. [Referencia fotográfica del montaje](../../../operaciones/2026/09.md#dia-05).
 
 [Superior](roca-09-vista-superior.jpg) · [Inferior](roca-09-vista-inferior.jpg) · [Lateral A](roca-09-vista-lateral-a.jpg) · [Lateral B](roca-09-vista-lateral-b.jpg)
 
