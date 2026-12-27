@@ -1,0 +1,5 @@
+# No incorporar el submódulo privado ni la configuración local de asistentes.
+privado/
+.agents/
+.codex/
+graphify-out/

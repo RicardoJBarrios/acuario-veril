@@ -37,6 +37,12 @@ Loops. En las [fotos del 22 a las 09:49](../../multimedia/README.md#zoas-antes-d
 antes del encendido, los cuatro pólipos de Fruit Loops ya muestran los discos
 abiertos y las columnas alargadas. Rasta presenta menor apertura en esa toma.
 
+El propietario confirmó el 27 de diciembre que el horario actual de Azul 55
+está configurado de **09:00 a 17:00**, con rampas de **1 h**. La etapa 3 de la
+tabla siguiente conserva el horario propuesto anteriormente, de **10:00 a
+18:00** con rampas de **1 h 20 min**; la fecha de aplicación del horario actual
+no consta, así que las fechas de avance son referencias de planificación.
+
 Para comparar **Azul 45 y Azul 55**, el plan mantiene el mismo horario.
 Así se puede observar cómo cambia la extensión durante la meseta al aumentar
 la intensidad. El estiramiento por sí solo no demuestra falta de luz. El fotoperiodo de procedencia es desconocido.

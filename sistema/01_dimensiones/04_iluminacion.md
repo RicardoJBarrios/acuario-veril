@@ -112,7 +112,9 @@ Moonlight después de la captura y el canal queda al **0 %**.
 
 El [cambio a Azul 55](../../operaciones/2026/12.md#azul-55) del 22 de diciembre a las 10:23 corresponde a la etapa 2.
 
-La [progresión de seis etapas](../../planes-y-procedimientos/maduracion/05_plan-iluminacion.md#progresión-de-azul-45-a-arrecife-75)
+El propietario confirmó el 27 de diciembre que el ciclo actual de Azul 55 está configurado de **09:00 a 17:00**, con rampas de **1 h**. La meseta prevista es de **10:00 a 16:00**; no consta cuándo se aplicó este horario.
+
+La [progresión propuesta de seis etapas](../../planes-y-procedimientos/maduracion/05_plan-iluminacion.md#progresión-de-azul-45-a-arrecife-75)
 mantiene **6 h** al pasar de Azul 45 a Azul 55. Después amplía la jornada
 a **8 h** con Azul 55, de 10:00 a 18:00 con rampas de 1 h 20 min. Azul 65 y Arrecife 75 conservan ese horario en las etapas 4 y 5.
 El objetivo final es Arrecife 75 durante **10 h**, de **09:00 a 19:00**,
