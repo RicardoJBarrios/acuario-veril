@@ -30,7 +30,7 @@ vistosidad. Las cantidades orientan el conjunto previsto, no una cuota por litro
 
 | Organismo de referencia | Cantidad prevista | Papel en Veril |
 | --- | --- | --- |
-| *Lysmata amboinensis* | 1 | Gamba protagonista, consumo de comida accesible y posible limpieza de peces |
+| *Lysmata amboinensis* o *L. debelius* | 1 en total | Gamba protagonista, consumo de comida accesible y posible limpieza de peces |
 | *Trochus* y *Astraea* | 1 de cada, ya incorporados el 23/12/2026 | Pastoreo principal de película de algas en roca y cristal |
 | *Cerithium* | 3 | Complemento en arena, roca baja y biofilm, con actividad superficial |
 | *Nassarius vibex* —nombre aceptado *Phrontis vibex*— | 1–2 | Restos de comida animal y enterramiento en arena; no control de algas |
@@ -53,9 +53,9 @@ La [ficha de fauna](../proliferacion/fauna.md) detalla las necesidades de cada e
 1. **Microfauna:** evaluar primero el establecimiento de *Tisbe* en superficies y refugios, antes de una depredación relevante, conforme al [módulo de microfauna](03_plan-microfauna.md).
 2. **Pastadores ya incorporados.** El *Trochus* y el *Astraea* ocupan las dos plazas de pastoreo previstas. Valorar el biofilm que queda en la roca baja y la arena antes de ampliar el equipo.
 3. **Cerithium.** Incorporar uno en enero si queda alimento en la arena y la roca baja tras el pastoreo de los dos caracoles.
-4. **Lysmata.** Valorar en la primera quincena de abril, al menos cuatro semanas después de la pareja de payasos, con refugio de muda y ración propia.
-5. **Nassarius.** Valorar en la segunda quincena de abril si llega alimento animal a la arena o se puede ofrecer una ración dirigida.
-6. **Clibanarius.** Valorar en la primera quincena de junio si hay conchas de recambio, comida suficiente y bases bien fijadas.
+4. **Lysmata.** Valorar en abril, al menos cuatro semanas después de la pareja de payasos, con refugio de muda y ración propia.
+5. **Nassarius.** Valorar en abril después de la gamba si llega alimento animal a la arena o se puede ofrecer una ración dirigida.
+6. **Clibanarius.** Valorar en junio si hay conchas de recambio, comida suficiente y bases bien fijadas.
 
 *Stomatella* se conserva si aparece e identifica adecuadamente. Cada entrada
 se observa antes de la siguiente, sin introducir todo el conjunto de golpe.

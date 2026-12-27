@@ -14,7 +14,7 @@ Las imágenes de [organismos](organismos/) ilustran las [fichas de biología](..
 
 Esquemas vectoriales del 23 de diciembre de 2026 para el [plan de proliferación](../planes-y-procedimientos/proliferacion/README.md). La numeración identifica las trece zonas. Los contornos son orientativos. Para consultar las lecturas de luz, abre el [mapa de PPFD](../planes-y-procedimientos/maduracion/mapa-de-luz.md#mapa-de-ppfd).
 
-[Veril maduro · vista frontal](../planes-y-procedimientos/proliferacion/veril-maduro-frontal.png) · Render de referencia del plan de corales. Incluye la Duncan y el martillo si se confirman las condiciones de sus emplazamientos. El render sitúa una *Stylophora* ramificada en la minirrepisa frontal de Z04, sobre Z03. Sigue en reserva para Veril maduro.
+[Veril maduro · vista frontal con fauna](../planes-y-procedimientos/proliferacion/veril-maduro-frontal-con-fauna.png) · Referencia visual del [plan mensual de 2027](../planes-y-procedimientos/proliferacion/resumen.md). Incluye los peces y el equipo de limpieza previstos, con *Lysmata amboinensis* como opción ilustrada. [Render original de los corales](../planes-y-procedimientos/proliferacion/veril-maduro-frontal.png).
 
 ## Vista cenital de los zoas de La Baja
 

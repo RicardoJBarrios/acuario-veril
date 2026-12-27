@@ -1,6 +1,6 @@
 # Fauna de Veril · Peces y equipo de limpieza
 
-[Inicio](README.md) · [Resumen quincenal](resumen.md) · [Seguimiento](seguimiento.md) · [Habitantes registrados](../../sistema/03_biologia/04_unidades-incorporadas/README.md)
+[Inicio](README.md) · [Resumen mensual](resumen.md) · [Seguimiento](seguimiento.md) · [Habitantes registrados](../../sistema/03_biologia/04_unidades-incorporadas/README.md)
 
 **Propuesta del 27 de diciembre de 2026, pendiente de validar con el distribuidor.** Se estudia mantener un *Ecsenius stigmatura* y dos *Amphiprion ocellaris* de cría, un Snowflake S y un Frostbite S. La primera decisión es si habrá espacio para los tres adultos. Veril tiene 75 L nominales de sistema y 60 L de exposición, con una planta de 59,4 × 30,8 cm.
 
@@ -12,14 +12,12 @@ Las fechas indican cuándo valorar la entrada en Veril. La disponibilidad del pr
 | --- | --- | --- | --- |
 | 20 nov 2026 · realizado | *Tisbe* y *Tigriopus* | Se inocularon antes de introducir peces. Las grietas ofrecen refugio a la microfauna. | Queda por confirmar si se ha establecido una población reproductora. |
 | 23 dic 2026 · realizado | 1 *Trochus* tricolor y 1 *Astraea* | Cubren las dos plazas previstas para pastadores de roca y cristal. | Valorar el alimento que queda antes de ampliar el grupo. |
-| Enero 2027 · segunda quincena | 1 *Cerithium litteratum* | Tras observar el efecto de la progresión de luz, empezar por un solo ejemplar en la arena y la roca baja. | Si coincide con un cambio importante de perfil o apenas queda película aprovechable. |
-| Febrero · primera quincena | 1 *Ecsenius stigmatura* | Darle tiempo a elegir refugio y aprender dónde recibe comida antes de que los payasos ocupen una zona. | Si falta pasto, rechaza el preparado vegetal o sigue pendiente la decisión sobre los tres adultos. |
-| Febrero · segunda quincena | Observación | Comprobar que el blénido sale, come, mantiene su condición corporal y vuelve a su refugio. | Mantener esta fase si aún se ajustan las raciones o empeora la química. |
-| Marzo · primera quincena | 1 Snowflake S y 1 Frostbite S juntos | Tras cuatro semanas estables con el blénido, introducir ambos juveniles a la vez para evitar la ventaja territorial de uno sobre el otro. | Si hay persecución persistente en origen, alguno no come o el blénido carece de una ruta de retirada. |
-| Marzo · segunda quincena | Observación | Revisar el reparto de alimento entre los tres, el territorio de la pareja y la respuesta del agua a la nueva ración. | Esperar cuatro semanas completas desde la entrada de la pareja. |
-| Abril · primera quincena | 1 *Lysmata amboinensis* | Con una rutina de alimentación conocida, reservarle una porción y localizar un refugio de muda antes de incorporar LPS. | Si todavía cuesta alimentar a todos los peces o falta un refugio protegido. |
-| Abril · segunda quincena | 1 *Nassarius vibex* (*Phrontis vibex*) | Valorar qué alimento carnoso llega a la arena después de comer los peces y la gamba. | Si no recibe una ración suficiente y tampoco se prevé alimentación dirigida. |
-| Junio · primera quincena | 1 *Clibanarius tricolor* | Comprobar la fijación de los zoas de enero y la disponibilidad de alimento antes de introducir al ermitaño. | Si las bases siguen sueltas, faltan conchas vacías o escasea la comida. |
+| Enero 2027 | 1 *Cerithium litteratum* | Tras observar el efecto de la progresión de luz, empezar por un solo ejemplar en la arena y la roca baja. | Si coincide con un cambio importante de perfil o apenas queda película aprovechable. |
+| Febrero | 1 *Ecsenius stigmatura* | Darle tiempo a elegir refugio y aprender dónde recibe comida antes de que los payasos ocupen una zona. | Si falta pasto, rechaza el preparado vegetal o sigue pendiente la decisión sobre los tres adultos. |
+| Marzo | 1 Snowflake S y 1 Frostbite S juntos | Si entró el blénido, esperar cuatro semanas de estabilidad. Introducir ambos juveniles a la vez para evitar la ventaja territorial de uno sobre el otro. | Si hay persecución persistente en origen, alguno no come o el blénido carece de una ruta de retirada. |
+| Abril | 1 *Lysmata amboinensis* o *L. debelius* | Con una rutina de alimentación conocida, reservarle una porción y localizar un refugio de muda. | Si todavía cuesta alimentar a todos los peces o falta un refugio protegido. |
+| Abril · después de la gamba | 1 *Nassarius vibex* (*Phrontis vibex*) | Valorar qué alimento carnoso llega a la arena después de comer los peces y la gamba. | Si no recibe una ración suficiente y tampoco se prevé alimentación dirigida. |
+| Junio | 1 *Clibanarius tricolor* | Comprobar la fijación de los zoas de enero y la disponibilidad de alimento antes de introducir al ermitaño. | Si las bases siguen sueltas, faltan conchas vacías o escasea la comida. |
 
 **Ampliaciones sin fecha.** Valorar hasta dos *Cerithium* adicionales de uno en uno y un segundo *Nassarius*. Cada ampliación necesita alimento sostenido y una ventana propia. Conservar las *Stomatella* pequeñas si aparecen y se identifican. [Composición de referencia y criterios de selección](../maduracion/02_plan-equipo-limpieza.md)
 
@@ -55,4 +53,4 @@ Confirmar protección superior frente a saltos y huecos alrededor de cables y eq
 1. **Procedencia y salud.** Acordar con el proveedor identificación, tiempo de observación, aislamiento del lote, alimento que acepta y condiciones del agua de origen. Veril carece de una urna de cuarentena prevista. Resolver la recepción y aclimatación antes de la entrega. [Cuarentena y recepción](../../aprender/cuarentena.md)
 2. **Agua y luz.** Revisar amonio total y nitrito indetectables, salinidad alrededor de 35 ppt, temperatura habitual de 24,5–26,5 °C y evolución de NO₃ y PO₄. Evitar que una entrada coincida con un cambio importante de intensidad, espectro o fotoperiodo. [Estado del sistema](../../estado-del-sistema.md#mediciones-fechadas) · [Progresión de luz](../maduracion/05_plan-iluminacion.md)
 3. **Respuesta a la carga.** Ajustar la ración a lo que alcanza cada animal, retirar sobrantes y comparar nutrientes en el mismo punto del ciclo de cambios de agua. Registrar la respuesta del espumador y cualquier cambio de alimentación. Si hay estrés persistente, deterioro químico o competencia que impide comer, detener incorporaciones y resolver la causa.
-4. **Cruce con los corales.** Consultar el [resumen quincenal](resumen.md). Si se aplaza una entrada de fauna, mantener las de corales que cumplan sus criterios de luz, alimentación y calidad del agua.
+4. **Cruce con los corales.** Consultar el [resumen mensual](resumen.md). Si se aplaza una entrada de fauna, mantener las de corales que cumplan sus criterios de luz, alimentación y calidad del agua.

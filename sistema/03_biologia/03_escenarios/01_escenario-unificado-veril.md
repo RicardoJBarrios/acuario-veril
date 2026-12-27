@@ -107,7 +107,7 @@ El coste recurrente debe incluir sal, alimentación, tests, consumibles, electri
 
 ## Fases de introducción
 
-La [cronología de maduración](../../../planes-y-procedimientos/maduracion/README.md#primeras-observaciones-e-incorporaciones) recoge las entradas reales. Coordinar cada incorporación de fauna con la [secuencia de peces, invertebrados y corales](../../../planes-y-procedimientos/proliferacion/evaluacion-integral.md#secuencia-de-incorporación) para distinguir la respuesta a cada cambio.
+La [cronología de maduración](../../../planes-y-procedimientos/maduracion/README.md#primeras-observaciones-e-incorporaciones) recoge las entradas reales. Coordinar cada incorporación de fauna con la [secuencia de peces, invertebrados y corales](../../../planes-y-procedimientos/proliferacion/resumen.md) para distinguir la respuesta a cada cambio.
 
 1. Ajustar los caracoles al alimento disponible.
 2. Para las gambas, el grupo de *Thor* es una alternativa a *Lysmata*. Para el ermitaño, *Calcinus elegans* es una alternativa a *Clibanarius tricolor*. Revisar refugios, alimentación y comportamiento en cada caso.

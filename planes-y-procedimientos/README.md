@@ -15,7 +15,7 @@ Para evaluar una tarea, [prepara una comparación](../conocimiento/08_practicas/
 
 ## Maduración y propuestas
 
-[Plan de proliferación de Veril](proliferacion/README.md) · [Resumen para el distribuidor](proliferacion/resumen-zonas.md) · [Fichas de las trece zonas](proliferacion/README.md#fichas-por-zona) · [Seguimiento](proliferacion/seguimiento.md)
+[Plan de proliferación de Veril](proliferacion/README.md) · [Calendario de 2027](proliferacion/resumen.md) · [Resumen para el distribuidor](proliferacion/resumen-zonas.md) · [Fichas de las trece zonas](proliferacion/README.md#fichas-por-zona) · [Seguimiento](proliferacion/seguimiento.md)
 
 La [maduración](maduracion/README.md) es la fase actual. El plan reúne criterios para [incorporar microfauna](maduracion/03_plan-microfauna.md), [elegir el equipo de limpieza](maduracion/02_plan-equipo-limpieza.md) y [ubicar corales](proliferacion/resumen-zonas.md).
 

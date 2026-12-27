@@ -4,19 +4,19 @@
 
 **Plan provisional · 27 de diciembre de 2026.** El punto de partida son los siete frags de zoas en Z01 · La Baja. La primera fase se dedica a estabilizar la iluminación con los siete frags actuales. El calendario coordina las entradas de corales, peces y equipo de limpieza. La validación del distribuidor sigue pendiente.
 
-**[Resumen quincenal de incorporaciones de fauna y corales · 2027](resumen.md)**
+**[Resumen mensual de incorporaciones de fauna y corales](resumen.md)**
 
 ## Referencia visual
 
-[![Render frontal de Veril maduro con la distribución de corales prevista](veril-maduro-frontal.png)](veril-maduro-frontal.png)
+[![Render frontal de Veril maduro con los corales y la fauna previstos](veril-maduro-frontal-con-fauna.png)](veril-maduro-frontal-con-fauna.png)
 
-El render muestra la propuesta con las colonias desarrolladas. Incluye la Duncan y el martillo en los emplazamientos previstos, sujetos al espacio y a la corriente local. El render también ilustra una *Stylophora* compacta en la minirrepisa de Z04 que sobresale hacia el cristal frontal por encima de Z03, una opción en reserva para Veril maduro.
+El render muestra las colonias desarrolladas y la fauna del plan, con *Lysmata amboinensis* como opción ilustrada. [Render original de los corales](veril-maduro-frontal.png). Incluye la Duncan y el martillo en los emplazamientos previstos, sujetos al espacio y a la corriente local. El render también ilustra una *Stylophora* compacta en la minirrepisa de Z04 que sobresale hacia el cristal frontal por encima de Z03, prevista para diciembre de 2027 si Veril está maduro y el saliente reúne las condiciones.
 
 ## Cómo usar el plan
 
 1. **Revisar la propuesta.** El [resumen para el distribuidor](resumen-zonas.md) reúne el mapa, la selección por zona y las cuestiones que quedan abiertas.
 2. **Elegir el emplazamiento.** Las fichas describen el relieve, la luz, la corriente y el espacio que ocuparía cada colonia adulta. Las opciones en reserva solo se reconsiderarán si cambia la propuesta.
-3. **Decidir cuándo avanzar.** La [evaluación integral](evaluacion-integral.md) explica los criterios y propone un [calendario de peces, equipo de limpieza y corales](evaluacion-integral.md#secuencia-de-incorporación). Cada mes se revisan la adaptación, la estabilidad y el espacio disponible a partir del [seguimiento quincenal](seguimiento.md).
+3. **Decidir cuándo avanzar.** La [evaluación integral](evaluacion-integral.md) explica los criterios y propone el [orden de entradas del calendario mensual](resumen.md). Cada mes se revisan la adaptación, la estabilidad y el espacio disponible a partir del [seguimiento quincenal](seguimiento.md).
 
 ## Fichas por zona
 

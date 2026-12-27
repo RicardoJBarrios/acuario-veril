@@ -14,8 +14,8 @@ El PPFD aproximado en µmol·m⁻²·s⁻¹ corresponde al espectro completo **A
 | --- | --- | ---: | --- |
 | [Z01 · La Baja](zonas/z01-la-baja.md) | Isla frontal izquierda aislada por arena. Flujo bajo observado. | 90 | <ul><li><strong>Jardín exclusivo de zoas</strong> (<em>Zoanthus</em>, zoántido · I).</li></ul> |
 | [Z02 · El Islote](zonas/z02-el-islote.md) | Isla trasera izquierda bajo la Tourbon. Flujo bajo a moderado. | 100 | <ul><li><strong>Xenia pulsante compacta</strong> (blando · I).</li></ul> |
-| [Z03 · El Lomo](zonas/z03-el-lomo.md) | Pendiente frontal con terrazas. Flujo medio a alto, más intenso hacia la derecha. | 115 | <ul><li><em>Caulastraea furcata</em> verde lima (LPS · C).</li><li><em>Blastomussa wellsi</em> roja (LPS · C).</li><li><em>Duncanopsammia axifuga</em> turquesa (LPS · C), si cabe.</li><li>Gorgonia fotosintética violeta en el saliente trasero (C).</li></ul> |
-| [Z04 · El Puente](zonas/z04-el-puente.md) | Losa con flujo alto y minirrepisa hacia el cristal frontal, sobre Z03. | 125 | <ul><li><em>Leptastrea</em> naranja (LPS · C).</li><li>Martillo ramificado (<em>Fimbriaphyllia paraancora</em>, LPS · M), si el flujo y el espacio son adecuados.</li><li><em>Stylophora</em> ramificada (SPS · M) en la minirrepisa. En reserva.</li></ul> |
+| [Z03 · El Lomo](zonas/z03-el-lomo.md) | Pendiente frontal con terrazas. Flujo medio a alto, más intenso hacia la derecha. | 115 | <ul><li><em>Caulastraea furcata</em> verde lima (LPS · C).</li><li><em>Blastomussa wellsi</em> roja (LPS · C).</li><li><em>Duncanopsammia axifuga</em> turquesa (LPS · C), prevista para julio.</li><li>Gorgonia fotosintética violeta en el saliente trasero (C).</li></ul> |
+| [Z04 · El Puente](zonas/z04-el-puente.md) | Losa con flujo alto y minirrepisa hacia el cristal frontal, sobre Z03. | 125 | <ul><li><em>Leptastrea</em> naranja (LPS · C), prevista para junio.</li><li>Martillo ramificado (<em>Fimbriaphyllia paraancora</em>, LPS · M), previsto para octubre si el flujo y el espacio son adecuados.</li><li><em>Stylophora</em> ramificada (SPS · M) en la minirrepisa, prevista para diciembre si Veril está maduro y hay margen.</li></ul> |
 | [Z05 · El Roque](zonas/z05-el-roque.md) | Cima más iluminada, con influencia de la Mantis. Pared frontal reservada para la apertura de la torch. | 145 | <ul><li><strong>Libre</strong>, con coralina natural.</li></ul> |
 | [Z06 · La Cornisa](zonas/z06-la-cornisa.md) | Repisa frontal derecha, algo más de 10 cm sobre la arena. Flujo indirecto medio a bajo. | 90 | <ul><li><strong>Torch dorada</strong> (<em>Euphyllia glabrescens</em>, LPS · M).</li></ul> |
 | [Z07 · La Cala](zonas/z07-la-cala.md) | Arena frontal derecha, por delante y debajo de la repisa. Flujo medio a bajo. | 65 | <ul><li><strong>Chalice «Bugatti»</strong> (LPS · M).</li></ul> |
@@ -30,8 +30,8 @@ Las partículas rodean varias veces la estructura y no se han observado acumulac
 
 ## Peces y equipo de limpieza
 
-- **Peces** · Valorar en la primera quincena de febrero 1 *Ecsenius stigmatura* y en la primera quincena de marzo 2 *Amphiprion ocellaris* de cría, 1 Snowflake S y 1 Frostbite S juntos. Antes de pedir el blénido, revisar si los tres adultos podrán coexistir en 60 L de exposición.
-- **Limpieza** · Ya hay 1 *Trochus* y 1 *Astraea*. Se propone 1 *Cerithium litteratum* en enero, 1 *Lysmata amboinensis* en la primera quincena de abril, 1 *Nassarius vibex* en la segunda y 1 *Clibanarius tricolor* con conchas vacías en la primera quincena de junio. [Necesidades y calendario de fauna](fauna.md)
+- **Peces** · Valorar en febrero 1 *Ecsenius stigmatura* y en marzo 2 *Amphiprion ocellaris* de cría, 1 Snowflake S y 1 Frostbite S juntos. Antes de pedir el blénido, revisar si los tres adultos podrán coexistir en 60 L de exposición.
+- **Limpieza** · Ya hay 1 *Trochus* y 1 *Astraea*. Se propone 1 *Cerithium litteratum* en enero, 1 gamba (*Lysmata amboinensis* o *L. debelius*) en abril, después 1 *Nassarius vibex* y 1 *Clibanarius tricolor* con conchas vacías en junio. [Necesidades y calendario de fauna](fauna.md)
 
 ## Para revisar con el distribuidor
 
@@ -40,4 +40,4 @@ Las partículas rodean varias veces la estructura y no se han observado acumulac
 - **Z06 y Z07** · La repisa de la torch está muy separada de las demás posiciones según el propietario. Revisar la extensión de una cabeza de cultivo y el espacio de crecimiento de la placa del Bugatti en unos 5 cm de fondo útil.
 - **Orden de entrada** · Valorar 1 frag rojo de zoas y 1 premium en enero, xenia en febrero y la primera *Caulastraea* en abril si Veril está consolidado.
 
-[PDF para compartir](resumen-zonas.pdf) · [Inicio del plan](README.md) · [Calendario de peces, equipo de limpieza y corales](evaluacion-integral.md#secuencia-de-incorporación) · [Mapa de luz](../maduracion/mapa-de-luz.md#exposición-por-zona-con-arrecife-75)
+[PDF para compartir](resumen-zonas.pdf) · [Inicio del plan](README.md) · [Calendario mensual y render con fauna](resumen.md) · [Mapa de luz](../maduracion/mapa-de-luz.md#exposición-por-zona-con-arrecife-75)

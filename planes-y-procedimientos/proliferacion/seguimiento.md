@@ -1,8 +1,8 @@
 # Seguimiento quincenal y mensual
 
-[Inicio](README.md) · [Resumen quincenal](resumen.md) · [Fauna y fechas de entrada](fauna.md#tabla-de-incorporación) · [Resumen para el distribuidor](resumen-zonas.md) · [Zonas](zonas.md) · [Diario de operaciones](../../operaciones/README.md)
+[Inicio](README.md) · [Resumen mensual](resumen.md) · [Fauna y fechas de entrada](fauna.md#tabla-de-incorporación) · [Resumen para el distribuidor](resumen-zonas.md) · [Zonas](zonas.md) · [Diario de operaciones](../../operaciones/README.md)
 
-La [secuencia integrada del 27 de diciembre](evaluacion-integral.md#secuencia-de-incorporación) es la referencia provisional para las incorporaciones. La validación del proveedor está pendiente. Las revisiones quincenales y mensuales ayudan a decidir cuándo se cumplen las condiciones de cada ficha.
+El [plan mensual de 2027](resumen.md) es la referencia provisional para las incorporaciones. La validación del proveedor está pendiente. Las revisiones quincenales y mensuales ayudan a decidir cuándo se cumplen las condiciones de cada ficha.
 
 ## Punto de partida · 23 y 24 de diciembre de 2026
 

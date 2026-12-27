@@ -2,7 +2,7 @@
 
 [← Z02 · El Islote](z02-el-islote.md) · [Índice](../README.md#fichas-por-zona) · [Resumen](../resumen-zonas.md) · [Mapa en planta y alzado](../zonas.svg) · [Z04 · El Puente →](z04-el-puente.md)
 
-**Propuesta.** Empezar con *Caulastraea furcata* verde lima y *Blastomussa wellsi* roja en terrazas separadas. Valorar después la *Duncanopsammia axifuga* turquesa si cabe y una gorgonia fotosintética violeta en el saliente trasero izquierdo.
+**Propuesta.** Empezar con *Caulastraea furcata* verde lima y *Blastomussa wellsi* roja en terrazas separadas. Incorporar en julio la *Duncanopsammia axifuga* turquesa, azul verdosa o lavanda y una gorgonia fotosintética violeta en el saliente trasero izquierdo.
 
 ## Relieve y ocupación
 
@@ -55,7 +55,7 @@ Por el relieve y el movimiento previsto de la xenia, se propone una [*Caulastrae
 | Candidata | [Madurez recomendada](../../../conocimiento/02_biologia/03_cnidarios-sesiles/README.md#madurez-recomendada) | Encaje y límite |
 | --- | --- | --- |
 | [*Caulastraea furcata*](../../../conocimiento/02_biologia/03_cnidarios-sesiles/01_corales/02_lps/caulastrea.md) | Consolidado | Primera opción en la repisa izquierda. La referencia de 75–150 µmol·m⁻²·s⁻¹ incluye los dos escenarios de luz del tramo bajo. Evitar el [chorro directo](https://tidalgardens.com/stock-star-mint-candy-cane.html) y dejar espacio para la división de las cabezas. |
-| [*Duncanopsammia axifuga*](../../../conocimiento/02_biologia/03_cnidarios-sesiles/01_corales/02_lps/duncanopsammia.md) | Consolidado | Alternativa si se prefiere movimiento de tentáculos y hay una repisa amplia y protegida. Encaja por [luz y corriente indirecta](https://tidalgardens.com/articles/coral-care-articles/duncan-coral-care.html), pero abierta podría ocultar el acantilado. |
+| [*Duncanopsammia axifuga*](../../../conocimiento/02_biologia/03_cnidarios-sesiles/01_corales/02_lps/duncanopsammia.md) | Consolidado | Prevista para julio en una repisa amplia y protegida donde pueda abrir los pólipos. Encaja por [luz y corriente indirecta](https://tidalgardens.com/articles/coral-care-articles/duncan-coral-care.html), pero abierta podría ocultar el acantilado. |
 | [*Blastomussa wellsi*](../../../conocimiento/02_biologia/03_cnidarios-sesiles/01_corales/02_lps/blastomussa.md) | Consolidado | Para una repisa lateral más resguardada, con luz moderada y espacio para el tejido carnoso. Evitar las grietas estrechas y el extremo de mayor corriente. |
 
 #### En reserva · Blandos y coralimorfarios para las repisas
@@ -100,7 +100,7 @@ El [informe](../evaluacion-integral.md) puntúa El Lomo con **7,5/10** y estima 
 
 La gorgonia aportaría verticalidad permeable a la vista y captura de partículas. La evaluación la orientaría hacia el despacho dejando visible el arrecife detrás. Cifra el riesgo de competencia espacial entre *Caulastraea* y Duncan, Duncan y *Blastomussa*, y entre gorgonia y xenia como medio. Sugiere márgenes iniciales de **4–6 cm** para *Caulastraea* y Duncan, **3–5 cm** para *Blastomussa* y **5–8 cm** para la gorgonia, incluida su oscilación. Medir entre tejidos abiertos y considerar su crecimiento.
 
-En la jerarquía visual propuesta, la gorgonia y la *Blastomussa* son focos secundarios. *Caulastraea* y Duncan dan transición. El [calendario integrado](../evaluacion-integral.md#calendario-de-2027) propone valorar la primera *Caulastraea* en la segunda quincena de abril, con luz estable y Veril consolidado. Esperar cuatro semanas antes de valorar la *Blastomussa*. [Referencia de *Caulastraea*](https://tidalgardens.com/corals/lps/candy-cane-corals-caulastrea.html)
+En la jerarquía visual propuesta, la gorgonia y la *Blastomussa* son focos secundarios. *Caulastraea* y Duncan dan transición. El [calendario integrado](../evaluacion-integral.md#calendario-de-2027) propone valorar la primera *Caulastraea* en abril, con luz estable y Veril consolidado. Esperar cuatro semanas antes de valorar la *Blastomussa*. [Referencia de *Caulastraea*](https://tidalgardens.com/corals/lps/candy-cane-corals-caulastrea.html)
 
 ## Seguimiento
 

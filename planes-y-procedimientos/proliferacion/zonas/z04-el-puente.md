@@ -70,7 +70,7 @@ En el canto lateral previsto para la *Leptastrea*, el riesgo de contacto con la 
 
 El propietario sitúa el SPS en una minirrepisa de Z04 que sobresale hacia el cristal frontal por encima de Z03 · El Lomo. El martillo se situaría más atrás, en el tramo medio o medio-trasero de la losa. Esta separación reduce mucho la posibilidad de contacto. Desde el frente, las ramas se recortarían sobre el agua abierta en la unión entre ambas zonas.
 
-Una [*Stylophora* de ramas cortas y gruesas](https://www.orafarm.com/product/stellar-stylo/) es una candidata para estudiar un perfil más compacto que el de la *Montipora digitata*. Se valoraría con Veril maduro y con un ejemplar de porte conocido. Los ≈125 µmol·m⁻²·s⁻¹ corresponden al centro de la losa. La luz del saliente se valorará por separado. Mantener un perímetro libre alrededor del martillo y decidir sobre el SPS después de observar el alcance del martillo y de la torch abiertos. Las futuras ramas deberán quedar fuera del alcance de ambos y dejar margen a la *Leptastrea* y los LPS de Z03.
+Una [*Stylophora* de ramas cortas y gruesas](https://www.orafarm.com/product/stellar-stylophora/) es una candidata para estudiar un perfil más compacto que el de la *Montipora digitata*. Se valoraría con Veril maduro y con un ejemplar de porte conocido. Los ≈125 µmol·m⁻²·s⁻¹ corresponden al centro de la losa. La luz del saliente se valorará por separado. Mantener un perímetro libre alrededor del martillo y decidir sobre el SPS después de observar el alcance del martillo y de la torch abiertos. Las futuras ramas deberán quedar fuera del alcance de ambos y dejar margen a la *Leptastrea* y los LPS de Z03.
 
 ### Evaluación del 25 de diciembre
 
@@ -78,7 +78,7 @@ El [informe](../evaluacion-integral.md) puntúa El Puente con **7,5/10**. Estima
 
 La *Leptastrea* naranja, cobriza o dorada aportaría color y textura incrustante de perfil bajo, conserva la losa visible y deja abierto El Túnel. El martillo verde menta o bicolor con puntas violetas sería un foco secundario de balanceo compacto. La revisión propone introducir *Leptastrea* primero, el martillo después y valorar el SPS al ver crecer a ambos. Una losa con tres frags podría admitirlos inicialmente y perder espacio con las ramas, los tentáculos y el avance incrustante. Propone márgenes orientativos de **3–5 cm** para *Leptastrea*, **8–12 cm** para martillo y **5–10 cm** para el crecimiento inicial de un SPS. Califica como medio-alto el contacto martillo–SPS y martillo–*Leptastrea*. [Guía de *Leptastrea*](https://tidalgardens.com/articles/coral-care-articles/leptastrea-coral-care.html)
 
-El [calendario integrado](../evaluacion-integral.md#calendario-de-2027) propone septiembre para *Leptastrea* o Duncan y una revisión en 2028 para el martillo si hay margen.
+El [calendario integrado](../evaluacion-integral.md#calendario-de-2027) propone junio para *Leptastrea*, octubre para el martillo y diciembre para la *Stylophora*, todo en 2027. Valorar el martillo si hay margen de apertura y corriente indirecta. Para la *Stylophora*, comprobar la luz del saliente y el espacio disponible tras observar el desarrollo de los corales de Z04.
 
 ## Seguimiento
 
