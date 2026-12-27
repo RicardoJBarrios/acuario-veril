@@ -1,8 +1,10 @@
 # Plan de proliferación de Veril
 
-[Inicio de Veril](../../README.md) · **[Resumen para el distribuidor](resumen-zonas.md)** · [PDF de dos páginas](resumen-zonas.pdf) · [Fichas por zona](#fichas-por-zona) · [Seguimiento](seguimiento.md)
+[Inicio de Veril](../../README.md) · **[Fauna y tabla de incorporación](fauna.md)** · **[Resumen para el distribuidor](resumen-zonas.md)** · [PDF de dos páginas](resumen-zonas.pdf) · [Fichas por zona](#fichas-por-zona) · [Seguimiento](seguimiento.md)
 
-**Plan provisional · 25 de diciembre de 2026.** El punto de partida son los siete frags de zoas en Z01 · La Baja. La siguiente decisión es si conviene introducir una xenia compacta en Z02 · El Islote. La validación del distribuidor sigue pendiente.
+**Plan provisional · 27 de diciembre de 2026.** El punto de partida son los siete frags de zoas en Z01 · La Baja. La primera fase se dedica a estabilizar la iluminación con los siete frags actuales. El calendario coordina las entradas de corales, peces y equipo de limpieza. La validación del distribuidor sigue pendiente.
+
+**[Resumen quincenal de incorporaciones de fauna y corales · 2027](resumen.md)**
 
 ## Referencia visual
 
@@ -14,7 +16,7 @@ El render muestra la propuesta con las colonias desarrolladas. Incluye la Duncan
 
 1. **Revisar la propuesta.** El [resumen para el distribuidor](resumen-zonas.md) reúne el mapa, la selección por zona y las cuestiones que quedan abiertas.
 2. **Elegir el emplazamiento.** Las fichas describen el relieve, la luz, la corriente y el espacio que ocuparía cada colonia adulta. Las opciones en reserva solo se reconsiderarán si cambia la propuesta.
-3. **Decidir cuándo avanzar.** La [evaluación integral](evaluacion-integral.md) explica los criterios y propone una [secuencia de incorporación](evaluacion-integral.md#secuencia-de-incorporación). Cada mes se revisan la adaptación, la estabilidad y el espacio disponible a partir del [seguimiento quincenal](seguimiento.md).
+3. **Decidir cuándo avanzar.** La [evaluación integral](evaluacion-integral.md) explica los criterios y propone un [calendario de peces, equipo de limpieza y corales](evaluacion-integral.md#secuencia-de-incorporación). Cada mes se revisan la adaptación, la estabilidad y el espacio disponible a partir del [seguimiento quincenal](seguimiento.md).
 
 ## Fichas por zona
 

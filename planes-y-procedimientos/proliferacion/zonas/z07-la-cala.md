@@ -63,7 +63,7 @@ El [informe](../evaluacion-integral.md) puntúa La Cala con **8,5/10 en biologí
 
 La evaluación propone una piedra propia, baja, plana y que pueda retirarse sin desmontar roca, adelantada y algo desplazada respecto a la torch. Pide paso para el limpiacristales, observar el alcance nocturno y controlar el crecimiento antes de que la placa llegue a la roca principal. El nombre comercial «Bugatti» deja abierta la especie y la extensión exacta de los tentáculos. El margen inicial sugerido por la evaluación es **8–12 cm** desde el tejido abierto, según el ejemplar. [Guía de chalices](https://tidalgardens.com/articles/coral-care-articles/chalice-coral-care.html)
 
-El informe sugiere junio–agosto si hay estabilidad térmica y química. Para los frags de Tropical Fish and Products anunciados para Reyes en el momento de la evaluación, propone conocer sus condiciones de cultivo, cicatrización y comportamiento antes de decidir. La fecha comercial se trata como referencia histórica.
+El [calendario integrado](../evaluacion-integral.md#calendario-de-2027) propone noviembre si hay madurez y estabilidad térmica y química. Para los frags de Tropical Fish and Products anunciados para Reyes en el momento de la evaluación, propone conocer sus condiciones de cultivo, cicatrización y comportamiento antes de decidir. La fecha comercial se trata como referencia histórica.
 
 ## Seguimiento
 

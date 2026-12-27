@@ -1,8 +1,8 @@
 # Seguimiento quincenal y mensual
 
-[Inicio](README.md) · [Resumen para el distribuidor](resumen-zonas.md) · [Zonas](zonas.md) · [Diario de operaciones](../../operaciones/README.md)
+[Inicio](README.md) · [Resumen quincenal](resumen.md) · [Fauna y fechas de entrada](fauna.md#tabla-de-incorporación) · [Resumen para el distribuidor](resumen-zonas.md) · [Zonas](zonas.md) · [Diario de operaciones](../../operaciones/README.md)
 
-La [secuencia de la evaluación del 25 de diciembre](evaluacion-integral.md#secuencia-de-incorporación) es la referencia provisional para las incorporaciones. La validación del proveedor está pendiente. Las revisiones quincenales y mensuales ayudan a decidir cuándo se cumplen las condiciones de cada ficha.
+La [secuencia integrada del 27 de diciembre](evaluacion-integral.md#secuencia-de-incorporación) es la referencia provisional para las incorporaciones. La validación del proveedor está pendiente. Las revisiones quincenales y mensuales ayudan a decidir cuándo se cumplen las condiciones de cada ficha.
 
 ## Punto de partida · 23 y 24 de diciembre de 2026
 
@@ -33,5 +33,11 @@ Para elegir ubicaciones a largo plazo se usa [Arrecife 75 con todos sus canales 
 | Primera quincena | Localizar las bases y los habitantes observados. Elegir puntos para repetir fotos y lecturas. | Situación de partida y datos que faltan por zona. |
 | Segunda quincena | Repetir observaciones en condiciones comparables. Revisar apertura, crecimiento visible, pastoreo y uso de refugios. | Cambios observados y dudas que siguen abiertas. |
 | Cierre mensual | Comparar ambas quincenas con la [evolución química](../../quimica/README.md#gráficas-de-veril) y revisar espacio y compatibilidad a largo plazo. | Decisión razonada para el mes siguiente, incluida la opción de mantener la población. |
+
+## Antes de confirmar la siguiente entrega
+
+Anotar la fecha real del último cambio de luz, de alimentación o de población. Para cada entrada, registrar qué condición se cumple, qué queda pendiente y la próxima fecha de revisión. Tras los peces, esperar cuatro semanas para ampliar la fauna. Tras el primer LPS, esperar cuatro semanas para valorar el siguiente LPS. En caso de estrés persistente, acoso, pérdida de acceso a la comida, repuntes de amonio o nitrito o deterioro sostenido de la química, detener las entradas hasta resolver la causa.
+
+[Revisión del primer LPS](evaluacion-integral.md#cuándo-autorizar-el-primer-lps) · [Alimento para el equipo de limpieza](evaluacion-integral.md#equipo-de-limpieza-y-alimento-disponible) · [Compatibilidad de los peces](evaluacion-integral.md#decisión-sobre-los-tres-peces)
 
 El diario conserva las actuaciones realizadas. El inventario mantiene las identidades y los recuentos. Aquí se enlazarán esas evidencias al revisar cada zona.

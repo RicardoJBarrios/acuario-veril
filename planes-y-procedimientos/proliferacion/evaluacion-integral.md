@@ -134,18 +134,64 @@ En el primer plano visual, el jardín multicolor de zoas y la torch dorada son l
 
 ## Secuencia de incorporación
 
-La secuencia principal es provisional y queda pendiente de la validación del proveedor. Parte del [cierre documentado del ciclado el 18 de noviembre](../ciclado/README.md) y del [registro de los tres frags de zoas del 23 de diciembre](../../sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-23.md). Las ventanas abarcan diciembre de 2026 y 2027 y son orientativas. Cada incorporación depende de la madurez indicada en su ficha, la estabilidad observada y el espacio disponible. Las entradas de peces e invertebrados y los cambios relevantes de luz o alimentación también afectan a la progresión.
+**Propuesta del 27 de diciembre de 2026 para validar con el distribuidor.** El calendario integra los peces y el equipo de limpieza en las ventanas de corales de la evaluación del día 25. Los meses indican la primera oportunidad de entrada en Veril. Conviene acordar con el proveedor la reserva y la observación sanitaria antes de cada entrega.
 
-| Ventana orientativa | Zona | Incorporación que propone el informe | Qué observar |
-| --- | --- | --- | --- |
-| Diciembre–enero | Z01 | Consolidar los zoas existentes | Adaptación y estabilidad |
-| Enero–febrero | Z02 y Z01 | Xenia y posible terminación del jardín | Crecimiento de blandos |
-| Febrero–marzo | Z03 | *Caulastraea* | Primer LPS y consumo |
-| Marzo–abril | Z03 | *Blastomussa* | Ventaja de la terraza resguardada |
-| Abril–mayo | Z03 o Z04 | Duncan o *Leptastrea* | Ocupación y circulación |
-| Mayo–junio | Z03 | Gorgonia fotosintética | Desarrollo vertical |
-| Junio–agosto | Z07 | Bugatti si hay estabilidad térmica y química | Consolida el plano bajo derecho |
-| Agosto–octubre | Z06 | Torch | Protagonista del plano derecho |
-| Octubre–diciembre | Z04 | Martillo si queda espacio seguro | Completa el centro |
-| A partir del primer año | Todas | Reevaluación general | Decidir si hace falta ampliar la ocupación |
-| Sin fecha asignada | Z04 | Valorar *Stylophora* ramificada con Veril maduro | Luz en la minirrepisa frontal, porte adulto y espacio con el martillo y los LPS de Z03 |
+### Punto de partida
+
+El ciclado se cerró el 18 de noviembre. El 12 de diciembre se registraron NH₃ + NH₄⁺ 0,0 mg/L y NO₂ 0,05 mg/L. Entre el 16 y el 23 el propietario apreció estabilidad dentro del margen de los tests. El día 23 se midieron 35 ppt, 7,3 dKH, NO₃ ≈17 mg/L y PO₄ ≈0,080 ppm antes del cambio de agua. Esa ronda carece de datos de amonio y nitrito. Antes de aumentar la carga, comprobar ambos con los tests habituales y aplazar la entrada si quedan fuera de los límites del plan de maduración. [Diario del 12](../../operaciones/2026/12.md#dia-12) · [Diario del 23](../../operaciones/2026/12.md#dia-23) · [Criterios de maduración](../maduracion/01_plan.md#incorporaciones-y-decisiones)
+
+Ya hay siete frags de zoas en Z01. El *Trochus* tricolor y el *Astraea* del 23 de diciembre cubren las dos plazas previstas para pastadores de roca y cristal. *Tisbe* se inoculó el 20 de noviembre. Queda por determinar si se estableció una población reproductora. Se conservarán las *Stomatella* que aparezcan espontáneamente. [Incorporaciones registradas](../maduracion/README.md#primeras-observaciones-e-incorporaciones) · [Equipo de limpieza](../maduracion/02_plan-equipo-limpieza.md#composición-y-orden-previstos-para-veril)
+
+### Luz y maduración antes del primer LPS
+
+El último ajuste comunicado fue **Azul 55, 6 h**, el 22 de diciembre. Si cada revisión de 5–7 días permite avanzar, la AI Prime pasaría a Azul 55 con 8 h, Azul 65 con 8 h, Arrecife 75 con 8 h y, entre el 11 y el 19 de enero, Arrecife 75 con 10 h. En el paso a Arrecife cambian también el blanco, el verde y el rojo. En Z01 la dosis diaria modelada de la pantalla pasa de **1,03 a 2,02 mol·m⁻²·día⁻¹** en la escala del DP-414. Comparar la apertura, extensión y color de las cuatro bases iniciales y observar por separado los tres frags llegados el día 23. [Progresión y criterios de avance](../maduracion/05_plan-iluminacion.md#cuándo-avanzar)
+
+Se propone mantener cuatro semanas el horario que funcione, aunque se detenga en una etapa anterior. Si se alcanza la etapa 6 en las fechas previstas, ese periodo terminaría entre el **8 y el 16 de febrero**. Si la progresión se alarga, contar desde el último cambio real. Durante ese periodo revisar las máximas térmicas y aprovechar las mediciones habituales antes y después de los cambios de agua.
+
+**Primera revisión de la Caulastraea en la segunda quincena de abril.** En el tramo bajo de Z03, Azul 55 da 67,2 por interpolación y Arrecife 75 dio 90 medidos en µmol·m⁻²·s⁻¹. El factor provisional ×1,25 los situaría en 84 y 112,5. El punto de medida orienta sobre la repisa izquierda. Para un frag pequeño, elegir corriente indirecta y contrastar la luz de procedencia. La orientación del cultivador es luz baja a media y corriente moderada. [Mapa de luz](../maduracion/mapa-de-luz.md) · [El Lomo](zonas/z03-el-lomo.md) · [Tidal Gardens, Neon Green Candy Cane](https://tidalgardens.com/stock-neon-green-candy-cane.html)
+
+Para considerar Veril **consolidado**, las series de varios cambios comparables deben permitir interpretar KH, calcio, nitrato y fosfato con la alimentación vigente. Comprobar que la salinidad y la temperatura sean regulares, que los habitantes mantengan su comportamiento y que el horario de luz sea previsible. La semana del 16 al 23 de diciembre aporta una primera referencia. Si en la segunda quincena de abril aún se ajustan las raciones, la luz o la química, dedicar esa ventana a estabilizar el sistema. [Criterios de madurez](../../conocimiento/02_biologia/03_cnidarios-sesiles/README.md#madurez-recomendada)
+
+### Cuándo autorizar el primer LPS
+
+| Qué revisar en la segunda quincena de abril | Criterio para avanzar |
+| --- | --- |
+| Luz y habitantes | Cuatro semanas con horario previsible. Zoas y xenia con apertura habitual. Alimentación estable y sin picoteo persistente. |
+| Química entre cambios | KH de 7–8 dKH, Ca de 380–450 mg/L y Mg de 1.250–1.400 mg/L como referencias. Comparar muestras tomadas en el mismo momento del ciclo de mantenimiento y valorar los márgenes de los tests. |
+| Alimentación y nutrientes | NH₃ + NH₄⁺ y NO₂ indetectables, NO₃ de 5–25 mg/L y PO₄ de 0,03–0,10 mg/L. Si se ha modificado la ración, esperar a conocer la tendencia con la nueva pauta. |
+| Entorno | Salinidad estable alrededor de 35 ppt y temperatura habitual de 24,5–26,5 °C. Revisar también las máximas durante la meseta de luz. |
+
+Una lectura aislada próxima al límite requiere interpretación. El 23 de diciembre, por ejemplo, el Mg calculado superaba en unos 12 mg/L la banda de referencia, menos de un salto de la tabla de Salifert. [Mediciones y márgenes de Veril](../../estado-del-sistema.md#mediciones-fechadas)
+
+En la segunda quincena de abril, si se cumplen los criterios, introducir una *Caulastraea* pequeña con la ración de los peces ya establecida. Seguir KH y calcio durante cuatro semanas antes de valorar otro LPS. Si se aplaza la primera pieza, desplazar también la *Blastomussa*.
+
+### Calendario de 2027
+
+El [resumen quincenal](resumen.md) separa fauna y corales. Pueden coincidir incluso el mismo día si cada grupo cumple sus criterios. Después de incorporar peces, observar cuatro semanas antes de ampliar la fauna. Tras el primer LPS, seguir el consumo mineral cuatro semanas antes de añadir otro LPS. Contar desde las fechas reales. Si cambia la calidad del agua, revisar ambos grupos.
+
+| Ventana | Entrada propuesta | Motivo y condición para avanzar |
+| --- | --- | --- |
+| Enero | Segunda quincena, dos frags de zoas en Z01 y 1 *Cerithium litteratum*. | Valorar la apertura de los siete frags durante la progresión de luz y, por separado, el pasto que dejan los caracoles. |
+| Febrero | Primera quincena, 1 *Ecsenius stigmatura*. Segunda, xenia pulsante compacta en Z02. | Valorar la adaptación de los zoas y la estabilidad de la luz para la xenia. Confirmar que el blénido tendrá pasto, refugios y alimento vegetal. Validar primero la convivencia adulta. |
+| Marzo | Primera quincena, 1 *A. ocellaris* Snowflake S y 1 Frostbite S juntos. Segunda, observación. | Esperar cuatro semanas desde el blénido y valorar su acceso a la comida antes de establecer la pareja. |
+| Abril | Primera quincena, 1 *Lysmata amboinensis*. Segunda, 1 *Nassarius vibex* y primera valoración de *Caulastraea furcata* verde lima en Z03. | Esperar cuatro semanas tras los payasos y asegurar refugio de muda y ración propia para la gamba. Valorar el alimento que llega a la arena para el caracol y la estabilidad química para el primer LPS. |
+| Mayo | Segunda quincena, *Blastomussa wellsi* roja en Z03. | Tras cuatro semanas de seguimiento de la *Caulastraea*, confirmar consumo compensable, estabilidad térmica y espacio en la terraza resguardada. |
+| Junio | Primera quincena, 1 *Clibanarius tricolor*. | Para el ermitaño, confirmar fijación de los frags y conchas disponibles. |
+| Julio y agosto | Seguimiento de las colonias. | Revisar las máximas del agua en verano, la expansión de los LPS y el consumo mineral. |
+| Septiembre | Z04 · *Leptastrea* naranja o Z03 · Duncan turquesa. | Elegir según el espacio disponible tras el verano y la expansión de las colonias vecinas. |
+| Octubre | Z03 · Gorgonia fotosintética violeta. | Orientar el abanico según el crecimiento de xenia y LPS. El saliente trasero carece de lectura propia de luz. |
+| Noviembre | Z07 · Chalice «Bugatti», si Veril está maduro. | Confirmar estabilidad bajo la carga de peces, consumo compensable y espacio para la placa. En La Cala se midieron 50 con Arrecife 75. |
+| Diciembre o más adelante | Z06 · Torch dorada. | En La Cornisa se midieron 70 con Arrecife 75. Revisar la extensión, la luz de origen y la sombra que proyectaría sobre Z07. |
+| Siguiente revisión, en 2028 | Z04 · Martillo ramificado si queda espacio seguro. | Valorar el territorio de los payasos, el desarrollo de los demás LPS y la corriente indirecta disponible. |
+
+Las lecturas de la tabla son PPFD directos del DP-414 en µmol·m⁻²·s⁻¹ para el perfil indicado. Si el horario o perfil se estabiliza antes de la etapa 6, aplicar el escenario de luz correspondiente. Para las piezas de etapa madura, exigir estabilidad durante varios ciclos de mantenimiento con la carga real y capacidad de compensar el consumo sin oscilaciones bruscas.
+
+La *Stylophora* ramificada de Z04 sigue en reserva, sin fecha.
+
+### Equipo de limpieza y alimento disponible
+
+El *Trochus* y el *Astraea* cubren el pastoreo inicial. Las ampliaciones dependen del alimento que quede para cada grupo. Consultar [cantidades, refugios y alimentación dirigida](fauna.md#equipo-de-limpieza-y-alimentación) y la [tabla de incorporación](fauna.md#tabla-de-incorporación).
+
+### Decisión sobre los tres peces
+
+Antes de reservar el blénido, validar con el distribuidor la convivencia adulta en 60 L de exposición. Si el espacio resulta insuficiente, priorizar la pareja y dejar pendiente el blénido. [Territorio, dieta y compatibilidad](fauna.md#peces-y-territorio-adulto)

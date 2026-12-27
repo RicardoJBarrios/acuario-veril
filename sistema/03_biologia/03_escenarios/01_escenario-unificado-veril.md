@@ -43,7 +43,7 @@ La propuesta combina tres protagonistas. Hay una segunda posibilidad en la [eval
 
 La combinación de referencia incluye estos habitantes posibles.
 
-- Pareja de *Amphiprion ocellaris* negros, preferiblemente Black Storm o Darwin Black, incorporada cuando el sistema y los primeros habitantes estén estables
+- Pareja de *Amphiprion ocellaris* de cría, un Snowflake y un Frostbite, ambos talla S, incorporada cuando el sistema y los primeros habitantes estén estables
 - Un *Ecsenius stigmatura* como pez secundario de roca, incorporado solo cuando exista biofilm, refugios y aporte vegetal suficiente
 - Una *Lysmata amboinensis* como gamba protagonista de la composición no coralina recuperada por el propietario, con refugios y alimentación propia
 
@@ -53,12 +53,12 @@ La *Lysmata* aporta conducta de limpiadora y consumo de comida accesible, pero n
 
 ### Equipo de limpieza
 
-Para los 60 L nominales de display / 75 L de sistema, el conjunto de referencia incluye *Lysmata amboinensis*, *Trochus*, *Cerithium*, *Nassarius vibex*, *Clibanarius tricolor*, *Stomatella*, *Ophiactis* y una colonia de *Tisbe*. Dentro del grupo de caracoles, primero *Trochus* cuando exista biofilm y después *Nassarius* cuando haya alimentación animal accesible. El [plan del equipo de limpieza](../../../planes-y-procedimientos/maduracion/02_plan-equipo-limpieza.md#composición-y-orden-previstos-para-veril) recoge las cantidades orientativas de los ocho grupos, la selección de especies y sus motivos, las condiciones de entrada y el seguimiento. Los estrombidos quedan como alternativa por evaluar. Las funciones y alternativas son:
+Para los 60 L nominales de display / 75 L de sistema, el conjunto de referencia incluye *Lysmata amboinensis*, *Trochus*, *Cerithium*, *Nassarius vibex*, *Clibanarius tricolor*, *Stomatella*, la microofiura Ofelia y una colonia de *Tisbe*. Dentro del grupo de caracoles, primero *Trochus* cuando exista biofilm y después *Nassarius* cuando haya alimentación animal accesible. El [plan del equipo de limpieza](../../../planes-y-procedimientos/maduracion/02_plan-equipo-limpieza.md#composición-y-orden-previstos-para-veril) recoge las cantidades orientativas de los ocho grupos, la selección de especies y sus motivos, las condiciones de entrada y el seguimiento. Los estrombidos quedan como alternativa por evaluar. Las funciones y alternativas son:
 
 - **Pastadores de roca y cristal**: *Trochus* como referencia inicial; *Astraea* o *Tectus* como alternativas según recurso, talla y capacidad conjunta
 - **Arena, roca baja y detrito fino**: Valorar *Cerithium* cuando la arena y la roca madura ofrezcan ese nicho
 - **Restos carnosos en arena**: Valorar *Nassarius* solo si la alimentación y la superficie de arena justifican su presencia; no elimina algas
-- **Biodiversidad de roca y refugios**: Conservar *Stomatella* espontáneas y evaluar 2–3 *Ophiactis*, preferiblemente *O. savignyi*, y una colonia reproductora de *Tisbe* conforme a los módulos de maduración
+- **Biodiversidad de roca y refugios**: Conservar *Stomatella* espontáneas y la microofiura Ofelia sin comprar más ejemplares. Favorecer una colonia reproductora de *Tisbe* conforme a los módulos de maduración
 - **Ermitaño oportunista**: Un *Clibanarius tricolor* como referencia, con alimento, conchas vacías y roca estable; *Calcinus elegans* queda como alternativa que requiere elección propia
 
 La entrada será escalonada y su número se revisará por consumo y proliferación del recurso, actividad y sostenimiento posterior, según el módulo. La necesidad de alimentar detritívoros al faltar restos forma parte de esa previsión. *Turbo*, *Mespilia*, mitrácidos, ermitaños grandes y otras opciones quedan fuera del equipo básico salvo una necesidad concreta y un plan de alimentación posterior. El ermitaño no se considerará inocuo: puede competir con caracoles, mover piezas pequeñas y necesitar conchas vacías.
@@ -107,12 +107,12 @@ El coste recurrente debe incluir sal, alimentación, tests, consumibles, electri
 
 ## Fases de introducción
 
-La [cronología de maduración](../../../planes-y-procedimientos/maduracion/README.md#primeras-observaciones-e-incorporaciones) recoge las entradas reales. Coordinar cada incorporación de fauna con la [secuencia de corales](../../../planes-y-procedimientos/proliferacion/evaluacion-integral.md#secuencia-de-incorporación) para distinguir la respuesta a cada cambio.
+La [cronología de maduración](../../../planes-y-procedimientos/maduracion/README.md#primeras-observaciones-e-incorporaciones) recoge las entradas reales. Coordinar cada incorporación de fauna con la [secuencia de peces, invertebrados y corales](../../../planes-y-procedimientos/proliferacion/evaluacion-integral.md#secuencia-de-incorporación) para distinguir la respuesta a cada cambio.
 
 1. Ajustar los caracoles al alimento disponible.
 2. Para las gambas, el grupo de *Thor* es una alternativa a *Lysmata*. Para el ermitaño, *Calcinus elegans* es una alternativa a *Clibanarius tricolor*. Revisar refugios, alimentación y comportamiento en cada caso.
 3. Valorar *Ecsenius stigmatura* cuando haya biofilm, refugios y alimentación vegetal. Si se estudia *Elacatinus oceanops* o *Nemateleotris magnifica* en su lugar, revisar los [requisitos de esa alternativa](#alternativas-excluyentes).
-4. Si se mantiene la propuesta con pareja de *Amphiprion ocellaris* negros, reconsiderar la compatibilidad con los habitantes elegidos y la estabilidad bajo la carga anterior antes de su incorporación.
+4. Si se mantiene la propuesta con pareja de *Amphiprion ocellaris* Snowflake y Frostbite, reconsiderar la compatibilidad con los habitantes elegidos y la estabilidad bajo la carga anterior antes de su incorporación.
 
 ## Indicadores de éxito
 

@@ -1,6 +1,6 @@
 # Veril · Propuesta de corales para el distribuidor
 
-**25 de diciembre de 2026 · Pendiente de validación.** Nanoarrecife mixto de 75 L nominales, con 60 L de exposición y una planta interior de 59,4 × 30,8 cm. Hay siete frags de zoas en Z01. El resto de las incorporaciones está en estudio.
+**27 de diciembre de 2026 · Pendiente de validación.** Nanoarrecife mixto de 75 L nominales, con 60 L de exposición y una planta interior de 59,4 × 30,8 cm. Hay siete frags de zoas en Z01. El resto de las incorporaciones está en estudio.
 
 [![Mapa de Veril en planta y alzado](zonas.svg)](zonas.svg)
 
@@ -28,11 +28,16 @@ El PPFD aproximado en µmol·m⁻²·s⁻¹ corresponde al espectro completo **A
 
 Las partículas rodean varias veces la estructura y no se han observado acumulaciones. Se admite coralina espontánea sobre roca expuesta, en Z11 y en Z12 fuera de la entrada, el retorno, la rejilla y el espacio de mantenimiento.
 
+## Peces y equipo de limpieza
+
+- **Peces** · Valorar en la primera quincena de febrero 1 *Ecsenius stigmatura* y en la primera quincena de marzo 2 *Amphiprion ocellaris* de cría, 1 Snowflake S y 1 Frostbite S juntos. Antes de pedir el blénido, revisar si los tres adultos podrán coexistir en 60 L de exposición.
+- **Limpieza** · Ya hay 1 *Trochus* y 1 *Astraea*. Se propone 1 *Cerithium litteratum* en enero, 1 *Lysmata amboinensis* en la primera quincena de abril, 1 *Nassarius vibex* en la segunda y 1 *Clibanarius tricolor* con conchas vacías en la primera quincena de junio. [Necesidades y calendario de fauna](fauna.md)
+
 ## Para revisar con el distribuidor
 
 - **Z02** · ¿Qué xenia compacta permite contener el crecimiento con unos 13,5 cm entre la roca y la bomba?
 - **Z03 y Z04** · ¿Qué tamaño adulto tendrán los ejemplares disponibles? Valorar si cabe la Duncan en Z03 y si el martillo tendría corriente indirecta en el tramo medio o trasero de Z04. Confirmar la luz en la minirrepisa de la <em>Stylophora</em>.
 - **Z06 y Z07** · La repisa de la torch está muy separada de las demás posiciones según el propietario. Revisar la extensión de una cabeza de cultivo y el espacio de crecimiento de la placa del Bugatti en unos 5 cm de fondo útil.
-- **Orden de entrada** · Confirmar si conviene empezar por la xenia, seguida de *Caulastraea* y *Blastomussa*, según la evolución del acuario y la luz de procedencia.
+- **Orden de entrada** · Valorar 1 frag rojo de zoas y 1 premium en enero, xenia en febrero y la primera *Caulastraea* en abril si Veril está consolidado.
 
-[PDF para compartir](resumen-zonas.pdf) · [Inicio del plan](README.md) · [Secuencia completa](evaluacion-integral.md#secuencia-de-incorporación) · [Mapa de luz](../maduracion/mapa-de-luz.md#exposición-por-zona-con-arrecife-75)
+[PDF para compartir](resumen-zonas.pdf) · [Inicio del plan](README.md) · [Calendario de peces, equipo de limpieza y corales](evaluacion-integral.md#secuencia-de-incorporación) · [Mapa de luz](../maduracion/mapa-de-luz.md#exposición-por-zona-con-arrecife-75)

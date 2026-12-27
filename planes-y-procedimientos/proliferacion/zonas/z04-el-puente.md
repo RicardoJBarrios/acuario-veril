@@ -78,7 +78,7 @@ El [informe](../evaluacion-integral.md) puntúa El Puente con **7,5/10**. Estima
 
 La *Leptastrea* naranja, cobriza o dorada aportaría color y textura incrustante de perfil bajo, conserva la losa visible y deja abierto El Túnel. El martillo verde menta o bicolor con puntas violetas sería un foco secundario de balanceo compacto. La revisión propone introducir *Leptastrea* primero, el martillo después y valorar el SPS al ver crecer a ambos. Una losa con tres frags podría admitirlos inicialmente y perder espacio con las ramas, los tentáculos y el avance incrustante. Propone márgenes orientativos de **3–5 cm** para *Leptastrea*, **8–12 cm** para martillo y **5–10 cm** para el crecimiento inicial de un SPS. Califica como medio-alto el contacto martillo–SPS y martillo–*Leptastrea*. [Guía de *Leptastrea*](https://tidalgardens.com/articles/coral-care-articles/leptastrea-coral-care.html)
 
-El calendario de la evaluación propone abril–mayo para *Leptastrea* o Duncan y octubre–diciembre para el martillo si hay margen.
+El [calendario integrado](../evaluacion-integral.md#calendario-de-2027) propone septiembre para *Leptastrea* o Duncan y una revisión en 2028 para el martillo si hay margen.
 
 ## Seguimiento
 

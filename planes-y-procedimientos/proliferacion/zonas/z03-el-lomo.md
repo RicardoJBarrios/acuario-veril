@@ -100,7 +100,7 @@ El [informe](../evaluacion-integral.md) puntúa El Lomo con **7,5/10** y estima 
 
 La gorgonia aportaría verticalidad permeable a la vista y captura de partículas. La evaluación la orientaría hacia el despacho dejando visible el arrecife detrás. Cifra el riesgo de competencia espacial entre *Caulastraea* y Duncan, Duncan y *Blastomussa*, y entre gorgonia y xenia como medio. Sugiere márgenes iniciales de **4–6 cm** para *Caulastraea* y Duncan, **3–5 cm** para *Blastomussa* y **5–8 cm** para la gorgonia, incluida su oscilación. Medir entre tejidos abiertos y considerar su crecimiento.
 
-En la jerarquía visual propuesta, la gorgonia y la *Blastomussa* son focos secundarios. *Caulastraea* y Duncan dan transición. Su calendario sitúa *Caulastraea* en febrero–marzo, *Blastomussa* en marzo–abril, Duncan o *Leptastrea* en abril–mayo y gorgonia en mayo–junio. [Referencia de *Caulastraea*](https://tidalgardens.com/corals/lps/candy-cane-corals-caulastrea.html)
+En la jerarquía visual propuesta, la gorgonia y la *Blastomussa* son focos secundarios. *Caulastraea* y Duncan dan transición. El [calendario integrado](../evaluacion-integral.md#calendario-de-2027) propone valorar la primera *Caulastraea* en la segunda quincena de abril, con luz estable y Veril consolidado. Esperar cuatro semanas antes de valorar la *Blastomussa*. [Referencia de *Caulastraea*](https://tidalgardens.com/corals/lps/candy-cane-corals-caulastrea.html)
 
 ## Seguimiento
 

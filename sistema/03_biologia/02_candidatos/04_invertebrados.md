@@ -51,7 +51,7 @@ En Veril lo valoraría después de ver cómo madura la arena. Un ejemplar peque�
 
 **Ficha enciclopédica:** [Microofiuras](../../../conocimiento/02_biologia/05_invertebrados/05_equinodermos/amphipholis-squamata.md)
 
-- **Estado**: Hay un ejemplar presente, registrado como [Ofelia (`liv-0004`)](../04_unidades-incorporadas/liv-0004-ofelia.md). Esta candidatura se refiere a posibles incorporaciones adicionales.
+- **Estado**: Hay un ejemplar presente, registrado como [Ofelia (`liv-0004`)](../04_unidades-incorporadas/liv-0004-ofelia.md). Se conservarán los ejemplares que aparezcan de forma espontánea, sin programar compras.
 - **Identificación**: Microofiura (Ophiuroidea), especie sin determinar. *Ophiactis savignyi* es la principal candidata por los seis brazos bandeados y el contexto de llegada con la roca viva.
 
 <a id="invertebrados--caracoles-pastadores--quitones-canarios"></a>

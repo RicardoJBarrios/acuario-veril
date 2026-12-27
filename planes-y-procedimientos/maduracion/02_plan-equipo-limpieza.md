@@ -2,7 +2,7 @@
 
 [Estudiar el alimento disponible y el recuento previsto](../../aprender/equipo-limpieza.md) · [Diferenciar recepción y cuarentena](../../aprender/cuarentena.md)
 
-[Consultar los habitantes registrados](../../sistema/03_biologia/04_unidades-incorporadas/README.md) · [Estudiar el caso de Stroll y la propuesta de dos Trochus](../../aprender/observar-organismos.md)
+[Consultar los habitantes registrados](../../sistema/03_biologia/04_unidades-incorporadas/README.md) · [Estudiar el caso de Stroll y la propuesta inicial de dos Trochus](../../aprender/observar-organismos.md)
 
 ## Estado y criterio de entrada
 
@@ -31,28 +31,31 @@ vistosidad. Las cantidades orientan el conjunto previsto, no una cuota por litro
 | Organismo de referencia | Cantidad prevista | Papel en Veril |
 | --- | --- | --- |
 | *Lysmata amboinensis* | 1 | Gamba protagonista, consumo de comida accesible y posible limpieza de peces |
-| *Trochus* | 2 | Pastoreo principal de película de algas en roca y cristal |
+| *Trochus* y *Astraea* | 1 de cada, ya incorporados el 23/12/2026 | Pastoreo principal de película de algas en roca y cristal |
 | *Cerithium* | 3 | Complemento en arena, roca baja y biofilm, con actividad superficial |
 | *Nassarius vibex* —nombre aceptado *Phrontis vibex*— | 1–2 | Restos de comida animal y enterramiento en arena; no control de algas |
 | *Clibanarius tricolor* | 1 | Actividad visible y consumo oportunista de algas y restos; con conchas vacías |
 | *Stomatella* | Si aparecen | Pastoreo complementario, sin compra ni cuota inicial |
-| *Ophiactis*, con interés por *O. savignyi* | 2–3 | Pequeñas partículas y materia accesible entre las rocas |
+| Microofiuras | Ofelia ya presente, sin compra prevista | Pequeñas partículas y materia accesible entre las rocas |
 | *Tisbe* | Colonia reproductora | Microfauna de superficies y refugios; reciclado de materia y alimento vivo |
 
-Son **10–12 ejemplares enumerados**, además de *Stomatella* y copépodos. Ese
+Son **8–9 ejemplares previstos**, incluidos los dos caracoles ya incorporados, además de Ofelia, las posibles *Stomatella* y los copépodos. Ese
 recuento mezcla tallas y funciones: no expresa biomasa ni capacidad de limpieza.
 La segunda gamba roja no forma parte de esta composición. La pareja futura de
 *Amphiprion ocellaris* y el *Ecsenius stigmatura* se consideran al evaluar
 alimentación, territorio y depredación de microfauna; no se cuentan como
 sustitutos de un número determinado de caracoles.
 
+La [ficha de fauna](../proliferacion/fauna.md) detalla las necesidades de cada especie y cuándo aplazar su incorporación. El [calendario integrado de 2027](../proliferacion/evaluacion-integral.md#secuencia-de-incorporación) reparte las entradas pendientes según la alimentación de los peces y el pasto disponible.
+
 ### Orden de incorporación
 
 1. **Microfauna:** evaluar primero el establecimiento de *Tisbe* en superficies y refugios, antes de una depredación relevante, conforme al [módulo de microfauna](03_plan-microfauna.md).
-2. **Primero Trochus:** iniciar el equipo macroscópico de pastoreo cuando exista biofilm suficiente para la talla de los animales. La referencia de dos ejemplares no obliga a introducir ambos si falta alimento.
-3. **Cerithium como complemento:** incorporarlos cuando haya recurso en arena y roca baja, considerando lo que ya consumen los pastadores. Su entrada no tiene un orden fijo respecto a *Nassarius*.
-4. **Después de Trochus, Nassarius:** cuando exista alimentación animal accesible o una pauta específica que permita sostenerlos. No entran para consumir las primeras diatomeas.
-5. **Ophiactis, Lysmata y Clibanarius:** entradas separadas cuando dispongan de refugios, alimento y compatibilidad. Las microofiuras requieren partículas accesibles; la gamba y el ermitaño necesitan alimento propio además de los restos que alcancen.
+2. **Pastadores ya incorporados.** El *Trochus* y el *Astraea* ocupan las dos plazas de pastoreo previstas. Valorar el biofilm que queda en la roca baja y la arena antes de ampliar el equipo.
+3. **Cerithium.** Incorporar uno en enero si queda alimento en la arena y la roca baja tras el pastoreo de los dos caracoles.
+4. **Lysmata.** Valorar en la primera quincena de abril, al menos cuatro semanas después de la pareja de payasos, con refugio de muda y ración propia.
+5. **Nassarius.** Valorar en la segunda quincena de abril si llega alimento animal a la arena o se puede ofrecer una ración dirigida.
+6. **Clibanarius.** Valorar en la primera quincena de junio si hay conchas de recambio, comida suficiente y bases bien fijadas.
 
 *Stomatella* se conserva si aparece e identifica adecuadamente. Cada entrada
 se observa antes de la siguiente, sin introducir todo el conjunto de golpe.
@@ -119,7 +122,7 @@ muy distintas de un pequeño pastador previsto para este display.
 [Catálogo de ORA](https://www.orafarm.com/products/invertebrates/snails/) y
 [Dharma y Pringgenies, 2023](https://jurnalmoluskaindonesia.com/index.php/jmi/article/view/82).
 *Tectus fenestratus* y los vendidos como *Astraea* son alternativas que deben
-identificarse y dimensionarse por separado; no se añaden a los dos Trochus.
+identificarse y dimensionarse por separado. El *Astraea* incorporado ocupa la segunda plaza prevista inicialmente para *Trochus*.
 
 ### Cerithium: priorizar una especie tropical pequeña identificada
 
@@ -190,22 +193,9 @@ por ella. Confirmar la identificación antes de conservar un organismo que se
 parezca a una babosa.
 [WoRMS](https://www.marinespecies.org/aphia.php?p=taxdetails&id=215214).
 
-### Ophiactis: priorizar savignyi
+### Microofiuras de la roca viva
 
-**Preferencia: *Ophiactis savignyi*, con 2–3 ejemplares como población inicial
-orientativa.** Florida Museum/Bocas describe una pequeña especie tropical que
-vive entre roca, algas y esponjas, con disco típico de unos 3,8 mm y brazos de
-unos 16,3 mm. El diámetro del disco no es el tamaño total del animal. Su escala
-y uso de grietas justifican estudiarla para la roca de Veril.
-[Florida Museum / InvertEBase](https://invertebase.org/portal/taxa/index.php?clid=0&taxauthid=1&tid=26223).
-
-Es omnívora, no una garantía de que desaparecerá el detrito. Puede reproducirse
-por fisión, por lo que 2–3 es una referencia de entrada, no una población que
-vaya a permanecer fija. Otra *Ophiactis* pequeña puede evaluarse si está bien
-identificada; seis brazos o el nombre «microofiura» no bastan para confirmar
-*savignyi*. No reemplazarla por una ofiura grande. La descripción de organismo
-pequeño y omnívoro también aparece en el
-[estudio de 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7062179/).
+[Ofelia](../../sistema/03_biologia/04_unidades-incorporadas/liv-0004-ofelia.md) llegó con la roca viva. Se conservan las grietas donde puede refugiarse y captar partículas. No se prevén compras ni se fija una población objetivo. Pueden llegar otros ejemplares de forma espontánea. Si se confirma que Ofelia es *Ophiactis savignyi*, también podría reproducirse por fisión. [Florida Museum / InvertEBase](https://invertebase.org/portal/taxa/index.php?clid=0&taxauthid=1&tid=26223)
 
 ### Tisbe: buscar una colonia de identidad conocida
 
