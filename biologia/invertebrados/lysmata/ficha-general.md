@@ -1,0 +1,54 @@
+# *Lysmata amboinensis* y *Lysmata debelius*
+
+## Referencia visual
+
+![Lysmata amboinensis con la banda blanca entre dos rojas](fotos/verilpedia-lysmata-amboinensis.jpg)
+
+Lysmata amboinensis con la banda blanca entre dos rojas. Foto: Хомелка · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lysmata_amboinensis_in_Tropicarium-Oceanarium_Budapest.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+
+![Lysmata debelius, roja con puntos blancos](fotos/referencia-debelius.jpg)
+
+Lysmata debelius, roja con puntos blancos. [Haplochromis](https://commons.wikimedia.org/wiki/File:Lysmata_debelius.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+
+Las dos fotos corresponden a las alternativas para una sola plaza.
+
+## Identificación y variantes
+
+*Lysmata amboinensis* y *L. debelius* son dos especies candidatas excluyentes. *L. amboinensis* tiene bandas rojas longitudinales separadas por una blanca; *L. debelius*, cuerpo rojo con puntos blancos. Ambas pueden limpiar peces. La primera suele resultar más visible y la segunda más reservada en acuario. [Aquarium of the Pacific](https://www.aquariumofpacific.org/onlinelearningcenter/species/pacific_cleaner_shrimp) · [Fishkeeper, *L. debelius*](https://www.fishkeeper.co.uk/fish/marine/crabs-shrimp/fire-shrimp-blood-shrimp-)
+
+## Anatomía y rasgos distintivos
+
+El caparazón protege el cefalotórax; antenas largas exploran, los maxilípedos manipulan comida y las patas sostienen y recogen partículas. Los pleópodos del abdomen baten y sostienen huevos cuando los porta. El abanico caudal permite una retirada brusca. Exoesqueleto vacío y gamba escondida son compatibles con una muda.
+
+## Hábitat, comportamiento y ciclo vital
+
+Entre tomas explora refugios o se sitúa en una estación de limpieza. *L. amboinensis* se documenta como hermafrodita protándrica simultánea en etapa madura. Las parejas pueden alternar fases reproductivas ligadas a la muda; ver huevos no implica que sobrevivan las larvas en el display. [Aquarium of the Pacific](https://www.aquariumofpacific.org/onlinelearningcenter/species/pacific_cleaner_shrimp)
+
+## Instalación y mantenimiento
+
+Prepara una oquedad a salvo del acoso, una percha accesible y una ruta de retirada. Contrasta salinidad de transporte y acuario antes de aclimatar. Evita conectar al arrecife tratamientos a base de cobre. Tras la muda, observa desde fuera del refugio y deja que se endurezca sin forzar actividad.
+
+Contrasta las condiciones de la especie con las [Referencias químicas de Veril](../../../quimica/referencias-quimicas.md).
+
+## Alimentación
+
+Ofrécele alimento marino variado en porciones pequeñas que pueda sujetar, como granulado adecuado o trozos finos de mysis. Da primero su ración a cierta distancia antes de alimentar LPS. 
+
+## Compatibilidad y riesgos
+
+Puede interceptar presas de LPS, disputar las del fondo y refugiarse ante peces que la hostiguen. La limpieza observada para determinados parásitos no sustituye un protocolo sanitario. [Vaughan y colaboradores](https://pmc.ncbi.nlm.nih.gov/articles/PMC6143594/)
+
+## Problemas frecuentes y respuesta
+
+| Señal | Qué puede indicar | Qué comprobar o hacer primero |
+| --- | --- | --- |
+| Se esconde y aparece una muda entera | Muda reciente | Dejar libre su refugio, observar cuándo reaparece e inspeccionar solo si hay signos de deterioro. |
+| Roba alimento al coral | Competencia por la misma porción | Alimentarla primero en otro punto y observar si el coral termina de ingerir su ración. |
+| Pierde actividad o muda mal | Posibles cambios de salinidad, daño o condiciones inadecuadas | Contrastar cambios recientes de agua y exposición a tratamientos. Evitar dosificar yodo por este signo aislado. |
+
+## Aplicación a Veril
+
+Consulta el [README de esta carpeta](README.md) para el estado y, si existen, las fichas de las unidades.
+
+## Fuentes y alcance de la evidencia
+

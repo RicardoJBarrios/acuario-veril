@@ -1,0 +1,50 @@
+# Gorgonia fotosintética · taxón pendiente
+
+## Referencia visual
+
+![Gorgonia fotosintética de ramas púrpuras. Referencia de color y porte, de ramificación abierta](fotos/referencia-gorgonia.jpg)
+
+Gorgonia fotosintética de ramas púrpuras. Referencia de color y porte, de ramificación abierta. [Vivid Aquariums, fotografía de catálogo](https://vividaquariums.com/collections/corals-and-inverts/products/purple-candalabra-photosynthetic-gorgonian-1).
+
+La propuesta combina color violeta y porte de abanico. La especie de compra sigue abierta.
+
+## Identificación y variantes
+
+La selección es una gorgonia fotosintética violeta aún sin taxón. Un abanico púrpura no basta para confirmar simbiosis ni cría. *Gorgonia ventalina* es la referencia comparativa, no identificación de la futura pieza. Pide nombre, origen y pruebas de mantenimiento. [NOAA](https://sanctuaries.noaa.gov/pgallery/pgflorida/living/living_10.html) · [Nova Southeastern University](https://nsuworks.nova.edu/octocoral_g_ventalina/)
+
+## Anatomía y rasgos distintivos
+
+Los octocorales presentan ocho tentáculos pinnados por pólipo. En un abanico, los pólipos y el tejido recubren un eje de soporte ramificado; la base ancla la colonia. En *G. ventalina* las ramas forman una malla. Distingue eje visible por pérdida de tejido de la forma normal de la red. [Coralpedia, University of Warwick](https://coralpedia.bio.warwick.ac.uk/en/octocorals/gorgonia_ventalina)
+
+## Hábitat, comportamiento y ciclo vital
+
+El abanico intercepta partículas de la corriente. La apertura puede variar según hora, flujo y alimento. Algunas gorgonias mudan películas superficiales; solo atribuye un intervalo de cierre a ese fenómeno si luego se recupera el tejido y los pólipos.
+
+## Instalación y mantenimiento
+
+Fija la base de modo que la colonia reciba corriente que atraviese las ramas y que no se doble o roce de forma repetida. Deja espacio para ambas caras y evita sombrear los LPS. Si no se confirma que es fotosintética, suspende esta elección hasta conocer la dieta y el régimen que necesita.
+
+Contrasta las condiciones de la especie con las [Referencias químicas de Veril](../../../quimica/referencias-quimicas.md).
+
+## Alimentación
+
+En una pieza fotosintética, la luz contribuye a la nutrición; las partículas finas accesibles a los pólipos pueden complementarla. Observa captura y evita saturar el agua con alimento. Una gorgonia no fotosintética requiere otra evaluación de frecuencia, tamaño de presa y carga orgánica.
+
+## Compatibilidad y riesgos
+
+Al expandir el abanico puede quitar luz y circulación a otras colonias. Evita ponerla frente a un chorro concentrado o contra roca abrasiva. Mantén acceso visual a la base.
+
+## Problemas frecuentes y respuesta
+
+| Señal | Qué puede indicar | Qué comprobar o hacer primero |
+| --- | --- | --- |
+| Sedimento o algas en la malla | Corriente insuficiente o tejido ya dañado | Comparar ambas caras y revisar paso de agua y estado del tejido antes de limpiar. |
+| Tramos de eje quedan desnudos | Abrasión, recesión o deterioro progresivo | Localizar contacto, fotografiar y revisar si se extiende con rapidez. |
+| Cierre repetido sin deterioro visible | Flujo, horario, recepción o alimento | Observar en horas y condiciones comparables para orientar un ajuste. |
+
+## Aplicación a Veril
+
+Consulta el [README de esta carpeta](README.md) para el estado y, si existen, las fichas de las unidades.
+
+## Fuentes y alcance de la evidencia
+

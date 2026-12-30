@@ -1,0 +1,48 @@
+# *Xenia* sp. · pulsante compacta
+
+## Referencia visual
+
+![Xenia pulsante rosa pálido, en frag compacto](fotos/referencia-xenia.jpg)
+
+Xenia pulsante rosa pálido, en frag compacto. [World Wide Corals, fotografía de catálogo](https://worldwidecorals.com/products/wwc-pulsing-xenia-coral).
+
+## Identificación y variantes
+
+*Xenia* sp. «pulsante compacta» identifica una forma de interés, no una especie. *Heteroxenia* y otros xenidos pueden parecerse. Pide una vista de la colonia abierta, de su base y del patrón de pulsación. El estudio clásico de pulsación se hizo en *Heteroxenia fuscescens*. [Kremien y colaboradores](https://pmc.ncbi.nlm.nih.gov/articles/PMC3670383/)
+
+## Anatomía y rasgos distintivos
+
+Coral blando colonial con tallos carnosos, base adherente y pólipos de ocho tentáculos plumosos. Los tentáculos se abren y cierran; el balanceo por corriente es otro movimiento. No hay ramas calcáreas rígidas. Mira de cerca la base porque ahí puede extenderse más allá del plug.
+
+## Hábitat, comportamiento y ciclo vital
+
+Puede abrir y pulsar de forma irregular; algunos fragmentos se expanden por extensión o desprendimiento. La pulsación mejoró la fotosíntesis en la especie estudiada; su ausencia puntual en un frag de Veril no diagnostica falta de un elemento.
+
+## Instalación y mantenimiento
+
+Coloca en una isla que pueda inspeccionarse y separarse. Deja un hueco de arena respecto a otras rocas, aclimata la luz y evita chorro que pliegue tallos o arranque tejido. Revisa las rocas vecinas y el sump si aparece material desprendido.
+
+Contrasta las condiciones de la especie con las [Referencias químicas de Veril](../../../quimica/referencias-quimicas.md).
+
+## Alimentación
+
+La fotosimbiosis sostiene buena parte de su nutrición. No necesita ración carnosa dirigida como manejo rutinario. Prioriza luz adecuada y condiciones estables; no añadas yodo por falta de pulsación ni incrementes el fitoplancton por un cierre aislado.
+
+## Compatibilidad y riesgos
+
+Puede extenderse sobre vecinos y un pez payaso puede adoptarla de forma que la mantenga retraída. Controla el contacto antes de que los tallos crucen a otra roca.
+
+## Problemas frecuentes y respuesta
+
+| Señal | Qué puede indicar | Qué comprobar o hacer primero |
+| --- | --- | --- |
+| No pulsa unas horas pero abre bien | Variación de hora o influencia del flujo | Observar con la corriente habitual a la misma hora y comparar el tejido. |
+| Tallos se deshacen o se desprenden | Deterioro, choque ambiental o contacto | Revisar cambios recientes y retirar fragmentos sueltos si procede sin dispersarlos. |
+| Cruza desde el soporte a otra roca | Propagación vegetativa | Separar la isla y gestionar los nuevos puntos de anclaje. |
+
+## Aplicación a Veril
+
+Consulta el [README de esta carpeta](README.md) para el estado y, si existen, las fichas de las unidades.
+
+## Fuentes y alcance de la evidencia
+

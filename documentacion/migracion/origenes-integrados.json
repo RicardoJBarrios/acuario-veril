@@ -1,0 +1,974 @@
+{
+  "aprender/alcalinidad.md": {
+    "documento": "quimica/sistema-carbonato/alcalinidad/alcalinidad.md",
+    "ancla": "caso-alcalinidad"
+  },
+  "aprender/consumo-kh.md": {
+    "documento": "quimica/sistema-carbonato/alcalinidad/alcalinidad.md",
+    "ancla": "caso-consumo-kh"
+  },
+  "aprender/ph-y-kh.md": {
+    "documento": "quimica/sistema-carbonato/ph/ph.md",
+    "ancla": "caso-ph-y-kh"
+  },
+  "aprender/calcio-y-magnesio.md": {
+    "documento": "quimica/sistema-carbonato/README.md",
+    "ancla": "caso-calcio-y-magnesio"
+  },
+  "aprender/balance-nitrogeno.md": {
+    "documento": "quimica/nutrientes-y-ciclo-del-nitrogeno/README.md",
+    "ancla": "caso-balance-nitrogeno"
+  },
+  "aprender/ciclado.md": {
+    "documento": "quimica/nutrientes-y-ciclo-del-nitrogeno/ciclado/seguimiento-del-ciclado.md",
+    "ancla": "caso-ciclado"
+  },
+  "aprender/entre-cambios.md": {
+    "documento": "quimica/nutrientes-y-ciclo-del-nitrogeno/nitrato/nitrato.md",
+    "ancla": "caso-entre-cambios"
+  },
+  "aprender/nitrato-y-cambio.md": {
+    "documento": "quimica/nutrientes-y-ciclo-del-nitrogeno/nitrato/nitrato.md",
+    "ancla": "caso-nitrato-y-cambio"
+  },
+  "aprender/fosforo-y-fosfato.md": {
+    "documento": "quimica/nutrientes-y-ciclo-del-nitrogeno/fosfato/fosfato.md",
+    "ancla": "caso-fosforo-y-fosfato"
+  },
+  "aprender/oxigeno.md": {
+    "documento": "quimica/condiciones-del-agua/oxigeno/oxigeno.md",
+    "ancla": "caso-oxigeno"
+  },
+  "aprender/temperatura.md": {
+    "documento": "quimica/condiciones-del-agua/temperatura/temperatura.md",
+    "ancla": "caso-temperatura"
+  },
+  "aprender/reposicion.md": {
+    "documento": "quimica/condiciones-del-agua/salinidad/salinidad.md",
+    "ancla": "caso-reposicion"
+  },
+  "aprender/mezcla.md": {
+    "documento": "quimica/condiciones-del-agua/preparacion-y-cambios/casos-de-agua.md",
+    "ancla": "caso-mezcla"
+  },
+  "aprender/dilucion.md": {
+    "documento": "quimica/condiciones-del-agua/preparacion-y-cambios/casos-de-agua.md",
+    "ancla": "caso-dilucion"
+  },
+  "aprender/revisar-el-cambio.md": {
+    "documento": "quimica/condiciones-del-agua/preparacion-y-cambios/casos-de-agua.md",
+    "ancla": "caso-revisar-el-cambio"
+  },
+  "aprender/cambio-del-16-de-diciembre.md": {
+    "documento": "quimica/medicion/interpretar-una-serie.md",
+    "ancla": "caso-cambio-del-16-de-diciembre"
+  },
+  "aprender/evaluar-aportes.md": {
+    "documento": "quimica/medicion/interpretar-una-serie.md",
+    "ancla": "caso-evaluar-aportes"
+  },
+  "aprender/leer-colores.md": {
+    "documento": "quimica/medicion/procedimiento.md",
+    "ancla": "caso-leer-colores"
+  },
+  "aprender/cambio-de-metodo.md": {
+    "documento": "quimica/medicion/procedimiento.md",
+    "ancla": "caso-cambio-de-metodo"
+  },
+  "aprender/tests-discrepantes.md": {
+    "documento": "quimica/medicion/interpretar-una-serie.md",
+    "ancla": "caso-tests-discrepantes"
+  },
+  "aprender/valorar-correccion.md": {
+    "documento": "quimica/referencias-quimicas.md",
+    "ancla": "caso-valorar-correccion"
+  },
+  "aprender/informe-icp.md": {
+    "documento": "quimica/medicion/icp/README.md",
+    "ancla": "caso-informe-icp"
+  },
+  "conocimiento/04_hardware/termometro-cristal-ica-ka21/termometro-cristal-ica-ka21.md": {
+    "documento": "quimica/condiciones-del-agua/temperatura/termometro-cristal-ica-ka21/termometro-cristal-ica-ka21.md",
+    "ancla": "lectura-y-límites"
+  },
+  "conocimiento/04_hardware/sonoff-snzb-02ld/sonoff-snzb-02ld.md": {
+    "documento": "quimica/condiciones-del-agua/temperatura/sonoff-snzb-02ld/sonoff-snzb-02ld.md",
+    "ancla": "identificación"
+  },
+  "conocimiento/04_hardware/sonoff-snzb-02ld/home-assistant-zigbee2mqtt.md": {
+    "documento": "quimica/condiciones-del-agua/temperatura/sonoff-snzb-02ld/sonoff-snzb-02ld-HA.md",
+    "ancla": "entidades-y-controles-disponibles"
+  },
+  "conocimiento/05_productos/32_hanna-hi736/hanna-hi736.md": {
+    "documento": "quimica/nutrientes-y-ciclo-del-nitrogeno/fosfato/hanna-hi736/hanna-hi736.md",
+    "ancla": "comparación-con-el-hi774"
+  },
+  "conocimiento/05_productos/02_aquaforest-reef-salt/aquaforest-reef-salt.md": {
+    "documento": "quimica/condiciones-del-agua/salinidad/aquaforest-reef-salt/aquaforest-reef-salt.md",
+    "ancla": "ficha-oficial-y-documentación-técnica"
+  },
+  "conocimiento/05_productos/06_dd-aquarium-solution-aqpr001/dd-aquarium-solution-aqpr001.md": {
+    "documento": "quimica/condiciones-del-agua/salinidad/dd-atc-natural-sea-water-refractometer/dd-atc-natural-sea-water-refractometer.md",
+    "ancla": "identificación"
+  },
+  "conocimiento/05_productos/12_salifert-ammonia-nh3/salifert-ammonia-nh3.md": {
+    "documento": "quimica/nutrientes-y-ciclo-del-nitrogeno/amonio/salifert-ammonia-profi-test/salifert-ammonia-profi-test.md",
+    "ancla": "tabla-de-lectura"
+  },
+  "conocimiento/05_productos/13_salifert-no2/salifert-no2.md": {
+    "documento": "quimica/nutrientes-y-ciclo-del-nitrogeno/nitrito/salifert-nitrite-profi-test/salifert-nitrite-profi-test.md",
+    "ancla": "tabla-de-lectura"
+  },
+  "conocimiento/05_productos/15_salifert-nitrate/salifert-nitrate.md": {
+    "documento": "quimica/nutrientes-y-ciclo-del-nitrogeno/nitrato/salifert-nitrate-profi-test/salifert-nitrate-profi-test.md",
+    "ancla": "tabla-de-lectura"
+  },
+  "conocimiento/05_productos/17_salifert-kh-alk/salifert-kh-alk.md": {
+    "documento": "quimica/sistema-carbonato/alcalinidad/salifert-carbonate-hardness-alcalinity-profi-test/salifert-carbonate-hardness-alcalinity-profi-test.md",
+    "ancla": "tabla-de-lectura"
+  },
+  "conocimiento/05_productos/18_salifert-ph/salifert-ph.md": {
+    "documento": "quimica/sistema-carbonato/ph/salifert-ph-profi-test/salifert-ph-profi-test.md",
+    "ancla": "tabla-de-lectura"
+  },
+  "conocimiento/05_productos/19_salifert-calcium/salifert-calcium.md": {
+    "documento": "quimica/sistema-carbonato/calcio/salifert-calcium-profi-test/salifert-calcium-profi-test.md",
+    "ancla": "versión-anterior-de-tres-reactivos"
+  },
+  "conocimiento/05_productos/20_salifert-magnesium/salifert-magnesium.md": {
+    "documento": "quimica/sistema-carbonato/magnesio/salifert-magnesium-profi-test/salifert-magnesium-profi-test.md",
+    "ancla": "versión-anterior-de-tres-reactivos"
+  },
+  "conocimiento/06_procesos/01_ciclado.md": {
+    "documento": "quimica/nutrientes-y-ciclo-del-nitrogeno/ciclado/ciclado.md",
+    "ancla": "ciclado-y-capacidad-nitrificante"
+  },
+  "conocimiento/06_procesos/02_ciclado-sin-peces.md": {
+    "documento": "quimica/nutrientes-y-ciclo-del-nitrogeno/ciclado/ciclado.md",
+    "ancla": "prueba-sin-peces"
+  },
+  "conocimiento/06_procesos/06_cambios-agua.md": {
+    "documento": "quimica/condiciones-del-agua/preparacion-y-cambios/cambios-de-agua.md",
+    "ancla": "balance-de-un-cambio-de-agua"
+  },
+  "conocimiento/06_procesos/10_analisis-icp.md": {
+    "documento": "quimica/medicion/icp/README.md",
+    "ancla": "qué-mide-el-icp"
+  },
+  "quimica/salinidad/README.md": {
+    "documento": "quimica/condiciones-del-agua/salinidad/salinidad.md",
+    "ancla": "cómo-se-mide"
+  },
+  "quimica/temperatura/README.md": {
+    "documento": "quimica/condiciones-del-agua/temperatura/temperatura.md",
+    "ancla": "cómo-se-mide"
+  },
+  "quimica/oxigeno/README.md": {
+    "documento": "quimica/condiciones-del-agua/oxigeno/oxigeno.md",
+    "ancla": "cómo-se-mide"
+  },
+  "aprender/osmosis.md": {
+    "documento": "quimica/condiciones-del-agua/tds/tds.md",
+    "ancla": "agua-de-partida-y-ósmosis"
+  },
+  "quimica/ph/README.md": {
+    "documento": "quimica/sistema-carbonato/ph/ph.md",
+    "ancla": "cómo-se-mide"
+  },
+  "quimica/alcalinidad/README.md": {
+    "documento": "quimica/sistema-carbonato/alcalinidad/alcalinidad.md",
+    "ancla": "cómo-se-mide"
+  },
+  "quimica/calcio/README.md": {
+    "documento": "quimica/sistema-carbonato/calcio/calcio.md",
+    "ancla": "cómo-se-mide"
+  },
+  "quimica/magnesio/README.md": {
+    "documento": "quimica/sistema-carbonato/magnesio/magnesio.md",
+    "ancla": "cómo-se-mide"
+  },
+  "quimica/amonio/README.md": {
+    "documento": "quimica/nutrientes-y-ciclo-del-nitrogeno/amonio/amonio.md",
+    "ancla": "cómo-se-mide"
+  },
+  "quimica/nitrito/README.md": {
+    "documento": "quimica/nutrientes-y-ciclo-del-nitrogeno/nitrito/nitrito.md",
+    "ancla": "cómo-se-mide"
+  },
+  "quimica/nitrato/README.md": {
+    "documento": "quimica/nutrientes-y-ciclo-del-nitrogeno/nitrato/nitrato.md",
+    "ancla": "cómo-se-mide"
+  },
+  "quimica/fosfato/README.md": {
+    "documento": "quimica/nutrientes-y-ciclo-del-nitrogeno/fosfato/fosfato.md",
+    "ancla": "cómo-se-mide"
+  },
+  "planes-y-procedimientos/ciclado/README.md": {
+    "documento": "quimica/nutrientes-y-ciclo-del-nitrogeno/ciclado/seguimiento-del-ciclado.md",
+    "ancla": "seguimiento-y-resumen-de-mediciones"
+  },
+  "planes-y-procedimientos/ciclado/01_plan.md": {
+    "documento": "quimica/nutrientes-y-ciclo-del-nitrogeno/ciclado/ciclado.md",
+    "ancla": "cargas-y-confirmación"
+  },
+  "planes-y-procedimientos/ciclado/02_runbook.md": {
+    "documento": "quimica/nutrientes-y-ciclo-del-nitrogeno/ciclado/ciclado.md",
+    "ancla": "ronda-de-seguimiento"
+  },
+  "planes-y-procedimientos/ciclado/03_proyeccion-microbiologica.md": {
+    "documento": "quimica/nutrientes-y-ciclo-del-nitrogeno/ciclado/ciclado.md",
+    "ancla": "proyección-microbiológica"
+  },
+  "planes-y-procedimientos/ciclado/decisiones/01_seleccion-inoculante-y-receta.md": {
+    "documento": "quimica/nutrientes-y-ciclo-del-nitrogeno/ciclado/ciclado.md",
+    "ancla": "receta-adoptada"
+  },
+  "planes-y-procedimientos/ciclado/decisiones/02_referencia-elite-reef-e-inoculacion-previa.md": {
+    "documento": "quimica/nutrientes-y-ciclo-del-nitrogeno/ciclado/ciclado.md",
+    "ancla": "antecedente-del-consejo-de-elite-reef"
+  },
+  "planes-y-procedimientos/operacion-recurrente/03_rellenado-resina-di.md": {
+    "documento": "quimica/condiciones-del-agua/tds/sistema-ro-di/sistema-ro-di.md",
+    "ancla": "rellenado-y-renovación-de-la-resina"
+  },
+  "conocimiento/04_hardware/ro6cb/aplicacion-veril.md": {
+    "documento": "quimica/condiciones-del-agua/tds/sistema-ro-di/sistema-ro-di.md",
+    "ancla": "circuito-previsto"
+  },
+  "conocimiento/04_hardware/di-ro/sistema-di.md": {
+    "documento": "quimica/condiciones-del-agua/tds/sistema-ro-di/sistema-ro-di.md",
+    "ancla": "circuito-previsto"
+  },
+  "conocimiento/06_procesos/07_metodo-aquaforest.md": {
+    "documento": "quimica/nutrientes-y-ciclo-del-nitrogeno/ciclado/metodos-de-arranque.md",
+    "ancla": "aquaforest-kickstart"
+  },
+  "conocimiento/06_procesos/08_metodo-dr-tim.md": {
+    "documento": "quimica/nutrientes-y-ciclo-del-nitrogeno/ciclado/metodos-de-arranque.md",
+    "ancla": "drtims-aquatics"
+  },
+  "conocimiento/06_procesos/09_metodo-fritz.md": {
+    "documento": "quimica/nutrientes-y-ciclo-del-nitrogeno/ciclado/metodos-de-arranque.md",
+    "ancla": "fritz-aquatics-con-turbostart-900"
+  },
+  "planes-y-procedimientos/maduracion/01_plan.md": {
+    "documento": "biologia/dimension-biologica.md",
+    "ancla": "maduración-de-veril"
+  },
+  "sistema/03_biologia/01_criterios/02_fauna.md": {
+    "documento": "biologia/seleccion-y-recepcion.md",
+    "ancla": "componer-la-comunidad"
+  },
+  "sistema/03_biologia/02_candidatos/03_peces.md": {
+    "documento": "biologia/peces/alternativas.md"
+  },
+  "sistema/03_biologia/03_escenarios/01_escenario-unificado-veril.md": {
+    "documento": "biologia/seleccion-y-recepcion.md",
+    "ancla": "componer-la-comunidad"
+  },
+  "planes-y-procedimientos/proliferacion/fauna.md": {
+    "documento": "biologia/incorporaciones/README.md",
+    "ancla": "antes-de-confirmar-la-siguiente-entrega"
+  },
+  "planes-y-procedimientos/proliferacion/resumen.md": {
+    "documento": "biologia/incorporaciones/README.md",
+    "ancla": "calendario-de-2027"
+  },
+  "sistema/03_biologia/04_unidades-incorporadas/README.md": {
+    "documento": "biologia/README.md",
+    "ancla": "unidades-registradas"
+  },
+  "sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-16.md": {
+    "documento": "biologia/coraliformes/zoanthus/README.md",
+    "ancla": "llegadas-y-referencia-visual"
+  },
+  "sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-23.md": {
+    "documento": "biologia/coraliformes/zoanthus/README.md",
+    "ancla": "aclimatación-y-observaciones-de-diciembre"
+  },
+  "conocimiento/02_biologia/05_invertebrados/01_gambas-camarones/lysmata-debelius.md": {
+    "documento": "biologia/invertebrados/lysmata/ficha-general.md",
+    "ancla": "aplicación-a-veril"
+  },
+  "planes-y-procedimientos/proliferacion/resumen-zonas.md": {
+    "documento": "biologia/incorporaciones/propuesta-para-el-distribuidor.md"
+  },
+  "planes-y-procedimientos/maduracion/02_plan-equipo-limpieza.md": {
+    "documento": "biologia/invertebrados/equipo-de-limpieza.md"
+  },
+  "planes-y-procedimientos/maduracion/03_plan-microfauna.md": {
+    "documento": "biologia/microfauna/README.md",
+    "ancla": "incorporar-y-observar-microfauna"
+  },
+  "aprender/filamentos-en-la-roca.md": {
+    "documento": "biologia/microfauna/esponjas/unidad-liv-0008-esponjas.md",
+    "ancla": "observaciones-y-seguimiento"
+  },
+  "aprender/crecimiento-zoas.md": {
+    "documento": "biologia/coraliformes/zoanthus/README.md",
+    "ancla": "medir-apertura-y-crecimiento"
+  },
+  "aprender/zoas-y-luz.md": {
+    "documento": "biologia/coraliformes/zoanthus/README.md",
+    "ancla": "comparar-luz-corriente-y-apertura"
+  },
+  "aprender/compatibilidad.md": {
+    "documento": "biologia/seleccion-y-recepcion.md",
+    "ancla": "componer-la-comunidad"
+  },
+  "aprender/seleccion.md": {
+    "documento": "biologia/seleccion-y-recepcion.md",
+    "ancla": "componer-la-comunidad"
+  },
+  "aprender/valorar-una-incorporacion.md": {
+    "documento": "biologia/seleccion-y-recepcion.md",
+    "ancla": "qué-mirar-antes-de-incorporar"
+  },
+  "aprender/cuarentena.md": {
+    "documento": "biologia/seleccion-y-recepcion.md",
+    "ancla": "recepción-inspección-y-cuarentena"
+  },
+  "aprender/maduracion.md": {
+    "documento": "biologia/microfauna/observacion-y-maduracion.md",
+    "ancla": "cronología-de-las-primeras-observaciones"
+  },
+  "aprender/biodiversidad.md": {
+    "documento": "biologia/microfauna/observacion-y-maduracion.md",
+    "ancla": "contar-unidades-individuos-y-especies"
+  },
+  "aprender/observar-organismos.md": {
+    "documento": "biologia/microfauna/observacion-y-maduracion.md",
+    "ancla": "reconocer-un-organismo-y-seguirlo"
+  },
+  "aprender/pelicula.md": {
+    "documento": "biologia/microfauna/observacion-y-maduracion.md",
+    "ancla": "medir-la-recuperación-de-una-película"
+  },
+  "aprender/flujo-y-polipos.md": {
+    "documento": "biologia/coraliformes/zoanthus/README.md",
+    "ancla": "comparar-luz-corriente-y-apertura"
+  },
+  "aprender/diagnostico.md": {
+    "documento": "biologia/coraliformes/zoanthus/README.md",
+    "ancla": "medir-apertura-y-crecimiento"
+  },
+  "aprender/fotosintesis.md": {
+    "documento": "biologia/coraliformes/zoanthus/README.md",
+    "ancla": "fotosíntesis-y-luz-diaria"
+  },
+  "aprender/ubicacion-corales.md": {
+    "documento": "biologia/coraliformes/README.md",
+    "ancla": "elegir-una-ubicación"
+  },
+  "aprender/equipo-limpieza.md": {
+    "documento": "biologia/invertebrados/README.md",
+    "ancla": "dimensionar-el-equipo-de-limpieza"
+  },
+  "aprender/recursos-compartidos.md": {
+    "documento": "biologia/red-trofica.md",
+    "ancla": "recursos-compartidos"
+  },
+  "aprender/microfauna.md": {
+    "documento": "biologia/microfauna/copepodos/README.md",
+    "ancla": "seguimiento-en-agua-cristal-y-refugios"
+  },
+  "aprender/refugios.md": {
+    "documento": "biologia/microfauna/copepodos/README.md",
+    "ancla": "qué-permite-observar-un-refugio"
+  },
+  "aprender/medios-biologicos.md": {
+    "documento": "sistema/procesamiento/README.md",
+    "ancla": "biofiltro-y-medios"
+  },
+  "sistema/01_dimensiones/02_espacial.md": {
+    "documento": "sistema/hardscape/README.md",
+    "ancla": "separaciones-y-alturas"
+  },
+  "conocimiento/01_dimensiones/02_espacial.md": {
+    "documento": "sistema/hardscape/README.md",
+    "ancla": "apoyos-arena-y-mantenimiento"
+  },
+  "aprender/rocas.md": {
+    "documento": "sistema/hardscape/README.md",
+    "ancla": "cómo-estimar-el-espacio-de-una-roca"
+  },
+  "sistema/01_dimensiones/03_hidraulica.md": {
+    "documento": "sistema/circulacion/README.md",
+    "ancla": "movimiento-del-display"
+  },
+  "aprender/retorno.md": {
+    "documento": "sistema/circulacion/README.md",
+    "ancla": "retorno-y-caudal-medido"
+  },
+  "sistema/01_dimensiones/01_infraestructura.md": {
+    "documento": "sistema/zonas-del-sump.md",
+    "ancla": "construcción-y-acceso"
+  },
+  "conocimiento/04_hardware/urna/README.md": {
+    "documento": "sistema/zonas-del-sump.md"
+  },
+  "conocimiento/04_hardware/urna/tecnica.md": {
+    "documento": "sistema/zonas-del-sump.md",
+    "ancla": "s01--entrada"
+  },
+  "conocimiento/04_hardware/urna/fabricacion.md": {
+    "documento": "sistema/zonas-del-sump.md",
+    "ancla": "construcción-y-acceso"
+  },
+  "conocimiento/04_hardware/urna/espuma.md": {
+    "documento": "sistema/bibodu-espuma-eva.md"
+  },
+  "conocimiento/04_hardware/urna/display.md": {
+    "documento": "sistema/zonas-del-sump.md"
+  },
+  "sistema/01_dimensiones/07_procesamiento.md": {
+    "documento": "sistema/procesamiento/README.md"
+  },
+  "aprender/filtracion.md": {
+    "documento": "sistema/procesamiento/README.md",
+    "ancla": "qué-le-ocurre-a-la-materia"
+  },
+  "aprender/diseno-berlin.md": {
+    "documento": "sistema/procesamiento/README.md",
+    "ancla": "biofiltro-y-medios"
+  },
+  "aprender/niveles.md": {
+    "documento": "sistema/circulacion/README.md",
+    "ancla": "nivel-reposición-y-reinicio"
+  },
+  "aprender/circulacion.md": {
+    "documento": "sistema/circulacion/README.md",
+    "ancla": "adónde-llega-un-aporte"
+  },
+  "aprender/urna.md": {
+    "documento": "sistema/zonas-del-sump.md"
+  },
+  "sistema/04_control-termico.md": {
+    "documento": "quimica/condiciones-del-agua/temperatura/control-termico.md"
+  },
+  "conocimiento/04_hardware/jebao-dc-650/manual-transcripcion.md": {
+    "documento": "sistema/circulacion/jebao-dc-650.md",
+    "ancla": "manual"
+  },
+  "planes-y-procedimientos/operacion-recurrente/05_mantenimiento-preventivo.md": {
+    "documento": "sistema/mantenimiento.md",
+    "ancla": "vuelta-diaria-y-revisión-semanal"
+  },
+  "conocimiento/01_dimensiones/03_hidraulica.md": {
+    "documento": "sistema/circulacion/README.md"
+  },
+  "conocimiento/01_dimensiones/07_procesamiento.md": {
+    "documento": "sistema/procesamiento/README.md"
+  },
+  "planes-y-procedimientos/01_sustitucion-bomba-retorno-jebao-dc-650.md": {
+    "documento": "sistema/circulacion/README.md",
+    "ancla": "sustitución-por-la-jebao-dc-650"
+  },
+  "planes-y-procedimientos/proliferacion/zonas/z01-la-baja.md": {
+    "documento": "sistema/hardscape/zonas/la-baja.md"
+  },
+  "planes-y-procedimientos/proliferacion/zonas/z02-el-islote.md": {
+    "documento": "sistema/hardscape/zonas/el-islote.md"
+  },
+  "planes-y-procedimientos/proliferacion/zonas/z03-el-lomo.md": {
+    "documento": "sistema/hardscape/zonas/el-lomo.md"
+  },
+  "planes-y-procedimientos/proliferacion/zonas/z04-el-puente.md": {
+    "documento": "sistema/hardscape/zonas/el-puente.md"
+  },
+  "planes-y-procedimientos/proliferacion/zonas/z05-el-roque.md": {
+    "documento": "sistema/hardscape/zonas/el-roque.md"
+  },
+  "planes-y-procedimientos/proliferacion/zonas/z06-la-cornisa.md": {
+    "documento": "sistema/hardscape/zonas/la-cornisa.md"
+  },
+  "planes-y-procedimientos/proliferacion/zonas/z07-la-cala.md": {
+    "documento": "sistema/hardscape/zonas/la-cala.md"
+  },
+  "planes-y-procedimientos/proliferacion/zonas/z08-la-playa.md": {
+    "documento": "sistema/hardscape/zonas/la-playa.md"
+  },
+  "planes-y-procedimientos/proliferacion/zonas/z09-la-ensenada.md": {
+    "documento": "sistema/hardscape/zonas/la-ensenada.md"
+  },
+  "planes-y-procedimientos/proliferacion/zonas/z10-el-canal.md": {
+    "documento": "sistema/hardscape/zonas/el-canal.md"
+  },
+  "planes-y-procedimientos/proliferacion/zonas/z11-el-acantilado.md": {
+    "documento": "sistema/hardscape/zonas/el-acantilado.md"
+  },
+  "planes-y-procedimientos/proliferacion/zonas/z12-el-muro.md": {
+    "documento": "sistema/hardscape/zonas/el-muro.md"
+  },
+  "planes-y-procedimientos/proliferacion/zonas/z13-el-tunel.md": {
+    "documento": "sistema/hardscape/zonas/el-tunel.md"
+  },
+  "sistema/01_dimensiones/06_biologia.md": {
+    "documento": "biologia/dimension-biologica.md"
+  },
+  "conocimiento/01_dimensiones/06_biologica.md": {
+    "documento": "biologia/dimension-biologica.md"
+  },
+  "planes-y-procedimientos/operacion-recurrente/04_supervision-e-incidencias.md": {
+    "documento": "sistema/supervision/README.md",
+    "ancla": "qué-mirar-ante-una-incidencia"
+  },
+  "conocimiento/04_hardware/sonoff-snzb-05p/home-assistant-zigbee2mqtt.md": {
+    "documento": "sistema/supervision/sonoff-snzb-05p.md"
+  },
+  "conocimiento/04_hardware/sonoff-s60zbtpf/home-assistant-zigbee2mqtt.md": {
+    "documento": "sistema/supervision/README.md",
+    "ancla": "tomas-asignadas"
+  },
+  "conocimiento/04_hardware/ai-prime-16hd-reef/home-assistant-zigbee2mqtt.md": {
+    "documento": "sistema/iluminacion/ai-prime-16hd-reef-unidad.md"
+  },
+  "planes-y-procedimientos/disenos-3d/rejilla-dc650/README.md": {
+    "documento": "sistema/circulacion/rejilla-dc650/README.md"
+  },
+  "planes-y-procedimientos/disenos-3d/soporte-biobolas-cradle/README.md": {
+    "documento": "sistema/procesamiento/soporte-biobolas-cradle/README.md"
+  },
+  "aprender/README.md": {
+    "documento": "README.md",
+    "ancla": "casos-por-tema"
+  },
+  "aprender/automatizacion.md": {
+    "documento": "quimica/condiciones-del-agua/temperatura/control-termico.md",
+    "ancla": "leer-el-historial-del-controlador"
+  },
+  "aprender/comparar-zonas.md": {
+    "documento": "sistema/circulacion/README.md",
+    "ancla": "interpretar-un-depósito-nuevo"
+  },
+  "aprender/control-termico.md": {
+    "documento": "quimica/condiciones-del-agua/temperatura/control-termico.md",
+    "ancla": "leer-el-historial-del-controlador"
+  },
+  "aprender/decisiones.md": {
+    "documento": "sistema/mantenimiento.md",
+    "ancla": "comparar-intervenciones-e-intervalos"
+  },
+  "aprender/dosis-de-luz.md": {
+    "documento": "sistema/iluminacion/plan-iluminacion.md",
+    "ancla": "caso-de-dosis-diaria-en-la-baja"
+  },
+  "aprender/hipotesis.md": {
+    "documento": "sistema/circulacion/README.md",
+    "ancla": "interpretar-un-depósito-nuevo"
+  },
+  "aprender/historial-retorno.md": {
+    "documento": "sistema/circulacion/README.md",
+    "ancla": "interpretar-un-cambio-de-caudal"
+  },
+  "aprender/incidencias-del-retorno.md": {
+    "documento": "sistema/supervision/README.md",
+    "ancla": "tres-episodios-del-retorno"
+  },
+  "aprender/incidencias.md": {
+    "documento": "sistema/supervision/README.md",
+    "ancla": "avisos-interrumpidos-y-respaldo-eléctrico"
+  },
+  "aprender/intervalos-mantenimiento.md": {
+    "documento": "sistema/mantenimiento.md",
+    "ancla": "comparar-intervenciones-e-intervalos"
+  },
+  "aprender/mantenimiento.md": {
+    "documento": "sistema/mantenimiento.md",
+    "ancla": "comparar-intervenciones-e-intervalos"
+  },
+  "aprender/observacion-diaria.md": {
+    "documento": "sistema/mantenimiento.md",
+    "ancla": "comparar-intervenciones-e-intervalos"
+  },
+  "aprender/piezas-3d.md": {
+    "documento": "sistema/procesamiento/soporte-biobolas-cradle/README.md",
+    "ancla": "pruebas-y-colocación"
+  },
+  "aprender/recorridos.md": {
+    "documento": "README.md",
+    "ancla": "casos-por-tema"
+  },
+  "aprender/red-trofica.md": {
+    "documento": "biologia/red-trofica.md",
+    "ancla": "relaciones-observadas"
+  },
+  "aprender/rendimiento-del-retorno.md": {
+    "documento": "sistema/circulacion/README.md",
+    "ancla": "interpretar-un-cambio-de-caudal"
+  },
+  "aprender/repaso.md": {
+    "documento": "README.md",
+    "ancla": "casos-por-tema"
+  },
+  "aprender/repeticiones.md": {
+    "documento": "sistema/iluminacion/mapa-de-luz.md",
+    "ancla": "caso-de-repetición-por-puntos"
+  },
+  "aprender/revisar-una-limpieza.md": {
+    "documento": "sistema/mantenimiento.md",
+    "ancla": "comparar-intervenciones-e-intervalos"
+  },
+  "aprender/revision-de-resultados.md": {
+    "documento": "sistema/circulacion/README.md",
+    "ancla": "interpretar-un-depósito-nuevo"
+  },
+  "aprender/alimentacion.md": {
+    "documento": "biologia/alimentacion/aportes-documentados.md"
+  },
+  "aprender/fitoplancton-y-cristales.md": {
+    "documento": "biologia/alimentacion/fitoplancton-y-cristales.md"
+  },
+  "quimica/salinidad/estacion-de-mezcla-de-agua-salada.md": {
+    "documento": "quimica/condiciones-del-agua/preparacion-y-cambios/preparacion-y-control-del-agua-salada.md",
+    "ancla": "diseño-previsto-para-veril"
+  },
+  "quimica/condiciones-del-agua/preparacion-y-cambios/cambios-de-agua/cambios-de-agua.md": {
+    "documento": "quimica/condiciones-del-agua/preparacion-y-cambios/cambios-de-agua.md",
+    "ancla": "ejecución-del-cambio-de-agua-en-veril"
+  },
+  "quimica/condiciones-del-agua/preparacion-y-cambios/cambios-de-agua/antecedentes-aquaforest.md": {
+    "documento": "quimica/condiciones-del-agua/salinidad/aquaforest-reef-salt/aquaforest-reef-salt-unidad.md",
+    "ancla": "qué-ocurrió-en-veril"
+  },
+  "conocimiento/06_procesos/03_maduracion.md": {
+    "documento": "biologia/microfauna/observacion-y-maduracion.md",
+    "ancla": "qué-es-la-maduración"
+  },
+  "conocimiento/06_procesos/04_ugly-phase.md": {
+    "documento": "biologia/microfauna/proliferaciones-en-la-maduracion.md",
+    "ancla": "qué-significa"
+  },
+  "conocimiento/06_procesos/05_operacion.md": {
+    "documento": "sistema/mantenimiento.md",
+    "ancla": "antes-y-después-de-una-intervención"
+  },
+  "conocimiento/06_procesos/README.md": {
+    "documento": "README.md",
+    "ancla": "casos-por-tema"
+  },
+  "conocimiento/01_dimensiones/01_infraestructura.md": {
+    "documento": "sistema/zonas-del-sump.md",
+    "ancla": "construcción-y-acceso"
+  },
+  "conocimiento/01_dimensiones/README.md": {
+    "documento": "sistema/README.md",
+    "ancla": "cómo-se-relacionan-las-áreas"
+  },
+  "conocimiento/04_hardware/cepillo-dientes-cerdas-suaves/cepillo-dientes-cerdas-suaves.md": {
+    "documento": "sistema/limpieza-manual/cepillo-dientes-cerdas-suaves/cepillo-dientes-cerdas-suaves.md"
+  },
+  "conocimiento/04_hardware/tunze-care-magnet-nano/tunze-care-magnet-nano.md": {
+    "documento": "sistema/limpieza-manual/tunze-care-magnet-nano/tunze-care-magnet-nano.md"
+  },
+  "conocimiento/04_hardware/seachem-algae-scraper-31cm/seachem-algae-scraper-31cm.md": {
+    "documento": "sistema/limpieza-manual/README.md"
+  },
+  "conocimiento/04_hardware/xgb-830/xgb-830.md": {
+    "documento": "quimica/condiciones-del-agua/preparacion-y-cambios/xgb-830/xgb-830.md"
+  },
+  "conocimiento/04_hardware/di-ro/carcasas-t33.md": {
+    "documento": "quimica/condiciones-del-agua/tds/sistema-ro-di/sistema-ro-di.md",
+    "ancla": "inventario-y-puesta-en-servicio"
+  },
+  "conocimiento/04_hardware/di-ro/manometro-the-water-filter-men.md": {
+    "documento": "quimica/condiciones-del-agua/tds/sistema-ro-di/sistema-ro-di.md",
+    "ancla": "inventario-y-puesta-en-servicio"
+  },
+  "conocimiento/04_hardware/di-ro/monitor-tds-hm-digital-trm-1.md": {
+    "documento": "quimica/condiciones-del-agua/tds/sistema-ro-di/sistema-ro-di.md",
+    "ancla": "inventario-y-puesta-en-servicio"
+  },
+  "conocimiento/04_hardware/di-ro/tubo-conexiones-huaziz.md": {
+    "documento": "quimica/condiciones-del-agua/tds/sistema-ro-di/sistema-ro-di.md",
+    "ancla": "inventario-y-puesta-en-servicio"
+  },
+  "conocimiento/04_hardware/mantis-tourbon-60/home-assistant-zigbee2mqtt.md": {
+    "documento": "sistema/supervision/README.md",
+    "ancla": "alimentación-de-la-mantis-tourbon-60"
+  },
+  "conocimiento/04_hardware/jebao-dc-650/jebao-dc-650.md": {
+    "documento": "sistema/circulacion/jebao-dc-650.md"
+  },
+  "conocimiento/04_hardware/dd-h2ocean-compact-ato-gen-2/dd-h2ocean-compact-ato-gen-2.md": {
+    "documento": "sistema/circulacion/dd-h2ocean-compact-ato-gen-2.md"
+  },
+  "conocimiento/04_hardware/dd-h2ocean-compact-ato/dd-h2ocean-compact-ato.md": {
+    "documento": "sistema/circulacion/README.md",
+    "ancla": "antecedentes-de-equipos-de-circulación"
+  },
+  "conocimiento/04_hardware/sicce-micra-plus-600/sicce-micra-plus-600.md": {
+    "documento": "sistema/circulacion/README.md",
+    "ancla": "antecedentes-de-equipos-de-circulación"
+  },
+  "conocimiento/04_hardware/dd-h2ocean-compact-ato/home-assistant-zigbee2mqtt.md": {
+    "documento": "sistema/circulacion/README.md",
+    "ancla": "alimentación-y-supervisión"
+  },
+  "conocimiento/04_hardware/sicce-micra-plus-600/home-assistant-zigbee2mqtt.md": {
+    "documento": "sistema/circulacion/README.md",
+    "ancla": "alimentación-y-supervisión"
+  },
+  "conocimiento/04_hardware/sicce-shark-skimmer-300/home-assistant-zigbee2mqtt.md": {
+    "documento": "sistema/supervision/README.md",
+    "ancla": "alimentación-del-espumador"
+  },
+  "conocimiento/04_hardware/sicce-shark-skimmer-300/sicce-shark-skimmer-300.md": {
+    "documento": "sistema/procesamiento/sicce-shark-skimmer-300.md"
+  },
+  "conocimiento/04_hardware/dd-universal-media-bags-rmb001/dd-universal-media-bags-rmb001.md": {
+    "documento": "sistema/procesamiento/dd-universal-media-bags-rmb001/dd-universal-media-bags-rmb001.md"
+  },
+  "conocimiento/05_productos/26_jbl-symec/jbl-symec.md": {
+    "documento": "sistema/procesamiento/jbl-symec/jbl-symec.md"
+  },
+  "conocimiento/05_productos/04_cofan-cianocrilato-gel/cofan-cianocrilato-gel.md": {
+    "documento": "sistema/hardscape/cofan-cianocrilato-gel/cofan-cianocrilato-gel.md"
+  },
+  "conocimiento/05_productos/05_dd-aquascape-construction-epoxy/dd-aquascape-construction-epoxy.md": {
+    "documento": "sistema/hardscape/dd-aquascape-construction-epoxy/dd-aquascape-construction-epoxy.md"
+  },
+  "conocimiento/05_productos/27_cueva-loto-marino-purpura/cueva-loto-marino-purpura.md": {
+    "documento": "sistema/hardscape/cueva-loto-marino-purpura/cueva-loto-marino-purpura.md"
+  },
+  "conocimiento/05_productos/01_af-bio-sand/af-bio-sand.md": {
+    "documento": "biologia/microfauna/bacteriana/af-bio-sand.md"
+  },
+  "conocimiento/05_productos/03_af-stone-fix/af-stone-fix.md": {
+    "documento": "sistema/hardscape/af-stone-fix.md"
+  },
+  "conocimiento/05_productos/11_dd-marco-coralline-rock/dd-marco-coralline-rock.md": {
+    "documento": "sistema/hardscape/dd-marco-coralline-rock.md"
+  },
+  "conocimiento/05_productos/24_mantis-bio-filter-spheres/mantis-bio-filter-spheres.md": {
+    "documento": "biologia/microfauna/bacteriana/mantis-bio-filter-spheres.md"
+  },
+  "conocimiento/05_productos/28_aquaforest-life-bio-fil/aquaforest-life-bio-fil.md": {
+    "documento": "biologia/microfauna/bacteriana/aquaforest-life-bio-fil.md"
+  },
+  "conocimiento/04_hardware/ai-prime-16hd-reef/ai-prime-16hd-reef.md": {
+    "documento": "sistema/iluminacion/ai-prime-16hd-reef.md"
+  },
+  "conocimiento/04_hardware/ai-prime-hanging-kit/ai-prime-hanging-kit.md": {
+    "documento": "sistema/iluminacion/ai-prime-hanging-kit.md"
+  },
+  "conocimiento/04_hardware/sonoff-s60zbtpf/sonoff-s60zbtpf.md": {
+    "documento": "sistema/supervision/sonoff-s60zbtpf.md"
+  },
+  "conocimiento/04_hardware/sonoff-snzb-05p/sonoff-snzb-05p.md": {
+    "documento": "sistema/supervision/sonoff-snzb-05p.md"
+  },
+  "conocimiento/04_hardware/sonoff-s60zbtpf/sonoff-iplug-s60zbtpf.md": {
+    "documento": "sistema/supervision/sonoff-s60zbtpf.md"
+  },
+  "conocimiento/05_productos/10_fritzzyme-turbostart-900/fritzzyme-turbostart-900.md": {
+    "documento": "quimica/nutrientes-y-ciclo-del-nitrogeno/ciclado/metodos-de-arranque.md",
+    "ancla": "fritz-aquatics-con-turbostart-900"
+  },
+  "conocimiento/05_productos/16_salifert-phosphate/salifert-phosphate.md": {
+    "documento": "quimica/medicion/procedimiento.md"
+  },
+  "conocimiento/05_productos/21_hanna-hi774/hanna-hi774.md": {
+    "documento": "quimica/medicion/procedimiento.md"
+  },
+  "conocimiento/05_productos/22_triton-icp-oes/triton-icp-oes.md": {
+    "documento": "quimica/medicion/icp/comparativa.md",
+    "ancla": "eleccion-del-laboratorio"
+  },
+  "conocimiento/04_hardware/README.md": {
+    "documento": "sistema/README.md"
+  },
+  "conocimiento/05_productos/README.md": {
+    "documento": "README.md"
+  },
+  "conocimiento/08_practicas/README.md": {
+    "documento": "README.md",
+    "ancla": "casos-por-tema"
+  },
+  "conocimiento/08_practicas/01_estacion-auxiliar.md": {
+    "documento": "quimica/condiciones-del-agua/preparacion-y-cambios/preparacion-y-control-del-agua-salada.md",
+    "ancla": "separación-del-material-de-mezcla"
+  },
+  "conocimiento/08_practicas/02_cuarentena-y-hospital.md": {
+    "documento": "biologia/seleccion-y-recepcion.md",
+    "ancla": "cuarentena-y-hospital"
+  },
+  "conocimiento/08_practicas/03_supervision-y-automatizacion.md": {
+    "documento": "sistema/supervision/README.md",
+    "ancla": "cadena-de-observación-y-actuación"
+  },
+  "conocimiento/08_practicas/04_diagnostico-y-bioseguridad/README.md": {
+    "documento": "biologia/diagnostico-y-bioseguridad.md",
+    "ancla": ""
+  },
+  "conocimiento/08_practicas/04_diagnostico-y-bioseguridad/arbol-de-diagnostico.md": {
+    "documento": "biologia/diagnostico-y-bioseguridad.md",
+    "ancla": "prioridad-diagnóstica"
+  },
+  "conocimiento/08_practicas/04_diagnostico-y-bioseguridad/identificacion-rapida.md": {
+    "documento": "biologia/diagnostico-y-bioseguridad.md",
+    "ancla": "identificación-rápida"
+  },
+  "conocimiento/08_practicas/04_diagnostico-y-bioseguridad/introduccion-de-plagas.md": {
+    "documento": "biologia/seleccion-y-recepcion.md",
+    "ancla": "prevenir-la-entrada-de-plagas-con-corales"
+  },
+  "conocimiento/08_practicas/05_aprender-de-una-intervencion.md": {
+    "documento": "sistema/mantenimiento.md",
+    "ancla": "ficha-para-comparar-una-intervención"
+  },
+  "planes-y-procedimientos/README.md": {
+    "documento": "README.md",
+    "ancla": "planes-y-procedimientos"
+  },
+  "planes-y-procedimientos/disenos-3d/README.md": {
+    "documento": "sistema/README.md",
+    "ancla": "piezas-impresas"
+  },
+  "planes-y-procedimientos/hardscape/01_preparacion-elementos-decorativos.md": {
+    "documento": "sistema/hardscape/cueva-loto-marino-purpura/preparacion.md"
+  },
+  "planes-y-procedimientos/maduracion/README.md": {
+    "documento": "biologia/dimension-biologica.md",
+    "ancla": "maduración-de-veril"
+  },
+  "planes-y-procedimientos/maduracion/04_plan-indicadores-visuales-corales.md": {
+    "documento": "biologia/coraliformes/observacion.md"
+  },
+  "planes-y-procedimientos/operacion-recurrente/README.md": {
+    "documento": "sistema/mantenimiento.md"
+  },
+  "planes-y-procedimientos/operacion-recurrente/calendario.md": {
+    "documento": "sistema/mantenimiento.md",
+    "ancla": "calendario-de-mantenimiento"
+  },
+  "planes-y-procedimientos/proliferacion/README.md": {
+    "documento": "biologia/incorporaciones/README.md"
+  },
+  "planes-y-procedimientos/proliferacion/evaluacion-integral.md": {
+    "documento": "biologia/incorporaciones/evaluacion.md"
+  },
+  "planes-y-procedimientos/proliferacion/seguimiento.md": {
+    "documento": "biologia/incorporaciones/README.md",
+    "ancla": "seguimiento-quincenal-y-mensual"
+  },
+  "planes-y-procedimientos/proliferacion/zonas.md": {
+    "documento": "sistema/hardscape/zonas/README.md"
+  },
+  "planes-y-procedimientos/operacion-recurrente/01_cambios-agua.md": {
+    "documento": "quimica/condiciones-del-agua/salinidad/aquaforest-reef-salt/aquaforest-reef-salt-unidad.md",
+    "ancla": "qué-ocurrió-en-veril"
+  },
+  "sistema/README.md": {
+    "documento": "sistema/README.md"
+  },
+  "sistema/00_indice.md": {
+    "documento": "sistema/README.md"
+  },
+  "sistema/principios-rectores.md": {
+    "documento": "sistema/README.md",
+    "ancla": "principios-de-veril"
+  },
+  "sistema/02_hardscape/README.md": {
+    "documento": "sistema/hardscape/README.md"
+  },
+  "sistema/02_hardscape/rocas/README.md": {
+    "documento": "sistema/hardscape/rocas/README.md"
+  },
+  "sistema/02_hardscape/plantilla/README.md": {
+    "documento": "sistema/hardscape/plantilla.md"
+  },
+  "sistema/03_biologia/README.md": {
+    "documento": "biologia/README.md"
+  },
+  "sistema/03_biologia/01_criterios/README.md": {
+    "documento": "biologia/seleccion-y-recepcion.md"
+  },
+  "sistema/03_biologia/01_criterios/01_corales.md": {
+    "documento": "biologia/coraliformes/README.md",
+    "ancla": "criterios-y-alternativas"
+  },
+  "sistema/03_biologia/02_candidatos/README.md": {
+    "documento": "biologia/README.md",
+    "ancla": "alternativas-por-grupo"
+  },
+  "sistema/03_biologia/03_escenarios/README.md": {
+    "documento": "biologia/seleccion-y-recepcion.md",
+    "ancla": "componer-la-comunidad"
+  },
+  "sistema/03_biologia/04_unidades-incorporadas/liv-0004-ofelia.md": {
+    "documento": "biologia/microfauna/ofelia/unidad-liv-0004-ofelia.md"
+  },
+  "sistema/03_biologia/04_unidades-incorporadas/liv-0005-stroll.md": {
+    "documento": "biologia/invertebrados/trochus/unidad-liv-0005-stroll.md"
+  },
+  "sistema/03_biologia/04_unidades-incorporadas/liv-0006-tisbe.md": {
+    "documento": "biologia/microfauna/copepodos/tisbe/unidad-liv-0006-tisbe.md"
+  },
+  "sistema/03_biologia/04_unidades-incorporadas/liv-0007-tigriopus.md": {
+    "documento": "biologia/microfauna/copepodos/tigriopus/unidad-liv-0007-tigriopus.md"
+  },
+  "sistema/03_biologia/04_unidades-incorporadas/liv-0008-esponjas.md": {
+    "documento": "biologia/microfauna/esponjas/unidad-liv-0008-esponjas.md"
+  },
+  "sistema/03_biologia/04_unidades-incorporadas/liv-0009-organismos-del-cristal.md": {
+    "documento": "biologia/microfauna/organismos-del-cristal/unidad-liv-0009-organismos-del-cristal.md"
+  },
+  "sistema/03_biologia/04_unidades-incorporadas/liv-0010-zoa-izquierdo.md": {
+    "documento": "biologia/coraliformes/zoanthus/unidad-liv-0010-zoanthus.md"
+  },
+  "sistema/03_biologia/04_unidades-incorporadas/liv-0011-zoa-centro-posterior.md": {
+    "documento": "biologia/coraliformes/zoanthus/unidad-liv-0011-zoanthus.md"
+  },
+  "sistema/03_biologia/04_unidades-incorporadas/liv-0012-zoa-centro-delantero.md": {
+    "documento": "biologia/coraliformes/zoanthus/unidad-liv-0012-zoanthus.md"
+  },
+  "sistema/03_biologia/04_unidades-incorporadas/liv-0013-zoa-derecho.md": {
+    "documento": "biologia/coraliformes/zoanthus/unidad-liv-0013-zoanthus.md"
+  },
+  "sistema/03_biologia/04_unidades-incorporadas/liv-0014-zoa-izquierda.md": {
+    "documento": "biologia/coraliformes/zoanthus/unidad-liv-0014-zoanthus.md"
+  },
+  "sistema/03_biologia/04_unidades-incorporadas/liv-0015-zoa-superior-derecha.md": {
+    "documento": "biologia/coraliformes/zoanthus/unidad-liv-0015-zoanthus.md"
+  },
+  "sistema/03_biologia/04_unidades-incorporadas/liv-0016-zoa-inferior-derecha.md": {
+    "documento": "biologia/coraliformes/zoanthus/unidad-liv-0016-zoanthus.md"
+  },
+  "sistema/03_biologia/04_unidades-incorporadas/liv-0017-trochus.md": {
+    "documento": "biologia/invertebrados/trochus/unidad-liv-0017-trochus.md"
+  },
+  "sistema/03_biologia/04_unidades-incorporadas/liv-0018-astraea.md": {
+    "documento": "biologia/invertebrados/astraea/unidad-liv-0018-astraea.md"
+  },
+  "sistema/03_biologia/02_candidatos/01_algas.md": {
+    "documento": "biologia/macroalgas-y-coralinas.md"
+  },
+  "sistema/03_biologia/02_candidatos/02_corales-y-analogos.md": {
+    "documento": "biologia/coraliformes/alternativas.md"
+  },
+  "sistema/03_biologia/02_candidatos/04_invertebrados.md": {
+    "documento": "biologia/invertebrados/alternativas.md"
+  },
+  "conocimiento/README.md": {
+    "documento": "conocimiento/README.md"
+  },
+  "multimedia/README.md": {
+    "documento": "sistema/hardscape/README.md",
+    "ancla": "montaje-y-referencias-visuales"
+  },
+  "multimedia/2026-12-24-zoas-z01/segunda-serie/README.md": {
+    "documento": "biologia/coraliformes/zoanthus/README.md",
+    "ancla": "llegadas-y-referencia-visual"
+  },
+  "multimedia/2026-12-24-zoas-z01/segunda-serie/tomas-procesadas/README.md": {
+    "documento": "biologia/coraliformes/zoanthus/README.md",
+    "ancla": "llegadas-y-referencia-visual"
+  },
+  "README.md": {
+    "documento": "README.md"
+  },
+  "estado-del-sistema.md": {
+    "documento": "estado-del-sistema.md"
+  }
+}

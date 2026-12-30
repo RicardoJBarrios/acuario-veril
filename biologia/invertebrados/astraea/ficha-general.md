@@ -1,0 +1,48 @@
+# «Astraea» · caracol pastador
+
+## Referencia visual
+
+![Astraea de Veril durante la recepción del 23/12/2026](fotos/caracol-grande.jpg)
+
+Astraea de Veril durante la recepción del 23/12/2026. Foto: Veril.
+
+## Identificación y variantes
+
+«Astraea» es una denominación comercial que puede cubrir distintos caracoles. La concha estrellada de Veril y la identificación del propietario respaldan *Astraea* en sentido de inventario, sin resolver la especie. En el comercio aparecen caracoles de conchas similares y nombres solapados. Para decidir cuándo ayudarlo a enderezarse, observa el comportamiento del ejemplar sobre arena y roca. [Practical Fishkeeping](https://www.practicalfishkeeping.co.uk/features/essential-cleaners-for-the-reef-tank/)
+
+## Anatomía y rasgos distintivos
+
+Concha rígida con proyecciones en algunas formas, abertura ventral, pie muscular para adherirse, tentáculos y opérculo. La rádula raspa la película superficial. Las puntas de la concha afectan al apoyo si cae sobre arena. Fotografía el perfil y la abertura, conservando el diámetro informado.
+
+## Hábitat, comportamiento y ciclo vital
+
+Recorre roca y cristales y puede permanecer quieto o retraído temporalmente. Un ejemplar puede quedar volcado sin encontrar un apoyo para enderezarse. Observa actividad en distintos momentos y el pie prendido a la superficie, antes de interpretar el reposo. [Practical Fishkeeping, equipo de limpieza](https://www.practicalfishkeeping.co.uk/features/essential-cleaners-for-the-reef-tank/)
+
+## Instalación y mantenimiento
+
+Recíbelo en agua estable con diferencias de salinidad verificadas y colócalo sobre roca o superficie firme que tenga película. Deja pasos sin caídas entre rocas si es posible. Devuélvelo con la abertura hacia una superficie firme si queda boca arriba y no se recupera.
+
+Contrasta las condiciones de la especie con las [Referencias químicas de Veril](../../../quimica/referencias-quimicas.md).
+
+## Alimentación
+
+Pasta microalgas y biopelículas; el pasto efectivo depende de qué superficies recorre. Mantén una zona sin raspar entre limpiezas. Si el cristal y la roca se agotan, revisar alimento antes de añadir otro pastador. No atribuyas a la especie consumo de cualquier alga filamentosa.
+
+## Compatibilidad y riesgos
+
+Comparte nicho con *Trochus*. Vigila persecuciones por ermitaños y caídas en arena suelta; deja bases estables y escondites que permitan maniobrar.
+
+## Problemas frecuentes y respuesta
+
+| Señal | Qué puede indicar | Qué comprobar o hacer primero |
+| --- | --- | --- |
+| Caído sobre arena | No encuentra apoyo para el pie | Colocar sobre superficie firme y observar si recupera adherencia. |
+| Pierde adherencia o queda retraído tras la entrega | Estrés de transporte, salinidad o daño | Contrastar agua y estado del pie; vigilar respuesta sin forzar la salida. |
+| La película desaparece pero sigue la proliferación en otro punto | Acceso distinto o recurso no consumido | Identificar el recurso y el trayecto. Revisar la causa antes de aumentar animales. |
+
+## Aplicación a Veril
+
+Consulta el [README de esta carpeta](README.md) para el estado y, si existen, las fichas de las unidades.
+
+## Fuentes y alcance de la evidencia
+

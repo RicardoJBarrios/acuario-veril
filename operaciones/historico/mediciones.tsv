@@ -1,0 +1,307 @@
+fecha	hora	zona_horaria	magnitud	muestra	momento	instrumento	procedencia	resultado_literal	unidad	jeringa_literal	evidencia	contexto
+2026-09-05			salinidad	acuario			diario	≈35,5–36 ppt	ppt		**Agua.** Salinidad provisional ≈35,5–36 ppt con muestra a 28,1 °C. Tetra 7in1, NO₃ y NO₂ ≈0 mg/L, GH ≈8 °dH, KH ≈6–19 °dH, pH ≈7,6–8,0 y Cl₂ 0 mg/L.	
+2026-09-05			temperatura	acuario			diario	28,1 °C	°C		**Agua.** Salinidad provisional ≈35,5–36 ppt con muestra a 28,1 °C. Tetra 7in1, NO₃ y NO₂ ≈0 mg/L, GH ≈8 °dH, KH ≈6–19 °dH, pH ≈7,6–8,0 y Cl₂ 0 mg/L.	
+2026-09-05			nitrato	acuario		Tetra 7in1	diario	≈0 mg/L	mg/L		**Agua.** Salinidad provisional ≈35,5–36 ppt con muestra a 28,1 °C. Tetra 7in1, NO₃ y NO₂ ≈0 mg/L, GH ≈8 °dH, KH ≈6–19 °dH, pH ≈7,6–8,0 y Cl₂ 0 mg/L.	
+2026-09-05			nitrito	acuario		Tetra 7in1	diario	≈0 mg/L	mg/L		**Agua.** Salinidad provisional ≈35,5–36 ppt con muestra a 28,1 °C. Tetra 7in1, NO₃ y NO₂ ≈0 mg/L, GH ≈8 °dH, KH ≈6–19 °dH, pH ≈7,6–8,0 y Cl₂ 0 mg/L.	
+2026-09-05			dureza-general	acuario		Tetra 7in1	diario	≈8 °dH	°dH		**Agua.** Salinidad provisional ≈35,5–36 ppt con muestra a 28,1 °C. Tetra 7in1, NO₃ y NO₂ ≈0 mg/L, GH ≈8 °dH, KH ≈6–19 °dH, pH ≈7,6–8,0 y Cl₂ 0 mg/L.	
+2026-09-05			alcalinidad	acuario		Tetra 7in1	diario	≈6–19 °dH	°dH		**Agua.** Salinidad provisional ≈35,5–36 ppt con muestra a 28,1 °C. Tetra 7in1, NO₃ y NO₂ ≈0 mg/L, GH ≈8 °dH, KH ≈6–19 °dH, pH ≈7,6–8,0 y Cl₂ 0 mg/L.	
+2026-09-05			pH	acuario		Tetra 7in1	diario	≈7,6–8,0			**Agua.** Salinidad provisional ≈35,5–36 ppt con muestra a 28,1 °C. Tetra 7in1, NO₃ y NO₂ ≈0 mg/L, GH ≈8 °dH, KH ≈6–19 °dH, pH ≈7,6–8,0 y Cl₂ 0 mg/L.	
+2026-09-05			cloro	acuario		Tetra 7in1	diario	0 mg/L	mg/L		**Agua.** Salinidad provisional ≈35,5–36 ppt con muestra a 28,1 °C. Tetra 7in1, NO₃ y NO₂ ≈0 mg/L, GH ≈8 °dH, KH ≈6–19 °dH, pH ≈7,6–8,0 y Cl₂ 0 mg/L.	
+2026-09-13			salinidad	acuario		Refractómetro D-D	diario	≈36 ppt	ppt		Reposición parcial de evaporación con agua salada a la espera de la RO/DI. Refractómetro D-D a ≈36 ppt. Nueva adición de agua ese día.	
+2026-09-17			temperatura	acuario	periodo observado		diario	26–30 °C	°C		**Temperatura.** El propietario comunicó un intervalo de 26–30 °C durante el periodo observado, coincidente con una ola de calor.	
+2026-09-20			salinidad	acuario		Refractómetro D-D	diario	≈1,031	SG		Varias lecturas coherentes del refractómetro D-D, densidad específica ≈1,031. El propietario atribuyó el aumento de salinidad a las reposiciones con agua salada.	
+2026-09-20			nitrato	acuario		Tetra 7in1	diario	0 mg/L	mg/L		**Tetra 7in1.** NO₃, NO₂ y Cl₂ a 0 mg/L, GH 8 °dH, KH 6 °dH y pH 7,6.	
+2026-09-20			nitrito	acuario		Tetra 7in1	diario	0 mg/L	mg/L		**Tetra 7in1.** NO₃, NO₂ y Cl₂ a 0 mg/L, GH 8 °dH, KH 6 °dH y pH 7,6.	
+2026-09-20			cloro	acuario		Tetra 7in1	diario	0 mg/L	mg/L		**Tetra 7in1.** NO₃, NO₂ y Cl₂ a 0 mg/L, GH 8 °dH, KH 6 °dH y pH 7,6.	
+2026-09-20			dureza-general	acuario		Tetra 7in1	diario	8 °dH	°dH		**Tetra 7in1.** NO₃, NO₂ y Cl₂ a 0 mg/L, GH 8 °dH, KH 6 °dH y pH 7,6.	
+2026-09-20			alcalinidad	acuario		Tetra 7in1	diario	6 °dH	°dH		**Tetra 7in1.** NO₃, NO₂ y Cl₂ a 0 mg/L, GH 8 °dH, KH 6 °dH y pH 7,6.	
+2026-09-20			pH	acuario		Tetra 7in1	diario	7,6			**Tetra 7in1.** NO₃, NO₂ y Cl₂ a 0 mg/L, GH 8 °dH, KH 6 °dH y pH 7,6.	
+2026-09-20	18:35	WEST	temperatura	acuario		Sonda de agua	HA	27,8 °C	°C		**HA.** Agua a 27,8 °C a las 18:35 WEST.	
+2026-09-23	14:48:47	WEST	temperatura	acuario		Sonda de agua	HA	26,4 °C	°C		**HA.** A las 14:44:32 WEST una regla intermedia usó por error el sensor ambiental off-sns-06 y envió órdenes de frío a 24 °C y ventilador alto. El agua marcaba 26,4 °C a las 14:48:47.	
+2026-09-24	06:51:54	UTC	temperatura	acuario		Sonda de agua	HA	26,6 °C	°C		**Telemetría en UTC.** 26,6 °C a las 06:51:54 y 07:22:03. A las 07:24:42 y 07:34:45 llegaron dos mensajes con 26,7 °C. Avanzó la hora del último mensaje, mientras la actualización numérica permaneció en las 07:24:42. Se añadieron al panel la antigüedad, las diferencias con el ambiente y las tendencias de 30 y 60 min.	Hora de reporte Zigbee2MQTT
+2026-09-24	07:22:03	UTC	temperatura	acuario		Sonda de agua	HA	26,6 °C	°C		**Telemetría en UTC.** 26,6 °C a las 06:51:54 y 07:22:03. A las 07:24:42 y 07:34:45 llegaron dos mensajes con 26,7 °C. Avanzó la hora del último mensaje, mientras la actualización numérica permaneció en las 07:24:42. Se añadieron al panel la antigüedad, las diferencias con el ambiente y las tendencias de 30 y 60 min.	Hora de reporte Zigbee2MQTT
+2026-09-24	07:24:42	UTC	temperatura	acuario		Sonda de agua	HA	26,7 °C	°C		**Telemetría en UTC.** 26,6 °C a las 06:51:54 y 07:22:03. A las 07:24:42 y 07:34:45 llegaron dos mensajes con 26,7 °C. Avanzó la hora del último mensaje, mientras la actualización numérica permaneció en las 07:24:42. Se añadieron al panel la antigüedad, las diferencias con el ambiente y las tendencias de 30 y 60 min.	Hora de reporte Zigbee2MQTT
+2026-09-24	07:34:45	UTC	temperatura	acuario		Sonda de agua	HA	26,7 °C	°C		**Telemetría en UTC.** 26,6 °C a las 06:51:54 y 07:22:03. A las 07:24:42 y 07:34:45 llegaron dos mensajes con 26,7 °C. Avanzó la hora del último mensaje, mientras la actualización numérica permaneció en las 07:24:42. Se añadieron al panel la antigüedad, las diferencias con el ambiente y las tendencias de 30 y 60 min.	Hora de reporte Zigbee2MQTT
+2026-09-26			salinidad	acuario		Refractómetro	diario	≈1,032	SG		Con poca agua en C3 se añadieron ≈1,85 L de agua salada, estimados por la diferencia entre ≈3,6 L y ≈1,75 L en el barril. C3 quedó a 117 mm del borde. Refractómetro fuera de escala, ≈1,032 según el propietario.	Fuera de escala según el diario
+2026-09-26	17:14:32	WEST	temperatura	acuario		Sonda de agua	HA	28,2 °C	°C		**HA.** Agua a 28,2 °C desde las 17:14:32 WEST, último mensaje a las 17:24:34. Mediana del despacho de 30,4 °C a las 17:18:41. El monitor off-sns-09 mostraba una gravedad específica de 1,067 a las 16:29:23.	
+2026-09-27	16:23:17	WEST	temperatura	acuario		Sonda de agua	HA	28,9 °C	°C		**HA.** Se habilitó el piloto por etapas, con protección a partir de 28 °C y bloqueo de órdenes si fallaba la sincronización o la sonda dejaba de comunicar durante 20 min. El agua pasó de 28,9 °C a las 16:23:17 a 28,8 °C a las 17:11:17. A las 17:28 seguía visible esta última muestra. Ambas trazas mantuvieron protección y aviso sin nuevas órdenes. [Reconstruir el episodio](../../quimica/condiciones-del-agua/temperatura/control-termico.md).	
+2026-09-27	17:11:17	WEST	temperatura	acuario		Sonda de agua	HA	28,8 °C	°C		**HA.** Se habilitó el piloto por etapas, con protección a partir de 28 °C y bloqueo de órdenes si fallaba la sincronización o la sonda dejaba de comunicar durante 20 min. El agua pasó de 28,9 °C a las 16:23:17 a 28,8 °C a las 17:11:17. A las 17:28 seguía visible esta última muestra. Ambas trazas mantuvieron protección y aviso sin nuevas órdenes. [Reconstruir el episodio](../../quimica/condiciones-del-agua/temperatura/control-termico.md).	
+2026-09-29	19:14:18	UTC	temperatura	acuario		Sonda de agua	HA	26,6 °C	°C		**HA.** A las 19:30 UTC se mostraban 26,6 °C actualizados a las 19:14:18 y una antigüedad del último mensaje de 5,7 min. Automatización habilitada y controlador en estado normal.	
+2026-10-03			salinidad	acuario		Refractómetro	diario	≈35 ppt	ppt		Sustitución de 15 L de agua salada por agua desionizada, incluidos los últimos 2 L. Tras calibrar a cero con el líquido de referencia, el refractómetro marcó ≈35 ppt.	
+2026-10-12			salinidad	acuario			diario	35,5 ppt	ppt		**Tras añadir 466 mL de FritzZyme 9.** Refractómetro D-D a 35,5 ppt. Salifert, KH 7,7 dKH, amoníaco total <0,15 mg/L y NO₂ 4 mg/L. Tetra 7in1, NO₃ 50 mg/L, NO₂ 5 mg/L, GH 8 °dH, KH 10 °dH, pH 7,6 y Cl₂ 0 mg/L.	
+2026-10-12			alcalinidad	acuario		Salifert	diario	7,7 dKH	dKH		**Tras añadir 466 mL de FritzZyme 9.** Refractómetro D-D a 35,5 ppt. Salifert, KH 7,7 dKH, amoníaco total <0,15 mg/L y NO₂ 4 mg/L. Tetra 7in1, NO₃ 50 mg/L, NO₂ 5 mg/L, GH 8 °dH, KH 10 °dH, pH 7,6 y Cl₂ 0 mg/L.	KH de rondas anteriores a la corrección del método del 25/10
+2026-10-12			amonio-total	acuario		Salifert	diario	<0,15 mg/L	mg/L		**Tras añadir 466 mL de FritzZyme 9.** Refractómetro D-D a 35,5 ppt. Salifert, KH 7,7 dKH, amoníaco total <0,15 mg/L y NO₂ 4 mg/L. Tetra 7in1, NO₃ 50 mg/L, NO₂ 5 mg/L, GH 8 °dH, KH 10 °dH, pH 7,6 y Cl₂ 0 mg/L.	KH de rondas anteriores a la corrección del método del 25/10
+2026-10-12			nitrito	acuario		Salifert	diario	4 mg/L	mg/L		**Tras añadir 466 mL de FritzZyme 9.** Refractómetro D-D a 35,5 ppt. Salifert, KH 7,7 dKH, amoníaco total <0,15 mg/L y NO₂ 4 mg/L. Tetra 7in1, NO₃ 50 mg/L, NO₂ 5 mg/L, GH 8 °dH, KH 10 °dH, pH 7,6 y Cl₂ 0 mg/L.	KH de rondas anteriores a la corrección del método del 25/10
+2026-10-12			nitrato	acuario		Tetra 7in1	diario	50 mg/L	mg/L		**Tras añadir 466 mL de FritzZyme 9.** Refractómetro D-D a 35,5 ppt. Salifert, KH 7,7 dKH, amoníaco total <0,15 mg/L y NO₂ 4 mg/L. Tetra 7in1, NO₃ 50 mg/L, NO₂ 5 mg/L, GH 8 °dH, KH 10 °dH, pH 7,6 y Cl₂ 0 mg/L.	
+2026-10-12			nitrito	acuario		Tetra 7in1	diario	5 mg/L	mg/L		**Tras añadir 466 mL de FritzZyme 9.** Refractómetro D-D a 35,5 ppt. Salifert, KH 7,7 dKH, amoníaco total <0,15 mg/L y NO₂ 4 mg/L. Tetra 7in1, NO₃ 50 mg/L, NO₂ 5 mg/L, GH 8 °dH, KH 10 °dH, pH 7,6 y Cl₂ 0 mg/L.	
+2026-10-12			dureza-general	acuario		Tetra 7in1	diario	8 °dH	°dH		**Tras añadir 466 mL de FritzZyme 9.** Refractómetro D-D a 35,5 ppt. Salifert, KH 7,7 dKH, amoníaco total <0,15 mg/L y NO₂ 4 mg/L. Tetra 7in1, NO₃ 50 mg/L, NO₂ 5 mg/L, GH 8 °dH, KH 10 °dH, pH 7,6 y Cl₂ 0 mg/L.	
+2026-10-12			alcalinidad	acuario		Tetra 7in1	diario	10 °dH	°dH		**Tras añadir 466 mL de FritzZyme 9.** Refractómetro D-D a 35,5 ppt. Salifert, KH 7,7 dKH, amoníaco total <0,15 mg/L y NO₂ 4 mg/L. Tetra 7in1, NO₃ 50 mg/L, NO₂ 5 mg/L, GH 8 °dH, KH 10 °dH, pH 7,6 y Cl₂ 0 mg/L.	
+2026-10-12			pH	acuario		Tetra 7in1	diario	7,6			**Tras añadir 466 mL de FritzZyme 9.** Refractómetro D-D a 35,5 ppt. Salifert, KH 7,7 dKH, amoníaco total <0,15 mg/L y NO₂ 4 mg/L. Tetra 7in1, NO₃ 50 mg/L, NO₂ 5 mg/L, GH 8 °dH, KH 10 °dH, pH 7,6 y Cl₂ 0 mg/L.	
+2026-10-13			salinidad	acuario			diario	35 ppt	ppt		**19:42.** Refractómetro D-D a 35 ppt y sonda de agua a 27 °C. Salifert, KH 8,9 dKH, NO₂ 4 mg/L y amoníaco total <0,15 mg/L. Tetra 7in1, NO₃ 50 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 10 °dH, pH 8,0 y Cl₂ 0 mg/L.	
+2026-10-13			temperatura	acuario			diario	27 °C	°C		**19:42.** Refractómetro D-D a 35 ppt y sonda de agua a 27 °C. Salifert, KH 8,9 dKH, NO₂ 4 mg/L y amoníaco total <0,15 mg/L. Tetra 7in1, NO₃ 50 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 10 °dH, pH 8,0 y Cl₂ 0 mg/L.	
+2026-10-13			alcalinidad	acuario		Salifert	diario	8,9 dKH	dKH		**19:42.** Refractómetro D-D a 35 ppt y sonda de agua a 27 °C. Salifert, KH 8,9 dKH, NO₂ 4 mg/L y amoníaco total <0,15 mg/L. Tetra 7in1, NO₃ 50 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 10 °dH, pH 8,0 y Cl₂ 0 mg/L.	KH de rondas anteriores a la corrección del método del 25/10
+2026-10-13			nitrito	acuario		Salifert	diario	4 mg/L	mg/L		**19:42.** Refractómetro D-D a 35 ppt y sonda de agua a 27 °C. Salifert, KH 8,9 dKH, NO₂ 4 mg/L y amoníaco total <0,15 mg/L. Tetra 7in1, NO₃ 50 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 10 °dH, pH 8,0 y Cl₂ 0 mg/L.	KH de rondas anteriores a la corrección del método del 25/10
+2026-10-13			amonio-total	acuario		Salifert	diario	<0,15 mg/L	mg/L		**19:42.** Refractómetro D-D a 35 ppt y sonda de agua a 27 °C. Salifert, KH 8,9 dKH, NO₂ 4 mg/L y amoníaco total <0,15 mg/L. Tetra 7in1, NO₃ 50 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 10 °dH, pH 8,0 y Cl₂ 0 mg/L.	KH de rondas anteriores a la corrección del método del 25/10
+2026-10-13			nitrato	acuario		Tetra 7in1	diario	50 mg/L	mg/L		**19:42.** Refractómetro D-D a 35 ppt y sonda de agua a 27 °C. Salifert, KH 8,9 dKH, NO₂ 4 mg/L y amoníaco total <0,15 mg/L. Tetra 7in1, NO₃ 50 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 10 °dH, pH 8,0 y Cl₂ 0 mg/L.	
+2026-10-13			nitrito	acuario		Tetra 7in1	diario	10 mg/L	mg/L		**19:42.** Refractómetro D-D a 35 ppt y sonda de agua a 27 °C. Salifert, KH 8,9 dKH, NO₂ 4 mg/L y amoníaco total <0,15 mg/L. Tetra 7in1, NO₃ 50 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 10 °dH, pH 8,0 y Cl₂ 0 mg/L.	
+2026-10-13			dureza-general	acuario		Tetra 7in1	diario	8 °dH	°dH		**19:42.** Refractómetro D-D a 35 ppt y sonda de agua a 27 °C. Salifert, KH 8,9 dKH, NO₂ 4 mg/L y amoníaco total <0,15 mg/L. Tetra 7in1, NO₃ 50 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 10 °dH, pH 8,0 y Cl₂ 0 mg/L.	
+2026-10-13			alcalinidad	acuario		Tetra 7in1	diario	10 °dH	°dH		**19:42.** Refractómetro D-D a 35 ppt y sonda de agua a 27 °C. Salifert, KH 8,9 dKH, NO₂ 4 mg/L y amoníaco total <0,15 mg/L. Tetra 7in1, NO₃ 50 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 10 °dH, pH 8,0 y Cl₂ 0 mg/L.	
+2026-10-13			pH	acuario		Tetra 7in1	diario	8,0			**19:42.** Refractómetro D-D a 35 ppt y sonda de agua a 27 °C. Salifert, KH 8,9 dKH, NO₂ 4 mg/L y amoníaco total <0,15 mg/L. Tetra 7in1, NO₃ 50 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 10 °dH, pH 8,0 y Cl₂ 0 mg/L.	
+2026-10-14			salinidad	acuario			diario	35 ppt	ppt		35 ppt y 27,1 °C. Amoníaco total Salifert visualmente más cerca de 0 que de <0,15 mg/L. NO₂ principal >4 mg/L.	
+2026-10-14			temperatura	acuario			diario	27,1 °C	°C		35 ppt y 27,1 °C. Amoníaco total Salifert visualmente más cerca de 0 que de <0,15 mg/L. NO₂ principal >4 mg/L.	
+2026-10-14			nitrito	acuario			diario	>4 mg/L	mg/L		35 ppt y 27,1 °C. Amoníaco total Salifert visualmente más cerca de 0 que de <0,15 mg/L. NO₂ principal >4 mg/L.	
+2026-10-14			nitrato	acuario		Tetra 7in1	diario	100 mg/L	mg/L		**Tetra 7in1.** NO₃ 100 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 10 °dH, pH 7,2 y Cl₂ 0 mg/L.	
+2026-10-14			nitrito	acuario		Tetra 7in1	diario	10 mg/L	mg/L		**Tetra 7in1.** NO₃ 100 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 10 °dH, pH 7,2 y Cl₂ 0 mg/L.	
+2026-10-14			dureza-general	acuario		Tetra 7in1	diario	8 °dH	°dH		**Tetra 7in1.** NO₃ 100 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 10 °dH, pH 7,2 y Cl₂ 0 mg/L.	
+2026-10-14			alcalinidad	acuario		Tetra 7in1	diario	10 °dH	°dH		**Tetra 7in1.** NO₃ 100 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 10 °dH, pH 7,2 y Cl₂ 0 mg/L.	
+2026-10-14			pH	acuario		Tetra 7in1	diario	7,2			**Tetra 7in1.** NO₃ 100 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 10 °dH, pH 7,2 y Cl₂ 0 mg/L.	
+2026-10-15			temperatura	acuario			diario	26,9 °C	°C		26,9 °C. Salifert, amoníaco total 0 mg/L y NO₂ >4 mg/L.	
+2026-10-15			amonio-total	acuario		Salifert	diario	0 mg/L	mg/L		26,9 °C. Salifert, amoníaco total 0 mg/L y NO₂ >4 mg/L.	
+2026-10-15			nitrito	acuario		Salifert	diario	>4 mg/L	mg/L		26,9 °C. Salifert, amoníaco total 0 mg/L y NO₂ >4 mg/L.	
+2026-10-15			nitrato	acuario		Tetra 7in1	diario	100 mg/L	mg/L		**Tetra 7in1.** NO₃ 100 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 6 °dH, pH 7,2 y Cl₂ 0 mg/L.	
+2026-10-15			nitrito	acuario		Tetra 7in1	diario	10 mg/L	mg/L		**Tetra 7in1.** NO₃ 100 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 6 °dH, pH 7,2 y Cl₂ 0 mg/L.	
+2026-10-15			dureza-general	acuario		Tetra 7in1	diario	8 °dH	°dH		**Tetra 7in1.** NO₃ 100 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 6 °dH, pH 7,2 y Cl₂ 0 mg/L.	
+2026-10-15			alcalinidad	acuario		Tetra 7in1	diario	6 °dH	°dH		**Tetra 7in1.** NO₃ 100 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 6 °dH, pH 7,2 y Cl₂ 0 mg/L.	
+2026-10-15			pH	acuario		Tetra 7in1	diario	7,2			**Tetra 7in1.** NO₃ 100 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 6 °dH, pH 7,2 y Cl₂ 0 mg/L.	
+2026-10-16			salinidad	acuario			diario	35 ppt	ppt		Sin intervención en el agua desde la ronda anterior. 35 ppt y 26,5 °C. Salifert, amoníaco total 0 mg/L y NO₂ >4 mg/L.	
+2026-10-16			temperatura	acuario			diario	26,5 °C	°C		Sin intervención en el agua desde la ronda anterior. 35 ppt y 26,5 °C. Salifert, amoníaco total 0 mg/L y NO₂ >4 mg/L.	
+2026-10-16			amonio-total	acuario		Salifert	diario	0 mg/L	mg/L		Sin intervención en el agua desde la ronda anterior. 35 ppt y 26,5 °C. Salifert, amoníaco total 0 mg/L y NO₂ >4 mg/L.	
+2026-10-16			nitrito	acuario		Salifert	diario	>4 mg/L	mg/L		Sin intervención en el agua desde la ronda anterior. 35 ppt y 26,5 °C. Salifert, amoníaco total 0 mg/L y NO₂ >4 mg/L.	
+2026-10-16			nitrato	acuario		Tetra 7in1	diario	250 mg/L	mg/L		**Tetra 7in1.** NO₃ 250 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 6 °dH, pH 6,8 y Cl₂ 0 mg/L.	
+2026-10-16			nitrito	acuario		Tetra 7in1	diario	10 mg/L	mg/L		**Tetra 7in1.** NO₃ 250 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 6 °dH, pH 6,8 y Cl₂ 0 mg/L.	
+2026-10-16			dureza-general	acuario		Tetra 7in1	diario	8 °dH	°dH		**Tetra 7in1.** NO₃ 250 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 6 °dH, pH 6,8 y Cl₂ 0 mg/L.	
+2026-10-16			alcalinidad	acuario		Tetra 7in1	diario	6 °dH	°dH		**Tetra 7in1.** NO₃ 250 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 6 °dH, pH 6,8 y Cl₂ 0 mg/L.	
+2026-10-16			pH	acuario		Tetra 7in1	diario	6,8			**Tetra 7in1.** NO₃ 250 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 6 °dH, pH 6,8 y Cl₂ 0 mg/L.	
+2026-10-17			temperatura	acuario			diario	27,2 °C	°C		27,2 °C. Salifert, amoníaco total 0 mg/L, NO₂ >4 mg/L y KH 7 dKH.	
+2026-10-17			amonio-total	acuario		Salifert	diario	0 mg/L	mg/L		27,2 °C. Salifert, amoníaco total 0 mg/L, NO₂ >4 mg/L y KH 7 dKH.	KH de rondas anteriores a la corrección del método del 25/10
+2026-10-17			nitrito	acuario		Salifert	diario	>4 mg/L	mg/L		27,2 °C. Salifert, amoníaco total 0 mg/L, NO₂ >4 mg/L y KH 7 dKH.	KH de rondas anteriores a la corrección del método del 25/10
+2026-10-17			alcalinidad	acuario		Salifert	diario	7 dKH	dKH		27,2 °C. Salifert, amoníaco total 0 mg/L, NO₂ >4 mg/L y KH 7 dKH.	KH de rondas anteriores a la corrección del método del 25/10
+2026-10-17			nitrato	acuario		Tetra 7in1	diario	250 mg/L	mg/L		**Tetra 7in1.** NO₃ 250 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 6 °dH, pH 6,8 y Cl₂ 0 mg/L.	
+2026-10-17			nitrito	acuario		Tetra 7in1	diario	10 mg/L	mg/L		**Tetra 7in1.** NO₃ 250 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 6 °dH, pH 6,8 y Cl₂ 0 mg/L.	
+2026-10-17			dureza-general	acuario		Tetra 7in1	diario	8 °dH	°dH		**Tetra 7in1.** NO₃ 250 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 6 °dH, pH 6,8 y Cl₂ 0 mg/L.	
+2026-10-17			alcalinidad	acuario		Tetra 7in1	diario	6 °dH	°dH		**Tetra 7in1.** NO₃ 250 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 6 °dH, pH 6,8 y Cl₂ 0 mg/L.	
+2026-10-17			pH	acuario		Tetra 7in1	diario	6,8			**Tetra 7in1.** NO₃ 250 mg/L, NO₂ 10 mg/L, GH 8 °dH, KH 6 °dH, pH 6,8 y Cl₂ 0 mg/L.	
+2026-10-12	21:48	Atlantic/Canary	amonio-total	acuario		Salifert	diario	0,25 mg/L	mg/L		**18:52.** Adición de 4 mL de Fishless Fuel. Salifert registró amoníaco total de 0,25 mg/L a las 21:48 y NO₂ de 4 mg/L a las 21:59.	
+2026-10-12	21:59	Atlantic/Canary	nitrito	acuario		Salifert	diario	4 mg/L	mg/L		**18:52.** Adición de 4 mL de Fishless Fuel. Salifert registró amoníaco total de 0,25 mg/L a las 21:48 y NO₂ de 4 mg/L a las 21:59.	
+2026-10-21	18:30	Atlantic/Canary	alcalinidad	acuario		Salifert	diario	6,1 dKH	dKH		**18:30.** Sonda de agua a 25,9 °C. Refractómetro 1025 (35 ppt). Salifert, KH 6,1 dKH, NH₃ + NH₄⁺ 0 mg/L, NO₂ ≥4 mg/L, NO₃ ≥100 mg/L y pH 8,15.	KH de una ronda anterior a la corrección del método del 25/10
+2026-10-21	18:30	Atlantic/Canary	amonio-total	acuario		Salifert	diario	0 mg/L	mg/L		**18:30.** Sonda de agua a 25,9 °C. Refractómetro 1025 (35 ppt). Salifert, KH 6,1 dKH, NH₃ + NH₄⁺ 0 mg/L, NO₂ ≥4 mg/L, NO₃ ≥100 mg/L y pH 8,15.	KH de una ronda anterior a la corrección del método del 25/10
+2026-10-21	18:30	Atlantic/Canary	nitrito	acuario		Salifert	diario	≥4 mg/L	mg/L		**18:30.** Sonda de agua a 25,9 °C. Refractómetro 1025 (35 ppt). Salifert, KH 6,1 dKH, NH₃ + NH₄⁺ 0 mg/L, NO₂ ≥4 mg/L, NO₃ ≥100 mg/L y pH 8,15.	KH de una ronda anterior a la corrección del método del 25/10
+2026-10-21	18:30	Atlantic/Canary	nitrato	acuario		Salifert	diario	≥100 mg/L	mg/L		**18:30.** Sonda de agua a 25,9 °C. Refractómetro 1025 (35 ppt). Salifert, KH 6,1 dKH, NH₃ + NH₄⁺ 0 mg/L, NO₂ ≥4 mg/L, NO₃ ≥100 mg/L y pH 8,15.	KH de una ronda anterior a la corrección del método del 25/10
+2026-10-21	18:30	Atlantic/Canary	pH	acuario		Salifert	diario	8,15			**18:30.** Sonda de agua a 25,9 °C. Refractómetro 1025 (35 ppt). Salifert, KH 6,1 dKH, NH₃ + NH₄⁺ 0 mg/L, NO₂ ≥4 mg/L, NO₃ ≥100 mg/L y pH 8,15.	KH de una ronda anterior a la corrección del método del 25/10
+2026-10-25			alcalinidad	acuario		Salifert	diario	6,1 dKH	dKH		**KH.** El propietario comunicó que había aplicado incorrectamente el método en las rondas anteriores. Con el método corregido obtuvo 6,1 dKH. pH Salifert 8,15.	
+2026-10-25			pH	acuario		Salifert	diario	8,15			**KH.** El propietario comunicó que había aplicado incorrectamente el método en las rondas anteriores. Con el método corregido obtuvo 6,1 dKH. pH Salifert 8,15.	
+2026-11-01			temperatura	acuario			diario	26,6 °C	°C		Referencia de compromiso de 12,5 mg/L. Agua a 26,6 °C. [Interpretación de las diluciones](../../quimica/nutrientes-y-ciclo-del-nitrogeno/nitrito/nitrito.md#evolución-en-veril).	
+2026-11-02			temperatura	acuario			diario	26 °C	°C		Referencia orientativa de ≈5 mg/L. Agua a 26 °C.	
+2026-11-03			nitrito	acuario		Salifert	diario	0–0,1 mg/L	mg/L		Salifert sin diluir, NO₂ 0–0,1 mg/L. Amoníaco total 0 mg/L, NO₃ 50 mg/L, pH 8 y KH 5,4 dKH en las dos pruebas. Salinidad 35,5 ppt y temperatura 26,2 °C.	
+2026-11-03			amonio-total	acuario		Salifert	diario	0 mg/L	mg/L		Salifert sin diluir, NO₂ 0–0,1 mg/L. Amoníaco total 0 mg/L, NO₃ 50 mg/L, pH 8 y KH 5,4 dKH en las dos pruebas. Salinidad 35,5 ppt y temperatura 26,2 °C.	
+2026-11-03			nitrato	acuario		Salifert	diario	50 mg/L	mg/L		Salifert sin diluir, NO₂ 0–0,1 mg/L. Amoníaco total 0 mg/L, NO₃ 50 mg/L, pH 8 y KH 5,4 dKH en las dos pruebas. Salinidad 35,5 ppt y temperatura 26,2 °C.	
+2026-11-03			pH	acuario		Salifert	diario	8			Salifert sin diluir, NO₂ 0–0,1 mg/L. Amoníaco total 0 mg/L, NO₃ 50 mg/L, pH 8 y KH 5,4 dKH en las dos pruebas. Salinidad 35,5 ppt y temperatura 26,2 °C.	
+2026-11-03			alcalinidad	acuario		Salifert	diario	5,4 dKH	dKH		Salifert sin diluir, NO₂ 0–0,1 mg/L. Amoníaco total 0 mg/L, NO₃ 50 mg/L, pH 8 y KH 5,4 dKH en las dos pruebas. Salinidad 35,5 ppt y temperatura 26,2 °C.	
+2026-11-07			alcalinidad	acuario	antes	Salifert	diario	5,7 dKH	dKH		**Antes.** 26,6 °C y 1,026 (35 ppt). Salifert, KH 5,7 dKH (jeringa 0,62 mL), amoníaco total 0–<0,15 mg/L, NO₂ 0–0,1 mg/L cerca de 0, NO₃ 25–50 mg/L y pH 8,15.	
+2026-11-07			amonio-total	acuario	antes	Salifert	diario	0–<0,15 mg/L	mg/L		**Antes.** 26,6 °C y 1,026 (35 ppt). Salifert, KH 5,7 dKH (jeringa 0,62 mL), amoníaco total 0–<0,15 mg/L, NO₂ 0–0,1 mg/L cerca de 0, NO₃ 25–50 mg/L y pH 8,15.	
+2026-11-07			nitrito	acuario	antes	Salifert	diario	0–0,1 mg/L	mg/L		**Antes.** 26,6 °C y 1,026 (35 ppt). Salifert, KH 5,7 dKH (jeringa 0,62 mL), amoníaco total 0–<0,15 mg/L, NO₂ 0–0,1 mg/L cerca de 0, NO₃ 25–50 mg/L y pH 8,15.	
+2026-11-07			nitrato	acuario	antes	Salifert	diario	25–50 mg/L	mg/L		**Antes.** 26,6 °C y 1,026 (35 ppt). Salifert, KH 5,7 dKH (jeringa 0,62 mL), amoníaco total 0–<0,15 mg/L, NO₂ 0–0,1 mg/L cerca de 0, NO₃ 25–50 mg/L y pH 8,15.	
+2026-11-07			pH	acuario	antes	Salifert	diario	8,15			**Antes.** 26,6 °C y 1,026 (35 ppt). Salifert, KH 5,7 dKH (jeringa 0,62 mL), amoníaco total 0–<0,15 mg/L, NO₂ 0–0,1 mg/L cerca de 0, NO₃ 25–50 mg/L y pH 8,15.	
+2026-11-08			amonio-total	acuario		Salifert	diario	>0,15 mg/L	mg/L		26,1 °C y 35 ppt. Salifert, amoníaco total >0,15 mg/L, NO₂ 0,25 mg/L, pH 8 y KH 5,7 dKH.	
+2026-11-08			nitrito	acuario		Salifert	diario	0,25 mg/L	mg/L		26,1 °C y 35 ppt. Salifert, amoníaco total >0,15 mg/L, NO₂ 0,25 mg/L, pH 8 y KH 5,7 dKH.	
+2026-11-08			pH	acuario		Salifert	diario	8			26,1 °C y 35 ppt. Salifert, amoníaco total >0,15 mg/L, NO₂ 0,25 mg/L, pH 8 y KH 5,7 dKH.	
+2026-11-08			alcalinidad	acuario		Salifert	diario	5,7 dKH	dKH		26,1 °C y 35 ppt. Salifert, amoníaco total >0,15 mg/L, NO₂ 0,25 mg/L, pH 8 y KH 5,7 dKH.	
+2026-11-09			amonio-total	acuario		Salifert	diario	0,25 mg/L	mg/L		26,6 °C y 35 ppt. Salifert, amoníaco total 0,25 mg/L, NO₂ 0,1 mg/L, pH 8 y KH 5,4 dKH.	
+2026-11-09			nitrito	acuario		Salifert	diario	0,1 mg/L	mg/L		26,6 °C y 35 ppt. Salifert, amoníaco total 0,25 mg/L, NO₂ 0,1 mg/L, pH 8 y KH 5,4 dKH.	
+2026-11-09			pH	acuario		Salifert	diario	8			26,6 °C y 35 ppt. Salifert, amoníaco total 0,25 mg/L, NO₂ 0,1 mg/L, pH 8 y KH 5,4 dKH.	
+2026-11-09			alcalinidad	acuario		Salifert	diario	5,4 dKH	dKH		26,6 °C y 35 ppt. Salifert, amoníaco total 0,25 mg/L, NO₂ 0,1 mg/L, pH 8 y KH 5,4 dKH.	
+2026-11-10			temperatura	acuario			diario	26,4 °C	°C		**Veril.** 26,4 °C, KH 5,1 dKH, pH 8, NO₃ Salifert 50 mg/L, NO₂ **0,1–0 mg/L** y NH₃ 0 mg/L. Unidades de la serie de ciclado.	
+2026-11-10			alcalinidad	acuario			diario	5,1 dKH	dKH		**Veril.** 26,4 °C, KH 5,1 dKH, pH 8, NO₃ Salifert 50 mg/L, NO₂ **0,1–0 mg/L** y NH₃ 0 mg/L. Unidades de la serie de ciclado.	
+2026-11-10			pH	acuario			diario	8			**Veril.** 26,4 °C, KH 5,1 dKH, pH 8, NO₃ Salifert 50 mg/L, NO₂ **0,1–0 mg/L** y NH₃ 0 mg/L. Unidades de la serie de ciclado.	
+2026-11-10			nitrito	acuario			diario	0,1–0 mg/L	mg/L		**Veril.** 26,4 °C, KH 5,1 dKH, pH 8, NO₃ Salifert 50 mg/L, NO₂ **0,1–0 mg/L** y NH₃ 0 mg/L. Unidades de la serie de ciclado.	
+2026-11-10			amonio-total	acuario			diario	0 mg/L	mg/L		**Veril.** 26,4 °C, KH 5,1 dKH, pH 8, NO₃ Salifert 50 mg/L, NO₂ **0,1–0 mg/L** y NH₃ 0 mg/L. Unidades de la serie de ciclado.	
+2026-11-18			alcalinidad	acuario			diario	6,1 dKH	dKH		Primera ronda a 25,7 °C con KH de 6,1 dKH. Aporte de ≈2 g de bicarbonato sódico E-500ii. Nueva ronda con KH 7,3 dKH, amonio 0 mg/L, NO₂ 0 mg/L, NO₃ Salifert 25 mg/L y pH 8. Unidades de la serie de ciclado. Se dio por cerrado el [ciclado](../README.md) al registrarse ambos ceros.	
+2026-11-18			temperatura	acuario			diario	25,7 °C	°C		Primera ronda a 25,7 °C con KH de 6,1 dKH. Aporte de ≈2 g de bicarbonato sódico E-500ii. Nueva ronda con KH 7,3 dKH, amonio 0 mg/L, NO₂ 0 mg/L, NO₃ Salifert 25 mg/L y pH 8. Unidades de la serie de ciclado. Se dio por cerrado el [ciclado](../README.md) al registrarse ambos ceros.	
+2026-11-18			alcalinidad	acuario			diario	7,3 dKH	dKH		Primera ronda a 25,7 °C con KH de 6,1 dKH. Aporte de ≈2 g de bicarbonato sódico E-500ii. Nueva ronda con KH 7,3 dKH, amonio 0 mg/L, NO₂ 0 mg/L, NO₃ Salifert 25 mg/L y pH 8. Unidades de la serie de ciclado. Se dio por cerrado el [ciclado](../README.md) al registrarse ambos ceros.	
+2026-11-18			amonio-total	acuario			diario	0 mg/L	mg/L		Primera ronda a 25,7 °C con KH de 6,1 dKH. Aporte de ≈2 g de bicarbonato sódico E-500ii. Nueva ronda con KH 7,3 dKH, amonio 0 mg/L, NO₂ 0 mg/L, NO₃ Salifert 25 mg/L y pH 8. Unidades de la serie de ciclado. Se dio por cerrado el [ciclado](../README.md) al registrarse ambos ceros.	
+2026-11-18			nitrito	acuario			diario	0 mg/L	mg/L		Primera ronda a 25,7 °C con KH de 6,1 dKH. Aporte de ≈2 g de bicarbonato sódico E-500ii. Nueva ronda con KH 7,3 dKH, amonio 0 mg/L, NO₂ 0 mg/L, NO₃ Salifert 25 mg/L y pH 8. Unidades de la serie de ciclado. Se dio por cerrado el [ciclado](../README.md) al registrarse ambos ceros.	
+2026-11-18			nitrato	acuario			diario	25 mg/L	mg/L		Primera ronda a 25,7 °C con KH de 6,1 dKH. Aporte de ≈2 g de bicarbonato sódico E-500ii. Nueva ronda con KH 7,3 dKH, amonio 0 mg/L, NO₂ 0 mg/L, NO₃ Salifert 25 mg/L y pH 8. Unidades de la serie de ciclado. Se dio por cerrado el [ciclado](../README.md) al registrarse ambos ceros.	
+2026-11-18			pH	acuario			diario	8			Primera ronda a 25,7 °C con KH de 6,1 dKH. Aporte de ≈2 g de bicarbonato sódico E-500ii. Nueva ronda con KH 7,3 dKH, amonio 0 mg/L, NO₂ 0 mg/L, NO₃ Salifert 25 mg/L y pH 8. Unidades de la serie de ciclado. Se dio por cerrado el [ciclado](../README.md) al registrarse ambos ceros.	
+2026-11-28			temperatura	acuario			diario	23,8 °C	°C		23,8 °C, salinidad 1,025 y pH 8. NH₃ 0 mg/L, NO₂ 0 mg/L y NO₃ Salifert 50 mg/L (unidad de referencia añadida en la edición, omitida en el original).	
+2026-11-28			salinidad	acuario			diario	1,025	SG		23,8 °C, salinidad 1,025 y pH 8. NH₃ 0 mg/L, NO₂ 0 mg/L y NO₃ Salifert 50 mg/L (unidad de referencia añadida en la edición, omitida en el original).	
+2026-11-28			pH	acuario			diario	8			23,8 °C, salinidad 1,025 y pH 8. NH₃ 0 mg/L, NO₂ 0 mg/L y NO₃ Salifert 50 mg/L (unidad de referencia añadida en la edición, omitida en el original).	
+2026-11-28			amonio-total	acuario			diario	0 mg/L	mg/L		23,8 °C, salinidad 1,025 y pH 8. NH₃ 0 mg/L, NO₂ 0 mg/L y NO₃ Salifert 50 mg/L (unidad de referencia añadida en la edición, omitida en el original).	
+2026-11-28			nitrito	acuario			diario	0 mg/L	mg/L		23,8 °C, salinidad 1,025 y pH 8. NH₃ 0 mg/L, NO₂ 0 mg/L y NO₃ Salifert 50 mg/L (unidad de referencia añadida en la edición, omitida en el original).	
+2026-11-28			nitrato	acuario		Salifert	diario	50 mg/L	mg/L		23,8 °C, salinidad 1,025 y pH 8. NH₃ 0 mg/L, NO₂ 0 mg/L y NO₃ Salifert 50 mg/L (unidad de referencia añadida en la edición, omitida en el original).	
+2026-11-30			temperatura	acuario			diario	25,7 °C	°C		Termocalentador colocado junto a las biobolas. Agua a 25,7 °C. Ajuste reducido de 25,5 a 25 °C con el objetivo de alcanzar 25 °C en el agua.	
+2026-11-10			nitrato	acuario		Salifert	diario	50 mg/L	mg/L		**Veril.** 26,4 °C, KH 5,1 dKH, pH 8, NO₃ Salifert 50 mg/L, NO₂ **0,1–0 mg/L** y NH₃ 0 mg/L. Unidades de la serie de ciclado.	
+2026-11-10			alcalinidad	mezcla		Salifert	diario	4,1 dKH	dKH		**Muestra aparte.** Tras deshacer y mezclar la sal, agua preparada a 35 ppt con KH de 4,1 dKH por Salifert. El propietario sospechó un problema con el lote.	
+2026-11-10			salinidad	mezcla			diario	35 ppt	ppt		**Muestra aparte.** Tras deshacer y mezclar la sal, agua preparada a 35 ppt con KH de 4,1 dKH por Salifert. El propietario sospechó un problema con el lote.	
+2026-11-20			alcalinidad	acuario		Salifert	diario	7 dKH	dKH	5,4	| KH | 5,4 | 7 dKH |	Unidad de la jeringa sin documentar
+2026-11-20			calcio	acuario		Salifert	diario	390 ppm	ppm	2,2	| Ca | 2,2 | 390 ppm |	Unidad de la jeringa sin documentar
+2026-11-20			magnesio	acuario		Salifert	diario	1.260 ppm	ppm	15	| Mg | 15 | 1.260 ppm |	Unidad de la jeringa sin documentar
+2026-11-28			alcalinidad	acuario			diario	6,7 dKH	dKH	0,56 mL	| KH | 0,56 mL | 6,7 dKH |	
+2026-11-28			calcio	acuario			diario	370 ppm	ppm	0,26 mL	| Ca | 0,26 mL | 370 ppm |	
+2026-11-28			magnesio	acuario			diario	1.290 ppm	ppm	0,14 mL	| Mg | 0,14 mL | 1.290 ppm |	
+2026-11-23			temperatura	acuario			diario	25,8 °C	°C		70 mL de fitoplancton. Agua a 25,8 °C.	
+2026-11-24			temperatura	acuario			diario	25,6 °C	°C		70 mL de fitoplancton. Agua a 25,6 °C.	
+2026-11-25			temperatura	acuario			diario	24,8 °C	°C		70 mL de fitoplancton. Agua a 24,8 °C.	
+2026-11-23	19:12:01	Atlantic/Canary	temperatura	acuario		Sonda de agua	HA	25,8 °C	°C		**HA.** 25,8 °C a las 19:12:01, consulta a las 19:29.	
+2026-12-05			temperatura	acuario			diario	25,2 °C	°C		Agua a 25,2 °C, ≈1.026 SG o cerca de 34 ppt. pH 8. NH₃ 0 mg/L, NO₂ 0 mg/L y NO₃ Salifert 25 mg/L (unidad de referencia añadida en la edición, omitida en el original).	
+2026-12-05			salinidad	acuario			diario	≈1.026	SG		Agua a 25,2 °C, ≈1.026 SG o cerca de 34 ppt. pH 8. NH₃ 0 mg/L, NO₂ 0 mg/L y NO₃ Salifert 25 mg/L (unidad de referencia añadida en la edición, omitida en el original).	
+2026-12-05			salinidad	acuario			diario	cerca de 34 ppt	ppt		Agua a 25,2 °C, ≈1.026 SG o cerca de 34 ppt. pH 8. NH₃ 0 mg/L, NO₂ 0 mg/L y NO₃ Salifert 25 mg/L (unidad de referencia añadida en la edición, omitida en el original).	
+2026-12-05			pH	acuario			diario	8			Agua a 25,2 °C, ≈1.026 SG o cerca de 34 ppt. pH 8. NH₃ 0 mg/L, NO₂ 0 mg/L y NO₃ Salifert 25 mg/L (unidad de referencia añadida en la edición, omitida en el original).	
+2026-12-05			amonio-total	acuario			diario	0 mg/L	mg/L		Agua a 25,2 °C, ≈1.026 SG o cerca de 34 ppt. pH 8. NH₃ 0 mg/L, NO₂ 0 mg/L y NO₃ Salifert 25 mg/L (unidad de referencia añadida en la edición, omitida en el original).	
+2026-12-05			nitrito	acuario			diario	0 mg/L	mg/L		Agua a 25,2 °C, ≈1.026 SG o cerca de 34 ppt. pH 8. NH₃ 0 mg/L, NO₂ 0 mg/L y NO₃ Salifert 25 mg/L (unidad de referencia añadida en la edición, omitida en el original).	
+2026-12-05			nitrato	acuario		Salifert	diario	25 mg/L	mg/L		Agua a 25,2 °C, ≈1.026 SG o cerca de 34 ppt. pH 8. NH₃ 0 mg/L, NO₂ 0 mg/L y NO₃ Salifert 25 mg/L (unidad de referencia añadida en la edición, omitida en el original).	Unidad de referencia añadida en la edición
+2026-12-05			alcalinidad	acuario			diario	6,1 dKH	dKH	0,60 mL	| KH | 0,60 mL | 6,1 dKH |	
+2026-12-05			calcio	acuario			diario	400 ppm	ppm	0,20 mL	| Ca | 0,20 mL | 400 ppm |	
+2026-12-05			magnesio	acuario			diario	1.380 ppm	ppm	0,08 mL	| Mg | 0,08 mL | 1.380 ppm |	
+2026-12-06			salinidad	mezcla			diario	35 ppt	ppt		Muestra de 700 mL a 35 ppt, homogeneizada antes de la toma. Salifert, pH 8,6.	
+2026-12-06			pH	mezcla			diario	8,6			Muestra de 700 mL a 35 ppt, homogeneizada antes de la toma. Salifert, pH 8,6.	
+2026-12-06			alcalinidad	mezcla		Salifert	diario	4,8 dKH	dKH	0,68 mL	| KH | 0,68 mL | 4,8 dKH |	
+2026-12-06			calcio	mezcla		Salifert	diario	440 ppm	ppm	0,12 mL	| Ca | 0,12 mL | 440 ppm |	
+2026-12-06			magnesio	mezcla		Salifert	diario	1.410 ppm	ppm	0,06 mL	| Mg | 0,06 mL | 1.410 ppm |	
+2026-12-09			alcalinidad	acuario			diario	7,0 dKH	dKH		KH de 7,0 dKH tras diluir 2 g de bicarbonato. Aporte de 3 mL de fitoplancton.	
+2026-12-11	11:45	Atlantic/Canary	salinidad	mezcla			diario	35 ppt	ppt		- **11:45.** Apertura del cubo en buen estado y preparación de 10 L de RO/DI a 35 ppt con 360 mL de sal (250 + 80 + 30 mL). Funcionamiento comunicado de la Sicce Micra durante 8 h.	Preparación de la tanda
+2026-12-11			salinidad	acuario	después		diario	35 ppt	ppt		- **Después.** 5 mL de AF Life Source y 5 mL de fitoplancton. En Veril, 35 ppt a 25,4 °C.	
+2026-12-11			temperatura	acuario	después		diario	25,4 °C	°C		- **Después.** 5 mL de AF Life Source y 5 mL de fitoplancton. En Veril, 35 ppt a 25,4 °C.	
+2026-12-12			temperatura	acuario			diario	25,3 °C	°C		25,3 °C. Salifert con asistencia de IA y algoritmo para la lectura colorimétrica. pH 8, NH₃ + NH₄⁺ 0,0 mg/L, NO₂ 0,05 mg/L y NO₃ 35 mg/L.	
+2026-12-12			pH	acuario		Salifert	diario	8			25,3 °C. Salifert con asistencia de IA y algoritmo para la lectura colorimétrica. pH 8, NH₃ + NH₄⁺ 0,0 mg/L, NO₂ 0,05 mg/L y NO₃ 35 mg/L.	Lectura con asistencia colorimétrica de IA
+2026-12-12			amonio-total	acuario		Salifert	diario	0,0 mg/L	mg/L		25,3 °C. Salifert con asistencia de IA y algoritmo para la lectura colorimétrica. pH 8, NH₃ + NH₄⁺ 0,0 mg/L, NO₂ 0,05 mg/L y NO₃ 35 mg/L.	Lectura con asistencia colorimétrica de IA
+2026-12-12			nitrito	acuario		Salifert	diario	0,05 mg/L	mg/L		25,3 °C. Salifert con asistencia de IA y algoritmo para la lectura colorimétrica. pH 8, NH₃ + NH₄⁺ 0,0 mg/L, NO₂ 0,05 mg/L y NO₃ 35 mg/L.	Lectura con asistencia colorimétrica de IA
+2026-12-12			nitrato	acuario		Salifert	diario	35 mg/L	mg/L		25,3 °C. Salifert con asistencia de IA y algoritmo para la lectura colorimétrica. pH 8, NH₃ + NH₄⁺ 0,0 mg/L, NO₂ 0,05 mg/L y NO₃ 35 mg/L.	Lectura con asistencia colorimétrica de IA
+2026-12-12			alcalinidad	acuario		Salifert	diario	7,3 dKH	dKH	0,52 mL	| KH | 0,52 mL | 7,3 dKH |	
+2026-12-12			calcio	acuario		Salifert	diario	400 ppm	ppm	0,20 mL	| Ca | 0,20 mL | 400 ppm |	
+2026-12-12			magnesio	acuario		Salifert	diario	1.410 ppm	ppm	0,06 mL	| Mg | 0,06 mL | 1.410 ppm |	
+2026-12-12			fosforo	acuario		Hanna HI736	diario	95 ppb	ppb		Hanna HI736: 95 ppb de P. [Conversión y serie de fosfato](../../quimica/nutrientes-y-ciclo-del-nitrogeno/fosfato/fosfato.md#evolución-en-veril). Encendido del espumador.	
+2026-12-12	17:42:38	Atlantic/Canary	temperatura	acuario		Sonda de agua	HA	25,3 °C	°C		**HA.** Agua a 25,3 °C a las 17:42:38, consulta a las 17:47.	
+2026-12-15			tds	UNEX-NEUTREX		ARKA TDSIL	diario	11 ppm	ppm		**Agua desionizada UNEX-NEUTREX antes de añadir la sal.** NO₃ <0,5 ppm, amoníaco 0 mg/L, salinidad 0 ppt y TDS 11 ppm. El TDS se midió con el ARKA myAQUA In-Line TDS (TDSIL), sumergiendo su entrada y salida en la muestra.	Medidor con entrada y salida sumergidas
+2026-12-15			nitrato	UNEX-NEUTREX			diario	<0,5 ppm	ppm		**Agua desionizada UNEX-NEUTREX antes de añadir la sal.** NO₃ <0,5 ppm, amoníaco 0 mg/L, salinidad 0 ppt y TDS 11 ppm. El TDS se midió con el ARKA myAQUA In-Line TDS (TDSIL), sumergiendo su entrada y salida en la muestra.	
+2026-12-15			amonio-total	UNEX-NEUTREX			diario	0 mg/L	mg/L		**Agua desionizada UNEX-NEUTREX antes de añadir la sal.** NO₃ <0,5 ppm, amoníaco 0 mg/L, salinidad 0 ppt y TDS 11 ppm. El TDS se midió con el ARKA myAQUA In-Line TDS (TDSIL), sumergiendo su entrada y salida en la muestra.	
+2026-12-15			salinidad	UNEX-NEUTREX			diario	0 ppt	ppt		**Agua desionizada UNEX-NEUTREX antes de añadir la sal.** NO₃ <0,5 ppm, amoníaco 0 mg/L, salinidad 0 ppt y TDS 11 ppm. El TDS se midió con el ARKA myAQUA In-Line TDS (TDSIL), sumergiendo su entrada y salida en la muestra.	
+2026-12-15	21:10	Atlantic/Canary	salinidad	mezcla			diario	30,5 ppt	ppt		| 21:10 | 30,5 ppt. Se añadieron 30 mL más de sal |	
+2026-12-15	22:10	Atlantic/Canary	salinidad	mezcla			diario	35 ppt	ppt		| 22:10 | 35 ppt |	
+2026-12-16	10:00	Atlantic/Canary	temperatura	mezcla			diario	25 °C	°C		| Temperatura | 25 °C | 25 °C | 25,1 °C |	
+2026-12-16	10:00	Atlantic/Canary	temperatura	acuario	antes		diario	25 °C	°C		| Temperatura | 25 °C | 25 °C | 25,1 °C |	
+2026-12-16	21:45	Atlantic/Canary	temperatura	acuario	después		diario	25,1 °C	°C		| Temperatura | 25 °C | 25 °C | 25,1 °C |	
+2026-12-16	10:00	Atlantic/Canary	salinidad	mezcla			diario	35 ppt	ppt		| Salinidad | 35 ppt | 35 ppt | 35,5 ppt |	
+2026-12-16	10:00	Atlantic/Canary	salinidad	acuario	antes		diario	35 ppt	ppt		| Salinidad | 35 ppt | 35 ppt | 35,5 ppt |	
+2026-12-16	21:45	Atlantic/Canary	salinidad	acuario	después		diario	35,5 ppt	ppt		| Salinidad | 35 ppt | 35 ppt | 35,5 ppt |	
+2026-12-16	10:00	Atlantic/Canary	nitrato	mezcla		Salifert	estimacion	≈0,15 mg/L	mg/L		| NO₃ | ≈0,15 mg/L | ≈18 mg/L | 16 mg/L (16 ppm en la escala) |	
+2026-12-16	10:00	Atlantic/Canary	nitrato	acuario	antes	Salifert	estimacion	≈18 mg/L	mg/L		| NO₃ | ≈0,15 mg/L | ≈18 mg/L | 16 mg/L (16 ppm en la escala) |	
+2026-12-16	21:45	Atlantic/Canary	nitrato	acuario	después	Salifert	diario	16 mg/L (16 ppm en la escala)	mg/L		| NO₃ | ≈0,15 mg/L | ≈18 mg/L | 16 mg/L (16 ppm en la escala) |	
+2026-12-16	10:00	Atlantic/Canary	fosforo	mezcla		Hanna HI736	diario	16 ppb	ppb		| P, Hanna HI736 | 16 ppb | 30 ppb | 27 ppb |	
+2026-12-16	10:00	Atlantic/Canary	fosforo	acuario	antes	Hanna HI736	diario	30 ppb	ppb		| P, Hanna HI736 | 16 ppb | 30 ppb | 27 ppb |	
+2026-12-16	21:45	Atlantic/Canary	fosforo	acuario	después	Hanna HI736	diario	27 ppb	ppb		| P, Hanna HI736 | 16 ppb | 30 ppb | 27 ppb |	
+2026-12-16	10:00	Atlantic/Canary	calcio	mezcla		Salifert	diario	430 ppm (0,14 mL)	ppm	0,14 mL	| Ca | 430 ppm (0,14 mL) | 410 ppm (0,18 mL) | — |	
+2026-12-16	10:00	Atlantic/Canary	calcio	acuario	antes	Salifert	diario	410 ppm (0,18 mL)	ppm	0,18 mL	| Ca | 430 ppm (0,14 mL) | 410 ppm (0,18 mL) | — |	
+2026-12-16	10:00	Atlantic/Canary	magnesio	mezcla		Salifert	diario	1.380 ppm (0,08 mL)	ppm	0,08 mL	| Mg | 1.380 ppm (0,08 mL) | 1.350 ppm (0,10 mL) | — |	
+2026-12-16	10:00	Atlantic/Canary	magnesio	acuario	antes	Salifert	diario	1.350 ppm (0,10 mL)	ppm	0,10 mL	| Mg | 1.380 ppm (0,08 mL) | 1.350 ppm (0,10 mL) | — |	
+2026-12-16	10:00	Atlantic/Canary	pH	acuario	antes	Salifert	diario	8,0			| pH | — | 8,0 | — |	
+2026-12-16	10:00	Atlantic/Canary	alcalinidad	mezcla		Salifert	diario	8,0 dKH (0,48 mL)	dKH	0,48 mL	| KH | 8,0 dKH (0,48 mL) | 7,3 dKH (0,52 mL) | 7,3 dKH (0,52 mL) |	
+2026-12-16	10:00	Atlantic/Canary	alcalinidad	acuario	antes	Salifert	diario	7,3 dKH (0,52 mL)	dKH	0,52 mL	| KH | 8,0 dKH (0,48 mL) | 7,3 dKH (0,52 mL) | 7,3 dKH (0,52 mL) |	
+2026-12-16	21:45	Atlantic/Canary	alcalinidad	acuario	después	Salifert	diario	7,3 dKH (0,52 mL)	dKH	0,52 mL	| KH | 8,0 dKH (0,48 mL) | 7,3 dKH (0,52 mL) | 7,3 dKH (0,52 mL) |	
+2026-12-23			temperatura	acuario	antes		diario	24,8 °C	°C		| Temperatura | — | 24,8 °C |	
+2026-12-23			salinidad	acuario	antes		diario	35 ppt	ppt		| Salinidad | — | 35 ppt |	
+2026-12-23			nitrato	acuario	antes	Salifert	diario	≈17 mg/L (≈17 ppm en la carta)	mg/L		| NO₃ | — | ≈17 mg/L (≈17 ppm en la carta) |	
+2026-12-23			pH	acuario	antes	Salifert	diario	8,0			| pH | — | 8,0 |	
+2026-12-23			alcalinidad	acuario	antes	Salifert	diario	7,3 dKH	dKH	0,52 mL	| KH | 0,52 mL | 7,3 dKH |	
+2026-12-23			magnesio	acuario	antes	Salifert	diario	1.380 ppm	ppm	0,08 mL	| Mg | 0,08 mL | 1.380 ppm |	
+2026-12-23			calcio	acuario	antes	Salifert	diario	430 ppm	ppm	0,14 mL	| Ca | 0,14 mL | 430 ppm |	
+2026-12-23			fosforo	acuario	antes	Hanna HI736	diario	26 ppb	ppb		| Fósforo (P) | — | 26 ppb |	
+2026-12-23			salinidad	mezcla	antes		diario	35 ppt	ppt		**09:00.** Cambio de 7,5 L con agua que había quedado preparada de la vez anterior. Antes de añadirla, se midió manualmente una salinidad de 35 ppt.	
+2026-12-29			tds	salida DI		ARKA TDSIL	diario	0 TDS	TDS		**Primera prueba.** El ARKA indicó **0 TDS** a la salida del DI.	
+2026-12-30	10:30	Atlantic/Canary	tds	salida DI		ARKA TDSIL	diario	0 TDS	TDS		**Producción para el cambio.** A las **10:30** terminó de obtener **7,5 L de agua RO/DI** con el sistema local. El llenado tardó **25 minutos** y se midieron **0 TDS**. [Cálculo de tiempos de llenado](../../quimica/condiciones-del-agua/tds/sistema-ro-di/sistema-ro-di.md#tiempo-de-llenado-rodi-75-l-en-25-minutos).	
+2026-12-30	13:00	Atlantic/Canary	salinidad	mezcla			diario	35 ppt	ppt		**Preparación de agua salada.** A las **10:45** añadió al barril con los 7,5 L de agua RO/DI **260 mL de sal Tropic Marin Pro-Reef**, medidos con sus cucharas como **125 + 125 + 5 + 5 mL**. La mezcla se realiza con la **Sicce Micra**. A las **13:00** midió **35 ppt**. La sal parecía completamente disuelta y la bomba seguía encendida. [Preparación y control](../../quimica/condiciones-del-agua/preparacion-y-cambios/preparacion-y-control-del-agua-salada.md#cálculo-de-tropic-marin-pro-reef-para-75-l).	
+2026-09-27	09:00	Atlantic/Canary	ppfd	Cima	Luz ambiental	DanoPlus DP-414	diario	0,6	µmol·m⁻²·s⁻¹		| 09:00 | 0,6 | 0,4 | 0,4 | 0,4 |	
+2026-09-27	09:00	Atlantic/Canary	ppfd	Terraza	Luz ambiental	DanoPlus DP-414	diario	0,4	µmol·m⁻²·s⁻¹		| 09:00 | 0,6 | 0,4 | 0,4 | 0,4 |	
+2026-09-27	09:00	Atlantic/Canary	ppfd	Roca baja	Luz ambiental	DanoPlus DP-414	diario	0,4	µmol·m⁻²·s⁻¹		| 09:00 | 0,6 | 0,4 | 0,4 | 0,4 |	
+2026-09-27	09:00	Atlantic/Canary	ppfd	Arena	Luz ambiental	DanoPlus DP-414	diario	0,4	µmol·m⁻²·s⁻¹		| 09:00 | 0,6 | 0,4 | 0,4 | 0,4 |	
+2026-09-27	11:30	Atlantic/Canary	ppfd	Cima	Luz ambiental	DanoPlus DP-414	diario	5,6	µmol·m⁻²·s⁻¹		| 11:30 | 5,6 | 5,0 | 4,0 | 3,3 |	
+2026-09-27	11:30	Atlantic/Canary	ppfd	Terraza	Luz ambiental	DanoPlus DP-414	diario	5,0	µmol·m⁻²·s⁻¹		| 11:30 | 5,6 | 5,0 | 4,0 | 3,3 |	
+2026-09-27	11:30	Atlantic/Canary	ppfd	Roca baja	Luz ambiental	DanoPlus DP-414	diario	4,0	µmol·m⁻²·s⁻¹		| 11:30 | 5,6 | 5,0 | 4,0 | 3,3 |	
+2026-09-27	11:30	Atlantic/Canary	ppfd	Arena	Luz ambiental	DanoPlus DP-414	diario	3,3	µmol·m⁻²·s⁻¹		| 11:30 | 5,6 | 5,0 | 4,0 | 3,3 |	
+2026-09-27	13:55	Atlantic/Canary	ppfd	Cima	Luz ambiental	DanoPlus DP-414	diario	7,0	µmol·m⁻²·s⁻¹		| 13:55 | 7,0 | 6,3 | 5,0 | 3,6 |	
+2026-09-27	13:55	Atlantic/Canary	ppfd	Terraza	Luz ambiental	DanoPlus DP-414	diario	6,3	µmol·m⁻²·s⁻¹		| 13:55 | 7,0 | 6,3 | 5,0 | 3,6 |	
+2026-09-27	13:55	Atlantic/Canary	ppfd	Roca baja	Luz ambiental	DanoPlus DP-414	diario	5,0	µmol·m⁻²·s⁻¹		| 13:55 | 7,0 | 6,3 | 5,0 | 3,6 |	
+2026-09-27	13:55	Atlantic/Canary	ppfd	Arena	Luz ambiental	DanoPlus DP-414	diario	3,6	µmol·m⁻²·s⁻¹		| 13:55 | 7,0 | 6,3 | 5,0 | 3,6 |	
+2026-09-27	16:30	Atlantic/Canary	ppfd	Cima	Luz ambiental	DanoPlus DP-414	diario	2,5	µmol·m⁻²·s⁻¹		| 16:30 | 2,5 | 2,0 | 1,5 | 0,9 |	
+2026-09-27	16:30	Atlantic/Canary	ppfd	Terraza	Luz ambiental	DanoPlus DP-414	diario	2,0	µmol·m⁻²·s⁻¹		| 16:30 | 2,5 | 2,0 | 1,5 | 0,9 |	
+2026-09-27	16:30	Atlantic/Canary	ppfd	Roca baja	Luz ambiental	DanoPlus DP-414	diario	1,5	µmol·m⁻²·s⁻¹		| 16:30 | 2,5 | 2,0 | 1,5 | 0,9 |	
+2026-09-27	16:30	Atlantic/Canary	ppfd	Arena	Luz ambiental	DanoPlus DP-414	diario	0,9	µmol·m⁻²·s⁻¹		| 16:30 | 2,5 | 2,0 | 1,5 | 0,9 |	
+2026-11-21			ppfd	Z07 · La Cala	Azul 25	DanoPlus DP-414	diario	19	µmol·m⁻²·s⁻¹		| Z07 · La Cala | 19 | 45 |	
+2026-11-21			ppfd	Z07 · La Cala	Azul 75	DanoPlus DP-414	diario	45	µmol·m⁻²·s⁻¹		| Z07 · La Cala | 19 | 45 |	
+2026-11-21			ppfd	Z08 · La Playa	Azul 25	DanoPlus DP-414	diario	32	µmol·m⁻²·s⁻¹		| Z08 · La Playa | 32 | 100 |	
+2026-11-21			ppfd	Z08 · La Playa	Azul 75	DanoPlus DP-414	diario	100	µmol·m⁻²·s⁻¹		| Z08 · La Playa | 32 | 100 |	
+2026-11-21			ppfd	Z01 · La Baja	Azul 25	DanoPlus DP-414	diario	25	µmol·m⁻²·s⁻¹		| Z01 · La Baja | 25 | 70 |	
+2026-11-21			ppfd	Z01 · La Baja	Azul 75	DanoPlus DP-414	diario	70	µmol·m⁻²·s⁻¹		| Z01 · La Baja | 25 | 70 |	
+2026-11-21			ppfd	Z09 · La Ensenada	Azul 25	DanoPlus DP-414	diario	15	µmol·m⁻²·s⁻¹		| Z09 · La Ensenada | 15 | 40 |	
+2026-11-21			ppfd	Z09 · La Ensenada	Azul 75	DanoPlus DP-414	diario	40	µmol·m⁻²·s⁻¹		| Z09 · La Ensenada | 15 | 40 |	
+2026-11-21			ppfd	Z10 · El Canal	Azul 25	DanoPlus DP-414	diario	29	µmol·m⁻²·s⁻¹		| Z10 · El Canal | 29 | 75 |	
+2026-11-21			ppfd	Z10 · El Canal	Azul 75	DanoPlus DP-414	diario	75	µmol·m⁻²·s⁻¹		| Z10 · El Canal | 29 | 75 |	
+2026-11-21			ppfd	Z02 · El Islote	Azul 25	DanoPlus DP-414	diario	25	µmol·m⁻²·s⁻¹		| Z02 · El Islote | 25 | 70 |	
+2026-11-21			ppfd	Z02 · El Islote	Azul 75	DanoPlus DP-414	diario	70	µmol·m⁻²·s⁻¹		| Z02 · El Islote | 25 | 70 |	
+2026-11-21			ppfd	Z03 · El Lomo	Azul 25	DanoPlus DP-414	diario	33	µmol·m⁻²·s⁻¹		| Z03 · El Lomo | 33 | 90 |	
+2026-11-21			ppfd	Z03 · El Lomo	Azul 75	DanoPlus DP-414	diario	90	µmol·m⁻²·s⁻¹		| Z03 · El Lomo | 33 | 90 |	
+2026-11-21			ppfd	Z04 · El Puente	Azul 25	DanoPlus DP-414	diario	38	µmol·m⁻²·s⁻¹		| Z04 · El Puente | 38 | 90 |	
+2026-11-21			ppfd	Z04 · El Puente	Azul 75	DanoPlus DP-414	diario	90	µmol·m⁻²·s⁻¹		| Z04 · El Puente | 38 | 90 |	
+2026-11-21			ppfd	Z05 · El Roque	Azul 25	DanoPlus DP-414	diario	48	µmol·m⁻²·s⁻¹		| Z05 · El Roque | 48 | 100 |	
+2026-11-21			ppfd	Z05 · El Roque	Azul 75	DanoPlus DP-414	diario	100	µmol·m⁻²·s⁻¹		| Z05 · El Roque | 48 | 100 |	
+2026-11-21			ppfd	Z06 · La Cornisa	Azul 25	DanoPlus DP-414	diario	22	µmol·m⁻²·s⁻¹		| Z06 · La Cornisa | 22 | 70 |	
+2026-11-21			ppfd	Z06 · La Cornisa	Azul 75	DanoPlus DP-414	diario	70	µmol·m⁻²·s⁻¹		| Z06 · La Cornisa | 22 | 70 |	
+2026-11-06			salinidad	acuario	antes		diario	1,0265 (35 ppt)	SG		| Salinidad | 1,0265 (35 ppt) | 1,025 | 1,026 (35 ppt) |	
+2026-11-06			salinidad	acuario	antes		diario	35 ppt	ppt		| Salinidad | 1,0265 (35 ppt) | 1,025 | 1,026 (35 ppt) |	
+2026-11-06			salinidad	mezcla			diario	1,025	SG		| Salinidad | 1,0265 (35 ppt) | 1,025 | 1,026 (35 ppt) |	
+2026-11-06			salinidad	acuario	después		diario	1,026 (35 ppt)	SG		| Salinidad | 1,0265 (35 ppt) | 1,025 | 1,026 (35 ppt) |	
+2026-11-06			salinidad	acuario	después		diario	35 ppt	ppt		| Salinidad | 1,0265 (35 ppt) | 1,025 | 1,026 (35 ppt) |	
+2026-11-06			temperatura	acuario	antes		diario	26,6 °C	°C		| Temperatura | 26,6 °C | 26,4 °C | 26,3 °C |	
+2026-11-06			temperatura	mezcla			diario	26,4 °C	°C		| Temperatura | 26,6 °C | 26,4 °C | 26,3 °C |	
+2026-11-06			temperatura	acuario	después		diario	26,3 °C	°C		| Temperatura | 26,6 °C | 26,4 °C | 26,3 °C |	
+2026-11-06			alcalinidad	acuario	antes	Salifert	diario	5,7 dKH	dKH		| KH Salifert | 5,7 dKH | 3,8 dKH | 5,7 dKH (jeringa 0,62 mL) |	
+2026-11-06			alcalinidad	mezcla		Salifert	diario	3,8 dKH	dKH		| KH Salifert | 5,7 dKH | 3,8 dKH | 5,7 dKH (jeringa 0,62 mL) |	
+2026-11-06			alcalinidad	acuario	después	Salifert	diario	5,7 dKH (jeringa 0,62 mL)	dKH	0,62 mL	| KH Salifert | 5,7 dKH | 3,8 dKH | 5,7 dKH (jeringa 0,62 mL) |	
+2026-11-06			amonio-total	acuario	antes	Salifert	diario	0–<0,15 mg/L, cerca de 0	mg/L		| NH₃ + NH₄⁺ Salifert | 0–<0,15 mg/L, cerca de 0 | — | 0 mg/L |	
+2026-11-06			amonio-total	acuario	después	Salifert	diario	0 mg/L	mg/L		| NH₃ + NH₄⁺ Salifert | 0–<0,15 mg/L, cerca de 0 | — | 0 mg/L |	
+2026-11-06			nitrito	acuario	antes	Salifert	diario	0–0,1 mg/L, cerca de 0	mg/L		| NO₂ Salifert | 0–0,1 mg/L, cerca de 0 | — | 0 mg/L |	
+2026-11-06			nitrito	acuario	después	Salifert	diario	0 mg/L	mg/L		| NO₂ Salifert | 0–0,1 mg/L, cerca de 0 | — | 0 mg/L |	
+2026-11-06			nitrato	acuario	antes	Salifert	diario	50 mg/L	mg/L		| NO₃ Salifert | 50 mg/L | — | 25–50 mg/L |	
+2026-11-06			nitrato	acuario	después	Salifert	diario	25–50 mg/L	mg/L		| NO₃ Salifert | 50 mg/L | — | 25–50 mg/L |	
+2026-11-06			pH	acuario	antes	Salifert	diario	8,0			| pH Salifert | 8,0 | — | 8,15–8,3 |	
+2026-11-06			pH	acuario	después	Salifert	diario	8,15–8,3			| pH Salifert | 8,0 | — | 8,15–8,3 |	
+2026-11-07			temperatura	acuario	antes		diario	26,6 °C	°C		**Antes.** 26,6 °C y 1,026 (35 ppt). Salifert, KH 5,7 dKH (jeringa 0,62 mL), amoníaco total 0–<0,15 mg/L, NO₂ 0–0,1 mg/L cerca de 0, NO₃ 25–50 mg/L y pH 8,15.	
+2026-11-07			salinidad	acuario	antes		diario	1,026	SG		**Antes.** 26,6 °C y 1,026 (35 ppt). Salifert, KH 5,7 dKH (jeringa 0,62 mL), amoníaco total 0–<0,15 mg/L, NO₂ 0–0,1 mg/L cerca de 0, NO₃ 25–50 mg/L y pH 8,15.	
+2026-11-07			salinidad	acuario	antes		diario	35 ppt	ppt		**Antes.** 26,6 °C y 1,026 (35 ppt). Salifert, KH 5,7 dKH (jeringa 0,62 mL), amoníaco total 0–<0,15 mg/L, NO₂ 0–0,1 mg/L cerca de 0, NO₃ 25–50 mg/L y pH 8,15.	
+2026-11-07			amonio-total	acuario	después		diario	0–<0,15 mg/L	mg/L		**Después.** Amoníaco total 0–<0,15 mg/L y NO₂ 0–0,1 mg/L. Repetición posterior de amoníaco total <0,15 mg/L.	
+2026-11-07			nitrito	acuario	después		diario	0–0,1 mg/L	mg/L		**Después.** Amoníaco total 0–<0,15 mg/L y NO₂ 0–0,1 mg/L. Repetición posterior de amoníaco total <0,15 mg/L.	
+2026-11-07			amonio-total	acuario	repetición posterior		diario	<0,15 mg/L	mg/L		**Después.** Amoníaco total 0–<0,15 mg/L y NO₂ 0–0,1 mg/L. Repetición posterior de amoníaco total <0,15 mg/L.	
+2026-11-03			salinidad	acuario			diario	35,5 ppt	ppt		Salifert sin diluir, NO₂ 0–0,1 mg/L. Amoníaco total 0 mg/L, NO₃ 50 mg/L, pH 8 y KH 5,4 dKH en las dos pruebas. Salinidad 35,5 ppt y temperatura 26,2 °C.	
+2026-11-03			temperatura	acuario			diario	26,2 °C	°C		Salifert sin diluir, NO₂ 0–0,1 mg/L. Amoníaco total 0 mg/L, NO₃ 50 mg/L, pH 8 y KH 5,4 dKH en las dos pruebas. Salinidad 35,5 ppt y temperatura 26,2 °C.	
+2026-11-08			salinidad	acuario			diario	35 ppt	ppt		26,1 °C y 35 ppt. Salifert, amoníaco total >0,15 mg/L, NO₂ 0,25 mg/L, pH 8 y KH 5,7 dKH.	
+2026-11-08			temperatura	acuario			diario	26,1 °C	°C		26,1 °C y 35 ppt. Salifert, amoníaco total >0,15 mg/L, NO₂ 0,25 mg/L, pH 8 y KH 5,7 dKH.	
+2026-11-09			salinidad	acuario			diario	35 ppt	ppt		26,6 °C y 35 ppt. Salifert, amoníaco total 0,25 mg/L, NO₂ 0,1 mg/L, pH 8 y KH 5,4 dKH.	
+2026-11-09			temperatura	acuario			diario	26,6 °C	°C		26,6 °C y 35 ppt. Salifert, amoníaco total 0,25 mg/L, NO₂ 0,1 mg/L, pH 8 y KH 5,4 dKH.	
+2026-11-03	16:38	Atlantic/Canary	temperatura	acuario		Sonda de agua	HA	26,2 °C	°C		**HA.** 26,2 °C a las 16:38, consulta a las 17:03.	
+2026-11-06	16:51	Atlantic/Canary	temperatura	acuario		Sonda de agua	HA	26,7 °C	°C		**HA.** 26,7 °C a las 16:51, 26,3 °C a las 18:10 y 26,3 °C a las 18:25. Consultas respectivas a las 17:07, 18:11 y 19:30.	
+2026-11-06	18:10	Atlantic/Canary	temperatura	acuario		Sonda de agua	HA	26,3 °C	°C		**HA.** 26,7 °C a las 16:51, 26,3 °C a las 18:10 y 26,3 °C a las 18:25. Consultas respectivas a las 17:07, 18:11 y 19:30.	
+2026-11-06	18:25	Atlantic/Canary	temperatura	acuario		Sonda de agua	HA	26,3 °C	°C		**HA.** 26,7 °C a las 16:51, 26,3 °C a las 18:10 y 26,3 °C a las 18:25. Consultas respectivas a las 17:07, 18:11 y 19:30.	
+2026-11-07	16:50	Atlantic/Canary	temperatura	acuario		Sonda de agua	HA	26,6 °C	°C		**HA.** Las consultas de las 17:59 y 18:56 mostraban la misma actualización de las 16:50, 26,6 °C.	
+2026-11-08	18:52	Atlantic/Canary	temperatura	acuario		Sonda de agua	HA	26,1 °C	°C		**HA.** 26,1 °C a las 18:52, consulta a las 19:09.	
+2026-11-09	17:57	Atlantic/Canary	temperatura	acuario		Sonda de agua	HA	26,6 °C	°C		**HA.** 26,6 °C a las 17:57, consulta a las 18:11.	
+2026-11-10	21:11	Atlantic/Canary	temperatura	acuario		Sonda de agua	HA	26,4 °C	°C		**HA.** 26,4 °C a las 21:11, consulta a las 21:36.	
+2026-11-20	18:18:16	Atlantic/Canary	temperatura	acuario		Sonda de agua	HA	26,3 °C	°C		**HA.** Agua a 26,3 °C a las 18:18:16. Toma del retorno a 9,7 W a las 18:04:01. El estado de encendido visible correspondía al 03/11 a las 08:01:50.	
+2026-11-20			salinidad	acuario			diario	1,025	SG		**Cambio.** Retirada y reposición de 12 L con Aquaforest Reef Salt, lote 4502148. Nivel completado con RO/DI y bombas reactivadas. Densidad relativa 1,025 y temperatura 26,1 °C.	
+2026-11-20			temperatura	acuario			diario	26,1 °C	°C		**Cambio.** Retirada y reposición de 12 L con Aquaforest Reef Salt, lote 4502148. Nivel completado con RO/DI y bombas reactivadas. Densidad relativa 1,025 y temperatura 26,1 °C.	
+2026-11-20			amonio-total	acuario		Salifert	diario	0 mg/L	mg/L		Salifert, NH₃ + NH₄⁺ 0 mg/L, NO₂ 0 mg/L, NO₃ 25 mg/L y pH 8. Las tres cifras de jeringa se conservan sin asignarles mL ni desplazar la coma decimal.	
+2026-11-20			nitrito	acuario		Salifert	diario	0 mg/L	mg/L		Salifert, NH₃ + NH₄⁺ 0 mg/L, NO₂ 0 mg/L, NO₃ 25 mg/L y pH 8. Las tres cifras de jeringa se conservan sin asignarles mL ni desplazar la coma decimal.	
+2026-11-20			nitrato	acuario		Salifert	diario	25 mg/L	mg/L		Salifert, NH₃ + NH₄⁺ 0 mg/L, NO₂ 0 mg/L, NO₃ 25 mg/L y pH 8. Las tres cifras de jeringa se conservan sin asignarles mL ni desplazar la coma decimal.	
+2026-11-20			pH	acuario		Salifert	diario	8			Salifert, NH₃ + NH₄⁺ 0 mg/L, NO₂ 0 mg/L, NO₃ 25 mg/L y pH 8. Las tres cifras de jeringa se conservan sin asignarles mL ni desplazar la coma decimal.	
+2026-10-26			nitrito	dilución		Salifert	diario	entre 1 y 2 mg/L	mg/L		19 partes de agua limpia y 1 de Veril. Lectura visual entre 1 y 2 mg/L. Se adoptaron 30 mg/L como referencia.	Dilución 1/20
+2026-10-28			nitrito	dilución		Salifert	diario	entre 1 y 2 mg/L	mg/L		Nueva prueba 1/20. Lectura visual entre 1 y 2 mg/L. Referencia de compromiso de 30 mg/L.	Dilución 1/20
+2026-10-31			nitrito	dilución		Salifert	diario	≈0,5–1 mg/L	mg/L		| 19 mL | ≈0,5–1 mg/L |	Dilución 1/20
+2026-10-31			nitrito	dilución		Salifert	diario	≈1–2 mg/L	mg/L		| 9 mL | ≈1–2 mg/L |	Dilución 1/10
+2026-11-01			nitrito	dilución		Salifert	diario	1–2 mg/L	mg/L		- 1/10. Lectura de 1–2 mg/L.	Dilución 1/10
+2026-11-01			nitrito	dilución		Salifert	diario	1–2 mg/L	mg/L		- 1/7,5. Lectura de 1–2 mg/L, casi 1.	Dilución 1/7,5
+2026-11-02			nitrito	dilución		Salifert	diario	1 mg/L	mg/L		- 1/5. Lectura de 1 mg/L.	Dilución 1/5
+2026-11-02			nitrito	dilución		Salifert	diario	1–2 mg/L	mg/L		- 1/2,5. Lectura de 1–2 mg/L, muy cerca de 2.	Dilución 1/2,5
+2026-10-31			nitrito	acuario		Salifert	diario	4 mg/L	mg/L		| Sin diluir | 4 mg/L, máximo de escala |	Máximo de escala
+2026-10-26			nitrito	acuario			estimacion	30 mg/L	mg/L		19 partes de agua limpia y 1 de Veril. Lectura visual entre 1 y 2 mg/L. Se adoptaron 30 mg/L como referencia.	Referencia a partir de diluciones
+2026-10-28			nitrito	acuario			estimacion	30 mg/L	mg/L		Nueva prueba 1/20. Lectura visual entre 1 y 2 mg/L. Referencia de compromiso de 30 mg/L.	Referencia a partir de diluciones
+2026-10-31			nitrito	acuario			estimacion	≈15 mg/L	mg/L		Valor central orientativo de ≈15 mg/L. Indicios localizados de alga verde en salientes que reciben sol y película fina en algunos cristales.	Referencia a partir de diluciones
+2026-11-01			nitrito	acuario			estimacion	12,5 mg/L	mg/L		Referencia de compromiso de 12,5 mg/L. Agua a 26,6 °C. [Interpretación de las diluciones](../../quimica/nutrientes-y-ciclo-del-nitrogeno/nitrito/nitrito.md#evolución-en-veril).	Referencia a partir de diluciones
+2026-11-02			nitrito	acuario			estimacion	≈5 mg/L	mg/L		Referencia orientativa de ≈5 mg/L. Agua a 26 °C.	Referencia a partir de diluciones

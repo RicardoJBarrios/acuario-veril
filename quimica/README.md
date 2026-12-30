@@ -1,75 +1,44 @@
 # Química del agua de Veril
 
-[Practicar la lectura de KH](../aprender/alcalinidad.md) · [Predecir el efecto de un cambio de agua](../aprender/dilucion.md) · [Mediciones de Veril](../estado-del-sistema.md#mediciones-fechadas)
-
-## Gráficas de Veril
-
-Cada gráfica reúne las muestras del acuario. Despliega la tabla de la ficha para consultar las lecturas originales y abrir el día correspondiente. Las líneas orientan la lectura entre tomas. Las áreas representan el intervalo, la resolución o la tolerancia que se explica en cada ficha. Un punto sin banda carece de margen cuantificado.
-
-- **Condiciones del agua** · [Temperatura](temperatura/temperatura.md#evolución-en-veril) · [Salinidad y densidad relativa](salinidad/salinidad.md#evolución-en-veril) · [Oxígeno disuelto, pendiente de primera lectura](oxigeno/oxigeno.md#seguimiento-en-veril)
-- **Sistema carbonato** · [pH](ph/ph.md#evolución-en-veril) · [Alcalinidad](alcalinidad/alcalinidad.md#evolución-en-veril) · [Calcio](calcio/calcio.md#evolución-en-veril) · [Magnesio](magnesio/magnesio.md#evolución-en-veril)
-- **Nutrientes y ciclo del nitrógeno** · [Amoníaco total](amonio/amonio.md#evolución-en-veril) · [Nitrito](nitrito/nitrito.md#evolución-en-veril) · [Nitrato](nitrato/nitrato.md#evolución-del-nitrato-en-veril) · [Fosfato](fosfato/fosfato.md#evolución-en-veril)
-
-## Interpretar una serie
-
-[Reconstruye las mediciones de diciembre](interpretar-una-serie.md#reconstruir-dos-fechas) y comprueba qué filas puedes comparar. Después [simula un cambio de agua](interpretar-una-serie.md#separar-el-efecto-de-la-mezcla) para separar lo que explica la mezcla de lo que sucede durante las 48 horas siguientes.
-
-| Si te preguntas… | Empieza por | Después contrasta |
-| --- | --- | --- |
-| ¿Por qué una cifra encaja en una tabla y queda fuera de otra? | [Referencias generales y locales de nitrato](nitrato/nitrato.md#interpretar-una-lectura) | [Qué significa el nominal de KH](alcalinidad/alcalinidad.md#interpretar-una-lectura) |
-| ¿Pueden cambiar dos valores a la vez por una misma causa? | [Salinidad y magnesio](magnesio/magnesio.md#interpretar-una-lectura) | [pH y alcalinidad](ph/ph.md#interpretar-una-lectura) |
-| ¿Ha cambiado el agua o la forma de expresar el resultado? | [Calcio en ppm y mg/L](calcio/calcio.md#interpretar-una-lectura) | [Oxígeno en mg/L y porcentaje](oxigeno/oxigeno.md#interpretar-una-lectura) |
-| ¿Qué se pierde al guardar solo el número? | [Límite del test de amonio](amonio/amonio.md#interpretar-una-lectura) | [Orientación del vial de nitrito](nitrito/nitrito.md#interpretar-una-lectura) y [pantalla del fotómetro](fosfato/fosfato.md#interpretar-una-lectura) |
-
-## Guías temáticas
-
-| Guía | Capítulos |
-| --- | --- |
-| [Condiciones del agua](condiciones-del-agua.md) | Salinidad, temperatura y oxígeno disuelto. |
-| [Sistema carbonato y calcificación](sistema-carbonato.md) | pH, alcalinidad, calcio y magnesio. |
-| [Nutrientes y ciclo del nitrógeno](nutrientes-y-ciclo-del-nitrogeno.md) | Amonio y amoníaco, nitrito, nitrato y fosfato. |
-
-## Cuando cambian varias lecturas
-
-La nitrificación conecta el [destino del nitrógeno](../aprender/balance-nitrogeno.md) con el consumo de oxígeno y alcalinidad. Para investigar una variación, comprueba primero si hubo [dilución](../aprender/nitrato-y-cambio.md) y si las mediciones son comparables. Después contrasta las [posibles causas de un descenso de KH](../aprender/consumo-kh.md).
-
-Antes de interpretar una diferencia como motivo para ajustar el agua, [revisa las unidades, la referencia y el volumen](../aprender/valorar-correccion.md).
+Para interpretar una variación, identifica primero **qué agua se midió**. La garrafa, el agua recién preparada y el acuario antes y después del cambio son muestras distintas. Para estudiar una tendencia, compara tomas del mismo origen en condiciones equivalentes y anota qué ocurrió entre tomas.
 
 ## Consultar un parámetro
 
-Elige la explicación para entender el fenómeno o abre el método para trabajar con la muestra. Las [referencias de maduración](../sistema/01_dimensiones/05_quimica.md#referencias-químicas-para-la-maduración) explican los valores elegidos para Veril.
+Cada área compara cuatro parámetros. Entra por la magnitud para encontrar sus lecturas, el método y las unidades disponibles.
 
-| Parámetro | Método o instrumento | Pregunta de comprobación |
-| --- | --- | --- |
-| [Salinidad](salinidad/salinidad.md) | [Refractómetro D-D](salinidad/dd-atc-natural-sea-water-refractometer.md) | ¿Qué escala y temperatura de referencia usa? |
-| [Temperatura](temperatura/temperatura.md) | [Sonda y termómetro](temperatura/README.md) | ¿Se midió en el mismo sitio y a la misma hora? |
-| [Oxígeno disuelto](oxigeno/oxigeno.md) | [Cómo se mide](oxigeno/oxigeno.md#cómo-se-mide) | ¿Concentración o porcentaje de saturación? |
-| [pH](ph/ph.md) | [Salifert pH](ph/salifert-ph-profi-test.md) | ¿A qué hora se tomó la muestra? |
-| [Alcalinidad](alcalinidad/alcalinidad.md) | [Salifert KH](alcalinidad/salifert-carbonate-hardness-alcalinity-profi-test.md) | ¿Qué volumen de muestra se usó? |
-| [Calcio](calcio/calcio.md) | [Salifert Ca](calcio/salifert-calcium-profi-test.md) | ¿Qué versión del kit indica la caja? |
-| [Magnesio](magnesio/magnesio.md) | [Salifert Mg](magnesio/salifert-magnesium-profi-test.md) | ¿En qué unidad está impresa la tabla? |
-| [Amoníaco y amonio](amonio/amonio.md) | [Salifert Ammonia](amonio/salifert-ammonia-profi-test.md) | ¿Se conservó el signo del límite? |
-| [Nitrito](nitrito/nitrito.md) | [Salifert NO₂](nitrito/salifert-nitrite-profi-test.md) | ¿Desde dónde se miró el vial? |
-| [Nitrato](nitrato/nitrato.md) | [Salifert NO₃](nitrato/salifert-nitrate-profi-test.md) | ¿Coincide con un parche o queda entre dos? |
-| [Fosfato](fosfato/fosfato.md) | [Hanna HI736](fosfato/hanna-hi736.md) | ¿Qué magnitud muestra la pantalla? |
-
-## Antes de comparar dos resultados
-
-- **Cartas de color.** [Comprueba el sentido de lectura](../aprender/leer-colores.md) antes de aplicar un factor.
-- **Fotómetros.** [Identifica qué muestra la pantalla](../aprender/fosforo-y-fosfato.md) antes de convertir fósforo en fosfato.
-- **Titulaciones.** [Identifica los reactivos y las unidades](../aprender/calcio-y-magnesio.md) antes de elegir una tabla.
-- **Sensores.** [Compara la hora y el lugar de las muestras](../aprender/temperatura.md) antes de atribuir una diferencia al instrumento.
-
-## Cómo registrar una medición
-
-| Dato | Qué anotar |
+| Área | Qué encontrarás |
 | --- | --- |
-| Muestra | Acuario, agua preparada o agua de partida, con fecha y hora cuando se conozcan. |
-| Método | Test o instrumento y modo de lectura, como comparación desde arriba, lateral o titulación en modo reducido. |
-| Lectura original | Posición final de la jeringa, parche de color, intervalo observado o valor mostrado por el instrumento. |
-| Resultado | Valor con la magnitud y unidad de la escala original. Conserva signos como «<» y «>» y califica las estimaciones. |
-| Conversión | Si hace falta comparar, añade el equivalente calculado junto a la lectura original e indica el factor empleado. |
+| [Condiciones del agua](condiciones-del-agua/README.md) | Salinidad, temperatura, oxígeno disuelto y TDS. |
+| [Sistema carbonato y calcificación](sistema-carbonato/README.md) | pH, alcalinidad, calcio y magnesio. |
+| [Nutrientes y ciclo del nitrógeno](nutrientes-y-ciclo-del-nitrogeno/README.md) | Amonio y amoníaco, nitrito, nitrato y fosfato. |
 
-Las fichas de los tests contienen el procedimiento y las tablas de lectura.
-Las guías de cada parámetro explican cómo interpretar el resultado y
-relacionarlo con el resto de las mediciones.
+## Resolver una consulta
+
+| Si buscas… | Abre primero |
+| --- | --- |
+| Entender cómo funciona la química del agua | [Dimensión química](dimension-quimica.md) |
+| Con qué valor comparar una lectura | [Referencias químicas](referencias-quimicas.md#referencias-químicas) |
+| Medir, elegir un test o comparar resultados | [Medición e interpretación](medicion/README.md) |
+| Comparar análisis ICP y elegir laboratorio | [Análisis ICP en Veril](medicion/icp/README.md) |
+| Qué se midió en una fecha | La columna «Mediciones de Veril» en el área correspondiente o el [registro por fechas](../estado-del-sistema.md#mediciones-fechadas). |
+| Preparar agua, hacer un cambio o revisar un lote de sal | [Preparación y cambios de agua](condiciones-del-agua/preparacion-y-cambios/README.md) |
+
+## Cuando cambian varias lecturas
+
+| Observación | Qué permite distinguir las explicaciones |
+| --- | --- |
+| Ca, Mg y KH cambian juntos | Comprueba primero la [salinidad](condiciones-del-agua/salinidad/salinidad.md) y qué agua se añadió. Después separa [mezcla y consumo](sistema-carbonato/alcalinidad/alcalinidad.md#caso-consumo-kh). |
+| El pH cambia con KH estable | Compara la [hora y el intercambio de CO₂](sistema-carbonato/ph/ph.md#caso-ph-y-kh). Para conocer el [oxígeno](condiciones-del-agua/oxigeno/oxigeno.md) hace falta su propia medición. |
+| El nitrato baja tras un cambio | Calcula la [dilución esperada](condiciones-del-agua/preparacion-y-cambios/cambios-de-agua.md#balance-de-un-cambio-de-agua) y contrástala con el [siguiente intervalo entre cambios](nutrientes-y-ciclo-del-nitrogeno/nitrato/nitrato.md#caso-entre-cambios). |
+| Dudas sobre el agua de aporte | Distingue [garrafa y etapas del RO/DI](condiciones-del-agua/tds/tds.md#agua-de-partida-y-ósmosis). Para identificar un elemento concreto, comprueba si el [panel del laboratorio](medicion/icp/README.md) lo analiza en esa matriz. |
+
+## Practicar con los casos de Veril
+
+- [Lecturas y discrepancias](medicion/interpretar-una-serie.md#casos-prácticos) · [Cartas de color y cambios de método](medicion/procedimiento.md#casos-prácticos) · [Comparar ICP con un test doméstico](medicion/icp/README.md#caso-informe-icp)
+- [Leer la jeringa y estudiar el consumo de KH](sistema-carbonato/alcalinidad/alcalinidad.md#casos-prácticos) · [Interpretar calcio y magnesio](sistema-carbonato/README.md#caso-calcio-y-magnesio)
+- [Cierre del ciclado y balance de nitrógeno](nutrientes-y-ciclo-del-nitrogeno/README.md#casos-prácticos) · [Nitrato antes y después de un cambio](nutrientes-y-ciclo-del-nitrogeno/nitrato/nitrato.md#casos-prácticos)
+- [Preparar una tanda](condiciones-del-agua/preparacion-y-cambios/casos-de-agua.md#caso-mezcla) · [Calcular una dilución](condiciones-del-agua/preparacion-y-cambios/casos-de-agua.md#caso-dilucion) · [Revisar el cambio](condiciones-del-agua/preparacion-y-cambios/casos-de-agua.md#caso-revisar-el-cambio)
+
+[Norma y plantillas de Química](../documentacion/quimica/fichas-de-quimica.md)
+
+[Instrucciones del área](AGENTS.md).

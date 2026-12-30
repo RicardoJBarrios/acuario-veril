@@ -34,3 +34,8 @@ pedido*
 *.FCStd[0-9]*
 *.FCBak
 *.gcode
+
+# Base local regenerable
+/operaciones/historico/veril.sqlite3
+/operaciones/historico/.historico.lock
+__pycache__/

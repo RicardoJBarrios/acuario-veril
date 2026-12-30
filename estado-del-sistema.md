@@ -1,65 +1,52 @@
 # Estado del sistema
 
-Veril es un nanoarrecife en maduración, con una urna de compartimento técnico integrado (AIO). Para calcular la fracción de agua
-renovada se usan **75 L nominales de sistema**. Los **60 L nominales**
-del display sirven para cálculos de esa zona.
+[Inicio](README.md) · [Operaciones](operaciones/README.md) · [Sistema](sistema/README.md). Síntesis con registros hasta el **30/12/2026**.
 
-La diferencia importa. Un cambio de 7,5 L equivale al 10 % del sistema nominal. Para expresar el [caudal de retorno en volúmenes del display por hora](aprender/retorno.md) se divide entre 60 L. Ambas bases son nominales.
+Veril está en maduración. Para calcular la fracción renovada se usan **75 L nominales de sistema**. Un cambio de 7,5 L equivale al 10 % sobre esa base. Los **60 L nominales de display** se usan para expresar el [caudal de retorno en volúmenes del display por hora](sistema/circulacion/README.md#retorno-y-caudal-medido).
 
 ## Fase, equipo y habitantes
 
-| Aspecto | Estado documentado | Ampliar |
-| --- | --- | --- |
-| Fase | Ciclado cerrado el 18/11/2026. Maduración e incorporaciones progresivas | [Criterios y seguimiento](planes-y-procedimientos/maduracion/README.md) · [Cómo valorar otra incorporación](aprender/valorar-una-incorporacion.md) |
-| Circulación | Jebao DC-650 para retorno desde el 31/10/2026 y Mantis Tourbon 60 para movimiento | [Circuito y ajustes](sistema/01_dimensiones/03_hidraulica.md) · [Qué bomba se midió](aprender/historial-retorno.md) |
-| Procesamiento | Roca, arena, [Mantis Bio-Filter Spheres y Life Bio Fil](sistema/01_dimensiones/07_procesamiento.md#medios-biológicos-documentados) y espumador Sicce Shark Skimmer 300 | [Procesamiento](sistema/01_dimensiones/07_procesamiento.md) |
-| Piezas impresas instaladas | Soportes de biobolas y rejilla de aspiración de la Jebao DC-650 | [Modelos y montaje](planes-y-procedimientos/disenos-3d/README.md) |
-| Temperatura | ICA Temperamatic Pro 100 W junto a las biobolas según el propietario. Piloto de refrigeración del despacho mediante el Rowenta | [Control térmico](sistema/04_control-termico.md) |
-| Reposición | D-D Compact ATO Gen 2 con agua de ósmosis y desionización. [Capacidad del depósito](conocimiento/04_hardware/dd-h2ocean-compact-ato-gen-2/dd-h2ocean-compact-ato-gen-2.md#aplicación-en-veril) de 15 L | [Diferenciar evaporación y cambio de agua](aprender/reposicion.md) |
-| Luz | AI Prime 16HD Reef. [Cambio a Azul 55](operaciones/2026/12.md#azul-55) el 22/12/2026 a las 10:23 | [Plan de seis etapas](planes-y-procedimientos/maduracion/05_plan-iluminacion.md#progresión-de-azul-45-a-arrecife-75) · [Luz en la roca de los zoas](aprender/zoas-y-luz.md) |
-| Habitantes de noviembre | Observaciones de Ofelia, Stroll, esponjas y organismos del cristal. Inoculación de copépodos | [Cronología de noviembre](planes-y-procedimientos/maduracion/README.md#primeras-observaciones-e-incorporaciones) |
-| Caracoles del 23 de diciembre | [*Trochus* tricolor](sistema/03_biologia/04_unidades-incorporadas/liv-0017-trochus.md) de ≈19 mm y [*Astraea*](sistema/03_biologia/04_unidades-incorporadas/liv-0018-astraea.md) de ≈28 mm | [Incorporación a Veril](operaciones/2026/12.md#dia-23) |
-| Corales | **Siete frags de zoas**. Se incorporaron [los cuatro primeros](sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-16.md) el 16/12/2026 y [otros tres](sistema/03_biologia/04_unidades-incorporadas/zoas-2026-12-23.md) el 23/12/2026 con ubicación provisional. [Estiramiento y fotos antes del encendido](operaciones/2026/12.md#dia-22) del 22/12/2026 | [Identificaciones y fechas por unidad](sistema/03_biologia/04_unidades-incorporadas/README.md) |
+| Aspecto | Estado documentado |
+| --- | --- |
+| Fase | Ciclado cerrado el **18/11/2026**. Las nuevas incorporaciones dependen de la respuesta de los habitantes y de la estabilidad observada. [Maduración](biologia/dimension-biologica.md#maduración-de-veril). |
+| Circulación | Retorno Jebao DC-650 instalado el 31/10. El **29/12** quedó al **paso 4 de 8** y la Mantis Tourbon 60 al **50 %**, en Random cada **5 s**. [Circuito y ajustes](sistema/circulacion/README.md) · [Operación](operaciones/2026/12.md#dia-29). |
+| Procesamiento | Roca, arena, Mantis Bio-Filter Spheres, Life Bio Fil y espumador Sicce Shark Skimmer 300. Están instalados el soporte de biobolas y la rejilla de la Jebao. [Medios](sistema/procesamiento/README.md#biofiltro-y-medios) · [Piezas impresas](sistema/README.md#piezas-impresas). |
+| Temperatura | ICA Temperamatic Pro 100 W provisional en S01. Refrigeración del despacho mediante el Rowenta. [Control térmico](quimica/condiciones-del-agua/temperatura/control-termico.md). |
+| Reposición | D-D Compact ATO Gen 2 con depósito de **15 L nominales**. El **30/12 a las 10:00** se añadieron **5 L de RO/DI**, hasta **14,5 L**. [Depósito y balance](sistema/circulacion/README.md#balance-del-depósito-del-ato) · [Operación](operaciones/2026/12.md#dia-30). |
+| Luz | AI Prime 16HD Reef. Azul 55 desde el **22/12 a las 10:23**. El **27/12** se confirmó el horario **09:00–17:00** con rampas de **1 h**. [Plan y horarios](sistema/iluminacion/plan-iluminacion.md#progresión-de-azul-45-a-arrecife-75). |
+| Habitantes de noviembre | Ofelia, esponjas y organismos del cristal observados, e inoculación de *Tisbe* y *Tigriopus*. El **30/12** apareció la concha de Stroll dentro de la Mantis. [Cronología](biologia/microfauna/observacion-y-maduracion.md#cronología-de-las-primeras-observaciones) · [Ficha de Stroll](biologia/invertebrados/trochus/unidad-liv-0005-stroll.md). |
+| Caracoles del 23/12 | [*Trochus* tricolor de ≈19 mm](biologia/invertebrados/trochus/unidad-liv-0017-trochus.md) y [*Astraea* de ≈28 mm](biologia/invertebrados/astraea/unidad-liv-0018-astraea.md). |
+| Zoas | **Siete frags en La Baja**. Cuatro incorporados el 16/12 y tres el 23/12. El **30/12** uno de los pólipos del ZOI seguía cerrado y el resto de los zoas estaban abiertos. [Posiciones y seguimiento](biologia/coraliformes/zoanthus/README.md). |
 
 ## Pautas de aportes
 
-Las pautas de referencia de Veril son **5 mL semanales de [AF Life Source](conocimiento/05_productos/33_aquaforest-life-source/aquaforest-life-source.md)** y **0,75 mL diarios de [Easybooster Nano](conocimiento/05_productos/34_easy-reefs-easybooster-nano/easy-reefs-easybooster-nano.md)**. Consulta [cómo distinguir las pautas de cada etapa](planes-y-procedimientos/operacion-recurrente/README.md#cómo-interpretar-las-pautas-de-aportes). Para conocer las cantidades administradas en una fecha concreta, consulta el [diario de operaciones](operaciones/README.md).
-
-[Comparar las pautas con las cantidades comunicadas](aprender/evaluar-aportes.md)
+La pauta de referencia recoge **5 mL semanales de [AF Life Source](biologia/alimentacion/productos/aquaforest-life-source.md)** y **0,75 mL diarios de [Easybooster Nano](biologia/alimentacion/productos/easy-reefs-easybooster-nano.md)**. [Pautas por etapa](biologia/alimentacion/aportes-documentados.md#pautas-de-la-rutina-de-mantenimiento) · [Dosis registradas por fecha](operaciones/README.md#seguir-un-proceso).
 
 ## Mediciones fechadas
 
-Las mediciones del [23 de diciembre](operaciones/2026/12.md#dia-23) corresponden al agua de Veril antes del cambio de 7,5 L. Las últimas lecturas de amoníaco y amonio y de nitrito son del [12 de diciembre](operaciones/2026/12.md#dia-12).
+La [ronda del 23/12](operaciones/2026/12.md#dia-23) se tomó en el **acuario antes del cambio de 7,5 L**. Las últimas lecturas registradas de amonio total y nitrito son del [12/12](operaciones/2026/12.md#dia-12). La salinidad del 30/12 se midió en la mezcla del barril y figura en el apartado de preparación.
 
-| Parámetro | Resultado en la unidad de referencia | Objetivo o referencia | Fecha |
+| Parámetro | Resultado | Referencia de Veril | Fecha |
 | --- | --- | --- | --- |
-| [Temperatura del agua](quimica/temperatura/README.md) | **24,8 °C** | 24,5–26,5 °C | 23/12/2026 |
-| [Salinidad](quimica/salinidad/README.md) | **35 ppt** | 35 ppt | 23/12/2026 |
-| [Amoníaco y amonio (NH₃ + NH₄⁺)](quimica/amonio/README.md) | **0,0 mg/L** | No detectable | 12/12/2026 |
-| [Nitrito (NO₂)](quimica/nitrito/README.md) | **0,05 mg/L** según el diario | No detectable | 12/12/2026 |
-| [Nitrato (NO₃)](quimica/nitrato/README.md) | **≈17 mg/L** | 5–25 mg/L | 23/12/2026 |
-| [Alcalinidad (KH)](quimica/alcalinidad/README.md) | **7,3 dKH** | 7–8 dKH | 23/12/2026 |
-| [Calcio (Ca)](quimica/calcio/README.md) | **≈439,89 mg/L** | 380–450 mg/L | 23/12/2026 |
-| [Magnesio (Mg)](quimica/magnesio/README.md) | **≈1.411,74 mg/L** | 1.250–1.400 mg/L | 23/12/2026 |
-| [pH](quimica/ph/README.md) | **8,0** | 7,8–8,4 | 23/12/2026 |
-| [Fosfato (PO₄)](quimica/fosfato/README.md) | **≈0,080 mg/L** | 0,03–0,10 mg/L | 23/12/2026 |
+| Temperatura | **24,8 °C** | 24,5–26,5 °C | 23/12/2026 |
+| Salinidad | **35 ppt · SG ≈1,0266** | 35 ppt · SG ≈1,0266 | 23/12/2026 |
+| Amoníaco y amonio (NH₃ + NH₄⁺) | **0,0 mg/L** | No detectable | 12/12/2026 |
+| Nitrito (NO₂⁻) | **0,05 mg/L** | No detectable | 12/12/2026 |
+| Nitrato (NO₃⁻) | **≈17 mg/L** en la escala Salifert | 5–25 mg/L | 23/12/2026 |
+| Alcalinidad | **7,3 dKH** (≈2,61 meq/L) | 7–8 dKH | 23/12/2026 |
+| Calcio | **430 ppm** (439,89 mg/L) | 380–450 mg/L | 23/12/2026 |
+| Magnesio | **1.380 ppm** (1.411,74 mg/L) | 1.250–1.400 mg/L | 23/12/2026 |
+| pH | **8,0** | 7,8–8,4 | 23/12/2026 |
+| Fósforo y fosfato | **26 ppb de P** (≈0,080 ppm de PO₄; ≈0,080 mg/L con la equivalencia volumétrica de la ficha) | 0,03–0,10 mg/L de PO₄ | 23/12/2026 |
 
-**Lecturas originales y conversiones del 23 de diciembre**
+La SG corresponde a la [marca equivalente en el refractómetro D-D](quimica/condiciones-del-agua/salinidad/dd-atc-natural-sea-water-refractometer/dd-atc-natural-sea-water-refractometer.md#tabla-de-equivalencias-de-la-escala-d-d). Las conversiones de Ca y Mg usan la densidad de referencia de **1,023 kg/L** de Salifert. El [Hanna HI736](quimica/nutrientes-y-ciclo-del-nitrogeno/fosfato/hanna-hi736/hanna-hi736.md) mide fósforo. En su escala, **26 × 3,066 ÷ 1.000 = 0,079716 ppm de PO₄**. [Referencias químicas y escala de los instrumentos](quimica/referencias-quimicas.md).
 
-- **Calcio y magnesio.** Con la [densidad de referencia de Salifert](operaciones/README.md#unidades-de-los-tests-salifert) de 1,023 kg/L, los 430 ppm de Ca equivalen a 439,89 mg/L y los 1.380 ppm de Mg a 1.411,74 mg/L.
-- **Fosfato.** [Hanna expresa cada ppb de P del HI736 como 1 µg/L de P](https://hannainst.de/phosphor-checker-hc-salzwasser-meerwasser-ultra-niedrig). La lectura de 26 ppb de P equivale a 26 µg/L de P. Al [convertir a fosfato](aprender/fosforo-y-fosfato.md) se obtienen 26 × 3,066 ÷ 1.000 = 0,079716 mg/L de PO₄, que se redondean a 0,080 mg/L.
-- **Alcalinidad.** Los 7,3 dKH equivalen a ≈2,61 meq/L según la [tabla de Salifert](quimica/alcalinidad/salifert-carbonate-hardness-alcalinity-profi-test.md).
+El KH fue **7,3 dKH** en las tres lecturas del 16 y el 23 de diciembre. El Mg del 23 supera en **≈12 mg/L** el extremo de la banda orientativa, una diferencia menor que los **30,69 mg/L** entre dos filas contiguas de la tabla Salifert en esa zona. [Comparación de las muestras y límites de lectura](quimica/medicion/interpretar-una-serie.md#entre-los-cambios-del-16-y-el-23).
 
-**Diferencias con la síntesis consultada el 20/12/2026.** Aquella síntesis indicaba 0,0 mg/L de nitrito para el día 12 y ≈0,083 mg/L de fosfato para el 16. El diario conserva un resultado distinto de nitrito y expresa el fosfato en ppm. Estas diferencias entre documentos no representan cambios observados en el agua.
+### Correcciones de la síntesis anterior
 
-**Evolución semanal.** El KH se mantuvo en 7,3 dKH en las tres lecturas del 16 y el 23. El magnesio del 23 equivale a unos 12 mg/L por encima de la banda orientativa. La diferencia es menor que el salto de 30,69 mg/L entre las filas impresas de 0,10 y 0,08 mL de la [tabla de Salifert](quimica/magnesio/salifert-magnesium-profi-test.md). Conviene confirmar el resultado antes de plantear un ajuste.
-
-[Comparar las tres muestras del 16 y el 23](quimica/interpretar-una-serie.md#entre-los-cambios-del-16-y-el-23) · [Por qué se usan estas referencias](sistema/01_dimensiones/05_quimica.md#referencias-químicas-para-la-maduración) · [Cómo leer un test de KH](aprender/alcalinidad.md)
+La síntesis consultada el 20/12 indicaba 0,0 mg/L de nitrito para el 12/12. Aquí se usa el **0,05 mg/L del diario**. El **≈0,083 ppm de PO₄ del 16/12** se calculó a partir de **27 ppb de P**. Conserva la lectura y la conversión como una sola medición. [Lectura de la noche del día 16](operaciones/2026/12.md#dia-16).
 
 ## Referencias para cambios de agua
 
-Actualmente se usa [UNEX-NEUTREX Agua desionizada](conocimiento/05_productos/23_unex-neutrex-agua-desionizada/unex-neutrex-agua-desionizada.md) en el ATO y como base de la mezcla salada mientras se termina el sistema RO/DI. Las [pruebas del 15 de diciembre](operaciones/2026/12.md#dia-15) corresponden al agua de garrafa.
-
-Consulta la [pauta, la sal elegida y la capacidad de la estación](cambios-de-agua.md#referencias-para-cambios-de-agua) antes de preparar el agua nueva.
-
-[Inicio](README.md) · [Configuración completa](sistema/README.md) · [Planes e historial](planes-y-procedimientos/README.md)
+El [29/12 se instaló el RO/DI](operaciones/2026/12.md#dia-29) y el ARKA midió **0 TDS** en la salida. El [30/12](operaciones/2026/12.md#dia-30) se utilizó RO/DI local tanto para el ATO como para preparar **7,5 L** de agua salada. La mezcla de Pro-Reef dio **35 ppt · SG ≈1,0266** a las **13:00**. Antes de la instalación se usaba [UNEX-NEUTREX](quimica/condiciones-del-agua/tds/unex-neutrex-agua-desionizada/unex-neutrex-agua-desionizada.md). [Procedencia, mezcla y cambio de agua](quimica/condiciones-del-agua/preparacion-y-cambios/preparacion-y-control-del-agua-salada.md).
