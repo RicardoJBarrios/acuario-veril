@@ -1,6 +1,6 @@
 # Documentar Química en Veril
 
-Aplica la [norma de fichas de Química](../documentacion/quimica/fichas-de-quimica.md) al crear o migrar una ficha. Identifica el tipo de documento por la pregunta que responde y usa su plantilla. Conserva los encabezados obligatorios en su orden. Al revisar una ficha anterior, conserva sus datos, anclas utilizadas y procedencia. Comprueba que cada documento se entienda con el contenido escrito en él y que las referencias identifiquen la fuente.
+Aplica la [norma de fichas de Química](../.tools/documentacion/quimica/fichas-de-quimica.md) al crear o migrar una ficha. Identifica el tipo de documento por la pregunta que responde y usa su plantilla. Conserva los encabezados obligatorios en su orden. Al revisar una ficha anterior, conserva sus datos, anclas utilizadas y procedencia. Comprueba que cada documento se entienda con el contenido escrito en él y que las referencias identifiquen la fuente.
 
 Antes de cerrar una edición, busca si ya hay una ficha para ese parámetro, método, modelo o unidad. Distingue lectura original, conversión, referencia general, criterio de Veril y decisión vigente. Si la información procede de un manual, envase o ficha del fabricante, consérvala en la ficha de producto con su atribución y cobertura. Los datos de compra, lote, caducidad y comprobación de cada ejemplar van en su ficha de unidad, junto al producto.
 

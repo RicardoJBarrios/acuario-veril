@@ -11,10 +11,10 @@ import sqlite3
 import tempfile
 
 HERE = Path(__file__).resolve().parent
-OPERACIONES = HERE.parent
-ROOT = OPERACIONES.parent
+ROOT = HERE.parents[1]
+OPERACIONES = ROOT / "operaciones"
 BASE = HERE / "veril.sqlite3"
-INDICE = HERE / "mediciones.tsv"
+INDICE = OPERACIONES / "historico/mediciones.tsv"
 CAMPOS = ("fecha", "hora", "zona_horaria", "magnitud", "muestra", "momento", "instrumento",
           "procedencia", "resultado_literal", "unidad", "jeringa_literal", "evidencia", "contexto")
 ENTRADA = re.compile(r'^<a id="(dia-(\d{2}))"></a>\n## [^\n]+', re.M)

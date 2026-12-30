@@ -1,6 +1,6 @@
 # Peces
 
-[Selección, recepción e inspección](../seleccion-y-recepcion.md) · [Dieta en Veril](../alimentacion/README.md#dieta-de-los-ocellaris-el-stigmatura-y-otros-candidatos) · [Salud de peces](../../conocimiento/biologia/peces/salud/enfermedades-y-problemas.md) · [Plantilla biológica](../../documentacion/biologia/plantillas/ficha-biologica.md).
+[Selección, recepción e inspección](../seleccion-y-recepcion.md) · [Dieta en Veril](../alimentacion/README.md#dieta-de-los-ocellaris-el-stigmatura-y-otros-candidatos) · [Salud de peces](../../conocimiento/biologia/peces/salud/enfermedades-y-problemas.md) · [Plantilla biológica](../../.tools/documentacion/biologia/plantillas/ficha-biologica.md).
 
 ## Composición que se estudia
 

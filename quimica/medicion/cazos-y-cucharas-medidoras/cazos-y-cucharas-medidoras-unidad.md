@@ -30,7 +30,7 @@ Disponibilidad y capacidades comunicadas el **30/12/2026**. No constan fecha ni 
 
 Se utilizan para medir volúmenes y calcular combinaciones de medidas completas. Pueden rellenarse para repetir una misma capacidad. La ficha no asigna una ubicación física concreta ni presupone que todas las capacidades pertenezcan a un solo juego o marca.
 
-Para calcular una combinación desde la raíz de la edición, ejecuta `python3 quimica/medicion/cazos-y-cucharas-medidoras/combinar-medidas.py 262,5`. El cálculo busca primero la suma más próxima y después el menor número de llenados; ante un empate completo, prefiere no superar la cantidad solicitada. Presenta la diferencia si no puede obtenerse exactamente. Es una ayuda aritmética basada en capacidades nominales, no una calibración ni una garantía de precisión física.
+Para calcular una combinación desde la raíz de la edición, ejecuta `python3 .tools/documentacion/herramientas/combinar-medidas.py 262,5`. El cálculo busca primero la suma más próxima y después el menor número de llenados; ante un empate completo, prefiere no superar la cantidad solicitada. Presenta la diferencia si no puede obtenerse exactamente. Es una ayuda aritmética basada en capacidades nominales, no una calibración ni una garantía de precisión física.
 
 ## Observaciones y comprobaciones
 

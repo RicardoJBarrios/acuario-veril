@@ -37,4 +37,4 @@ Los primeros zoas forman un jardín de **siete bases en La Baja**. La siguiente 
 
 ## Biblioteca y documentación
 
-[Verilpedia](conocimiento/README.md) · [Principios de Veril](sistema/README.md#principios-de-veril) · [Identidad visual](identidad-visual/README.md) · [Normas y plantillas](documentacion/README.md) · [Grafo general](graphify-out/graph.html) · [Informe de Graphify](graphify-out/GRAPH_REPORT.md).
+[Verilpedia](conocimiento/README.md) · [Principios de Veril](sistema/README.md#principios-de-veril) · [Identidad visual](identidad-visual/README.md) · [Normas y plantillas](.tools/documentacion/README.md) · [Grafo general](.tools/graphify-out/graph.html) · [Informe de Graphify](.tools/graphify-out/GRAPH_REPORT.md).

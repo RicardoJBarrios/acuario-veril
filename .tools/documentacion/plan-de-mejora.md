@@ -1,6 +1,6 @@
 # Plan de mejora de Veril
 
-La [portada](../README.md) orienta la consulta. Cada ficha conserva el contenido necesario para su función, y el grafo enlaza la decisión, su aplicación y su evidencia. El diario conserva los hechos fechados y SQLite los hace consultables en serie.
+La [portada](../../README.md) orienta la consulta. Cada ficha conserva el contenido necesario para su función, y el grafo enlaza la decisión, su aplicación y su evidencia. El diario conserva los hechos fechados y SQLite los hace consultables en serie.
 
 | Etapa | Trabajo | Por qué | Comprobación |
 | --- | --- | --- | --- |
@@ -25,7 +25,7 @@ Para añadir una operación, se registra el hecho en el diario. Para que una lec
 
 ## Resultado
 
-- [Peces](../biologia/peces/README.md) reúne la selección y enlaza las fichas, el calendario y las alternativas. Desde la ficha de cada elegido, la dieta, el producto previsto, la salud y la cuarentena están a un salto en el grafo.
-- [Preparación y cambios](../quimica/condiciones-del-agua/preparacion-y-cambios/README.md) distingue la preparación de la mezcla, la ejecución del cambio y la interpretación de casos.
-- El [histórico](../operaciones/historico/README.md) incluye 80 días completos y 306 lecturas estructuradas con evidencia en el diario. Se comprobó la reconstrucción, el alta de una lectura y el rechazo de duplicados en una copia de prueba.
-- La [guía de edición](edicion.md) reúne los comandos de regeneración y validación. La comparación del grafo biológico queda en `graphify-out/biologia/comparacion.json`.
+- [Peces](../../biologia/peces/README.md) reúne la selección y enlaza las fichas, el calendario y las alternativas. Desde la ficha de cada elegido, la dieta, el producto previsto, la salud y la cuarentena están a un salto en el grafo.
+- [Preparación y cambios](../../quimica/condiciones-del-agua/preparacion-y-cambios/README.md) distingue la preparación de la mezcla, la ejecución del cambio y la interpretación de casos.
+- El [histórico](../../operaciones/historico/README.md) incluye 80 días completos y 306 lecturas estructuradas con evidencia en el diario. Se comprobó la reconstrucción, el alta de una lectura y el rechazo de duplicados en una copia de prueba.
+- La [guía de edición](edicion.md) reúne los comandos de regeneración y validación. La comparación del grafo biológico queda en `.tools/graphify-out/biologia/comparacion.json`.

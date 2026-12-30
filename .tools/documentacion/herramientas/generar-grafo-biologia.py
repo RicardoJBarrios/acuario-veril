@@ -11,9 +11,9 @@ from graphify.cluster import cluster
 from graphify.export import to_html, to_json
 
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[3]
 BIO = "biologia/"
-OUT = ROOT / "graphify-out" / "biologia"
+OUT = ROOT / ".tools/graphify-out" / "biologia"
 INDEX = BIO + "README.md"
 MARKDOWN_LINK = re.compile(r"!?(?:\[(?:[^\[\]\n]|\[[^\]\n]*\])*\])\((<[^>\n]+>|[^()\s]+)\)")
 VISUAL = {".png", ".jpg", ".jpeg", ".webp", ".svg"}
@@ -234,8 +234,8 @@ def hops(graph, a, b):
 
 
 def export_audit(old, raw, graph, docs, adjacent, new_json, summary):
-    source_map = read_json(ROOT / "documentacion/migracion/origen.json")
-    integrated = read_json(ROOT / "documentacion/migracion/origenes-integrados.json")
+    source_map = read_json(ROOT / ".tools/documentacion/migracion/origen.json")
+    integrated = read_json(ROOT / ".tools/documentacion/migracion/origenes-integrados.json")
     sources = {source_map[file] for file in docs if file in source_map}
     sources.update(file for file, entry in integrated.items() if entry.get("documento") in docs)
     old_p = page_projection(old)
@@ -282,7 +282,7 @@ def main():
     parser.add_argument("--antiguo", type=Path, default=ROOT / "privado/archivo-raiz-veril/graphify-out/graph.json")
     args = parser.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
-    raw = read_json(ROOT / "graphify-out/graph.json")
+    raw = read_json(ROOT / ".tools/graphify-out/graph.json")
     old = read_json(args.antiguo)
     graph, docs, adjacent = make_graph(raw)
     communities = cluster(graph)

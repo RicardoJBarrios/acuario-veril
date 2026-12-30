@@ -33,7 +33,7 @@ Este aparato contiene una **pila de litio CR2450 de 3 V**.
 
 ### Partes del medidor
 
-![Ilustración del ARKA myAQUA In-Line TDS con sus partes señaladas](./arka-tdsil-partes.png)
+![Ilustración del ARKA myAQUA In-Line TDS con sus partes señaladas](arka-tdsil-partes.png)
 
 *Figura de ARKA, página 1.* A la izquierda, **pantalla LCD** e **indicadores de estado**. A la derecha, **compartimento de la pila**, **botón de encendido y apagado** y **conexión de agua**. El **2 ppm** de la pantalla es el valor que aparece en la ilustración del manual.
 
@@ -49,7 +49,7 @@ Este aparato contiene una **pila de litio CR2450 de 3 V**.
 
 ### Montaje
 
-![Figura de montaje con el adaptador y el clip de seguridad señalados](./arka-tdsil-montaje.png)
+![Figura de montaje con el adaptador y el clip de seguridad señalados](arka-tdsil-montaje.png)
 
 *Figura de ARKA, página 2.* **Adapter** significa **adaptador** y **Sicherungsring / Circlips** señala el **clip azul de seguridad**.
 
@@ -75,7 +75,7 @@ ARKA indica en el manual que considera agua de ósmosis la que tiene un TDS **in
 
 ## Caja y etiquetas
 
-![Caja desplegada del ARKA myAQUA In-Line TDS de Veril](./arka-tdsil-caja.jpg)
+![Caja desplegada del ARKA myAQUA In-Line TDS de Veril](arka-tdsil-caja.jpg)
 
 El frontal identifica el producto como **ARKA myAQUA In-Line TDS** y lo describe como medidor en línea. El **2 ppm** que aparece en el dibujo de la pantalla corresponde a la ilustración del embalaje.
 

@@ -15,7 +15,7 @@ try:
 except (InvalidOperation, ValueError):
     parser.error('Indica un volumen entre 0 y 10.000 mL.')
 
-ficha = Path(__file__).with_name('cazos-y-cucharas-medidoras-unidad.md')
+ficha = Path(__file__).resolve().parents[3] / 'quimica/medicion/cazos-y-cucharas-medidoras/cazos-y-cucharas-medidoras-unidad.md'
 texto = ficha.read_text(encoding='utf-8')
 valores = [Decimal(x.replace(',', '.')) for x in re.findall(r'^\| [\d,]+ mL \| ([\d,]+) \|$', texto, flags=re.M)]
 if not valores or any(v * 4 != (v * 4).to_integral_value() for v in valores):

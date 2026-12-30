@@ -9,10 +9,10 @@
 - Cada ficha biológica lleva una imagen. Para las incorporaciones previstas, elige una referencia que se parezca al ejemplar de proliferación en especie, forma y, cuando se haya elegido, color. En habitantes registrados, da prioridad a las fotos de Veril. Identifica el origen de la imagen y distingue fotografía de catálogo, comparación y evidencia de la unidad.
 - Copia a la carpeta solo imágenes locales pertinentes y conserva su crédito/licencia. Una imagen de otra especie se marca como comparación; una foto editada no se usa como prueba de color o identificación.
 - Usa las mismas secciones en las fichas de unidad: Identificación y procedencia; Hábitat y alimentación; Observaciones y seguimiento; Evidencia y pendientes. No rellenes con datos desconocidos.
-- Dentro de `` los enlaces locales deben resolver también dentro de ``. Si falta una página, texto «(enlace pendiente)» y registro en `documentacion/migracion/referencias-pendientes.json`. No enlaces a documentos externos del repositorio.
+- Dentro de `` los enlaces locales deben resolver también dentro de ``. Si falta una página, texto «(enlace pendiente)» y registro en `.tools/documentacion/migracion/referencias-pendientes.json`. No enlaces a documentos externos del repositorio.
 - Conserva nombres comerciales como nombres comerciales, identificación taxonómica con su grado de certeza y recuentos tal como se comunicaron.
-- Registra cada copia en `documentacion/migracion/origen.json`; para integrar un documento dentro de otro, registra documento y ancla en `documentacion/migracion/origenes-integrados.json`. Archiva originales en `privado/archivo-raiz-veril/old/` solo después de comprobar que su contenido necesario está incorporado.
+- Registra cada copia en `.tools/documentacion/migracion/origen.json`; para integrar un documento dentro de otro, registra documento y ancla en `.tools/documentacion/migracion/origenes-integrados.json`. Archiva originales en `privado/archivo-raiz-veril/old/` solo después de comprobar que su contenido necesario está incorporado.
 
-- Aplica la [plantilla avanzada de ficha biológica](../documentacion/biologia/plantillas/ficha-biologica.md) en todas las fichas generales.
+- Aplica la [plantilla avanzada de ficha biológica](../.tools/documentacion/biologia/plantillas/ficha-biologica.md) en todas las fichas generales.
 
 - Actualiza el [calendario común](incorporaciones/README.md#calendario-de-2027) cuando cambie el mes, la zona o la selección de una incorporación. Las fichas de especie desarrollan la selección y sus condiciones. Las de zona describen el emplazamiento y sus límites. Usa el enlace al calendario para evitar repetir la tabla completa.

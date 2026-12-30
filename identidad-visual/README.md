@@ -31,7 +31,7 @@ Las versiones monocromas utilizan negro (`#000000`) sobre fondos claros o blanco
 ## Recursos vigentes
 
 - [Logotipo principal editable](logotipo.svg)
-- [Diseño PNG](dise%C3%B1o.png)
+- [Diseño PNG](diseño.png)
 - [Exportaciones PNG](png): variantes derivadas de las páginas de `logotipo.svg`, a 192 ppp y sin la geometría de construcción.
 - [Logotipo utilizado en portada](png/imagotipo-vertical-con-descriptor-negativo-color.png)
 

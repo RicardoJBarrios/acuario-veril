@@ -39,6 +39,6 @@ Cada área compara cuatro parámetros. Entra por la magnitud para encontrar sus 
 - [Cierre del ciclado y balance de nitrógeno](nutrientes-y-ciclo-del-nitrogeno/README.md#casos-prácticos) · [Nitrato antes y después de un cambio](nutrientes-y-ciclo-del-nitrogeno/nitrato/nitrato.md#casos-prácticos)
 - [Preparar una tanda](condiciones-del-agua/preparacion-y-cambios/casos-de-agua.md#caso-mezcla) · [Calcular una dilución](condiciones-del-agua/preparacion-y-cambios/casos-de-agua.md#caso-dilucion) · [Revisar el cambio](condiciones-del-agua/preparacion-y-cambios/casos-de-agua.md#caso-revisar-el-cambio)
 
-[Norma y plantillas de Química](../documentacion/quimica/fichas-de-quimica.md)
+[Norma y plantillas de Química](../.tools/documentacion/quimica/fichas-de-quimica.md)
 
 [Instrucciones del área](AGENTS.md).

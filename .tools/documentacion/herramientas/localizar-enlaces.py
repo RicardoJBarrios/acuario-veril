@@ -5,7 +5,7 @@ from pathlib import Path
 import re
 from urllib.parse import unquote, urlsplit
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[3]
 DESTINATION = r"(<[^>\n]+>|(?:[^\s()]+|\([^()\n]*\))+)"
 LINK = re.compile(
     r'(\]\(\s*)' + DESTINATION
@@ -56,7 +56,7 @@ def local_path(raw, base):
 
 
 def check_provenance(anchors, issues):
-    migration = ROOT / "documentacion/migracion"
+    migration = ROOT / ".tools/documentacion/migracion"
     for name in ("origen.json", "origenes-integrados.json"):
         manifest = migration / name
         for origin, entry in json.loads(manifest.read_text()).items():

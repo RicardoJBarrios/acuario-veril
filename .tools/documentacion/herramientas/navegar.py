@@ -6,8 +6,8 @@ import unicodedata
 from pathlib import Path
 from urllib.parse import unquote
 
-ROOT = Path(__file__).resolve().parents[1]
-GRAPH = ROOT / "graphify-out/graph.json"
+ROOT = Path(__file__).resolve().parents[3]
+GRAPH = ROOT / ".tools/graphify-out/graph.json"
 CHEMISTRY = "quimica/README.md"
 LINK = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
 

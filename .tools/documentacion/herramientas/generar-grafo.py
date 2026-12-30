@@ -14,20 +14,20 @@ from graphify.export import to_json
 from graphify.extractors.markdown import extract_markdown
 from graphify.report import generate
 
-root = Path(__file__).resolve().parents[2]
+root = Path(__file__).resolve().parents[3]
 os.chdir(root)
 subprocess.run([sys.executable, str(Path(__file__).with_name("localizar-enlaces.py")), "--comprobar"], check=True)
-out = Path("graphify-out")
+out = Path(".tools/graphify-out")
 out.mkdir(exist_ok=True)
 files = sorted(p for p in Path(".").rglob("*.md") if not set(p.parts) & {"graphify-out", "privado", ".git", ".agents", ".graphify"})
 def section_titles(path):
     return re.findall(r"^## (.+)$", path.read_text(), re.M)
 
 
-product_template = section_titles(Path("documentacion/plantillas/producto.md"))
-unit_template = section_titles(Path("documentacion/plantillas/unidad.md"))
+product_template = section_titles(Path(".tools/documentacion/plantillas/producto.md"))
+unit_template = section_titles(Path(".tools/documentacion/plantillas/unidad.md"))
 for path in files:
-    if path.parts[0] == "documentacion":
+    if path.parts[:2] == (".tools", "documentacion"):
         continue
     headings = section_titles(path)
     if re.search(r"-unidad(?:-.+)?$", path.stem) and headings != unit_template:
@@ -76,7 +76,7 @@ def connect(source, target, relation, location):
                       confidence_score=1.0, weight=1.0, source_file=source, source_location=location)
 
 
-index_targets = {"estado-del-sistema.md", *(
+index_targets = {"estado-del-sistema.md", ".tools/documentacion/README.md", *(
     file for file in pages if file.count("/") == 1 and file.endswith("/README.md")
 )}
 for i, line in enumerate(Path("README.md").read_text().splitlines(), 1):
@@ -95,7 +95,7 @@ for i, line in enumerate(chemistry.splitlines(), 1):
         if "## Parámetros de esta área" in Path(area).read_text():
             areas[Path(area).parent] = area
         connect(chemistry_path, area, "incluye", f"L{i}")
-parameter_template = section_titles(Path("documentacion/quimica/plantillas/parametro.md"))
+parameter_template = section_titles(Path(".tools/documentacion/quimica/plantillas/parametro.md"))
 for folder, area in areas.items():
     in_parameters = False
     for i, line in enumerate(Path(area).read_text().splitlines(), 1):
@@ -401,8 +401,8 @@ for node in nodes:
     if date and node.get("node_kind") == "heading":
         node["fecha"] = date
         node["historial"] = {
-            "base": "operaciones/historico/veril.sqlite3",
-            "consulta": f"python3 operaciones/historico/historico.py dia {date}",
+            "base": ".tools/historico/veril.sqlite3",
+            "consulta": f"python3 .tools/historico/historico.py dia {date}",
         }
         node["label"] = f"{date} · {node['label'].split(' · ', 1)[-1]}"
         node["norm_label"] = node["label"].casefold()

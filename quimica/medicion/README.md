@@ -2,7 +2,7 @@
 
 [Química de Veril](../README.md)
 
-[Histórico de mediciones](../../operaciones/historico/README.md) · [Consulta de reglas del grafo](consultar-medicion.py).
+[Histórico de mediciones](../../operaciones/historico/README.md) · [Consulta de reglas del grafo](../../.tools/documentacion/herramientas/consultar-medicion.py).
 
 ## Medir o elegir un método
 

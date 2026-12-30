@@ -16,9 +16,9 @@ Esta área organiza los habitantes por grupos. El README de cada grupo responde 
 
 [Incorporaciones de Veril](incorporaciones/README.md) reúne el calendario compartido, la evaluación del primer LPS, la propuesta para el distribuidor y el seguimiento por zona.
 
-Las fichas generales siguen la [plantilla avanzada de ficha biológica](../documentacion/biologia/plantillas/ficha-biologica.md). Cada guía reúne identificación, anatomía, conducta, cuidados, alimentación y respuesta a problemas frecuentes.
+Las fichas generales siguen la [plantilla avanzada de ficha biológica](../.tools/documentacion/biologia/plantillas/ficha-biologica.md). Cada guía reúne identificación, anatomía, conducta, cuidados, alimentación y respuesta a problemas frecuentes.
 
-[Instrucciones para generar el grafo de Biología y su comparación](../documentacion/edicion.md#grafo-de-biología).
+[Instrucciones para generar el grafo de Biología y su comparación](../.tools/documentacion/edicion.md#grafo-de-biología).
 
 ## Cómo leer el estado
 

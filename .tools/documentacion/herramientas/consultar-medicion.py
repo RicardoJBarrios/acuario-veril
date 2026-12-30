@@ -18,7 +18,7 @@ def main():
     parser.add_argument("--metodo", help="Filtra por el nombre del instrumento")
     parser.add_argument("--todos", action="store_true", help="Incluye los métodos auxiliares")
     args = parser.parse_args()
-    graph_file = Path(__file__).resolve().parents[2] / "graphify-out" / "graph.json"
+    graph_file = Path(__file__).resolve().parents[3] / ".tools/graphify-out" / "graph.json"
     try:
         graph = json.loads(graph_file.read_text())
     except FileNotFoundError:

@@ -12,9 +12,9 @@ La [pila especificada por ARKA](arka-myaqua-in-line-tds.md#información-específ
 
 Lectura conjunta de las fotografías del **29/12/2026**. Cada toma deja visible un lado distinto de la pegatina, que queda parcialmente tapada por el racor.
 
-![Vista del lado izquierdo de la etiqueta trasera](./arka-tdsil-etiqueta-trasera-izquierda.jpg)
+![Vista del lado izquierdo de la etiqueta trasera](arka-tdsil-etiqueta-trasera-izquierda.jpg)
 
-![Vista del lado derecho de la etiqueta trasera](./arka-tdsil-etiqueta-trasera-derecha.jpg)
+![Vista del lado derecho de la etiqueta trasera](arka-tdsil-etiqueta-trasera-derecha.jpg)
 
 ```text
 ARKA Biotechnologie GmbH
