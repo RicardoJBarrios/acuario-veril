@@ -1,5 +1,7 @@
 # *Fimbriaphyllia paraancora* · martillo ramificado
 
+[Alternativa en reserva](../alternativas.md#alternativa-fimbriaphyllia-paraancora).
+
 [Ficha general integrada de Verilpedia](ficha-general.md)
 
 ## Ficha general aplicada a Veril

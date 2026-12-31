@@ -53,7 +53,7 @@ La fase comenzó el **18/11/2026**, tras la ronda de amonio y nitrito a cero que
 | Estabilización | Amonio y nitrito en límites, tendencias de nutrientes, pH, KH, salinidad y temperatura, cambios de biofilm y rutina que permita atender una incorporación. |
 | Introducción de luz | Intensidad, fotoperiodo y respuesta de los habitantes; desde Azul 25 activado el 20/11, seguir el [plan de iluminación](../sistema/iluminacion/plan-iluminacion.md) para ajustes y perfiles vigentes. |
 | Incorporación de un módulo | Procedencia, salud, aclimatación, compatibilidad, alimento, carga y respuesta durante una ventana de observación. |
-| Primera carga calcificadora | Valorar la muestra ICP-02 prevista en el [calendario ICP](../quimica/medicion/icp/README.md), las mediciones de consumo y los [criterios para el primer LPS](incorporaciones/evaluacion.md#cuándo-autorizar-el-primer-lps). |
+| Primera carga calcificadora | Valorar la muestra ICP-02 prevista en el [calendario ICP](../quimica/medicion/icp/README.md), las mediciones de consumo y los [criterios para el primer LPS](incorporaciones/seguimiento-del-plan.md#cuándo-autorizar-el-primer-lps). |
 
 La [cronología biológica](microfauna/observacion-y-maduracion.md#cronología-de-las-primeras-observaciones) recoge las primeras observaciones e inoculaciones. Los [zoas](coraliformes/zoanthus/README.md) incorporados el 16 y 23 de diciembre aportan referencias de apertura, color y extensión. Entre los cambios del 16 y el 23 se repitió el KH y apenas variaron nitrato y fosfato dentro del margen de los tests. Antes del cambio del 23, de 7,5 L, se midieron **7,3 dKH, ≈17 mg/L de nitrato y 26 ppb de fósforo (≈0,080 ppm de fosfato)**. [Interpretación de las series](../quimica/medicion/interpretar-una-serie.md).
 

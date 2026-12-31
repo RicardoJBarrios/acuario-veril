@@ -42,6 +42,10 @@ Comparte nicho con *Trochus*. Vigila persecuciones por ermitaños y caídas en a
 
 ## Aplicación a Veril
 
+Ocupa la segunda plaza de pastador de roca y cristal. Consume recursos de las superficies y complementa el seguimiento de Trochus. Su presencia ya cubre una plaza del diseño, por lo que añadir otros pastadores depende del alimento accesible.
+
+**Selección y papel en Veril.** Consulta la [composición, los criterios y las alternativas del grupo](../README.md) y la [red trófica de Veril](../../red-trofica.md) para situar este organismo entre sus recursos y consumidores. Para recibirlo, sigue la [aclimatación de invertebrados](../../aclimatacion.md#invertebrados-móviles).
+
 Consulta el [README de esta carpeta](README.md) para el estado y, si existen, las fichas de las unidades.
 
 ## Fuentes y alcance de la evidencia

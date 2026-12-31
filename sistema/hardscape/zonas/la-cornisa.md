@@ -20,11 +20,11 @@ Reservada para una sola [torch](../../../biologia/coraliformes/euphyllia-glabres
 
 ### Criterios de colocación y alternativas
 
-#### Evaluación del 25 de diciembre
+#### Diseño y seguimiento del crecimiento
 
-El [informe](../../../biologia/incorporaciones/evaluacion.md) puntúa La Cornisa con **9/10**. La repisa de **10 × 6 cm**, el frontal abierto, la elevación, la pared posterior libre, la corriente indirecta y la vista desde el despacho favorecen una sola torch. Considera los ≈90 µmol·m⁻²·s⁻¹ una referencia inicial razonable para un ejemplar de luz moderada si coincide con su procedencia.
+La repisa de **10 × 6 cm**, el frontal abierto, la elevación, la pared posterior libre, la corriente indirecta y la vista desde el despacho favorecen una sola torch. Considera los ≈90 µmol·m⁻²·s⁻¹ una referencia inicial razonable para un ejemplar de luz moderada si coincide con su procedencia.
 
-Como protagonista a la derecha, propone una cabeza de cultivo con extensión conocida y tentáculos de longitud media, de color dorado con puntas violetas o azuladas. La ondulación amplia contrastaría con el fondo oscuro y con el jardín de zoas. Los ejemplares de tentáculo muy largo ocuparían más espacio en el tercio derecho. El [calendario integrado](../../../biologia/incorporaciones/evaluacion.md) propone diciembre de 2027, con Veril maduro. [Guía de la torch](https://tidalgardens.com/articles/coral-care-articles/torch-coral-care.html)
+Como protagonista a la derecha, propone una cabeza de cultivo con extensión conocida y tentáculos de longitud media, de color dorado con puntas violetas o azuladas. La ondulación amplia contrastaría con el fondo oscuro y con el jardín de zoas. Los ejemplares de tentáculo muy largo ocuparían más espacio en el tercio derecho. El [calendario común](../../../biologia/incorporaciones/README.md) propone diciembre de 2027, con Veril maduro. [Guía de la torch](https://tidalgardens.com/articles/coral-care-articles/torch-coral-care.html)
 
 El informe proponía **12–15 cm o más** como margen orientativo desde el tejido abierto, según el ejemplar. La extensión habitual y nocturna de la torch se observará durante el seguimiento de Z06. El contacto con la *Leptastrea* del canto lateral de Z04 se valora como riesgo bajo. Podría subir a medio si los tentáculos superan los 15 cm y se extienden hacia ese canto.
 

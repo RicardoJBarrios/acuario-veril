@@ -42,6 +42,10 @@ Peces y gambas pueden adelantarse. Evita comprar otro ejemplar para remover más
 
 ## Aplicación a Veril
 
+Es el carroñero de arena para restos de origen animal. Su entrada después de los peces coincide con una alimentación animal más regular. Aporta una función diferente de la de los caracoles pastadores de algas.
+
+**Selección y papel en Veril.** Consulta la [composición, los criterios y las alternativas del grupo](../README.md) y la [red trófica de Veril](../../red-trofica.md) para situar este organismo entre sus recursos y consumidores. Para recibirlo, sigue la [aclimatación de invertebrados](../../aclimatacion.md#invertebrados-móviles).
+
 Consulta el [README de esta carpeta](README.md) para el estado y, si existen, las fichas de las unidades.
 
 ## Fuentes y alcance de la evidencia

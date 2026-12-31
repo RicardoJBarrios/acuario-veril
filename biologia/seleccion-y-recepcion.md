@@ -33,6 +33,8 @@ En diciembre, la apertura de los zoas sirvió para seguir su adaptación. Para v
 
 Antes de decidir, anota la finalidad, el recurso que puede escasear, dos observaciones comparables y qué resultado haría aplazar la entrada. Si se incorpora, registra la señal que quieres comprobar después y su referencia inicial.
 
+[Procedimientos de aclimatación por tipo de organismo](aclimatacion.md).
+
 ## Recepción, inspección y cuarentena
 
 | Etapa | Qué registrar |

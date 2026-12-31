@@ -1,5 +1,7 @@
 # *Blastomussa wellsi*
 
+[Alternativa en reserva](../alternativas.md#alternativa-blastomussa-wellsi).
+
 [Ficha general integrada de Verilpedia](ficha-general.md)
 
 ## Ficha general aplicada a Veril

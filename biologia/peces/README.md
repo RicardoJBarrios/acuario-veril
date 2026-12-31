@@ -1,19 +1,22 @@
 # Peces
 
+[Aclimatación y recepción](../aclimatacion.md#peces) · [Papel en la red trófica](../red-trofica.md).
+
 [Selección, recepción e inspección](../seleccion-y-recepcion.md) · [Dieta en Veril](../alimentacion/README.md#dieta-de-los-ocellaris-el-stigmatura-y-otros-candidatos) · [Salud de peces](../../conocimiento/biologia/peces/salud/enfermedades-y-problemas.md) · [Plantilla biológica](../../.tools/documentacion/biologia/plantillas/ficha-biologica.md).
 
-## Composición que se estudia
+<a id="composición-que-se-estudia"></a>
+## Composición aprobada
 
-La propuesta vigente estudia una pareja de *Amphiprion ocellaris* de cría —Snowflake S y Frostbite S— y, solo si el espacio y la convivencia lo permiten, un *Ecsenius stigmatura*. Son planes pendientes de confirmar con el proveedor y de evaluar con los ejemplares reales; no hay peces registrados como incorporados.
+Elite Reef Kanarias aprobó la composición de tres peces el 30/12/2026. Las incorporaciones siguen el [calendario común](../incorporaciones/README.md).
 
 | Opción | Papel | Estado y condición |
 | --- | --- | --- |
 | [*Amphiprion ocellaris*](amphiprion-ocellaris/README.md) | Pareja protagonista de cría | [Ventana y orden](../incorporaciones/README.md#entrada-ocellaris). Introducir juntos si se confirma que ya se toleran, comen y están sanos. |
-| [*Ecsenius stigmatura*](ecsenius-stigmatura/README.md) | Pez de roca secundario | [Ventana y orden](../incorporaciones/README.md#entrada-ecsenius). Condicionado a biofilm, alimento vegetal aceptado, refugios y espacio adulto junto a la pareja. Si el espacio no da para tres peces, priorizar la pareja. |
+| [*Ecsenius stigmatura*](ecsenius-stigmatura/README.md) | Pez de roca secundario | [Ventana y orden](../incorporaciones/README.md#entrada-ecsenius). Selección aprobada. Preparar alimento vegetal aceptado y refugios, y seguir la convivencia. |
 
 ## Por qué esta combinación
 
-La pareja de ocellaris aporta el centro visible de la comunidad, pero ocupa territorio y añade carga. El blénido usaría perchas y grietas, con conducta de roca distinta. En el display de 60 L nominales (75 L nominales de sistema), la combinación de tres adultos es la pregunta crítica: el volumen técnico no amplía el recorrido de nado. Mantener el blénido solo si el distribuidor y la observación de refugios, alimentación y conducta hacen viable la convivencia.
+La pareja de ocellaris aporta el centro visible de la comunidad, pero ocupa territorio y añade carga. El blénido usaría perchas y grietas, con conducta de roca distinta. La composición de tres peces está aprobada para Veril. El seguimiento comprobará alimentación, territorios y acceso a refugios.
 
 Para juzgar la convivencia comprueba que cada pez conserva acceso a alimento y refugio. La [pauta de alimentación](../alimentacion/README.md#dieta-de-los-ocellaris-el-stigmatura-y-otros-candidatos) reúne las comprobaciones por especie.
 

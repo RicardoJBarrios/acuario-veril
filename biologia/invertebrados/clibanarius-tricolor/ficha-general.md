@@ -42,6 +42,10 @@ Puede hostigar caracoles por alimento o alojamiento, pisar pólipos y desplazar 
 
 ## Aplicación a Veril
 
+Aporta conducta de ermitaño y consumo oportunista de recursos variados. Su papel complementa a los caracoles y requiere alimento y conchas disponibles. Frente a Calcinus elegans, se mantiene la elección del calendario aprobado.
+
+**Selección y papel en Veril.** Consulta la [composición, los criterios y las alternativas del grupo](../README.md) y la [red trófica de Veril](../../red-trofica.md) para situar este organismo entre sus recursos y consumidores. Para recibirlo, sigue la [aclimatación de invertebrados](../../aclimatacion.md#invertebrados-móviles).
+
 Consulta el [README de esta carpeta](README.md) para el estado y, si existen, las fichas de las unidades.
 
 ## Fuentes y alcance de la evidencia

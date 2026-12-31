@@ -168,7 +168,7 @@ una opción estética si interesa ensanchar el espectro. El DanoPlus permite com
 
 ## Exposición por zona con Arrecife 75
 
-Las dos últimas columnas estiman la dosis de la pantalla en la [etapa 6](plan-iluminacion.md#progresión-de-azul-45-a-arrecife-75) con ocho horas equivalentes al pico. PPFD en µmol·m⁻²·s⁻¹ y DLI en mol·m⁻²·día⁻¹. Para las zonas repetidas se usa la media de las dos lecturas antes de aplicar factores o redondeos.
+Las dos últimas columnas estiman la dosis de la pantalla en el [ciclo completo de Arrecife 75](plan-iluminacion.md#programa-y-canales) con ocho horas equivalentes al pico. PPFD en µmol·m⁻²·s⁻¹ y DLI en mol·m⁻²·día⁻¹. Para las zonas repetidas se usa la media de las dos lecturas antes de aplicar factores o redondeos.
 
 | Zona | DP-414, lectura o media | PPFD ×1,25 redondeado | DLI sin factor | DLI ×1,25 |
 | --- | ---: | ---: | ---: | ---: |

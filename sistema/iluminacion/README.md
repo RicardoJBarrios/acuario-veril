@@ -2,7 +2,9 @@
 
 > La [dimensión de iluminación](dimension-de-iluminacion.md) define el régimen de espectro, intensidad y tiempo. La [dimensión espacial](../hardscape/README.md) define la relación entre relieve, superficies, gradientes y sombras. La [dimensión biológica](../../biologia/dimension-biologica.md) establece que la iluminación debe ser compatible con las comunidades y organismos previstos. Esta ficha registra la implementación concreta de Veril.
 
-[Dimensión de iluminación](dimension-de-iluminacion.md) · [Plan y horarios](plan-iluminacion.md) · [Mapa de PPFD](mapa-de-luz.md) · [Procedimiento de medición](procedimiento-de-medicion.md) · [DanoPlus DP-414](danoplus-dp-414.md)
+[Dimensión de iluminación](dimension-de-iluminacion.md) · [Plan y horarios](plan-iluminacion.md) · [Adaptación de nuevas incorporaciones](plan-iluminacion.md#nuevas-incorporaciones-tras-la-transición) · [Mapa de PPFD](mapa-de-luz.md) · [Procedimiento de medición](procedimiento-de-medicion.md) · [DanoPlus DP-414](danoplus-dp-414.md)
+
+[Decisión sobre Moonlight y efecto lunar](plan-iluminacion.md#moonlight-y-efecto-lunar). Moonlight permanece al **0 % durante la transición actual**.
 
 ## Luminaria y soporte
 
@@ -14,7 +16,7 @@ El [display](../zonas-del-sump.md) mide 594 × 308 mm en planta interior. La urn
 
 Los [nombres de los perfiles](mapa-de-luz.md#perfiles-probados-en-myai) indican el espectro y el porcentaje máximo de Royal Blue y Blue.
 
-El 21 de noviembre se midieron [Azul 25 y Azul 75 en diez puntos](#mapa-medido-y-revisión-por-etapas). El [22 de diciembre a las 10:23](../../operaciones/2026/12.md#azul-55) el propietario cambió a **Azul 55**. El perfil Arrecife 75 sigue como objetivo propuesto. Para interpretar la exposición de cada colonia, [compara el mapa con las fotografías](../../biologia/coraliformes/zoanthus/README.md#comparar-luz-corriente-y-apertura).
+El **31/12/2026** el propietario confirma que ha configurado **Arrecife 75**, de **09:00 a 19:00** con rampas de **2 h**, y ha iniciado la aclimatación automática al **65 % durante 20 días**. Consulta los [canales, la dosis y el seguimiento](plan-iluminacion.md). El ajuste anterior era Azul 55, de 09:00 a 17:00 con rampas de 1 h.
 
 ### Diseño y colocación inicial
 
@@ -66,7 +68,7 @@ La configuración deberá conservar:
 - Relación observable entre la cobertura y las superficies que se decidan ocupar
 - Mapa de PPFD disponible para clasificar las zonas antes de colocar corales fotosintéticos
 
-### Mapa medido y revisión por etapas
+### Mapa medido
 
 El [registro del 21 de noviembre](../../operaciones/2026/11.md#dia-21)
 recoge dos perfiles medidos en diez puntos. El perfil Azul 75 de prueba dio
@@ -75,7 +77,7 @@ PPFD de referencia para planificar (×1,25 y redondeo a múltiplos de 5). El [ma
 reúne la comparación de los cuatro perfiles y las mediciones repetidas. El
 [modelo de PPFD por zona](mapa-de-luz.md#modelo-de-ppfd-por-zona)
 permite estimar intensidades intermedias y calcular dosis diarias teóricas. El
-[perfil Arrecife 75 es el objetivo final propuesto](plan-iluminacion.md#arrecife-75-como-objetivo-final-propuesto)
+[programa Arrecife 75 queda elegido](plan-iluminacion.md#programa-y-canales)
 y su mapa se usa para planificar ubicaciones.
 
 ## Azul 25 al inicio de la maduración
@@ -112,15 +114,11 @@ El propietario comunicó la creación de **Azul 45** el 17 de diciembre de
 muestra **11:00–17:00** con rampas de **30 min**. El propietario desactivó
 Moonlight después de la captura y el canal queda al **0 %**.
 
-El [cambio a Azul 55](../../operaciones/2026/12.md#azul-55) del 22 de diciembre a las 10:23 corresponde a la etapa 2.
+El [cambio a Azul 55](../../operaciones/2026/12.md#azul-55) del 22 de diciembre a las 10:23 forma parte del historial.
 
-El propietario confirmó el 27 de diciembre que el ciclo actual de Azul 55 está configurado de **09:00 a 17:00**, con rampas de **1 h**. La meseta prevista es de **10:00 a 16:00**; no consta cuándo se aplicó este horario.
+Como antecedente, el propietario confirmó el 27 de diciembre que Azul 55 estaba configurado de **09:00 a 17:00**, con rampas de **1 h**. La meseta prevista es de **10:00 a 16:00**; no consta cuándo se aplicó este horario.
 
-La [progresión propuesta de seis etapas](plan-iluminacion.md#progresión-de-azul-45-a-arrecife-75)
-mantiene **6 h** al pasar de Azul 45 a Azul 55. Después amplía la jornada
-a **8 h** con Azul 55, de 10:00 a 18:00 con rampas de 1 h 20 min. Azul 65 y Arrecife 75 conservan ese horario en las etapas 4 y 5.
-El objetivo final es Arrecife 75 durante **10 h**, de **09:00 a 19:00**,
-con dos rampas de 2 h y una meseta de 11:00 a 17:00.
+La configuración elegida el 31/12 aplica directamente el ciclo completo de Arrecife 75 con el efecto automático de aclimatación. [Plan vigente](plan-iluminacion.md).
 
 ## Relaciones con otras decisiones de Veril
 

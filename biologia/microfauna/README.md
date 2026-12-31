@@ -1,5 +1,7 @@
 # Microfauna
 
+[Aclimatación y recepción](../aclimatacion.md#copépodos-y-otros-cultivos) · [Papel en la red trófica](../red-trofica.md).
+
 Este grupo reúne pequeños invertebrados que llegaron con roca viva, se observaron en superficies o se inocularon deliberadamente.
 
 [Bacteriana](bacteriana/README.md) reúne inoculantes y medios del biofiltro. [Copépodos](copepodos/README.md) reúne los cultivos de Lunaqua, sus envases y los grupos inoculados.

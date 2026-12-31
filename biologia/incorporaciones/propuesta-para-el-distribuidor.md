@@ -1,21 +1,23 @@
 # Veril · Propuesta de corales para el distribuidor
 
-**27 de diciembre de 2026 · Pendiente de validación.** Nanoarrecife mixto de 75 L nominales, con 60 L de exposición y una planta interior de 59,4 × 30,8 cm. Hay siete frags de zoas en Z01. El resto de las incorporaciones está en estudio.
+**Composición del 27 de diciembre de 2026 aprobada por Elite Reef Kanarias el 30 de diciembre, sin cambios solicitados.** Nanoarrecife mixto de 75 L nominales, con 60 L de exposición y una planta interior de 59,4 × 30,8 cm. Hay siete frags de zoas en Z01. Las incorporaciones restantes siguen el calendario aprobado y revisado.
 
 [![Mapa de Veril en planta y alzado](../../sistema/hardscape/zonas/vistas/mapa-en-planta-y-alzado.svg)](../../sistema/hardscape/zonas/vistas/mapa-en-planta-y-alzado.svg)
+
+El [calendario revisado](README.md) fija las ventanas de 2027 y 2028.
 
 ## Distribución propuesta
 
 **I** inicio estable · **C** consolidado · **M** maduro. La etapa indica cuándo valorar el ejemplar. La sublista de Z09 recoge una opción si se decide ocupar parte del corredor.
 
-El PPFD aproximado en µmol·m⁻²·s⁻¹ corresponde al espectro completo **Arrecife 75** propuesto, con corrección provisional ×1,25. En la referencia del 22 de diciembre se comunicó **Azul 55**. El perfil aplicado se consulta en el plan de iluminación. Cada valor representa un punto de la zona. «—» indica que falta una lectura propia.
+El PPFD aproximado en µmol·m⁻²·s⁻¹ corresponde al programa elegido **Arrecife 75**, con corrección provisional ×1,25. En la referencia del 22 de diciembre se comunicó **Azul 55**. El perfil aplicado se consulta en el plan de iluminación. Cada valor representa un punto de la zona. «—» indica que falta una lectura propia.
 
 | Zona | Relieve y flujo | PPFD ≈ | Corales y ocupación propuesta |
 | --- | --- | ---: | --- |
 | [Z01 · La Baja](../../sistema/hardscape/zonas/la-baja.md) | Isla frontal izquierda aislada por arena. Flujo bajo observado. | 90 | **Jardín exclusivo de zoas** (*Zoanthus*, zoántido · I). |
 | [Z02 · El Islote](../../sistema/hardscape/zonas/el-islote.md) | Isla trasera izquierda bajo la Tourbon. Flujo bajo a moderado. | 100 | **Xenia pulsante compacta** (blando · I). |
-| [Z03 · El Lomo](../../sistema/hardscape/zonas/el-lomo.md) | Pendiente frontal con terrazas. Flujo medio a alto, más intenso hacia la derecha. | 115 | *Caulastraea furcata* verde lima (LPS · C). · *Blastomussa wellsi* roja (LPS · C). · *Duncanopsammia axifuga* turquesa (LPS · C), prevista para julio. · Gorgonia fotosintética violeta en el saliente trasero (C). |
-| [Z04 · El Puente](../../sistema/hardscape/zonas/el-puente.md) | Losa con flujo alto y minirrepisa hacia el cristal frontal, sobre Z03. | 125 | *Leptastrea* naranja (LPS · C), prevista para junio. · Martillo ramificado (*Fimbriaphyllia paraancora*, LPS · M), previsto para octubre si el flujo y el espacio son adecuados. · *Stylophora* ramificada (SPS · M) en la minirrepisa, prevista para diciembre si Veril está maduro y hay margen. |
+| [Z03 · El Lomo](../../sistema/hardscape/zonas/el-lomo.md) | Pendiente frontal con terrazas. Flujo medio a alto, más intenso hacia la derecha. | 115 | *Caulastraea furcata* verde lima (LPS · C). · *Blastomussa wellsi* roja (LPS · C). · *Duncanopsammia axifuga* turquesa (LPS · C), prevista para septiembre. · Gorgonia fotosintética violeta en el saliente trasero (C). |
+| [Z04 · El Puente](../../sistema/hardscape/zonas/el-puente.md) | Losa con flujo alto y minirrepisa hacia el cristal frontal, sobre Z03. | 125 | *Leptastrea* naranja (LPS · C), prevista para junio. · Martillo ramificado (*Fimbriaphyllia paraancora*, LPS · M), previsto para octubre si el flujo y el espacio son adecuados. · *Stylophora* ramificada (SPS · M) en la minirrepisa, opcional para 2028. |
 | [Z05 · El Roque](../../sistema/hardscape/zonas/el-roque.md) | Cima más iluminada, con influencia de la Mantis. Pared frontal reservada para la apertura de la torch. | 145 | **Libre**, con coralina natural. |
 | [Z06 · La Cornisa](../../sistema/hardscape/zonas/la-cornisa.md) | Repisa frontal derecha, algo más de 10 cm sobre la arena. Flujo indirecto medio a bajo. | 90 | **Torch dorada** (*Euphyllia glabrescens*, LPS · M). |
 | [Z07 · La Cala](../../sistema/hardscape/zonas/la-cala.md) | Arena frontal derecha, por delante y debajo de la repisa. Flujo medio a bajo. | 65 | **Chalice «Bugatti»** (LPS · M). |

@@ -42,6 +42,10 @@ Puede competir con *Astraea* por la misma película. Los ermitaños pueden acosa
 
 ## Aplicación a Veril
 
+Ocupa una plaza de pastador de biofilm y algas sobre roca y cristal. Conecta producción de las superficies con consumo animal. La cantidad se ajusta al pasto disponible frente a aumentar el equipo por una proporción de ejemplares por litro.
+
+**Selección y papel en Veril.** Consulta la [composición, los criterios y las alternativas del grupo](../README.md) y la [red trófica de Veril](../../red-trofica.md) para situar este organismo entre sus recursos y consumidores. Para recibirlo, sigue la [aclimatación de invertebrados](../../aclimatacion.md#invertebrados-móviles).
+
 Consulta el [README de esta carpeta](README.md) para el estado y, si existen, las fichas de las unidades.
 
 ## Fuentes y alcance de la evidencia

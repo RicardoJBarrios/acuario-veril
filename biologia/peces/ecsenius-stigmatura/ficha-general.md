@@ -46,6 +46,10 @@ Revisa solapamiento con otros blénidos y peces de grieta, y con payasos territo
 
 ## Aplicación a Veril
 
+Se ha elegido como tercer pez por su uso de perchas y grietas y su comportamiento diferente al de los payasos. Aprovecha recursos de las superficies y alimento ofrecido. Frente a las alternativas de pez secundario, aporta observación de la roca y ramoneo. Su alimentación y el acceso a refugios se siguen junto con la convivencia aprobada.
+
+**Selección y papel en Veril.** Consulta la [composición, los criterios y las alternativas del grupo](../README.md) y la [red trófica de Veril](../../red-trofica.md) para situar este organismo entre sus recursos y consumidores. Para recibirlo, sigue la [aclimatación de peces](../../aclimatacion.md#peces).
+
 Consulta el [README de esta carpeta](README.md) para el estado y, si existen, las fichas de las unidades.
 
 ## Fuentes y alcance de la evidencia

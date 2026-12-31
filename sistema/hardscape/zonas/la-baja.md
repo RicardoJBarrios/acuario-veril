@@ -24,7 +24,7 @@ La meseta y las playas ofrecen apoyos a distintas alturas. Al comparar dos frags
 
 #### Capacidad y separación
 
-La evaluación del 25/12 dio a La Baja **10/10** y planteó **7–9 variedades** como referencia, con 8–9 como máximo orientativo del análisis local. Prefirió un tapiz reconocible de 30 pólipos a cinco colores con seis pólipos cada uno. Sugirió dejar **1–2 cm** entre grupos nuevos y observar los bordes de las colonias. Las dos variedades adicionales quedan condicionadas al espacio y a la evolución de las siete bases. Cuidados y seguridad.
+El análisis histórico del 25/12 planteó **7–9 variedades** como referencia, con 8–9 como máximo orientativo del análisis local. Prefirió un tapiz reconocible de 30 pólipos a cinco colores con seis pólipos cada uno. Sugirió dejar **1–2 cm** entre grupos nuevos y observar los bordes de las colonias. Las dos variedades adicionales quedan condicionadas al espacio y a la evolución de las siete bases. Cuidados y seguridad.
 
 ### Seguimiento local
 

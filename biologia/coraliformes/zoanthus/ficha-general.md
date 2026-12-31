@@ -87,6 +87,12 @@ Se han publicado relatos de baños con **Furan-2** y recuperación de algunas co
 
 ## Aplicación a Veril
 
+[Opciones históricas y reservas del diseño](../alternativas.md#catálogo-de-opciones-consideradas).
+
+El jardín reúne el tapiz de color de La Baja sobre una isla delimitada. Sus simbiontes fotosintéticos vinculan la luz con la producción de materia orgánica. Frente a sumar más tipos de coral en esa superficie, se completa el jardín y se deja crecer el conjunto.
+
+**Selección y papel en Veril.** Consulta la [composición, los criterios y las alternativas del grupo](../README.md) y la [red trófica de Veril](../../red-trofica.md) para situar este organismo entre sus recursos y consumidores. Para recibirlo, sigue la [aclimatación de coraliformes](../../aclimatacion.md#corales-y-coraliformes).
+
 El jardín está en Z01 · La Baja. La [ficha de la zona](../../../sistema/hardscape/zonas/la-baja.md) reúne la geometría y las condiciones locales. El seguimiento por frag conserva los recuentos, los cambios de luz y las fotos de posición.
 
 Consulta el [README de esta carpeta](README.md) para el estado y, si existen, las fichas de las unidades.

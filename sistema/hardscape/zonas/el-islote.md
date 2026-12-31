@@ -20,6 +20,8 @@ Se propone una sola colonia de xenia pulsante compacta. Clavularia «Papaya» qu
 
 ### Criterios de colocación y alternativas
 
+[Comparativa común de sustituciones y reservas](../../../biologia/coraliformes/alternativas.md#sustituciones-del-diseño-por-coral-elegido).
+
 #### Por qué se prefiere la xenia
 
 **La xenia destaca por su coherencia visual y funcional con el paisaje del despacho.** En primer plano, los zoas forman un jardín bajo cuyo atractivo está en el color y el dibujo de cada pólipo. Detrás interesa una silueta que sobresalga y cuyo movimiento se pueda apreciar a distancia. Los tallos de la xenia elevan los pólipos y su apertura y cierre rítmicos aportan movimiento incluso con corriente suave. Se busca una colonia compacta y clara, con pulsación visible, que deje ver el contorno de ambas islas.
@@ -39,11 +41,11 @@ La [ficha de compatibilidad](../../../biologia/coraliformes/xenia/README.md) aco
 
 **Para la revisión con el proveedor**, el propietario estima que hay [**unos 13,5 cm entre la roca y la Tourbon**](../../../operaciones/2026/12.md#dia-23). Interesa valorar la altura adulta de la colonia con los pólipos desplegados y el acceso para controlar su expansión en la propia isla. Si la xenia pudiera alcanzar la bomba o resultara difícil de contener, «Papaya» ganaría prioridad siempre que el ejemplar disponible ofrezca una ventaja real de mantenimiento. La posible pared de GSP en Z11 sigue abierta y exigiría conservar acceso entre ambas colonias.
 
-#### Evaluación del 25 de diciembre
+#### Diseño y seguimiento del crecimiento
 
-El [informe](../../../biologia/incorporaciones/evaluacion.md) puntúa El Islote con **8/10**. En una huella orientativa de **13 × 7 cm** ve sitio para una sola colonia expansiva. Considera muy adecuada la referencia de ≈100 µmol·m⁻²·s⁻¹ para la xenia. La propone de porte compacto, tipo «pom-pom», en rosa pálido, crema, plateado o blanco perlado. Aportaría pulsación autónoma, profundidad visual y complejidad estructural detrás de los zoas. Su asimilación de nutrientes se contempla como una contribución, ligada a su crecimiento.
+En una huella orientativa de **13 × 7 cm** ve sitio para una sola colonia expansiva. Considera muy adecuada la referencia de ≈100 µmol·m⁻²·s⁻¹ para la xenia. La propone de porte compacto, tipo «pom-pom», en rosa pálido, crema, plateado o blanco perlado. Aportaría pulsación autónoma, profundidad visual y complejidad estructural detrás de los zoas. Su asimilación de nutrientes se contempla como una contribución, ligada a su crecimiento.
 
-| Criterio de la evaluación | Xenia pulsante | *Clavularia* «Papaya» |
+| Criterio de comparación | Xenia pulsante | *Clavularia* «Papaya» |
 | --- | --- | --- |
 | Movimiento | Excelente | Bueno |
 | Color | Rosa, crema o plateado | Naranja, verde y tonos cálidos |
@@ -52,7 +54,7 @@ El [informe](../../../biologia/incorporaciones/evaluacion.md) puntúa El Islote 
 | Control territorial | Difícil | Moderadamente difícil |
 | Profundidad visual | Alta | Media |
 
-La evaluación propone conservar un canal de arena alrededor de toda la isla, mantener su acceso para poder retirar la roca completa si hiciera falta y evitar que las ramas alcancen El Lomo, el cristal trasero o la Tourbon. Plantea **5–8 cm de aislamiento cuando sea posible** como margen de diseño. Pide limitar la altura para conservar visible la gorgonia de Z03. Califica de medio-alto el riesgo de expansión y sombreado hacia El Lomo y de medio el contacto con la gorgonia. La arena reduce el avance por contacto, con riesgo residual por desprendimientos y posible competencia química. El [calendario integrado](../../../biologia/incorporaciones/evaluacion.md) propone revisarla en febrero tras estabilizar la iluminación. [Practical Fishkeeping](https://www.practicalfishkeeping.co.uk/fishkeeping-answers/how-can-i-stop-this-weed-taking-over-my-reef-tank/)
+El diseño previsto propone conservar un canal de arena alrededor de toda la isla, mantener su acceso para poder retirar la roca completa si hiciera falta y evitar que las ramas alcancen El Lomo, el cristal trasero o la Tourbon. Plantea **5–8 cm de aislamiento cuando sea posible** como margen de diseño. Pide limitar la altura para conservar visible la gorgonia de Z03. Califica de medio-alto el riesgo de expansión y sombreado hacia El Lomo y de medio el contacto con la gorgonia. La arena reduce el avance por contacto, con riesgo residual por desprendimientos y posible competencia química. El [calendario común](../../../biologia/incorporaciones/README.md) propone revisarla en febrero tras estabilizar la iluminación. [Practical Fishkeeping](https://www.practicalfishkeeping.co.uk/fishkeeping-answers/how-can-i-stop-this-weed-taking-over-my-reef-tank/)
 
 ### Seguimiento local
 

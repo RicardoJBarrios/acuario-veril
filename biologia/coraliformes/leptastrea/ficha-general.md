@@ -42,6 +42,12 @@ Vigila el contacto en el perímetro y el sombreado futuro por ramas vecinas. Su 
 
 ## Aplicación a Veril
 
+[Alternativa documentada y criterios para reconsiderarla](../alternativas.md#alternativa-leptastrea).
+
+Aporta una superficie incrustante naranja en El Puente, con simbiosis fotosintética y captura de pequeñas partículas. Su forma complementa los LPS de cabezas sin añadir otra gran colonia ramificada en el mismo emplazamiento.
+
+**Selección y papel en Veril.** Consulta la [composición, los criterios y las alternativas del grupo](../README.md) y la [red trófica de Veril](../../red-trofica.md) para situar este organismo entre sus recursos y consumidores. Para recibirlo, sigue la [aclimatación de coraliformes](../../aclimatacion.md#corales-y-coraliformes).
+
 Consulta el [README de esta carpeta](README.md) para el estado y, si existen, las fichas de las unidades.
 
 ## Fuentes y alcance de la evidencia

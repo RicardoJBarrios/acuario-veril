@@ -1,5 +1,7 @@
 # Invertebrados
 
+[Aclimatación y recepción](../aclimatacion.md#invertebrados-móviles) · [Papel en la red trófica](../red-trofica.md).
+
 [Selección, recepción e inspección](../seleccion-y-recepcion.md).
 
 [Dimensionamiento, recepción y seguimiento del equipo de limpieza](equipo-de-limpieza.md) · [Calendario común](../incorporaciones/README.md#calendario-de-2027).

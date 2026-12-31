@@ -20,6 +20,8 @@ Las fichas generales siguen la [plantilla avanzada de ficha biológica](../.tool
 
 [Instrucciones para generar el grafo de Biología y su comparación](../.tools/documentacion/edicion.md#grafo-de-biología).
 
+[Aclimatación por tipo de organismo](aclimatacion.md) · [Red trófica](red-trofica.md).
+
 ## Cómo leer el estado
 
 Estados de las fichas: incorporado, propuesto o alternativa. Las fichas individuales se crean para habitantes incorporados o selecciones futuras explícitas, no para cada organismo mencionado como alternativa.

@@ -1,5 +1,7 @@
 # Coraliformes
 
+[Aclimatación y recepción](../aclimatacion.md#corales-y-coraliformes) · [Papel en la red trófica](../red-trofica.md).
+
 [Selección, recepción e inspección](../seleccion-y-recepcion.md).
 
 Aquí se reúnen los cnidarios sésiles que estructuran el paisaje: zoántidos, corales blandos, LPS y, de forma condicional, SPS. La decisión central es mantener un conjunto corto y espaciado dentro del display de 60 × 32 cm, con zonas de crecimiento, corrientes indirectas y luz aclimatada. No se llena cada terraza ni se introduce coral para “probar” la madurez.
@@ -16,6 +18,8 @@ Aquí se reúnen los cnidarios sésiles que estructuran el paisaje: zoántidos, 
 
 El [calendario común](../incorporaciones/README.md#calendario-de-2027) concentra ventanas, emplazamientos, colores y condiciones por entrada. Para comparar la ocupación propuesta de las trece zonas, consulta la [vista para el distribuidor](../incorporaciones/propuesta-para-el-distribuidor.md#distribución-propuesta).
 
+[Sustituciones documentadas por coral elegido](alternativas.md#sustituciones-del-diseño-por-coral-elegido) · [Catálogo de opciones consideradas](alternativas.md#catálogo-de-opciones-consideradas).
+
 ## Criterios y alternativas
 
 El plan usa ventanas mensuales. Tras la entrada del primer LPS se cuentan cuatro semanas desde la fecha real antes de valorar el siguiente. En agosto se revisa el espacio que dejan al abrirse las colonias de Z03 y Z04. Los posibles dos frags adicionales de zoas en enero, rojo intenso y magenta o violeta, se valoran según la apertura de los siete existentes con la progresión de luz.
@@ -26,6 +30,8 @@ Primero comprobar salud y tejido, procedencia/condiciones previas, demanda lumí
 
 La experiencia de Tropical Fish & Products se aplica a la recepción: pedir condiciones de origen, usar corriente amplia e indirecta y revisar tejido, esqueleto expuesto, unión con el perisarco y plagas antes de interpretar una retracción. La experiencia con *Euphyllia* orienta a mantener movimiento continuo sin un chorro concentrado. El caso de *Acropora latistella* «Pikachu», cultivada con luz relativamente contenida y KH próximo a 6,5 dKH, ilustra por qué hay que conocer el historial de la pieza antes de aclimatarla. Es una condición de cultivo descrita en la fuente. [TFP, Euphyllias](https://www.youtube.com/watch?v=xeljkSTC1yI) · [TFP, Acropora «Pikachu»](https://www.youtube.com/watch?v=U3V434kBL7w).
 
+La composición fue aprobada por Elite Reef Kanarias el 30/12/2026. El [calendario común](../incorporaciones/README.md) sitúa las entregas y el seguimiento en 2027 y 2028.
+
 ## Alternativas y por qué quedan fuera o condicionales
 
 - **Zoántidos** ya están incorporados y forman el tapiz actual de color; no se propone añadir más nombres comerciales por llenar la roca. Se sigue el crecimiento y se deja separación.
@@ -34,9 +40,9 @@ La experiencia de Tropical Fish & Products se aplica a la recepción: pedir cond
 - **Discosoma, Rhodactis y Ricordea** son alternativas coraliformes posibles, pero no están en la secuencia actual. Evitar abrir una ficha por cada candidato no elegido.
 - **Anémonas** no se proponen para completar la pareja de payasos: los ejemplares de cría pueden vivir sin hospedador, y una anémona añadiría requisitos de luz, movimiento y riesgo de contacto con otros corales.
 - **Gorgonias no fotosintéticas y otros filtradores** se dejan fuera del plan base porque necesitarían alimentación fina sostenida y observación más exigente. La propuesta solo avanza si se confirma una gorgonia fotosintética concreta.
-- **SPS como *Stylophora*** quedan condicionales a luz medida, estabilidad y espacio. La repisa de Z04 y el sombreo/contacto con el martillo pueden invalidar la idea; no se dan por elegidos por aparecer en el render.
+- **Stylophora** conserva su carácter opcional, con ventana en 2028 y seguimiento de luz, estabilidad y espacio. La repisa de Z04 y el sombreo/contacto con el martillo pueden invalidar la idea; no se dan por elegidos por aparecer en el render.
 
-Estos estados resumen la propuesta local; el inventario general de especies conserva alternativas de fondo fuera de esta edición. Si una pieza propuesta deja de encajar, se reevalúa la composición y el espacio en conjunto.
+El calendario común recoge la composición aprobada. Las alternativas conservan sus fichas generales en Conocimiento y sus motivos de reserva en esta área. Si una pieza propuesta deja de encajar, se reevalúa la composición y el espacio en conjunto.
 
 [Consultar las alternativas evaluadas](alternativas.md).
 

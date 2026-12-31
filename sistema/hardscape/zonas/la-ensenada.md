@@ -20,11 +20,11 @@ Conservar el paso. La opción de una sola mata pequeña de Botryocladia se limit
 
 ### Criterios de colocación y alternativas
 
-#### Evaluación del 25 de diciembre
+#### Diseño y seguimiento del crecimiento
 
-El [informe](../../../biologia/incorporaciones/evaluacion.md) valora conjuntamente Z09 y Z10 con **8,5/10**. Prefiere, si se elige una macroalga, una *Botryocladia* rojo translúcido en Z09, sobre una piedra que se pueda retirar para inspección y poda. Considera su efecto ornamental muy alto, su refugio potencial para microfauna bueno, la exportación por poda variable y la inspección fácil si es visible. Los ≈50 µmol·m⁻²·s⁻¹ hacen importante conocer la adaptación del ejemplar.
+El diseño conserva, si se elige una macroalga, una *Botryocladia* rojo translúcido en Z09, sobre una piedra que se pueda retirar para inspección y poda. Considera su efecto ornamental muy alto, su refugio potencial para microfauna bueno, la exportación por poda variable y la inspección fácil si es visible. Los ≈50 µmol·m⁻²·s⁻¹ hacen importante conocer la adaptación del ejemplar.
 
-En los **15 × 5 cm** de huella, la masa debe dejar abierto el corredor. La evaluación considera inicialmente bajo el contacto macroalga–coral si la poda contiene la expansión. Para una primera incorporación, compara esta candidata con la [*Gracilaria* en Z10](el-canal.md). La propone por biodiversidad y valor ornamental, con exportación dependiente del crecimiento y de la biomasa retirada.
+En los **15 × 5 cm** de huella, la masa debe dejar abierto el corredor. El diseño previsto considera inicialmente bajo el contacto macroalga–coral si la poda contiene la expansión. Para una primera incorporación, compara esta candidata con la [*Gracilaria* en Z10](el-canal.md). La propone por biodiversidad y valor ornamental, con exportación dependiente del crecimiento y de la biomasa retirada.
 
 ### Seguimiento local
 

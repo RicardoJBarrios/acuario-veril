@@ -125,6 +125,21 @@ def sincronizar(nueva=None):
             temp = Path(folder) / BASE.name
             with sqlite3.connect(temp) as db:
                 db.executescript((HERE / "esquema.sql").read_text())
+                year = None
+                plan = ROOT / "biologia/incorporaciones/README.md"
+                for line_number, line in enumerate(plan.read_text().splitlines(), 1):
+                    if line.startswith("## "):
+                        year = int(line.rsplit(" ", 1)[-1]) if line.startswith("## Calendario de ") else None
+                    if year and line.startswith("| ") and not line.startswith(("| Mes ", "| ---")):
+                        cells = [part.strip() for part in line.strip("|").split("|")]
+                        if len(cells) != 4:
+                            raise ValueError(f"Fila del calendario sin cuatro campos: {line_number}")
+                        db.execute("""INSERT INTO plan_incorporacion
+                            (anio, ventana, corales, fauna, seguimiento, validada_por,
+                             fecha_validacion, fuente, linea) VALUES (?,?,?,?,?,?,?,?,?)""",
+                            (year, *cells, "Elite Reef Kanarias", "2026-12-30",
+                             "biologia/incorporaciones/README.md", line_number))
+
                 db.executemany("INSERT INTO operacion VALUES (?, ?, ?, ?, ?)",
                                ((day, *entry[:4]) for day, entry in dias.items()))
                 db.executemany("""
@@ -150,6 +165,10 @@ def sincronizar(nueva=None):
 def mostrar(args):
     with sqlite3.connect(BASE.as_uri() + '?mode=ro', uri=True) as db:
         db.row_factory = sqlite3.Row
+        if args.command == "plan":
+            rows = db.execute("SELECT * FROM plan_incorporacion ORDER BY anio, id")
+            print(json.dumps([dict(row) for row in rows], ensure_ascii=False, indent=2))
+            return
         if args.command == "dia":
             row = db.execute("SELECT * FROM operacion WHERE fecha=?", (args.fecha,)).fetchone()
             if row is None:
@@ -192,6 +211,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("sincronizar")
+    commands.add_parser("plan", help="Consulta ventanas planificadas y aprobación de la composición")
     for command in ("operaciones", "mediciones"):
         query = commands.add_parser(command)
         query.add_argument("--desde", type=fecha_iso)

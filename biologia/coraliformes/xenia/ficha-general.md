@@ -42,6 +42,12 @@ Puede extenderse sobre vecinos y un pez payaso puede adoptarla de forma que la m
 
 ## Aplicación a Veril
 
+[Alternativa documentada y criterios para reconsiderarla](../alternativas.md#alternativa-xenia).
+
+Aporta movimiento pulsante y una forma blanda en El Islote. Su simbiosis fotosintética la integra en el aprovechamiento de la luz. La isla permite seguir y contener su expansión frente a blandos extendidos por la roca principal.
+
+**Selección y papel en Veril.** Consulta la [composición, los criterios y las alternativas del grupo](../README.md) y la [red trófica de Veril](../../red-trofica.md) para situar este organismo entre sus recursos y consumidores. Para recibirlo, sigue la [aclimatación de coraliformes](../../aclimatacion.md#corales-y-coraliformes).
+
 Consulta el [README de esta carpeta](README.md) para el estado y, si existen, las fichas de las unidades.
 
 ## Fuentes y alcance de la evidencia

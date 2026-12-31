@@ -1,5 +1,7 @@
 # *Leptastrea* sp.
 
+[Alternativa en reserva](../alternativas.md#alternativa-leptastrea).
+
 [Ficha general integrada de Verilpedia](ficha-general.md)
 
 ## Ficha general aplicada a Veril

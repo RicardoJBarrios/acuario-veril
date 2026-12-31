@@ -113,13 +113,19 @@ def local_links(file, content):
                 yield line, target.relative_to(ROOT).as_posix(), m[0].startswith("!"), unquote(parsed.fragment)
 
 
-def register_proposal(graph, pages, plan, line, window, target, entry, criterion, zone=None):
+def register_proposal(graph, pages, plan, line, window, target, entry, criterion, zone=None, year="2027"):
     file = Path(target).with_name("ficha-general.md").as_posix()
     label = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", entry).replace("*", "")
     label = re.sub(r"<a [^>]+></a>", "", label)
     node = f"propuesta:{pages[file]}"
-    graph.add_node(node, **metadata(f"{label} · {window} de 2027", plan, "concept", line),
-                   ventana=window, criterio=criterion, estado="propuesto")
+    additional_option = entry.strip().startswith("Opción")
+    approval = ({"composicion": "opción posterior", "opcional": True}
+                if additional_option else
+                {"composicion": "validada", "opcional": "opcional" in entry.lower(),
+                 "validada_por": "Elite Reef Kanarias", "fecha_validacion": "2026-12-30"})
+    graph.add_node(node, **metadata(f"{label} · {window} · {year}", plan, "concept", line),
+                   ventana=window, año=year, criterio=criterion,
+                   estado="propuesto" if additional_option else "planificado", **approval)
     evidence(graph, pages[file], node, "tiene_propuesta", plan, line)
     evidence(graph, pages[plan], node, "programa_propuesta", plan, line)
     if zone:
@@ -194,7 +200,8 @@ def make_graph(raw):
     calendar = False
     for i, line in enumerate(docs[plan].splitlines(), 1):
         if line.startswith("## "):
-            calendar = line == "## Calendario de 2027"
+            calendar = line in {"## Calendario de 2027", "## Calendario de 2028"}
+            year = line.rsplit(" ", 1)[-1]
         if not calendar or not line.startswith("| ") or line.startswith(("| Mes ", "| ---")):
             continue
         row = [part.strip() for part in line.strip("|").split("|")]
@@ -208,13 +215,13 @@ def make_graph(raw):
             if len(targets) != 2 or not targets[0].startswith("sistema/hardscape/zonas/"):
                 raise ValueError(f"Coral o zona sin identificar: {plan}:L{i}")
             zone, target = targets
-            register_proposal(graph, pages, plan, i, window, target, coral, criterion, zone)
+            register_proposal(graph, pages, plan, i, window, target, coral, criterion, zone, year)
         for animal in fauna.split("<br>"):
             targets = [target for _, target, _, _ in local_links(plan, animal)]
             if len(targets) > 1:
                 raise ValueError(f"Hay varias fichas para una entrada de fauna: {plan}:L{i}")
             if targets:
-                register_proposal(graph, pages, plan, i, window, targets[0], animal, criterion)
+                register_proposal(graph, pages, plan, i, window, targets[0], animal, criterion, year=year)
     # This occurrence is explicitly recorded as an existing garden, not a plan.
     zoas = BIO + "coraliformes/zoanthus/ficha-general.md"
     line = next(i for i, l in enumerate(docs[zoas].splitlines(), 1) if "El jardín está en Z01" in l)

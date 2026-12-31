@@ -42,6 +42,12 @@ Los tentáculos y la multiplicación de cabezas ocupan espacio hacia los lados. 
 
 ## Aplicación a Veril
 
+[Opciones históricas y reservas del diseño](../alternativas.md#catálogo-de-opciones-consideradas).
+
+Aporta pólipos florales y movimiento en El Lomo, con simbiosis fotosintética y captura de partículas animales. Su ventana de septiembre permite observar primero las colonias de Caulastraea y Blastomussa y la ocupación que dejan.
+
+**Selección y papel en Veril.** Consulta la [composición, los criterios y las alternativas del grupo](../README.md) y la [red trófica de Veril](../../red-trofica.md) para situar este organismo entre sus recursos y consumidores. Para recibirlo, sigue la [aclimatación de coraliformes](../../aclimatacion.md#corales-y-coraliformes).
+
 Consulta el [README de esta carpeta](README.md) para el estado y, si existen, las fichas de las unidades.
 
 ## Fuentes y alcance de la evidencia

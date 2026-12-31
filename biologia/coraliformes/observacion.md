@@ -11,7 +11,7 @@ medición. No identifica por sí solo una causa ni una deficiencia.
 | Observación | Comprobación prevista |
 | --- | --- |
 | *Zoanthus* o GSP con menos pólipos abiertos; LPS menos extendido | Comparar con su patrón diario y revisar luz, flujo, detrito, contactos, temperatura, salinidad y estado de la colonia |
-| Columnas de *Zoanthus* más largas | Comparar la misma base en la misma fase de luz. Revisar la corriente y el PPFD local. Durante la aclimatación, seguir los [criterios de avance](../../sistema/iluminacion/plan-iluminacion.md#cuándo-avanzar) |
+| Columnas de *Zoanthus* más largas | Comparar la misma base en la misma fase de luz. Revisar la corriente y el PPFD local. Durante la aclimatación, seguir los [criterios de avance](../../sistema/iluminacion/plan-iluminacion.md#seguimiento) |
 | SPS con menos crecimiento, puntas alteradas o recesión de tejido | Registrar el cambio y revisar KH, Ca, nutrientes, PAR, flujo, temperatura, salinidad y posibles plagas; no atribuirlo automáticamente a KH |
 | Dificultad para mantener Ca/KH o precipitación | Comprobar mediciones, dosificación y mezcla; medir Mg si hay una razón para investigarlo |
 | Cambios de color | Comparar con luz y exposición constantes y comprobar el contexto; no inferir ni dosificar I, K, Fe u otros trazas por color |

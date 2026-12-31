@@ -20,9 +20,9 @@ Preferencia por un frag de chalice «Bugatti» de tres o cuatro colores en una p
 
 ### Criterios de colocación y alternativas
 
-#### Evaluación del 25 de diciembre
+#### Diseño y seguimiento del crecimiento
 
-El [informe](../../../biologia/incorporaciones/evaluacion.md) puntúa La Cala con **8,5/10 en biología, 6,5/10 en espacio y 10/10 en estética**. Prefiere el Bugatti como foco secundario de color rojo, naranja, azul y amarillo, y valora los ≈65 µmol·m⁻²·s⁻¹, la iluminación lateral parcial y la corriente esperada de baja a moderada. Los **13 × 5 cm** de huella incluyen parte de la arena bajo la repisa. La evaluación aplica estos umbrales orientativos al crecimiento laminar.
+El Bugatti se sitúa como foco secundario de color rojo, naranja, azul y amarillo, y valora los ≈65 µmol·m⁻²·s⁻¹, la iluminación lateral parcial y la corriente esperada de baja a moderada. Los **13 × 5 cm** de huella incluyen parte de la arena bajo la repisa. El diseño previsto aplica estos umbrales orientativos al crecimiento laminar.
 
 | Diámetro de la placa | Efecto previsto en ese espacio |
 | --- | --- |
@@ -31,9 +31,9 @@ El [informe](../../../biologia/incorporaciones/evaluacion.md) puntúa La Cala co
 | 6–8 cm | Requiere espacio bajo la cornisa o crecimiento lateral. |
 | 10–12 cm | Probable interferencia con mantenimiento o zonas vecinas. |
 
-La evaluación propone una piedra propia, baja, plana y que pueda retirarse sin desmontar roca, adelantada y algo desplazada respecto a la torch. Pide paso para el limpiacristales, observar el alcance nocturno y controlar el crecimiento antes de que la placa llegue a la roca principal. El nombre comercial «Bugatti» deja abierta la especie y la extensión exacta de los tentáculos. El margen inicial sugerido por la evaluación es **8–12 cm** desde el tejido abierto, según el ejemplar. [Guía de chalices](https://tidalgardens.com/articles/coral-care-articles/chalice-coral-care.html)
+El diseño previsto propone una piedra propia, baja, plana y que pueda retirarse sin desmontar roca, adelantada y algo desplazada respecto a la torch. Pide paso para el limpiacristales, observar el alcance nocturno y controlar el crecimiento antes de que la placa llegue a la roca principal. El nombre comercial «Bugatti» deja abierta la especie y la extensión exacta de los tentáculos. El margen inicial sugerido por el análisis histórico es **8–12 cm** desde el tejido abierto, según el ejemplar. [Guía de chalices](https://tidalgardens.com/articles/coral-care-articles/chalice-coral-care.html)
 
-El [calendario integrado](../../../biologia/incorporaciones/evaluacion.md) propone noviembre si hay madurez y estabilidad térmica y química. Para los frags de Tropical Fish and Products anunciados para Reyes en el momento de la evaluación, propone conocer sus condiciones de cultivo, cicatrización y comportamiento antes de decidir. La fecha comercial se trata como referencia histórica.
+El [calendario común](../../../biologia/incorporaciones/README.md) propone noviembre si hay madurez y estabilidad térmica y química. Para los frags de Tropical Fish and Products anunciados para Reyes en el momento de el análisis histórico, propone conocer sus condiciones de cultivo, cicatrización y comportamiento antes de decidir. La fecha comercial se trata como referencia histórica.
 
 ### Seguimiento local
 

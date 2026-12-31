@@ -17,7 +17,7 @@ móviles y microfauna, ajustando la atención al tipo de organismo.
 | Alimentación | Recurso natural, presentación y tamaño del alimento en acuario, forma de ofrecerlo, señales de captura e ingestión y ajustes por competencia o sobrantes. Da cantidades o frecuencias únicamente si están respaldadas, con su alcance. |
 | Compatibilidad y riesgos | Vecinos, depredación, competencia por comida o territorio, distancia por crecimiento, riesgos de manejo y qué precaución se aplica. |
 | Problemas frecuentes y respuesta | Tabla de señal, explicaciones posibles y comprobación o primera actuación. Distingue comportamiento normal de deterioro. Evita diagnosticar por un solo signo o proponer tratamientos sin base. |
-| Aplicación a Veril | Estado registrado, elección y condiciones, zonas, alimento disponible, decisiones pendientes y acceso al README local y a las unidades. |
+| Aplicación a Veril | Estado registrado, motivo de elección, función en Veril y posición en la red trófica, ventajas y límites frente a alternativas valoradas, zonas y acceso al README local y a las unidades. Enlaza la comparación del grupo cuando allí conste. Enlaza el procedimiento de aclimatación aplicable. |
 | Fuentes y alcance de la evidencia | Cita información taxonómica, biológica y práctica cerca de lo que respalda. Explica las extrapolaciones y distingue literatura, catálogo, observación en Veril y cálculo. Conserva créditos de las imágenes. |
 
 Los intervalos llevan magnitud, unidad y origen. Separa una estimación de la

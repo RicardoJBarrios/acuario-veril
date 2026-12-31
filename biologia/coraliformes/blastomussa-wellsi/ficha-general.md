@@ -42,6 +42,12 @@ Mantén espacio para el manto expandido y lejos de tentáculos urticantes vecino
 
 ## Aplicación a Veril
 
+[Alternativa documentada y criterios para reconsiderarla](../alternativas.md#alternativa-blastomussa-wellsi).
+
+Aporta contraste rojo y turquesa y una morfología distinta de la Caulastraea en El Lomo. Combina simbiosis fotosintética y captura de alimento. La selección busca variedad entre pocas colonias principales, con espacio de expansión.
+
+**Selección y papel en Veril.** Consulta la [composición, los criterios y las alternativas del grupo](../README.md) y la [red trófica de Veril](../../red-trofica.md) para situar este organismo entre sus recursos y consumidores. Para recibirlo, sigue la [aclimatación de coraliformes](../../aclimatacion.md#corales-y-coraliformes).
+
 Consulta el [README de esta carpeta](README.md) para el estado y, si existen, las fichas de las unidades.
 
 ## Fuentes y alcance de la evidencia

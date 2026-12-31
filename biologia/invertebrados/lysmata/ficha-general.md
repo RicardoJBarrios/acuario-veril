@@ -48,6 +48,10 @@ Puede interceptar presas de LPS, disputar las del fondo y refugiarse ante peces 
 
 ## Aplicación a Veril
 
+Aporta comportamiento ornamental y consumo de alimento animal, con ración propia y refugio de muda. La elección entre amboinensis y debelius sigue abierta dentro de la plaza de una gamba aprobada. Las alternativas del grupo recogen el contraste con Thor.
+
+**Selección y papel en Veril.** Consulta la [composición, los criterios y las alternativas del grupo](../README.md) y la [red trófica de Veril](../../red-trofica.md) para situar este organismo entre sus recursos y consumidores. Para recibirlo, sigue la [aclimatación de invertebrados](../../aclimatacion.md#invertebrados-móviles).
+
 Consulta el [README de esta carpeta](README.md) para el estado y, si existen, las fichas de las unidades.
 
 ## Fuentes y alcance de la evidencia

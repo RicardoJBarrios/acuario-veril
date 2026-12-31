@@ -340,6 +340,8 @@ for file in taxon_lists:
         if not match:
             continue
         anchor, taxon, status, reason = match.groups()
+        if anchor.startswith("alternativa-"):
+            continue
         label = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", taxon).replace("*", "")
         node_id = f"{pages[file]['id']}_{anchor}"
         nodes.append(dict(id=node_id, label=label, norm_label=label.casefold(),
@@ -359,6 +361,21 @@ for file in taxon_lists:
                 confidence="EXTRACTED", confidence_score=1.0, weight=1.0,
                 source_file=file, source_location=f"L{index}",
             )
+
+# Direct alternatives recorded in the comparison table.
+comparison = "biologia/coraliformes/alternativas.md"
+for index, line in enumerate(Path(comparison).read_text().splitlines(), 1):
+    if not line.startswith('| <a id="alternativa-'):
+        continue
+    fields = [cell.strip() for cell in line.strip("|").split("|")]
+    selected = re.search(r"\]\(([^)]+)\)", fields[0])[1]
+    alternative = re.search(r"\]\(([^)]+)\)", fields[1])[1]
+    origin = (Path(comparison).parent / selected).resolve().relative_to(root).as_posix()
+    target = (Path(comparison).parent / alternative).resolve().relative_to(root).as_posix()
+    connect(origin, target, "alternativa_considerada", f"L{index}")
+    typed[(pages[origin]["id"], pages[target]["id"])].update(
+        source_file=comparison, motivo=fields[2], criterio_revision=fields[3],
+        estado="reserva")
 
 # Relations declared by the species guide, with the destination heading retained.
 routes = {

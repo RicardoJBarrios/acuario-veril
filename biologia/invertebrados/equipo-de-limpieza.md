@@ -15,6 +15,12 @@ La composición recuperada el 14/10/2026 se revisó el 19/10 y se ajustó en la 
 Con el objetivo de hasta tres *Cerithium* y uno o dos *Phrontis*, la propuesta inicial sumaba 8–9 animales comprados, contando los dos caracoles ya incorporados. El directo de Fran, Tropical Fish & Products (18/10/2026), se usó como criterio de dimensionamiento, recepción y alimento posterior. Sus días 28–30 o 45–60, su relación NO₃:PO₄ de 100:1 y la luz durante el ciclado siguen siendo condiciones de su método.
 
 
+## Opción de ampliación del pastoreo
+
+El 30/12 se observó una mancha verde extensa en el cristal izquierdo y película en el trasero. El frontal estaba relativamente limpio y el derecho presentaba poca suciedad. Se propone añadir **un Cerithium y un Trochus adicional** a los dos pastadores incorporados, con cuatro caracoles pastadores en total. El Trochus reforzaría cristal y roca. El Cerithium aprovecharía también recursos de superficies bajas y arena superficial. El Phrontis previsto tiene función de carroñero de alimento animal.
+
+La opción queda para valorar con el distribuidor. Consultar la identidad y talla adulta del Trochus y seguir la película accesible para los cuatro ejemplares. La extensión de una mancha no determina por sí sola el recurso que se renovará a largo plazo. [Calendario](../incorporaciones/README.md#calendario-de-2027).
+
 ## Alternativas y etiquetas comerciales
 
 - *Strombus luhuanus* y otros estrómbidos quedan como alternativas para una necesidad concreta en la arena. Las estrellas de arena, holoturias y otros especialistas requerirían evaluar superficie útil, dieta y talla adulta.

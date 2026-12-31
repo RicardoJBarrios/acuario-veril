@@ -36,3 +36,19 @@ CREATE INDEX medicion_instrumento ON medicion (instrumento, fecha);
 CREATE VIEW historico AS
     SELECT m.*, o.diario || '#' || o.ancla AS fuente
     FROM medicion m JOIN operacion o USING (fecha);
+
+
+CREATE TABLE plan_incorporacion (
+    id INTEGER PRIMARY KEY,
+    anio INTEGER NOT NULL,
+    ventana TEXT NOT NULL,
+    corales TEXT NOT NULL,
+    fauna TEXT NOT NULL,
+    seguimiento TEXT NOT NULL,
+    estado TEXT NOT NULL DEFAULT 'planificado',
+    composicion TEXT NOT NULL DEFAULT 'validada',
+    validada_por TEXT NOT NULL,
+    fecha_validacion TEXT NOT NULL,
+    fuente TEXT NOT NULL,
+    linea INTEGER NOT NULL
+);

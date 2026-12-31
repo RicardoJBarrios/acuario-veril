@@ -20,6 +20,8 @@ Dejar la cima como referencia para coralina durante el primer año. Turbinaria d
 
 ### Criterios de colocación y alternativas
 
+[Comparativa común de sustituciones y reservas](../../../biologia/coraliformes/alternativas.md#sustituciones-del-diseño-por-coral-elegido).
+
 #### Opciones en reserva
 
 Si se reconsidera la cima, conviene retrasar la colonia respecto al borde frontal. Para un SPS se buscaría un ejemplar de cultivo aclimatado a una exposición similar.

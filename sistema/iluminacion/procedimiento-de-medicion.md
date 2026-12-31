@@ -1,6 +1,6 @@
 # Medir la luz con el DanoPlus DP-414
 
-[Mapa de Veril](mapa-de-luz.md) · [Cuándo avanzar](plan-iluminacion.md#cuándo-avanzar) · [Uso y mantenimiento del medidor](danoplus-dp-414.md#procedimiento-de-aceptación)
+[Mapa de Veril](mapa-de-luz.md) · [Cuándo avanzar](plan-iluminacion.md#seguimiento) · [Uso y mantenimiento del medidor](danoplus-dp-414.md#procedimiento-de-aceptación)
 
 ## Comprobación breve en la roca de los zoas
 

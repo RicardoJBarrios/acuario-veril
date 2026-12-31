@@ -44,6 +44,12 @@ Al expandir el abanico puede quitar luz y circulación a otras colonias. Evita p
 
 ## Aplicación a Veril
 
+[Alternativa documentada y criterios para reconsiderarla](../alternativas.md#alternativa-gorgonia-fotosintetica).
+
+Aporta un porte ramificado o de abanico al sector trasero de El Lomo. La elección exige una pieza fotosintética y se sitúa a principios de 2028. Frente a una gorgonia no fotosintética, encaja con el plan alimentario previsto. La identidad concreta determina el porte y los cuidados.
+
+**Selección y papel en Veril.** Consulta la [composición, los criterios y las alternativas del grupo](../README.md) y la [red trófica de Veril](../../red-trofica.md) para situar este organismo entre sus recursos y consumidores. Para recibirlo, sigue la [aclimatación de coraliformes](../../aclimatacion.md#corales-y-coraliformes).
+
 Consulta el [README de esta carpeta](README.md) para el estado y, si existen, las fichas de las unidades.
 
 ## Fuentes y alcance de la evidencia

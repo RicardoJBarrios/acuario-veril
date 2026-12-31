@@ -4,7 +4,7 @@
 
 ## Ficha general aplicada a Veril
 
-El calendario menciona una pieza ramificada en Z04 para diciembre, pero la deja condicionada a luz de la minirrepisa frontal y espacio que deje el martillo. No forma parte cerrada de la composición. Confirmar especie, requisitos y emplazamiento antes de abrir una unidad.
+El calendario menciona una pieza ramificada en Z04 para 2028, pero la deja condicionada a luz de la minirrepisa frontal y espacio que deje el martillo. Conserva su carácter opcional en la composición aprobada. Confirmar especie, requisitos y emplazamiento antes de abrir una unidad.
 
 ## Requisitos biológicos relevantes
 

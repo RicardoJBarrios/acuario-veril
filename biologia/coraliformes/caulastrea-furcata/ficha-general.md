@@ -42,6 +42,12 @@ Reserva margen para la expansión nocturna y para futuras divisiones. Evita roce
 
 ## Aplicación a Veril
 
+[Alternativa documentada y criterios para reconsiderarla](../alternativas.md#alternativa-caulastrea-furcata).
+
+Es el primer LPS del calendario y aporta cabezas verdes en El Lomo. Combina simbiosis fotosintética y captura de alimento. Su incorporación inicia el seguimiento del consumo mineral antes de ampliar el conjunto calcificador.
+
+**Selección y papel en Veril.** Consulta la [composición, los criterios y las alternativas del grupo](../README.md) y la [red trófica de Veril](../../red-trofica.md) para situar este organismo entre sus recursos y consumidores. Para recibirlo, sigue la [aclimatación de coraliformes](../../aclimatacion.md#corales-y-coraliformes).
+
 Consulta el [README de esta carpeta](README.md) para el estado y, si existen, las fichas de las unidades.
 
 ## Fuentes y alcance de la evidencia

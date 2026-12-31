@@ -44,6 +44,12 @@ Es una de las piezas con mayor alcance dentro de la selección. Incluso entre to
 
 ## Aplicación a Veril
 
+[Opciones históricas y reservas del diseño](../alternativas.md#catálogo-de-opciones-consideradas).
+
+La torch dorada es el protagonista móvil de La Cornisa. Combina simbiosis fotosintética y captura de alimento. Se prioriza una cabeza de cultivo de extensión conocida para ajustar su tamaño al espacio de la repisa.
+
+**Selección y papel en Veril.** Consulta la [composición, los criterios y las alternativas del grupo](../README.md) y la [red trófica de Veril](../../red-trofica.md) para situar este organismo entre sus recursos y consumidores. Para recibirlo, sigue la [aclimatación de coraliformes](../../aclimatacion.md#corales-y-coraliformes).
+
 Consulta el [README de esta carpeta](README.md) para el estado y, si existen, las fichas de las unidades.
 
 ## Fuentes y alcance de la evidencia

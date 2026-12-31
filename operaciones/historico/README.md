@@ -27,6 +27,8 @@ WHERE magnitud = 'salinidad' AND muestra = 'mezcla'
 ORDER BY fecha, linea;
 ```
 
+La consulta `python3 .tools/historico/historico.py plan` devuelve las ventanas de 2027 y 2028 y la aprobación de la composición. Se reconstruye desde el calendario común. Los registros de Operaciones documentan las incorporaciones ejecutadas.
+
 ## Registrar y mantener
 
 1. Añade el hecho o la lectura al [diario](../README.md), en su fecha y con la fuente que corresponda. Mantén las actuaciones y lecturas allí y enlaza las interpretaciones de su ficha temática.

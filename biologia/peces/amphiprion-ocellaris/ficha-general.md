@@ -59,6 +59,10 @@ Durante la consolidación de la pareja pueden aparecer persecuciones breves. Vig
 
 ## Aplicación a Veril
 
+La pareja Snowflake y Frostbite aporta los protagonistas móviles y dos variedades de una misma especie. Consume alimento preparado y presas animales y devuelve nutrientes al sistema por excreción. Frente a ampliar la lista de peces, concentra la actividad visual en una pareja cuyo seguimiento puede hacerse individualmente.
+
+**Selección y papel en Veril.** Consulta la [composición, los criterios y las alternativas del grupo](../README.md) y la [red trófica de Veril](../../red-trofica.md) para situar este organismo entre sus recursos y consumidores. Para recibirlo, sigue la [aclimatación de peces](../../aclimatacion.md#peces).
+
 Consulta el [README de esta carpeta](README.md) para el estado y, si existen, las fichas de las unidades.
 
 ## Fuentes y alcance de la evidencia

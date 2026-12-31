@@ -42,6 +42,10 @@ Comparte parte del recurso con los caracoles de roca. La talla adulta y el acces
 
 ## Aplicación a Veril
 
+Se elige inicialmente un ejemplar para película y recursos de arena superficial y roca baja. Complementa las superficies utilizadas por los pastadores de cristal. Las ampliaciones conservan su propio criterio de disponibilidad de alimento.
+
+**Selección y papel en Veril.** Consulta la [composición, los criterios y las alternativas del grupo](../README.md) y la [red trófica de Veril](../../red-trofica.md) para situar este organismo entre sus recursos y consumidores. Para recibirlo, sigue la [aclimatación de invertebrados](../../aclimatacion.md#invertebrados-móviles).
+
 Consulta el [README de esta carpeta](README.md) para el estado y, si existen, las fichas de las unidades.
 
 ## Fuentes y alcance de la evidencia

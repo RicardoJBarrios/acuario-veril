@@ -44,6 +44,12 @@ Deja distancia del martillo y comprueba sombra y flujo a medida que crecen ambos
 
 ## Aplicación a Veril
 
+[Opciones históricas y reservas del diseño](../alternativas.md#catálogo-de-opciones-consideradas).
+
+Es la opción de SPS ramificado para 2028. Aporta otra forma de crecimiento y demanda de luz y calcificación al conjunto fotosintético. Conserva su carácter opcional para poder decidir con el crecimiento del martillo y la lectura de la minirrepisa.
+
+**Selección y papel en Veril.** Consulta la [composición, los criterios y las alternativas del grupo](../README.md) y la [red trófica de Veril](../../red-trofica.md) para situar este organismo entre sus recursos y consumidores. Para recibirlo, sigue la [aclimatación de coraliformes](../../aclimatacion.md#corales-y-coraliformes).
+
 Consulta el [README de esta carpeta](README.md) para el estado y, si existen, las fichas de las unidades.
 
 ## Fuentes y alcance de la evidencia

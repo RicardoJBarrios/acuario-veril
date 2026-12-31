@@ -20,6 +20,8 @@ La propuesta sitúa Leptastrea en un canto y un martillo ramificado en el tramo 
 
 ### Criterios de colocación y alternativas
 
+[Comparativa común de sustituciones y reservas](../../../biologia/coraliformes/alternativas.md#sustituciones-del-diseño-por-coral-elegido).
+
 #### Ocupación prevista
 
 Los ≈125 µmol·m⁻²·s⁻¹ estimados para el perfil final corresponden al punto central. La separación de la torch en el tramo medio y trasero favorece al martillo. Su encaje ahí depende también de la incidencia local del flujo y del espacio de los LPS de El Lomo.
@@ -44,13 +46,13 @@ El propietario sitúa el SPS en una minirrepisa de Z04 que sobresale hacia el cr
 
 Una [*Stylophora* de ramas cortas y gruesas](https://www.orafarm.com/product/stellar-stylophora/) es una candidata para estudiar un perfil más compacto que el de la *Montipora digitata*. Se valoraría con Veril maduro y con un ejemplar de porte conocido. Los ≈125 µmol·m⁻²·s⁻¹ corresponden al centro de la losa. La luz del saliente se valorará por separado. Mantener un perímetro libre alrededor del martillo y decidir sobre el SPS después de observar el alcance del martillo y de la torch abiertos. Las futuras ramas deberán quedar fuera del alcance de ambos y dejar margen a la *Leptastrea* y los LPS de Z03.
 
-#### Evaluación del 25 de diciembre
+#### Diseño y seguimiento del crecimiento
 
-El [informe](../../../biologia/incorporaciones/evaluacion.md) puntúa El Puente con **7,5/10**. Estima capacidad para **una o dos colonias principales** en los **18 × 15 cm** de proyección. Los ≈125 µmol·m⁻²·s⁻¹ del centro le parecen razonables para el martillo. El canto de la *Leptastrea* tiene exposición propia pendiente. El tramo medio-trasero izquierdo queda como primer punto a estudiar para el martillo por su geometría. La evaluación prefiere la forma ramificada por la posibilidad de controlar el volumen separando ramas. Para el flujo, buscar una oscilación natural de los pólipos. Una inclinación forzada y permanente o golpes contra el esqueleto indicarían un punto demasiado expuesto. [Guía del martillo](https://tidalgardens.com/articles/coral-care-articles/hammer-coral-care.html)
+La referencia espacial es de **una o dos colonias principales** en los **18 × 15 cm** de proyección. Los ≈125 µmol·m⁻²·s⁻¹ del centro sirven de referencia para el martillo. El canto de la *Leptastrea* tiene exposición propia pendiente. El tramo medio-trasero izquierdo queda como primer punto a estudiar para el martillo por su geometría. El diseño previsto prefiere la forma ramificada por la posibilidad de controlar el volumen separando ramas. Para el flujo, buscar una oscilación natural de los pólipos. Una inclinación forzada y permanente o golpes contra el esqueleto indicarían un punto demasiado expuesto. [Guía del martillo](https://tidalgardens.com/articles/coral-care-articles/hammer-coral-care.html)
 
 La *Leptastrea* naranja, cobriza o dorada aportaría color y textura incrustante de perfil bajo, conserva la losa visible y deja abierto El Túnel. El martillo verde menta o bicolor con puntas violetas sería un foco secundario de balanceo compacto. La revisión propone introducir *Leptastrea* primero, el martillo después y valorar el SPS al ver crecer a ambos. Una losa con tres frags podría admitirlos inicialmente y perder espacio con las ramas, los tentáculos y el avance incrustante. Propone márgenes orientativos de **3–5 cm** para *Leptastrea*, **8–12 cm** para martillo y **5–10 cm** para el crecimiento inicial de un SPS. Califica como medio-alto el contacto martillo–SPS y martillo–*Leptastrea*. [Guía de *Leptastrea*](https://tidalgardens.com/articles/coral-care-articles/leptastrea-coral-care.html)
 
-El [calendario integrado](../../../biologia/incorporaciones/evaluacion.md) propone junio para *Leptastrea*, octubre para el martillo y diciembre para la *Stylophora*, todo en 2027. Valorar el martillo si hay margen de apertura y corriente indirecta. Para la *Stylophora*, comprobar la luz del saliente y el espacio disponible tras observar el desarrollo de los corales de Z04.
+El [calendario común](../../../biologia/incorporaciones/README.md) propone junio para *Leptastrea*, octubre para el martillo en 2027 y conserva la *Stylophora* como opcional para 2028. Valorar el martillo si hay margen de apertura y corriente indirecta. Para la *Stylophora*, comprobar la luz del saliente y el espacio disponible tras observar el desarrollo de los corales de Z04.
 
 ### Seguimiento local
 

@@ -4,7 +4,7 @@
 
 ## Ficha general aplicada a Veril
 
-Propuesta de julio en Z03, color preferido turquesa, azul verdoso o lavanda. Requiere repisa abierta/protegida, espacio de expansión y revisión de temperatura y consumo mineral. Confirmar taxón y pieza.
+Selección aprobada, prevista para septiembre en Z03, color preferido turquesa, azul verdoso o lavanda. Requiere repisa abierta/protegida, espacio de expansión y revisión de temperatura y consumo mineral. Confirmar taxón y pieza.
 
 ## Requisitos biológicos relevantes
 
