@@ -2,8 +2,8 @@
   "actual": {
     "documentos": 122,
     "documentos_contexto": 109,
-    "nodos": 1128,
-    "aristas": 2203,
+    "nodos": 1131,
+    "aristas": 2209,
     "imagenes": 41
   },
   "antiguo_alcance_biologico": {
@@ -270,9 +270,9 @@
   "relaciones": {
     "alimento_previsto": 2,
     "alternativa_considerada": 6,
-    "consulta_contexto": 201,
+    "consulta_contexto": 200,
     "consulta_ficha": 72,
-    "contains": 691,
+    "contains": 694,
     "cultivo_comercial": 2,
     "dieta_aplicada": 2,
     "evalua_alternativa": 147,
@@ -281,7 +281,7 @@
     "inoculado_como": 4,
     "programa_propuesta": 18,
     "protocolo_de_cuarentena": 2,
-    "references": 792,
+    "references": 796,
     "tiene_ficha": 24,
     "tiene_imagen": 49,
     "tiene_propuesta": 18,

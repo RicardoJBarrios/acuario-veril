@@ -31,7 +31,7 @@ La consulta `python3 .tools/historico/historico.py plan` devuelve las ventanas d
 
 ## Registrar y mantener
 
-1. Añade el hecho o la lectura al [diario](../README.md), en su fecha y con la fuente que corresponda. Mantén las actuaciones y lecturas allí y enlaza las interpretaciones de su ficha temática.
+1. Añade el hecho o la lectura al [diario](../README.md), en su fecha y con la fuente que corresponda. Incluye allí las actuaciones, lecturas y cálculos derivados, con su método y unidades. Enlaza las interpretaciones de su ficha temática.
 2. Usa `registrar` para añadir una lectura a la serie y regenerar la base. Pasa el resultado literal y la línea exacta del diario en `--evidencia`. Consulta `registrar --help` para incluir la muestra, la unidad y el instrumento, entre otros campos. Indica `--hora` y `--zona-horaria` juntos cuando conste el momento.
 3. Usa `sincronizar` tras añadir una operación o corregir una fila existente del índice. La importación valida el día y la correspondencia de la lectura y la jeringa con la evidencia. La base se publica completa tras la validación y se rechazan duplicados.
 

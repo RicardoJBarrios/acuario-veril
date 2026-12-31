@@ -72,6 +72,7 @@ El manual no cuantifica un margen de error para cada lectura. Las áreas represe
 | [16 dic. · 10:00](../../../operaciones/2026/12.md#dia-16) | — | ≈18 |
 | [16 dic. · 21:45](../../../operaciones/2026/12.md#dia-16) | — | 16 |
 | [23 dic. antes del cambio](../../../operaciones/2026/12.md#dia-23) | — | ≈17 |
+| [31 dic. antes del cambio](../../../operaciones/2026/12.md#dia-31) | — | 13 |
 
 El propietario consideró poco fiable la tira del 6 de noviembre. El [resumen del ciclado](../ciclado/seguimiento-del-ciclado.md#seguimiento-y-resumen-de-mediciones) aporta las unidades de las tiras cuando se omitieron en el diario.
 

@@ -41,6 +41,7 @@ La banda ilustra medio paso de la [tabla impresa](salifert-calcium-profi-test/sa
 | [12 dic](../../../operaciones/2026/12.md#dia-12) | Salifert | 409,20 | 400 ppm · Jeringa 0,20 mL |
 | [16 dic](../../../operaciones/2026/12.md#dia-16) | Salifert | 419,43 | 410 ppm · Jeringa 0,18 mL |
 | [23 dic](../../../operaciones/2026/12.md#dia-23) | Salifert | 439,89 | 430 ppm · Jeringa 0,14 mL |
+| [31 dic](../../../operaciones/2026/12.md#dia-31) | Salifert | 445,01 | 435 ppm · Jeringa 0,13 mL · interpolado |
 
 </details>
 

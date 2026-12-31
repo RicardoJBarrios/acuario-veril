@@ -12,7 +12,7 @@ Compra el 16/12/2026, Easybooster Nano de 250 mL de Elite Reef Kanarias, lote EB
 
 Aporte de 0,75 mL documentado. El propietario comunicó aportes diarios salvo el 24/12 en el periodo descrito y un aporte a las 21:45 el 27/12. Las fechas y horas concretas se conservan en Operaciones.
 
-El **29/12/2026** se registró otro aporte de **0,75 mL**, sin hora indicada.
+El **29/12/2026** se registró un aporte de **0,75 mL**, sin hora indicada. El **31/12/2026 a las 18:20** se añadieron otros **0,75 mL**.
 
 ## Observaciones y comprobaciones
 
@@ -31,6 +31,12 @@ Las indicaciones del envase se cotejaron con las cuatro fotos del propietario.
 [conector]: https://www.easyreefs.com/products-3/equipment-and-accessories/easyconnect-25/
 
 [Comparar presentación, pauta y aporte registrado](../aportes-documentados.md)
+
+### Pauta de Veril
+
+Cada escalón se mantiene **dos semanas** antes de valorar el siguiente. El inicio de 0,75 mL/día fue el 16/12/2026 y el 24/12 no se administró. El 30/12 se cumplieron 14 días naturales desde el inicio. La siguiente dosis calculada es **1,5 mL/día**, medibles con dos tomas de 0,75 mL, y se valorará según los resultados y la respuesta del sistema. El 31/12 se administraron 0,75 mL. La subida queda como siguiente escalón, pendiente de aplicación.
+
+La referencia de dos semanas es la pauta elegida para Veril. La tabla comercial siguiente usa semanas para describir la recomendación del fabricante.
 
 ### Dosis de referencia para Veril
 

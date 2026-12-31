@@ -71,6 +71,18 @@ para verificar la adquisición. Distingue compra, préstamo y uso documentado.
 Incluye las alternativas en el listado o comparativa del tema. Crea una
 ficha individual cuando Veril disponga del producto o el propietario la pida.
 
+## Mantener el estado del sistema
+
+Tras registrar una medición, cambio de equipo, configuración, habitante, operación o decisión que afecte al estado vigente, revisa y actualiza [Estado del sistema](estado-del-sistema.md) en la misma tarea. Conserva la fecha y el contexto de cada dato, distingue muestra anterior y posterior a un cambio y enlaza su fuente. Comprueba también la fecha de cobertura y conserva las últimas lecturas disponibles de los parámetros que no se hayan medido de nuevo. Si el registro solo añade un dato histórico que no cambia la síntesis vigente, verifica el índice y conserva el estado actual.
+
+## Hora de los registros
+
+Cuando el propietario comunique una actuación u observación sin indicar hora, registra como hora asumida la hora local de recepción de su mensaje en Atlantic/Canary. Obtén la hora del mensaje a partir de sus metadatos cuando estén disponibles y señala que es la hora de comunicación. Si el mensaje sitúa el hecho en otro momento o con aproximación, conserva esa indicación. Si no se dispone de la hora de recepción del mensaje, deja la hora sin determinar hasta recuperarla.
+
+## Cálculos en Operaciones
+
+En cada entrada de Operaciones incluye los cálculos correspondientes a las lecturas o actuaciones registradas. Conserva el dato original y presenta por separado el resultado derivado, su fórmula o tabla, unidades, aproximación y supuestos. Indica las filas interpoladas y enlaza el método cuando corresponda. Sincroniza las fichas y el histórico con estos datos.
+
 ## Histórico de Veril
 
 Ante preguntas sobre una fecha, evolución, actuación o medición, consulta el [histórico SQLite](operaciones/historico/README.md) junto con el grafo y verifica las entradas del diario pertinentes. Consulta `dia`, `operaciones --texto` o `mediciones` según la pregunta. Los días están indexados íntegramente y las series contienen una selección de lecturas verificadas; busca en el diario si la serie es incompleta o no devuelve resultados.

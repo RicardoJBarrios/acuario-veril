@@ -74,6 +74,7 @@ El 25 de octubre se corrigió el procedimiento Salifert. Las tiras Tetra expresa
 | [16 dic](../../../operaciones/2026/12.md#dia-16) | Salifert | 7,3 | 10:00 · 0,52 mL |
 | [16 dic](../../../operaciones/2026/12.md#dia-16) | Salifert | 7,3 | 21:45 · 0,52 mL |
 | [23 dic](../../../operaciones/2026/12.md#dia-23) | Salifert | 7,3 | 0,52 mL |
+| [31 dic](../../../operaciones/2026/12.md#dia-31) | Salifert | 7,0 | 0,54 mL · antes del cambio |
 
 </details>
 

@@ -71,6 +71,7 @@ Las áreas muestran el intervalo de la tira del 5 de septiembre, la revisión fo
 | [12 dic](../../../operaciones/2026/12.md#dia-12) | Salifert | 8 | — |
 | [16 dic](../../../operaciones/2026/12.md#dia-16) | Salifert | 8 | 10:00 |
 | [23 dic](../../../operaciones/2026/12.md#dia-23) | Salifert | 8 | Antes del cambio |
+| [31 dic](../../../operaciones/2026/12.md#dia-31) | Salifert | 8 | Muestra retirada antes del cambio, analizada a las 18:00 |
 
 </details>
 

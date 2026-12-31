@@ -119,6 +119,7 @@ La banda muestra la [tolerancia declarada de la sonda](sonoff-snzb-02ld/sonoff-s
 | [16 dic](../../../operaciones/2026/12.md#dia-16) | Sonda HA | 25,2 | 21:38 |
 | [16 dic](../../../operaciones/2026/12.md#dia-16) | Diario | 25,1 | 21:45 |
 | [23 dic](../../../operaciones/2026/12.md#dia-23) | Diario | 24,8 | Antes del cambio |
+| [31 dic](../../../operaciones/2026/12.md#dia-31) | Diario | 25,4 | Hora e instrumento no indicados |
 
 </details>
 

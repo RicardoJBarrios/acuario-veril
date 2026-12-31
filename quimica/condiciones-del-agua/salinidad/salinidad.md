@@ -84,6 +84,7 @@ La primera gráfica conserva los intervalos en ppt del 5 de septiembre y del 31 
 | [16 dic](../../../operaciones/2026/12.md#dia-16) | Salinidad | 35 | 10:00 | SG 1,0266 (escala) |
 | [16 dic](../../../operaciones/2026/12.md#dia-16) | Salinidad | 35,5 | 21:45 | SG ≈1,0270 |
 | [23 dic](../../../operaciones/2026/12.md#dia-23) | Salinidad | 35 | Antes del cambio | SG 1,0266 (escala) |
+| [31 dic](../../../operaciones/2026/12.md#dia-31) | Salinidad | 35 | Antes del cambio | SG 1,0266 (escala) |
 </details>
 
 ## Referencias para interpretar la lectura

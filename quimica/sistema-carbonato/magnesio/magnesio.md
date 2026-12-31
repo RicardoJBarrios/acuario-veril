@@ -40,6 +40,7 @@ La banda ilustra medio paso de la [tabla impresa](salifert-magnesium-profi-test/
 | [12 dic](../../../operaciones/2026/12.md#dia-12) | Salifert | 1442,43 | 1410 ppm · Jeringa 0,06 mL |
 | [16 dic](../../../operaciones/2026/12.md#dia-16) | Salifert | 1381,05 | 1350 ppm · Jeringa 0,10 mL |
 | [23 dic](../../../operaciones/2026/12.md#dia-23) | Salifert | 1411,74 | 1380 ppm · Jeringa 0,08 mL |
+| [31 dic](../../../operaciones/2026/12.md#dia-31) | Salifert | 1427,09 | 1395 ppm · Jeringa 0,07 mL · interpolado |
 
 </details>
 

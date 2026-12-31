@@ -31,6 +31,16 @@ Para comparar alimentos por volumen, se necesita su composición y concentració
 
 [Sumar los ocho aportes de fitoplancton del 20 al 27 de noviembre](fitoplancton-y-cristales.md).
 
+## Pauta de Easybooster en Veril
+
+Cada escalón se mantiene **dos semanas**. La dosis registrada es de **0,75 mL/día** desde el 16/12, con el 24/12 sin aporte. El siguiente escalón es **1,5 mL/día**, pendiente de aplicación. [Cálculo y referencia de la unidad](productos/easy-reefs-easybooster-nano-unidad.md#pauta-de-veril).
+
+## Aportes previstos para el 1 de enero
+
+Está previsto comenzar **Easybooster Nano a 1,5 mL/día**. El propietario también prevé reanudar AF Life Source a la mitad de la recomendación comercial. La referencia de Aquaforest es **10 mL por 100 L** al menos semanalmente, que para los 75 L nominales equivale a **7,5 mL**. La mitad es **3,75 mL**, medibles con una cuchara de **3,75 mL**. [Ficha y pauta oficial](productos/aquaforest-life-source.md).
+
+Estas cantidades son previsiones. Registrar en Operaciones las dosis realmente añadidas y su hora. La nueva pauta de Life Source sustituye la referencia anterior de 5 mL semanales.
+
 ## Sigue el destino de un aporte
 
 Imagina que un copépodo consume alimento y después lo captura otro habitante. La materia ha pasado de un organismo a otro y sigue dentro del sistema. Compara ese recorrido con [la retirada de material](../../sistema/procesamiento/README.md) durante una limpieza.
@@ -48,7 +58,7 @@ Imagina que un copépodo consume alimento y después lo captura otro habitante. 
 | Aporte | Pauta de referencia y alcance |
 | --- | --- |
 | Fitoplancton vivo | El calendario original proponía **3 mL diarios**. El recordatorio del día de cambio se refería a esa misma toma si todavía no se había administrado. |
-| AF Life Source | **5 mL semanales**, previstos a mitad de semana y diluidos antes en agua del acuario. |
+| AF Life Source | **3,75 mL semanales previstos**, media dosis comercial para 75 L nominales. Diluir antes en agua del acuario. |
 | Easybooster Nano | **0,75 mL diarios** en la pauta de gel. El volumen de gel y el de alimento vivo describen productos distintos. |
 | Tropic Marin Nitribiotic | El calendario original proponía **0,4 mL semanales** al terminar el cambio y reactivar el skimmer **3–4 h** después. Es una propuesta del calendario. La aplicación efectiva se consulta por fecha. |
 | Microfauna viva | Según necesidad y capacidad de mantener la población. [Criterios de incorporación](../microfauna/README.md#incorporar-y-observar-microfauna). |

@@ -1,5 +1,9 @@
 # Operaciones de Veril
 
+Si el propietario comunica un hecho sin hora, se registra como hora asumida la hora local de recepción del mensaje, según la regla de [AGENTS.md](../AGENTS.md#hora-de-los-registros).
+
+Cada entrada incluye sus lecturas originales y los cálculos derivados pertinentes, con fórmula o tabla, unidades y aproximaciones.
+
 [Inicio](../README.md) · [Casos prácticos](../README.md#casos-por-tema)
 
 Cada mes reúne las actuaciones y observaciones por día. El selector de fechas de cada mes lleva directamente a la entrada diaria. Las evidencias enlazadas desde cada entrada se consultan en las fichas del tema correspondiente. Para seguir un proceso, compara las fechas de una misma fila antes de consultar el caso práctico.

@@ -51,6 +51,7 @@ La banda aplica la [exactitud del HI736 a 25 °C](hanna-hi736/hanna-hi736.md#esp
 | [16 dic](../../../operaciones/2026/12.md#dia-16) | Hanna HI736 | 0,092 | 30 ppb de P · 10:00 |
 | [16 dic](../../../operaciones/2026/12.md#dia-16) | Hanna HI736 | 0,083 | 27 ppb de P · 21:45 |
 | [23 dic](../../../operaciones/2026/12.md#dia-23) | Hanna HI736 | 0,080 | 26 ppb de P · Antes del cambio |
+| [31 dic](../../../operaciones/2026/12.md#dia-31) | Hanna HI736 | 0,0368 | 12 ppb de P · antes del cambio |
 
 </details>
 
