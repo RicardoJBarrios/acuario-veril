@@ -1,5 +1,29 @@
 # *Trochus* y caracoles de aspecto similar
 
+## Ficha técnica
+
+### Datos clave
+
+- **Distribución natural** · Para T. histrio, arrecifes someros del Indo-Pacífico. La distribución cambia entre las especies vendidas como trochus.
+- **Tamaño de referencia** · T. histrio se comercializa con una referencia adulta de 3–5 cm de concha. Rochia nilotica puede alcanzar unos 15 cm de diámetro.
+- **Alimentación** · Principalmente películas de microalgas y biofilm; no confiarle algas largas.
+- **Rasgo práctico** · Algunos se enderezan si tienen apoyo; no es una garantía para cada individuo.
+
+### Parámetros y mantenimiento en acuario
+
+| Parámetro | Orientación de mantenimiento |
+| --- | --- |
+| Temperatura | 24–26 °C |
+| Densidad relativa (SG) | 1,025–1,026 |
+| pH | 8,1–8,4 |
+| Química y seguimiento | Como referencia general de arrecife para la concha, Ca 380–450 mg/L y KH 7–8 dKH (referencias de Veril). Interpretar junto con el pH y con la tendencia de crecimiento. |
+
+Pauta de mantenimiento orientativa. La pauta corresponde a la especie de referencia. El nombre comercial agrupa especies diferentes. [Korallifarmi, pauta para T. histrio](https://korallifarmi.fi/products/trochus-histrio).
+
+**Manejo prioritario** · Las patas y el sustrato firme pueden ayudar a enderezarse. Protege las entradas de bombas y comprueba la talla adulta antes de elegir una especie.
+
+Para el acuario concreto, consultar las [referencias químicas de Veril](../../../quimica/referencias-quimicas.md).
+
 ## Referencia visual
 
 ![Trochus tricolor de Veril durante la recepción del 23/12/2026](fotos/caracol-pequeno-1.jpg)
@@ -9,6 +33,18 @@ Trochus tricolor de Veril durante la recepción del 23/12/2026. Foto: Veril.
 ## Identificación y variantes
 
 *Trochus* y caracoles comercializados como «trochus» comprenden varias especies y algunos géneros próximos. ORA comercializa como trochus a *Rochia nilotica*. Ese nombre de venta no identifica al tricolor de Veril ni a Stroll. Fotografía perfil, base y abertura, además del pie, con una escala. [Catálogo ORA](https://www.orafarm.com/products/invertebrates/snails/)
+
+### Variedades habituales en acuariofilia
+
+Los nombres comerciales agrupan especies distintas; el color o el dibujo por sí solos no identifican el ejemplar. La talla adulta importa para los 60 L de urna y los frags de Veril.
+
+| Nombre de venta o especie | Rasgos y utilidad | Consideración para Veril |
+| --- | --- | --- |
+| *Trochus histrio*, «banded trochus» | Concha cónica con bandas; pastador de películas. TMC lo incluye entre las especies para acuarios Next Wave 60/85. | Primera referencia para consultar un segundo ejemplar; pedir identificación y talla adulta. |
+| *Trochus* sp., «banded» o «tricolor» | Etiquetas que pueden describir el dibujo sin identificar la especie. | No atribuir al tricolor actual una especie por su aspecto; comprobar el lote nuevo. |
+| *Rochia nilotica*, antes *Trochus niloticus* | ORA la vende como «trochus» de cultivo y señala que puede enderezarse; ejemplares silvestres pueden alcanzar unos 15 cm de diámetro. | Su talla adulta potencial la hace poco apropiada para este montaje; no confundir talla de venta con talla adulta. |
+
+El comportamiento de enderezarse depende del ejemplar y del apoyo disponible. [TMC](https://www.tropicalmarinecentre.com/de/downloads/files/instructions/The%20Next%20Wave%2060/NW_60_85_INSTRUCTION_WEB_V07.pdf) · [ORA](https://www.orafarm.com/product/trochus-snail/) · [Perfil pesquero WCS](https://s3.amazonaws.com/WCSResources/file_20201023_124658_WCS%2BFisheries%2BProfile%2B290920%2BWEB_eTz.pdf).
 
 ## Anatomía y rasgos distintivos
 

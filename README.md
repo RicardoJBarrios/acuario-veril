@@ -13,7 +13,7 @@ Los primeros zoas forman un jardín de **siete bases en La Baja**. La siguiente 
 | Consulta | Dónde seguir |
 | --- | --- |
 | Estado y evolución | [Fase, equipos y habitantes](estado-del-sistema.md#fase-equipo-y-habitantes) · [Última ronda del agua del acuario](estado-del-sistema.md#mediciones-fechadas) |
-| Equipos y montaje | [Sistema](sistema/README.md) · [Cámaras S01–S03](sistema/zonas-del-sump.md) · [Mapa de las zonas del display](sistema/hardscape/zonas/README.md) · [Piezas impresas](sistema/README.md#piezas-impresas) |
+| Equipos y montaje | [Sistema](sistema/README.md) · [Urna, fabricación y cámaras S01–S03](sistema/urna-vistas/README.md) · [Mapa de las zonas del display](sistema/hardscape/zonas/README.md) · [Piezas impresas](sistema/README.md#piezas-impresas) |
 | Agua, tests y referencias | [Química](quimica/README.md) · [Cómo registrar una medición](quimica/medicion/README.md#cómo-registrar-una-medición) · [Referencias químicas](quimica/referencias-quimicas.md) |
 | Habitantes y alimentación | [Biología](biologia/README.md) · [Unidades registradas](biologia/README.md#unidades-registradas) · [Alimentación](biologia/alimentacion/README.md) |
 | Qué ocurrió y cuándo | [Operaciones por fechas y procesos](operaciones/README.md) · [Histórico SQLite](operaciones/historico/README.md) |
@@ -31,7 +31,7 @@ Los primeros zoas forman un jardín de **siete bases en La Baja**. La siguiente 
 ## Casos por tema
 
 - **Agua.** [Comparar las muestras del 16 y el 23 de diciembre](quimica/medicion/interpretar-una-serie.md#entre-los-cambios-del-16-y-el-23).
-- **Montaje.** [Separar el efecto de una limpieza del cambio de bomba](sistema/circulacion/README.md#interpretar-un-cambio-de-caudal).
+- **Montaje.** [Separar el efecto de una limpieza del cambio de bomba](sistema/circulacion/retorno.md#interpretar-un-cambio-de-caudal).
 - **Biología.** [Seguir el destino de un aporte](biologia/red-trofica.md#destino-de-un-aporte) y [comparar la recuperación de una película](biologia/microfauna/observacion-y-maduracion.md#medir-la-recuperación-de-una-película).
 - **Luz y señales.** [Reconstruir una dosis diaria](sistema/iluminacion/plan-iluminacion.md#caso-de-dosis-diaria-en-la-baja) y [leer el historial del control térmico](quimica/condiciones-del-agua/temperatura/control-termico.md#leer-el-historial-del-controlador).
 

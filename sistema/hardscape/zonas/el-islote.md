@@ -10,7 +10,7 @@ La [roca 01](../rocas/README.md#roca-01) es casi cúbica, con una ligera pendien
 
 En **Azul 55**, 52 interpolado → ≈65. En **Arrecife 75**, 85 y 75 medidos, media 80 → ≈100. Valores en µmol de fotones·m⁻²·s⁻¹. A la derecha de cada flecha figura la referencia corregida y redondeada (×1,25). [Mapa de luz y perfiles](../../iluminacion/mapa-de-luz.md).
 
-Baja a moderada, estimada. La isla está debajo de la Tourbon, que apunta por encima de ella hacia el frente. Puede recibir retorno atenuado desde el frontal. [Circulación del display](../../circulacion/README.md#movimiento-del-display).
+Baja a moderada, estimada. La isla está debajo de la Tourbon, que apunta por encima de ella hacia el frente. Puede recibir retorno atenuado desde el frontal. [Circulación del display](../../circulacion/movimiento-del-display.md#movimiento-del-display).
 
 ## Uso y ocupación
 
@@ -37,7 +37,7 @@ Para la xenia, tanto la estimación de Azul 55 como la referencia final de Arrec
 
 #### Qué podría cambiar la decisión
 
-La [ficha de compatibilidad](../../../biologia/coraliformes/xenia/README.md) aconseja evitar la proximidad a bombas, jardines de zoas y paredes de GSP. **Z02 está bajo la Tourbon y detrás de Z01.** Los 5 cm de arena dificultan el avance por contacto, pero un fragmento desprendido puede viajar con la [circulación circular observada](../../circulacion/README.md#circulación-comprobada) y fijarse fuera de la isla.
+La [ficha de compatibilidad](../../../biologia/coraliformes/xenia/README.md) aconseja evitar la proximidad a bombas, jardines de zoas y paredes de GSP. **Z02 está bajo la Tourbon y detrás de Z01.** Los 5 cm de arena dificultan el avance por contacto, pero un fragmento desprendido puede viajar con la [circulación circular observada](../../circulacion/movimiento-del-display.md#circulación-comprobada) y fijarse fuera de la isla.
 
 **Para la revisión con el proveedor**, el propietario estima que hay [**unos 13,5 cm entre la roca y la Tourbon**](../../../operaciones/2026/12.md#dia-23). Interesa valorar la altura adulta de la colonia con los pólipos desplegados y el acceso para controlar su expansión en la propia isla. Si la xenia pudiera alcanzar la bomba o resultara difícil de contener, «Papaya» ganaría prioridad siempre que el ejemplar disponible ofrezca una ventaja real de mantenimiento. La posible pared de GSP en Z11 sigue abierta y exigiría conservar acceso entre ambas colonias.
 

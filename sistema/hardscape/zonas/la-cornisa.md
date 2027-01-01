@@ -10,7 +10,7 @@ Repisa de **≈100 × 60 mm**, algo más de **10 cm sobre la arena** de La Cala.
 
 En **Azul 55**, 50,8 interpolado → ≈65. En **Arrecife 75**, 70 medido → ≈90. Valores en µmol de fotones·m⁻²·s⁻¹. A la derecha de cada flecha figura la referencia corregida y redondeada (×1,25). [Mapa de luz y perfiles](../../iluminacion/mapa-de-luz.md).
 
-Media a baja. La repisa está en el plano de la salida del sump y recibe el flujo de la Mantis de forma indirecta, tras rebotar en el cristal derecho. [Circulación del display](../../circulacion/README.md#movimiento-del-display).
+Media a baja. La repisa está en el plano de la salida del sump y recibe el flujo de la Mantis de forma indirecta, tras rebotar en el cristal derecho. [Circulación del display](../../circulacion/movimiento-del-display.md#movimiento-del-display).
 
 ## Uso y ocupación
 

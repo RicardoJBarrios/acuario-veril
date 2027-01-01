@@ -12,13 +12,13 @@ Instalada en septiembre de 2026. La fecha y el proveedor de adquisición quedan 
 
 ## Ubicación, uso y configuración
 
-Está en el display, orientada hacia el frente. Ajustada el **29/12/2026** al **50 %**, con patrón **Random (aleatorio) cada 5 s**. La toma asignada el 26/12/2026 es `off-act-03`. Las cotas están en [Movimiento del display](README.md#movimiento-del-display).
+Está en el display, orientada hacia el frente. Ajustada el **29/12/2026** al **50 %**, con patrón **Random (aleatorio) cada 5 s**. La toma asignada el 26/12/2026 es `off-act-03`. Las cotas están en [Movimiento del display](../movimiento-del-display.md#movimiento-del-display).
 
 ## Observaciones y comprobaciones
 
-El 17/09/2026, al 40 %, se vio circular partículas alrededor de la roca. La [observación del 23/12](README.md#circulación-comprobada) describe el recorrido general con el ajuste en uso.
+El 17/09/2026, al 40 %, se vio circular partículas alrededor de la roca. La [observación del 23/12](../movimiento-del-display.md#circulación-comprobada) describe el recorrido general con el ajuste en uso.
 
-El **30/12/2026**, al revisar la bomba, se encontró dentro de su cuerpo la concha de [Stroll](../../biologia/invertebrados/trochus/unidad-liv-0005-stroll.md). Se plantea que pudo entrar y no conseguir salir. La concha quedó en la arena como recuerdo.
+El **30/12/2026**, al revisar la bomba, se encontró dentro de su cuerpo la concha de [Stroll](../../../biologia/invertebrados/trochus/unidad-liv-0005-stroll.md). Se plantea que pudo entrar y no conseguir salir. La concha quedó en la arena como recuerdo.
 
 ## Historial y estado actual
 

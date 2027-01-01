@@ -10,7 +10,7 @@ Franja entre El Islote y La Ensenada. El tramo posterior mide **≈26 × 6 cm**.
 
 En **Azul 55**, 56,6 interpolado → ≈70. En **Arrecife 75**, 75 medido → ≈95. Valores en µmol de fotones·m⁻²·s⁻¹. A la derecha de cada flecha figura la referencia corregida y redondeada (×1,25). [Mapa de luz y perfiles](../../iluminacion/mapa-de-luz.md).
 
-Parte del circuito observado. El corredor conecta la salida del Túnel con el ramal entre islas. [Circulación del display](../../circulacion/README.md#movimiento-del-display).
+Parte del circuito observado. El corredor conecta la salida del Túnel con el ramal entre islas. [Circulación del display](../../circulacion/movimiento-del-display.md#movimiento-del-display).
 
 ## Uso y ocupación
 

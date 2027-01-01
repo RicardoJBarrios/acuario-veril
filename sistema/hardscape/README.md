@@ -1,5 +1,7 @@
 # Hardscape de Veril
 
+[Dimensión espacial](dimension-espacial.md)
+
 La composición instalada combina dos islas, dos apoyos principales y una losa que deja un paso bajo el puente. La arena enmarca las islas y conserva una playa frontal y un corredor trasero. El espacio libre permite acceder al cristal, sifonar y dejar margen a las colonias.
 
 - [Inventario de las diez rocas](rocas/README.md).
@@ -71,7 +73,7 @@ El inventario inicial de roca era de **7,25 kg**, antes de adquirir piezas adici
 
 El espacio libre entre las rocas y a su alrededor permite nadar, acceder a los cristales, mantener playas y corredores y reservar espacio para el crecimiento. Una repisa ofrece una superficie superior y otra bajo ella con distinta exposición. Las grietas y voladizos pueden servir de refugio si el organismo puede entrar y salir. El tamaño del hueco y su acceso para la observación y el mantenimiento se valoran junto con las necesidades de cada especie.
 
-La composición puede cambiar cuando crezcan las colonias. Conviene conservar las separaciones y rutas previstas al decidir una ubicación, sin dar por supuesto que dos caras de una misma roca reciben la misma luz o corriente. El [mapa de luz](../iluminacion/mapa-de-luz.md), la [circulación local](../circulacion/README.md#circulación-comprobada) y las fichas de zonas aportan el contexto para cada apoyo.
+La composición puede cambiar cuando crezcan las colonias. Conviene conservar las separaciones y rutas previstas al decidir una ubicación, sin dar por supuesto que dos caras de una misma roca reciben la misma luz o corriente. El [mapa de luz](../iluminacion/mapa-de-luz.md), la [circulación local](../circulacion/movimiento-del-display.md#circulación-comprobada) y las fichas de zonas aportan el contexto para cada apoyo.
 
 En el diseño se consideraron composiciones abiertas, masivas, en islas, con corredores y verticales. Cada una reparte de forma distinta superficies, refugios y espacio libre. En Veril, las islas separadas y el canal conservan arena libre alrededor de las masas, mientras el puente deja un paso bajo la losa.
 

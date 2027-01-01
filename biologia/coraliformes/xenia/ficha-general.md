@@ -1,5 +1,30 @@
 # *Xenia* sp. · pulsante compacta
 
+## Ficha técnica
+
+### Datos clave
+
+- **Distribución natural** · Arrecifes del Indo-Pacífico y del mar Rojo, según especie.
+- **Tamaño de referencia** · Colonia expansiva; sin talla máxima fiable para el taxón aún no identificado.
+- **Alimentación** · Principalmente fotosimbiosis; sin ración carnosa rutinaria.
+- **Rasgo práctico** · Sus pólipos pueden pulsar y extenderse a rocas vecinas.
+
+### Parámetros y mantenimiento en acuario
+
+| Parámetro | Orientación de mantenimiento |
+| --- | --- |
+| Temperatura | 24–26 °C |
+| Densidad relativa (SG) | 1,023–1,026 |
+| pH | 7,9–8,3 |
+| Sistema carbonato | KH 8–12 dKH, Ca 380–450 ppm y Mg 1.250–1.350 ppm, en las unidades de la fuente. En blandos sirve como referencia del agua compartida. |
+| Nutrientes | Amoníaco y nitrito no detectables. OATA sugiere NO₃ ≤40 mg/L y PO₄ ≤0,05 mg/L para su grupo. |
+
+Orientación de grupo para preparar el agua. Las condiciones del vivero y la respuesta de la colonia guían la aclimatación. [OATA, guía de grupo](https://ornamentalfish.org/what-we-do/advice-information/care-sheets/corals/how-to-look-after-soft-corals/).
+
+**Luz, flujo y espacio** · 30–50 µmol de fotones/m²/s como punto de partida bajo luz intensa, usando la banda baja de Tidal Gardens. Flujo suave y roca aislada. La corriente modifica la pulsación. [Referencia de mantenimiento](https://tidalgardens.com/stock-xenia-red-sea.html).
+
+Para el acuario concreto, consultar las [referencias químicas de Veril](../../../quimica/referencias-quimicas.md).
+
 ## Referencia visual
 
 ![Xenia pulsante rosa pálido, en frag compacto](fotos/referencia-xenia.jpg)

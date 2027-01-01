@@ -1,5 +1,30 @@
 # *Euphyllia glabrescens*
 
+## Ficha técnica
+
+### Datos clave
+
+- **Distribución natural** · Indo-Pacífico.
+- **Tamaño de referencia** · Coralitos de 20–30 mm; los tentáculos pueden extenderse mucho más.
+- **Alimentación** · Fotosimbiosis y posible captura de alimento animal fino.
+- **Rasgo práctico** · Tentáculos largos con puntas redondeadas; gran alcance al abrirse.
+
+### Parámetros y mantenimiento en acuario
+
+| Parámetro | Orientación de mantenimiento |
+| --- | --- |
+| Temperatura | 24–26 °C |
+| Densidad relativa (SG) | 1,023–1,026 |
+| pH | 8,1–8,3 |
+| Sistema carbonato | KH 8–12 dKH, Ca 380–450 ppm y Mg 1.250–1.350 ppm, en las unidades de la fuente. El calcio y la alcalinidad sostienen la formación de esqueleto. El seguimiento del consumo orienta cualquier aporte. |
+| Nutrientes | Amoníaco y nitrito no detectables. OATA sugiere NO₃ ≤20 mg/L y PO₄ ≤0,05 mg/L para su grupo. |
+
+Orientación de grupo para preparar el agua. Las condiciones del vivero y la respuesta de la colonia guían la aclimatación. [OATA, guía de grupo](https://ornamentalfish.org/what-we-do/advice-information/care-sheets/corals/how-to-look-after-large-polyp-stony-corals/).
+
+**Luz, flujo y espacio** · Luz baja a intermedia como inicio, en las bandas de 30–50 y 50–150 µmol de fotones/m²/s que usa el cultivador. Ajustar según procedencia. Flujo indirecto y espacio para tentáculos y barrenderos. [Referencia de mantenimiento](https://tidalgardens.com/articles/coral-care-articles/torch-coral-care.html).
+
+Para el acuario concreto, consultar las [referencias químicas de Veril](../../../quimica/referencias-quimicas.md).
+
 ## Referencia visual
 
 ![Torch dorada con puntas azuladas. El encuadre se centra en los tentáculos](fotos/referencia-torch-oro.jpg)

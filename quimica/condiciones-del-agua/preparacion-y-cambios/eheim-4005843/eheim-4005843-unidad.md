@@ -10,7 +10,7 @@ Adquirido según el inventario de infraestructura. Fecha y proveedor pendientes 
 
 ## Ubicación, uso y configuración
 
-Material auxiliar para llenado del display y trasvases entre cámaras o recipientes. El [retorno permanente](../../../../sistema/circulacion/README.md#retorno-y-caudal-medido) emplea su propio tubo.
+Material auxiliar para llenado del display y trasvases entre cámaras o recipientes. El [retorno permanente](../../../../sistema/circulacion/retorno.md#retorno-y-caudal-medido) emplea su propio tubo.
 
 ## Observaciones y comprobaciones
 

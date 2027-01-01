@@ -6,11 +6,13 @@
 
 ## Adquisición y recepción
 
-El rollo figura disponible en la documentación de fabricación. Fecha y proveedor de compra pendientes de localizar.
+El rollo se compró en **Amazon**, según confirmó el propietario. La fecha exacta de compra está pendiente de recuperar.
 
 ## Ubicación, uso y configuración
 
-Pieza de apoyo de la [base de la urna](zonas-del-sump.md#construcción-y-acceso). Cubre **0,24 m²**. Al recortar la pieza de un rollo de 150 × 32 cm, queda aproximadamente otra pieza de 75 × 32 cm.
+Pieza de apoyo de la [base de la urna](fabricacion.md#construcción). Cubre **0,24 m²**. Al recortar la pieza de un rollo de 150 × 32 cm, queda aproximadamente otra pieza de 75 × 32 cm.
+
+La pieza va entre el tablero y la base de vidrio. El montaje documentado prevé extenderla bajo toda la huella, seca, sin pliegues, juntas ni solapes, sobre un tablero rígido, limpio, plano y nivelado. Se instala sin adhesivo salvo indicación del fabricante de la urna. Su función es repartir el contacto y absorber pequeñas irregularidades superficiales.
 
 ## Observaciones y comprobaciones
 

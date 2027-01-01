@@ -10,7 +10,7 @@ Comprado el **19/11/2026**. El registro no precisa el proveedor de esta unidad.
 
 ## Ubicación, uso y configuración
 
-El **30/11/2026** se colocaron **190 mL** en un calcetín colgado en la tercera cámara, hoy denominada [S03 · Retorno](../../../sistema/zonas-del-sump.md#s03--retorno). Fue un refuerzo de la filtración existente durante maduración.
+El **30/11/2026** se colocaron **190 mL** en un calcetín colgado en la tercera cámara, hoy denominada [S03 · Retorno](../../../sistema/urna-vistas/sump.md#s03--retorno). Fue un refuerzo de la filtración existente durante maduración.
 
 ## Observaciones y comprobaciones
 

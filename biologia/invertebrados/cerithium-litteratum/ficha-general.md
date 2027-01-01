@@ -1,5 +1,29 @@
 # *Cerithium litteratum*
 
+## Ficha técnica
+
+### Datos clave
+
+- **Distribución natural** · Atlántico occidental tropical, incluida la zona del Caribe.
+- **Tamaño de referencia** · Concha de hasta 34 mm según Bailey-Matthews.
+- **Alimentación** · Películas, diatomeas y material orgánico superficial; varía con el recurso.
+- **Rasgo práctico** · Concha estrecha y actividad sobre arena superficial y roca baja.
+
+### Parámetros y mantenimiento en acuario
+
+| Parámetro | Orientación de mantenimiento |
+| --- | --- |
+| Temperatura | 22–26 °C (72–78 °F, redondeado) |
+| Densidad relativa (SG) | 1,023–1,026 (referencia de arrecife) |
+| pH | 8,0–8,3 |
+| Química y seguimiento | Ca 380–450 mg/L y KH 7–8 dKH (referencias de Veril) como referencia general de arrecife para la concha. |
+
+Pauta de mantenimiento orientativa. [Salty Underground, ficha de Cerithium litteratum](https://www.saltyunderground.com/marine-invertebrates/cerith-snail-cerithium-litteratum).
+
+**Manejo prioritario** · Ofrecer arena superficial y roca baja con película. Revisar la actividad al anochecer antes de valorar si aprovecha el recurso.
+
+Para el acuario concreto, consultar las [referencias químicas de Veril](../../../quimica/referencias-quimicas.md).
+
 ## Referencia visual
 
 ![Concha de Cerithium litteratum. Se aprecia el perfil alto y nudoso](fotos/referencia-cerithium.jpg)
@@ -9,6 +33,17 @@ Concha de Cerithium litteratum. Se aprecia el perfil alto y nudoso. [James St. J
 ## Identificación y variantes
 
 *Cerithium litteratum*, cerítido tropical con concha alta, robusta y esculturas en relieve. El museo Bailey-Matthews documenta conchas de unos 34 mm. Los rótulos «Florida», «dwarf» y «Cerithium» designan lotes con alcance distinto. Pide identidad, talla adulta y procedencia. [Bailey-Matthews National Shell Museum](https://shells.shellmuseum.org/shell/cerithium-litteratum/)
+
+### Variedades habituales en acuariofilia
+
+| Nombre de venta o especie | Rasgos y utilidad | Consideración para Veril |
+| --- | --- | --- |
+| *Cerithium litteratum* | El museo Bailey-Matthews describe conchas de hasta 34 mm. La forma alargada ayuda a distinguir el grupo, no identifica por sí sola la especie. | Es la selección prevista para enero; comprobar talla e identidad del lote. |
+| «Florida cerith» | Nombre comercial para ceritios de Florida; según el proveedor, pueden alcanzar unos 38 mm y recorrer roca y arena. | «Florida» no demuestra que sea *C. litteratum*. |
+| «Dwarf cerith» o ceritio enano | Etiqueta para ejemplares pequeños que pueden acceder a huecos estrechos. Algunas fuentes usan *C. lutosum*, pero no todos los lotes están identificados. | Pedir identificación y talla adulta; no asumir que equivale al ceritio elegido. |
+| *Cerithium* sp. de cultivo | ORA ofrece ceritios de cultivo de las islas Marshall sin identificar la especie en la ficha comercial. | Alternativa si se conoce el lote y su talla; no atribuirlo a *C. litteratum*. |
+
+La dieta y el uso de arena y roca varían entre especies e individuos. [Bailey-Matthews](https://shells.shellmuseum.org/shell/cerithium-litteratum/) · [KP Aquatics](https://www.kpaquatics.com/product/cerith-snail/) · [ORA](https://www.orafarm.com/product/cerith-snails/).
 
 ## Anatomía y rasgos distintivos
 

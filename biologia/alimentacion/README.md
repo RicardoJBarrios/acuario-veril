@@ -6,6 +6,10 @@ La [Investigación de alimentación](investigacion-de-alimentacion.md) propone c
 
 [Fichas de productos](productos/README.md) · [Aportes documentados](aportes-documentados.md) · [Red trófica](../red-trofica.md)
 
+## Plan de alimentación según la población
+
+Preparar la alimentación del [blénido previsto en febrero](../incorporaciones/README.md#entrada-ecsenius) y de la [pareja de payasos prevista en marzo](../incorporaciones/README.md#entrada-ocellaris), comprobando la aceptación individual al llegar. En abril se prevé una [gamba y después un Phrontis](../incorporaciones/README.md#calendario-de-2027): ambos necesitan acceso a alimento animal. Los caracoles pastadores dependen de biofilm y algas apropiadas. Las raciones y horarios se ajustan a los animales presentes; el calendario no acredita su incorporación.
+
 ## Dieta de los ocellaris, el stigmatura y otros candidatos
 
 | Candidato | Qué debe poder comer | Qué comprobar en Veril |
@@ -16,7 +20,7 @@ La [Investigación de alimentación](investigacion-de-alimentacion.md) propone c
 | *Elacatinus oceanops*, alternativa al blénido | Partículas animales finas y accesibles junto a un posadero. | Confirmar alimento aceptado con el proveedor y revisar tamaño y trayectoria antes de reutilizar la pauta del blénido. |
 | *Nemateleotris magnifica*, alternativa al blénido | Partícula adecuada y accesible en la columna de agua, con espacio cerca de su refugio. | Observar si sale a capturar y si el flujo o los compañeros le impiden acceder. Validar la aceptación antes de automatizar. |
 
-Estas especies describen el escenario de trabajo, con convivencia e incorporaciones por decidir. Para el blénido, las guías de acuario coinciden en aportar material vegetal y admiten consumo de presas pequeñas. Difieren en el peso que atribuyen al ramoneo y al zooplancton. Veril debe observar la dieta aceptada por el ejemplar y su condición corporal. [Ficha de *A. ocellaris*, ORA](https://www.orafarm.com/product/ocellaris-clownfish/) · [Guía de *Ecsenius*, LiveAquaria](https://www.liveaquaria.com/blogs/stocking-your-aquarium/bring-on-the-clowns-blennies-of-the-genus-ecsenius) · [Ficha de *E. stigmatura*, Saltcorner](https://mobile.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=325&filter=0).
+La composición de tres peces está aprobada; sus incorporaciones son futuras y la convivencia se comprobará al introducirlos. Para el blénido, las guías de acuario coinciden en aportar material vegetal y admiten consumo de presas pequeñas. Difieren en el peso que atribuyen al ramoneo y al zooplancton. Veril debe observar la dieta aceptada por el ejemplar y su condición corporal. [Ficha de *A. ocellaris*, ORA](https://www.orafarm.com/product/ocellaris-clownfish/) · [Guía de *Ecsenius*, LiveAquaria](https://www.liveaquaria.com/blogs/stocking-your-aquarium/bring-on-the-clowns-blennies-of-the-genus-ecsenius) · [Ficha de *E. stigmatura*, Saltcorner](https://mobile.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=325&filter=0).
 
 ## Marine-S, Seaweed Extreme y alimentos manuales
 

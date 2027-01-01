@@ -77,7 +77,7 @@ Tras registrar una medición, cambio de equipo, configuración, habitante, opera
 
 ## Hora de los registros
 
-Cuando el propietario comunique una actuación u observación sin indicar hora, registra como hora asumida la hora local de recepción de su mensaje en Atlantic/Canary. Obtén la hora del mensaje a partir de sus metadatos cuando estén disponibles y señala que es la hora de comunicación. Si el mensaje sitúa el hecho en otro momento o con aproximación, conserva esa indicación. Si no se dispone de la hora de recepción del mensaje, deja la hora sin determinar hasta recuperarla.
+Cuando el propietario comunique una actuación u observación sin indicar hora, registra como hora asumida la hora local de recepción de su mensaje en Atlantic/Canary. Obtén la hora del mensaje a partir de sus metadatos cuando estén disponibles. Si no están disponibles, consulta el reloj local al comenzar a procesar el mensaje y registra esa hora como aproximación de la hora de comunicación. Señala que la hora es asumida. Si el propietario proporciona o corrige la hora, usa la indicada y actualiza los registros relacionados. Si el mensaje sitúa el hecho en otro momento o con aproximación, conserva esa indicación.
 
 ## Cálculos en Operaciones
 

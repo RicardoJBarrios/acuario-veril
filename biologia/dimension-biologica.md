@@ -2,6 +2,19 @@
 
 La dimensión biológica explica cómo conviven los organismos y cómo su actividad transforma el arrecife. Incluye las comunidades microbianas, la microfauna, las algas y simbiontes, los organismos sésiles y la fauna móvil. Las fichas de cada grupo conservan las especies, las unidades y su seguimiento.
 
+## Cómo se organiza una comunidad
+
+Una comunidad se establece a medida que encuentra superficies, alimento, refugios y condiciones que permiten persistir. La colonización inicial puede cambiar con la luz, la dieta y la llegada de nuevos consumidores. Una inoculación acredita la entrada de organismos y las observaciones repetidas permiten valorar si persisten.
+
+La **capacidad biológica** reúne varios límites. La transformación de amonio depende de los biofilms y las condiciones del agua. El espacio de nado y los refugios condicionan a la fauna móvil. Los organismos sésiles compiten por sustrato, luz y acceso al flujo. La alimentación modifica tanto los recursos de los animales como la demanda de oxígeno y la materia que habrá que retirar. El mismo volumen puede sostener comunidades distintas según esos márgenes.
+
+| Proceso | Qué se observa |
+| --- | --- |
+| Sucesión y colonización | Aparición, desaparición y distribución de biofilms, algas e incrustantes a lo largo del tiempo. |
+| Transferencia de alimento | Quién captura o consume el recurso y qué parte queda accesible a otros organismos. [Red trófica](red-trofica.md). |
+| Competencia | Pérdida de acceso a comida, refugio, superficie o luz, incluso cuando no hay agresión visible. |
+| Crecimiento y reproducción | Expansión y ocupación real de las colonias, persistencia de poblaciones y eventual aparición de nuevos individuos. |
+
 ## Del establecimiento al arrecife mixto
 
 El [arranque sin peces](../quimica/nutrientes-y-ciclo-del-nitrogeno/ciclado/ciclado.md) utilizó arena AF Bio Sand activada, FritzZyme 9 como inoculante y Fishless Fuel como aporte controlado de nitrógeno. El ciclado, iniciado el 12/10 y cerrado el 18/11/2026, demostró respuesta ante las cargas del ensayo. La maduración posterior implica el establecimiento de biofilms y refugios, disponibilidad de alimento y estabilidad del conjunto bajo sus aportes reales.
@@ -33,7 +46,7 @@ La [red trófica](red-trofica.md) describe quién aprovecha cada recurso. Un pas
 ## Compatibilidad y crecimiento
 
 - **Refugio y territorio.** Valorar talla adulta, recorridos, acceso al alimento y refugios alternativos. La pareja de *Amphiprion ocellaris* es el centro de la propuesta de peces. Añadir el blénido dependerá del espacio, la coexistencia y la dieta efectiva.
-- **Luz y corriente.** Comparar la necesidad de cada colonia con el [PPFD del perfil en uso](../sistema/iluminacion/mapa-de-luz.md) y con el [flujo local](../sistema/circulacion/README.md#circulación-comprobada). Los planos de medición son referencias; una repisa, un canto y una pared pueden recibir luz distinta.
+- **Luz y corriente.** Comparar la necesidad de cada colonia con el [PPFD del perfil en uso](../sistema/iluminacion/mapa-de-luz.md) y con el [flujo local](../sistema/circulacion/movimiento-del-display.md#circulación-comprobada). Los planos de medición son referencias; una repisa, un canto y una pared pueden recibir luz distinta.
 - **Contacto.** Valorar el espacio con pólipos abiertos, tentáculos de agresión, crecimiento incrustante y sombreado futuro. Mantener la arena que separa La Baja y El Islote y preservar las zonas de paso cuando crezcan las colonias.
 - **Superficies verticales.** La coralina espontánea puede ocupar paños accesibles. Una colonia expansiva se estudia como opción de la zona concreta, con acceso para contenerla. Las juntas, la entrada y el retorno se mantienen libres.
 - **Alimentación.** En la etapa actual la planificación de alimento se centra en los consumidores que lo requieren. Los coraliformes fotosintéticos elegidos se valoran por su respuesta a luz, química y flujo, consultando su ficha si se considera un aporte directo.

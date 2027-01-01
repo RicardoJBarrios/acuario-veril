@@ -1,5 +1,29 @@
 # *Lysmata amboinensis* y *Lysmata debelius*
 
+## Ficha técnica
+
+### Datos clave
+
+- **Distribución natural** · Arrecifes tropicales del Indo-Pacífico. Ambas especies se refugian en grietas y oquedades.
+- **Tamaño de referencia** · L. amboinensis, alrededor de 5–6 cm de cuerpo sin antenas. L. debelius, unos 3–4 cm en acuario según Mare 2000. [Mare 2000](https://www.mare2000.it/Invertebrati/lysmata_d.htm).
+- **Alimentación** · Omnívora; porciones animales y alimento variado accesibles.
+- **Rasgo práctico** · Gambas limpiadoras que necesitan refugio durante la muda.
+
+### Parámetros y mantenimiento en acuario
+
+| Parámetro | Orientación de mantenimiento |
+| --- | --- |
+| Temperatura | 24–27 °C para L. amboinensis. 23–27 °C para L. debelius |
+| Densidad relativa (SG) | 1,023–1,026 para L. amboinensis. 1,020–1,025 en la ficha de L. debelius |
+| pH | 8,0–8,4 para L. amboinensis. 8,1–8,4 para L. debelius |
+| Química y seguimiento | Interaquaristik indica KH 7–10 dKH para L. amboinensis. Evitar cobre y cambios de salinidad, especialmente al recibirlas. |
+
+Pauta de mantenimiento orientativa. [Fishkeeper, L. debelius](https://www.fishkeeper.co.uk/fish/marine/crabs-shrimp/fire-shrimp-blood-shrimp-). [Interaquaristik, L. amboinensis](https://www.interaquaristik.de/Weissband-Putzergarnele-Lysmata-amboinensis-ca.-3-0-4-0-cm/11789).
+
+**Manejo prioritario** · Refugio de muda y ración propia. La evidencia disponible no establece una necesidad de dosificar yodo para la muda. Valorar nutrición, estabilidad y depredación antes de atribuir un problema a un oligoelemento. [Holmes-Farley, química del yodo](https://reefs.com/magazine/chemistry-and-the-aquarium-iodine-in-marine-aquaria-part-i/).
+
+Para el acuario concreto, consultar las [referencias químicas de Veril](../../../quimica/referencias-quimicas.md).
+
 ## Referencia visual
 
 ![Lysmata amboinensis con la banda blanca entre dos rojas](fotos/verilpedia-lysmata-amboinensis.jpg)

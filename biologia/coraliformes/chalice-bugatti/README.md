@@ -1,5 +1,7 @@
 # Chalice «Bugatti»
 
+
+[Plan de incorporación y condiciones](../../incorporaciones/README.md#calendario-de-2027) · [Composición del grupo](../README.md).
 [Ficha general integrada de Verilpedia](ficha-general.md)
 
 ## Ficha general aplicada a Veril

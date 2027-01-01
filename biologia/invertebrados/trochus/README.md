@@ -8,6 +8,8 @@ La identidad de género y especie de cada unidad conserva su propio grado de cer
 
 **Seguimiento del 30/12/2026.** Se encontró la concha de Stroll dentro de la Mantis Tourbon 60 y se dejó en la arena como recuerdo. [Hallazgo y seguimiento](unidad-liv-0005-stroll.md#observaciones-y-seguimiento).
 
+En enero de 2027 se prevé incorporar un segundo *Trochus* junto a un *Cerithium*, sin contar todavía su llegada. [Calendario común](../../incorporaciones/README.md#calendario-de-2027) · [Equipo de limpieza](../equipo-de-limpieza.md).
+
 ## Unidades
 
 - [Stroll · `liv-0005`](unidad-liv-0005-stroll.md)

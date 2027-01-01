@@ -10,7 +10,7 @@ La [roca 08](../rocas/README.md#roca-08) está en la cima y la [03](../rocas/REA
 
 En **Azul 55**, 79,2 interpolado → ≈100. En **Arrecife 75**, 105 y 130 medidos, media 117,5 → ≈145. Valores en µmol de fotones·m⁻²·s⁻¹. A la derecha de cada flecha figura la referencia corregida y redondeada (×1,25). [Mapa de luz y perfiles](../../iluminacion/mapa-de-luz.md).
 
-El flujo rodea la masa. Se observa mayor influencia de la Mantis que del retorno, que apunta hacia el lado contrario. [Circulación del display](../../circulacion/README.md#movimiento-del-display).
+El flujo rodea la masa. Se observa mayor influencia de la Mantis que del retorno, que apunta hacia el lado contrario. [Circulación del display](../../circulacion/movimiento-del-display.md#movimiento-del-display).
 
 ## Uso y ocupación
 

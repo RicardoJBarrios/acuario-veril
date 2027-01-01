@@ -1,5 +1,25 @@
 # Organismos del cristal · identificación pendiente
 
+## Ficha técnica
+
+### Datos clave
+
+- **Distribución natural** · Las hipótesis de acelo y gasterópodo abarcan organismos de distinta procedencia.
+- **Tamaño de referencia** · El tamaño adulto depende de cuál sea el organismo. Para distinguir las hipótesis, documentar la forma ventral, el movimiento y la presencia de concha.
+- **Alimentación** · No determinada: las hipótesis consideradas presentan dietas distintas.
+- **Rasgo práctico** · Seguimiento mediante fotos y movimiento, sin asumir que todos sean caracoles.
+
+### Parámetros y mantenimiento en acuario
+
+| Parámetro | Orientación de mantenimiento |
+| --- | --- |
+| Agua del acuario receptor | 24–26 °C y SG 1,023–1,026 como referencia de arrecife tropical para organismos acompañantes. |
+| Recomendación específica | Identificar el taxón antes de asignar límites de pH, temperatura o salinidad propios. |
+
+**Manejo prioritario** · Registrar cara ventral y desplazamiento. Aplicar cuidados dirigidos solo tras identificar el organismo. [OATA, referencia general de arrecife](https://ornamentalfish.org/what-we-do/advice-information/care-sheets/corals/how-to-look-after-soft-corals/).
+
+Para el acuario concreto, consultar las [referencias químicas de Veril](../../../quimica/referencias-quimicas.md).
+
 ## Referencia visual
 
 ![Concha de Stomatella planulata como comparación para la hipótesis de gasterópodo](fotos/verilpedia-stomatella.jpg)
@@ -18,7 +38,7 @@ Un acelo presenta cuerpo aplanado y se desliza sobre la superficie. En una *Stom
 
 ## Hábitat, comportamiento y ciclo vital
 
-En Veril la observación acredita presencia sobre cristales el 22 de noviembre. La expansión, reaparición y hábitat habitual siguen sin comprobarse. Algunas poblaciones de acelós pueden multiplicarse, pero esa capacidad no permite diagnosticar estos ejemplares.
+El cristal permite observar cómo se desplazan los organismos y si vuelven a ocupar el mismo punto. Algunas poblaciones de acelós se multiplican con rapidez. La forma ventral y el modo de avanzar ayudan más a identificar un individuo.
 
 ## Instalación y mantenimiento
 

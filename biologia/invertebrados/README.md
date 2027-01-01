@@ -12,12 +12,12 @@ El grupo reúne invertebrados móviles por el recurso que usan. Dos caracoles pa
 
 | Taxón | Función y situación |
 | --- | --- |
-| [*Trochus*](trochus/README.md) | Pastoreo de roca/cristal. `liv-0005` provisional y `liv-0017` incorporado. |
-| [*Astraea*](astraea/README.md) | Pastoreo de roca/cristal. `liv-0018` incorporado. |
-| [*Cerithium litteratum*](cerithium-litteratum/README.md) | Un ejemplar propuesto para arena superficial y roca baja, sujeto a talla y alimento. |
-| [*Lysmata*](lysmata/README.md) | Una gamba: *L. amboinensis* o *L. debelius*, elección aún abierta. Necesita refugio de muda y ración propia. |
-| [*Phrontis vibex*](phrontis-vibex/README.md) | Un caracol de arena propuesto tras estabilizar alimentación animal; no es pastador de algas. |
-| [*Clibanarius tricolor*](clibanarius-tricolor/README.md) | Un ermitaño propuesto más adelante, solo con bases firmes, conchas de recambio y alimento. |
+| [*Trochus*](trochus/README.md) | Un ejemplar incorporado (`liv-0017`); otro previsto en enero para pastoreo de roca y cristal. Stroll (`liv-0005`) es histórico. |
+| [*Astraea*](astraea/README.md) | Un ejemplar mediano incorporado (`liv-0018`), suficiente para la composición prevista de roca y corales. |
+| [*Cerithium litteratum*](cerithium-litteratum/README.md) | Un ejemplar previsto en enero para arena superficial y roca baja; hasta dos adicionales sin fecha si hay alimento. |
+| [*Lysmata*](lysmata/README.md) | Una gamba en abril: *L. amboinensis* o *L. debelius*, elección aún abierta. Necesita refugio de muda y ración propia. |
+| [*Phrontis vibex*](phrontis-vibex/README.md) | Un caracol en abril, después de la gamba y con alimento animal accesible; un segundo es condicional. No pasta algas. |
+| [*Clibanarius tricolor*](clibanarius-tricolor/README.md) | Un ermitaño previsto en junio, solo con bases firmes, conchas de recambio y alimento. |
 
 ## Criterio común y alternativas
 

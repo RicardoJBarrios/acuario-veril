@@ -10,7 +10,7 @@ Arena entre La Cornisa, el cristal delantero y el separador técnico. Empieza a 
 
 En **Azul 55**, 34,6 interpolado → ≈45. En **Arrecife 75**, 50 medido → ≈65. Valores en µmol de fotones·m⁻²·s⁻¹. A la derecha de cada flecha figura la referencia corregida y redondeada (×1,25). [Mapa de luz y perfiles](../../iluminacion/mapa-de-luz.md).
 
-La corriente a ras de arena queda por describir en el punto del soporte. Se busca flujo indirecto y un apoyo que evite arena sobre el tejido. [Circulación del display](../../circulacion/README.md#movimiento-del-display).
+La corriente a ras de arena queda por describir en el punto del soporte. Se busca flujo indirecto y un apoyo que evite arena sobre el tejido. [Circulación del display](../../circulacion/movimiento-del-display.md#movimiento-del-display).
 
 ## Uso y ocupación
 

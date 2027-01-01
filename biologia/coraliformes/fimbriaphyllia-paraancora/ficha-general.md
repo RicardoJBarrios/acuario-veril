@@ -1,5 +1,30 @@
 # *Fimbriaphyllia paraancora*
 
+## Ficha técnica
+
+### Datos clave
+
+- **Distribución natural** · Indo-Pacífico.
+- **Tamaño de referencia** · Coralitos de 20–40 mm; tentáculos abiertos exceden esa medida.
+- **Alimentación** · Fotosimbiosis; puede capturar pequeñas partículas animales.
+- **Rasgo práctico** · LPS ramificado con puntas de tentáculos en forma de ancla.
+
+### Parámetros y mantenimiento en acuario
+
+| Parámetro | Orientación de mantenimiento |
+| --- | --- |
+| Temperatura | 24–26 °C |
+| Densidad relativa (SG) | 1,023–1,026 |
+| pH | 8,1–8,3 |
+| Sistema carbonato | KH 8–12 dKH, Ca 380–450 ppm y Mg 1.250–1.350 ppm, en las unidades de la fuente. El calcio y la alcalinidad sostienen la formación de esqueleto. El seguimiento del consumo orienta cualquier aporte. |
+| Nutrientes | Amoníaco y nitrito no detectables. OATA sugiere NO₃ ≤20 mg/L y PO₄ ≤0,05 mg/L para su grupo. |
+
+Orientación de grupo para preparar el agua. Las condiciones del vivero y la respuesta de la colonia guían la aclimatación. [OATA, guía de grupo](https://ornamentalfish.org/what-we-do/advice-information/care-sheets/corals/how-to-look-after-large-polyp-stony-corals/).
+
+**Luz, flujo y espacio** · 50–150 µmol de fotones/m²/s como orientación para martillos de acuario. Flujo indirecto con vaivén suave. Separar de la torch y comprobar la extensión completa. [Referencia de mantenimiento](https://www.youtube.com/watch?v=es_XIVptfMM).
+
+Para el acuario concreto, consultar las [referencias químicas de Veril](../../../quimica/referencias-quimicas.md).
+
 ## Referencia visual
 
 ![Martillo ramificado verde con puntas violáceas bajo la luz de catálogo](fotos/referencia-martillo.jpg)

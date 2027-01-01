@@ -10,7 +10,7 @@ Paño de **594 mm de ancho interior** y **≈340 mm de agua sobre la arena** en 
 
 El paño o paso carece de un punto de PPFD propio en el mapa. Las lecturas de zonas vecinas corresponden a sus planos de medida. [Mapa de luz y perfiles](../../iluminacion/mapa-de-luz.md).
 
-La circulación general rodea la roca. Se conserva el paso posterior y el acceso al cristal. [Circulación del display](../../circulacion/README.md#movimiento-del-display).
+La circulación general rodea la roca. Se conserva el paso posterior y el acceso al cristal. [Circulación del display](../../circulacion/movimiento-del-display.md#movimiento-del-display).
 
 ## Uso y ocupación
 

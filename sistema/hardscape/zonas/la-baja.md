@@ -10,7 +10,7 @@ La [roca 06](../rocas/README.md#roca-06) está girada unos grados en sentido hor
 
 En **Azul 55**, 52 interpolado → ≈65. En **Arrecife 75**, 70 medido → ≈90. Valores en µmol de fotones·m⁻²·s⁻¹. A la derecha de cada flecha figura la referencia corregida y redondeada (×1,25). [Mapa de luz y perfiles](../../iluminacion/mapa-de-luz.md).
 
-Baja a la altura de los pólipos, con movimiento suave y casi continuo. La Tourbon queda detrás y por encima de la isla; su influencia puede ser transversal. [Circulación del display](../../circulacion/README.md#movimiento-del-display).
+Baja a la altura de los pólipos, con movimiento suave y casi continuo. La Tourbon queda detrás y por encima de la isla; su influencia puede ser transversal. [Circulación del display](../../circulacion/movimiento-del-display.md#movimiento-del-display).
 
 ## Uso y ocupación
 

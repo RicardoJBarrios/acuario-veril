@@ -1,5 +1,7 @@
 # Procesamiento en Veril
 
+[Dimensión de procesamiento](dimension-de-procesamiento.md)
+
 Veril toma el **método Berlín** como referencia. La roca, el sustrato y los medios del sump aportan superficies colonizadas. El skimmer exporta parte de la materia orgánica cuando se retira el contenido de su copa. El sifonado y los cambios de agua permiten retirar sólidos y agua del sistema. La [circulación](../circulacion/README.md) conecta las superficies activas con las zonas de retirada.
 
 ## Qué le ocurre a la materia

@@ -10,7 +10,7 @@ Paño de **≈308 × 340 mm** en su envolvente de diseño. Incluye la entrada y 
 
 El paño o paso carece de un punto de PPFD propio en el mapa. Las lecturas de zonas vecinas corresponden a sus planos de medida. [Mapa de luz y perfiles](../../iluminacion/mapa-de-luz.md).
 
-La entrada y el retorno condicionan la corriente junto al separador. Mantener despejadas la aproximación y la extracción de la rejilla. [Circulación del display](../../circulacion/README.md#movimiento-del-display).
+La entrada y el retorno condicionan la corriente junto al separador. Mantener despejadas la aproximación y la extracción de la rejilla. [Circulación del display](../../circulacion/movimiento-del-display.md#movimiento-del-display).
 
 ## Uso y ocupación
 

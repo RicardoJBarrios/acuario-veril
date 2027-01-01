@@ -10,7 +10,7 @@ Paso entre la boca frontal y la salida trasera, con fondo de arena, caras interi
 
 El paño o paso carece de un punto de PPFD propio en el mapa. Las lecturas de zonas vecinas corresponden a sus planos de medida. [Mapa de luz y perfiles](../../iluminacion/mapa-de-luz.md).
 
-El circuito general pasa por el entorno del Túnel. No hay un valor local documentado para el interior. [Circulación del display](../../circulacion/README.md#movimiento-del-display).
+El circuito general pasa por el entorno del Túnel. No hay un valor local documentado para el interior. [Circulación del display](../../circulacion/movimiento-del-display.md#movimiento-del-display).
 
 ## Uso y ocupación
 

@@ -12,7 +12,7 @@ Fecha de compra y número de serie pendientes de localizar.
 
 ## Ubicación, uso y configuración
 
-Alimenta [bomba del ATO D-D](../circulacion/dd-h2ocean-compact-ato-gen-2-unidad.md), identificado como `ver-pmp-03`.
+Alimenta [bomba del ATO D-D](../circulacion/dd-h2ocean-compact-ato-gen-2/dd-h2ocean-compact-ato-gen-2-unidad.md), identificado como `ver-pmp-03`.
 
 ## Observaciones y comprobaciones
 

@@ -79,7 +79,7 @@ Una fuente LED permite controlar de forma relativamente independiente distintos 
 - La emisión direccional y la óptica de los módulos pueden crear puntos calientes de PPFD y sombras marcadas entre piezas o colonias
 - El *shimmer* y la variación superficial pueden modificar la exposición instantánea y la percepción visual sin cambiar necesariamente el PPFD medio registrado
 - Un único punto estático puede no representar adecuadamente una superficie tridimensional expuesta a luz dinámica
-- La posición, el soporte, la ventilación y la transferencia de calor de la fuente pertenecen a la [dimensión de infraestructura](../zonas-del-sump.md)
+- La posición, el soporte, la ventilación y la transferencia de calor de la fuente pertenecen a la [dimensión física de la urna](../urna-vistas/dimension-fisica.md)
 - Un canal violeta o azul no demuestra por sí solo que exista una emisión ultravioleta relevante; la banda efectiva debe conocerse o medirse según la fuente
 - La intensidad y el espectro pueden cambiar con la altura, las lentes, la difusión, la suciedad, el envejecimiento y el estado de la luminaria
 
@@ -139,7 +139,7 @@ Su función no consiste simplemente en maximizar las horas de luz. Debe coordina
 - Observación del régimen y ejecución del mantenimiento previsto
 - Tiempo suficiente de oscuridad
 
-La relación con los ritmos y las necesidades de los habitantes se documenta en la [dimensión biológica](../../biologia/dimension-biologica.md). Los límites físicos y energéticos de la fuente pertenecen a la [dimensión de infraestructura](../zonas-del-sump.md).
+La relación con los ritmos y las necesidades de los habitantes se documenta en la [dimensión biológica](../../biologia/dimension-biologica.md). Los límites físicos y energéticos de la fuente pertenecen a la [dimensión física de la urna](../urna-vistas/dimension-fisica.md).
 
 Una exposición más prolongada no compensa automáticamente una intensidad insuficiente ni mejora necesariamente la respuesta de todos los organismos.
 
@@ -356,7 +356,7 @@ En un sistema pequeño, la distancia entre la fuente y las superficies puede var
 - Registrar las zonas medidas para relacionarlas con la compatibilidad documentada en la dimensión biológica
 - Conservar sombras y zonas de menor exposición cuando la comunidad las necesite
 - Evitar cambios simultáneos que impidan interpretar la respuesta
-- Mantener documentada la posición de la fuente y remitir sus límites físicos y de mantenimiento a la [dimensión de infraestructura](../zonas-del-sump.md)
+- Mantener documentada la posición de la fuente y remitir sus límites físicos y de mantenimiento a la [dimensión física de la urna](../urna-vistas/dimension-fisica.md)
 - Reservar un periodo oscuro funcional
 
 ### Compromisos de escala

@@ -1,6 +1,6 @@
 # Control térmico de Veril
 
-La [temperatura del agua](temperatura.md) se mide mediante la sonda [SONOFF `off-sns-05`](sonoff-snzb-02ld/sonoff-snzb-02ld-unidad.md), sumergida en [S02 · Skimmer](../../../sistema/zonas-del-sump.md#s02--skimmer). El [ICA Temperamatic Pro de 100 W](../preparacion-y-cambios/ica-temperamatic-pro-100w/ica-temperamatic-pro-100w-unidad.md) regula el calentamiento local mediante su termostato. El Rowenta enfría el aire del despacho. Las consignas **24 o 25 °C** del aparato corresponden al aire acondicionado.
+La [temperatura del agua](temperatura.md) se mide mediante la sonda [SONOFF `off-sns-05`](sonoff-snzb-02ld/sonoff-snzb-02ld-unidad.md), sumergida en [S02 · Skimmer](../../../sistema/urna-vistas/sump.md#s02--skimmer). El [ICA Temperamatic Pro de 100 W](../preparacion-y-cambios/ica-temperamatic-pro-100w/ica-temperamatic-pro-100w-unidad.md) regula el calentamiento local mediante su termostato. El Rowenta enfría el aire del despacho. Las consignas **24 o 25 °C** del aparato corresponden al aire acondicionado.
 
 ## Alcance y estado
 
@@ -57,7 +57,7 @@ La vista **Temperatura** muestra el motivo del corte, la potencia del ICA y el m
 
 ### Calentador ICA
 
-El calentador `ver-htg-01` está provisionalmente, hasta que llegue el calentador definitivo, en [S01 · Entrada](../../../sistema/zonas-del-sump.md#s01--entrada), con la parte alta visible. Se apaga antes de los cambios de agua y permanece cubierto durante la retirada. La toma `off-act-06` alimenta su termostato. El dial quedó en **25 °C** el 30/11/2026. La protección piloto de Home Assistant actúa por la temperatura del agua de forma independiente de las órdenes al Rowenta.
+El calentador `ver-htg-01` está provisionalmente, hasta que llegue el calentador definitivo, en [S01 · Entrada](../../../sistema/urna-vistas/sump.md#s01--entrada), con la parte alta visible. Se apaga antes de los cambios de agua y permanece cubierto durante la retirada. La toma `off-act-06` alimenta su termostato. El dial quedó en **25 °C** el 30/11/2026. La protección piloto de Home Assistant actúa por la temperatura del agua de forma independiente de las órdenes al Rowenta.
 
 | Estado | Acción de la protección |
 | --- | --- |

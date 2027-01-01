@@ -10,7 +10,7 @@ Compra y recepción registradas el **09/10/2026**. El peso por pieza se estimó 
 
 ## Ubicación, uso y configuración
 
-El **11/10/2026** quedaron provisionalmente en bolsas D-D en la entrada del sump, hoy [S01 · Entrada](../../../sistema/zonas-del-sump.md#s01--entrada). El **30/11/2026** se recolocaron en soporte con refugio para copépodos.
+El **11/10/2026** quedaron provisionalmente en bolsas D-D en la entrada del sump, hoy [S01 · Entrada](../../../sistema/urna-vistas/sump.md#s01--entrada). El **30/11/2026** se recolocaron en soporte con refugio para copépodos.
 
 ## Observaciones y comprobaciones
 

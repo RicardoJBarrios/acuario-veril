@@ -16,7 +16,18 @@ Aquí se reúnen los cnidarios sésiles que estructuran el paisaje: zoántidos, 
 
 ## Propuesta 2027
 
-El [calendario común](../incorporaciones/README.md#calendario-de-2027) concentra ventanas, emplazamientos, colores y condiciones por entrada. Para comparar la ocupación propuesta de las trece zonas, consulta la [vista para el distribuidor](../incorporaciones/propuesta-para-el-distribuidor.md#distribución-propuesta).
+El [calendario común](../incorporaciones/README.md#calendario-de-2027) concentra ventanas, emplazamientos, colores y condiciones por entrada. El conjunto previsto es:
+
+| Ventana | Coral y emplazamiento |
+| --- | --- |
+| Enero | Dos [zoas](zoanthus/README.md) adicionales en Z01, rojo intenso y magenta o violeta. |
+| Febrero | [Xenia pulsante](xenia/README.md) en Z02. |
+| Abril–junio | [Caulastraea](caulastrea-furcata/README.md) y [Blastomussa](blastomussa-wellsi/README.md) en Z03; [Leptastrea](leptastrea/README.md) en Z04. |
+| Julio–agosto | Descanso de incorporaciones y revisión del crecimiento y espacio. |
+| Septiembre–diciembre | [Duncan](duncanopsammia/README.md) en Z03; [martillo](fimbriaphyllia-paraancora/README.md) en Z04; [chalice Bugatti](chalice-bugatti/README.md) en Z07; [torch](euphyllia-glabrescens/README.md) en Z06. |
+| 2028 | [Gorgonia fotosintética](gorgonia-fotosintetica/README.md) en Z03; [Stylophora](stylophora/README.md) opcional en Z04. |
+
+Estas piezas son previstas; las siete bases de zoas de la tabla anterior son las incorporadas. Para comparar la ocupación propuesta de las trece zonas, consulta la [vista para el distribuidor](../incorporaciones/propuesta-para-el-distribuidor.md#distribución-propuesta).
 
 [Sustituciones documentadas por coral elegido](alternativas.md#sustituciones-del-diseño-por-coral-elegido) · [Catálogo de opciones consideradas](alternativas.md#catálogo-de-opciones-consideradas).
 

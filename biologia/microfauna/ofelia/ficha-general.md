@@ -1,5 +1,25 @@
 # Microofiuras · identificación de Ofelia
 
+## Ficha técnica
+
+### Datos clave
+
+- **Distribución natural** · Las microofiuras ocupan hábitats marinos diversos. Ophiactis savignyi presenta distribución tropical y subtropical amplia.
+- **Tamaño de referencia** · O. savignyi tiene un disco de 2,5–5 mm y brazos habitualmente de 13–20 mm. [Smithsonian](https://invasions.si.edu/nemesis/panama/species_summary/157628).
+- **Alimentación** · Partículas capturadas o recogidas con los brazos; dieta individual no confirmada.
+- **Rasgo práctico** · Se refugia en grietas y puede mostrar solo los brazos.
+
+### Parámetros y mantenimiento en acuario
+
+| Parámetro | Orientación de mantenimiento |
+| --- | --- |
+| Agua del acuario receptor | 24–26 °C y SG 1,023–1,026 como referencia de arrecife tropical para organismos acompañantes. |
+| Recomendación específica | Identificar el taxón antes de asignar límites de pH, temperatura o salinidad propios. |
+
+**Manejo prioritario** · Mantener grietas con circulación y evitar cambios bruscos. El disco, los brazos y su regeneración ayudan a orientar la identificación. [OATA, referencia general de arrecife](https://ornamentalfish.org/what-we-do/advice-information/care-sheets/corals/how-to-look-after-soft-corals/).
+
+Para el acuario concreto, consultar las [referencias químicas de Veril](../../../quimica/referencias-quimicas.md).
+
 ## Referencia visual
 
 ![Ofelia en la roca viva, con los brazos bandeados visibles](fotos/ofelia-original-2026-11-19.jpg)
@@ -8,7 +28,7 @@ Ofelia en la roca viva, con los brazos bandeados visibles. Foto: Veril.
 
 ## Identificación y variantes
 
-Microofiura asociada a roca viva. *Ophiactis savignyi* es la hipótesis más probable del propietario, con seis brazos bandeados observados y disco poco visible. *Amphipholis squamata* suele presentar cinco brazos. El recuento ayuda a orientar, pero hay variabilidad y regeneración. [Animal Diversity Web](https://animaldiversity.org/accounts/Ophiactis_savignyi/)
+Microofiura asociada a roca viva. *Ophiactis savignyi* suele presentar seis brazos bandeados. El disco y sus espinas aportan información diagnóstica adicional. *Amphipholis squamata* suele presentar cinco brazos. El recuento ayuda a orientar, pero hay variabilidad y regeneración. [Animal Diversity Web](https://animaldiversity.org/accounts/Ophiactis_savignyi/)
 
 ## Anatomía y rasgos distintivos
 

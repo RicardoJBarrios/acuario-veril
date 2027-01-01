@@ -20,7 +20,7 @@ Fecha de apertura pendiente.
 
 ### Registro de Veril
 
-El propietario comunicó la compra de **1000 g** de AF Life Source el **3 de diciembre de 2026**. La pauta anterior recogía **5 mL semanales**. El propietario prevé reanudar el 01/01/2027 con **3,75 mL**, la mitad de la referencia comercial para 75 L nominales. [Pauta de Veril](../aportes-documentados.md#aportes-previstos-para-el-1-de-enero). Los **7,5 mL** del apartado anterior se obtienen al escalar la referencia comercial. Para atribuir una cantidad a un día concreto se necesita el registro de esa aplicación.
+El propietario comunicó la compra de **1000 g** de AF Life Source el **3 de diciembre de 2026**. La pauta anterior recogía **5 mL semanales**. Se reanudó el 01/01/2027 con **3,75 mL**, la mitad de la referencia comercial para 75 L nominales. [Pauta de Veril](../aportes-documentados.md#aportes-previstos-para-el-1-de-enero). Los **7,5 mL** del apartado anterior se obtienen al escalar la referencia comercial. [Aplicación del 01/01/2027](../../../operaciones/2027/01.md#dia-01).
 
 ### Escalado aritmético con el volumen nominal de Veril
 

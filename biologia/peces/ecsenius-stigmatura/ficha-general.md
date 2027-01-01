@@ -1,5 +1,29 @@
 # *Ecsenius stigmatura*
 
+## Ficha técnica
+
+### Datos clave
+
+- **Distribución natural** · Pacífico occidental, lagunas y arrecifes protegidos.
+- **Tamaño de referencia** · Hasta unos 6 cm, según FishBase.
+- **Alimentación** · Pastoreo de película y alimento preparado variado con componente vegetal.
+- **Rasgo práctico** · Alterna perchas y grietas; necesita acceso a alimento pese a la competencia.
+
+### Parámetros y mantenimiento en acuario
+
+| Parámetro | Orientación de mantenimiento |
+| --- | --- |
+| Temperatura | 23–27 °C |
+| Densidad relativa (SG) | 1,020–1,025 |
+| pH | 8,1–8,4 |
+| Química y seguimiento | Amoníaco y nitrito no detectables. Vigilar que la filtración responda a las tomas de comida. |
+
+Pauta de mantenimiento orientativa. [Guía de mantenimiento de Fishkeeper](https://www.fishkeeper.co.uk/fish/marine/blennies-gobies/gold-streak-blenny).
+
+**Manejo prioritario** · Roca madura y grietas. Ofrece nori o preparado vegetal de tamaño adecuado y observa si un animal con el vientre hundido empieza a picotear corales.
+
+Para el acuario concreto, consultar las [referencias químicas de Veril](../../../quimica/referencias-quimicas.md).
+
 ## Referencia visual
 
 ![Ecsenius stigmatura de perfil, con la mancha oscura junto a la cola](fotos/referencia-ecsenius.jpg)

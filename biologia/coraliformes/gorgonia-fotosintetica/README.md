@@ -1,5 +1,7 @@
 # Gorgonia fotosintética
 
+
+[Plan de incorporación y condiciones](../../incorporaciones/README.md#calendario-de-2028) · [Composición del grupo](../README.md).
 [Alternativa en reserva](../alternativas.md#alternativa-gorgonia-fotosintetica).
 
 [Ficha general integrada de Verilpedia](ficha-general.md)

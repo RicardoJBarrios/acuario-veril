@@ -1,5 +1,25 @@
 # Esponjas de roca viva · Porifera sin determinar
 
+## Ficha técnica
+
+### Datos clave
+
+- **Distribución natural** · Poríferos marinos de distribución muy amplia. Las incrustantes pueden colonizar superficies de roca y refugios.
+- **Tamaño de referencia** · No determinado: depende de la especie y del crecimiento.
+- **Alimentación** · Filtración de partículas y microorganismos; dieta concreta desconocida.
+- **Rasgo práctico** · Filtradoras con poros y ósculos; no todas responden igual a la luz.
+
+### Parámetros y mantenimiento en acuario
+
+| Parámetro | Orientación de mantenimiento |
+| --- | --- |
+| Agua del acuario receptor | 24–26 °C y SG 1,023–1,026 como referencia de arrecife tropical para organismos acompañantes. |
+| Recomendación específica | Identificar el taxón antes de asignar límites de pH, temperatura o salinidad propios. |
+
+**Manejo prioritario** · Mantener sumergidas en traslados y con agua renovada que evite sedimento sobre los ósculos. La luz y el alimento dependen de la especie. [OATA, referencia general de arrecife](https://ornamentalfish.org/what-we-do/advice-information/care-sheets/corals/how-to-look-after-soft-corals/).
+
+Para el acuario concreto, consultar las [referencias químicas de Veril](../../../quimica/referencias-quimicas.md).
+
 ## Referencia visual
 
 ![Roca viva con la zona de esponjas de Veril](fotos/roca-viva-original-2026-11-19.jpg)

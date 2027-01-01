@@ -1,5 +1,30 @@
 # *Caulastraea furcata* · coral trompeta
 
+## Ficha técnica
+
+### Datos clave
+
+- **Distribución natural** · Arrecifes del Indo-Pacífico.
+- **Tamaño de referencia** · Coralitos de menos de 10 mm en la descripción taxonómica; tejido abierto más ancho.
+- **Alimentación** · Fotosimbiosis; puede capturar partículas animales pequeñas.
+- **Rasgo práctico** · LPS de cabezas que se divide y forma colonia.
+
+### Parámetros y mantenimiento en acuario
+
+| Parámetro | Orientación de mantenimiento |
+| --- | --- |
+| Temperatura | 24–26 °C |
+| Densidad relativa (SG) | 1,023–1,026 |
+| pH | 8,1–8,3 |
+| Sistema carbonato | KH 8–12 dKH, Ca 380–450 ppm y Mg 1.250–1.350 ppm, en las unidades de la fuente. El calcio y la alcalinidad sostienen la formación de esqueleto. El seguimiento del consumo orienta cualquier aporte. |
+| Nutrientes | Amoníaco y nitrito no detectables. OATA sugiere NO₃ ≤20 mg/L y PO₄ ≤0,05 mg/L para su grupo. |
+
+Orientación de grupo para preparar el agua. Las condiciones del vivero y la respuesta de la colonia guían la aclimatación. [OATA, guía de grupo](https://ornamentalfish.org/what-we-do/advice-information/care-sheets/corals/how-to-look-after-large-polyp-stony-corals/).
+
+**Luz, flujo y espacio** · 50–70 µmol de fotones/m²/s, intervalo de cultivo citado para Caulastraea comerciales. Flujo que permita expandir las cabezas y retirar partículas. [Referencia de mantenimiento](https://tidalgardens.com/articles/coral-care-articles/candy-cane-coral-care.html).
+
+Para el acuario concreto, consultar las [referencias químicas de Veril](../../../quimica/referencias-quimicas.md).
+
 ## Referencia visual
 
 ![Coral trompeta verde lima fluorescente, fotografía de una cabeza abierta](fotos/referencia-caulastrea.jpg)

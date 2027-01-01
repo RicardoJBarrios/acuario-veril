@@ -1,5 +1,30 @@
 # *Blastomussa wellsi*
 
+## Ficha técnica
+
+### Datos clave
+
+- **Distribución natural** · Indo-Pacífico tropical.
+- **Tamaño de referencia** · Coralitos de 9–14 mm; el manto abierto ocupa más.
+- **Alimentación** · Fotosimbiosis y posible captura de partículas animales pequeñas.
+- **Rasgo práctico** · Manto carnoso y cabezas que pueden ocultar el esqueleto.
+
+### Parámetros y mantenimiento en acuario
+
+| Parámetro | Orientación de mantenimiento |
+| --- | --- |
+| Temperatura | 24–26 °C |
+| Densidad relativa (SG) | 1,023–1,026 |
+| pH | 8,1–8,3 |
+| Sistema carbonato | KH 8–12 dKH, Ca 380–450 ppm y Mg 1.250–1.350 ppm, en las unidades de la fuente. El calcio y la alcalinidad sostienen la formación de esqueleto. El seguimiento del consumo orienta cualquier aporte. |
+| Nutrientes | Amoníaco y nitrito no detectables. OATA sugiere NO₃ ≤20 mg/L y PO₄ ≤0,05 mg/L para su grupo. |
+
+Orientación de grupo para preparar el agua. Las condiciones del vivero y la respuesta de la colonia guían la aclimatación. [OATA, guía de grupo](https://ornamentalfish.org/what-we-do/advice-information/care-sheets/corals/how-to-look-after-large-polyp-stony-corals/).
+
+**Luz, flujo y espacio** · 50–100 µmol de fotones/m²/s como pauta de cultivo. Comenzar en zona resguardada, con flujo que renueve el agua sin plegar el manto. [Referencia de mantenimiento](https://www.riptideaquaculture.com/pages/blasto-coral-care-guide).
+
+Para el acuario concreto, consultar las [referencias químicas de Veril](../../../quimica/referencias-quimicas.md).
+
 ## Referencia visual
 
 ![Blastomussa con manto rojo oscuro y centro turquesa verdoso](fotos/referencia-blasto-vino.jpg)

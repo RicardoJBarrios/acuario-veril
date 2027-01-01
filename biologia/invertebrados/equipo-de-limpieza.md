@@ -4,7 +4,7 @@ La composición recuperada el 14/10/2026 se revisó el 19/10 y se ajustó en la 
 
 | Grupo | Cantidad prevista y motivo |
 | --- | --- |
-| [Trochus](trochus/README.md) y [Astraea](astraea/README.md) | Uno de cada, incorporados el 23/12. Película de roca y cristal. Si se estudia otro *Trochus*, preguntar por *T. histrio* y confirmar el lote. |
+| [Trochus](trochus/README.md) y [Astraea](astraea/README.md) | Uno de cada, incorporados el 23/12. Película de roca y cristal. Se prevé un segundo *Trochus* en enero; preguntar por *T. histrio* y confirmar el lote. Un solo *Astraea* mediano es suficiente para la composición prevista de roca y corales. |
 | [Cerithium](cerithium-litteratum/README.md) | Empezar por uno. Se propusieron hasta tres si queda biofilm accesible en Z08, arena e islas. Priorizar una especie tropical pequeña identificada. |
 | [Phrontis vibex](phrontis-vibex/README.md) | Uno y un segundo condicional. Necesita arena para enterrarse y alimento animal accesible. |
 | [Lysmata](lysmata/README.md) | Una *L. amboinensis* o *L. debelius*. Separar una porción de comida y conservar refugio de muda. |
@@ -15,11 +15,11 @@ La composición recuperada el 14/10/2026 se revisó el 19/10 y se ajustó en la 
 Con el objetivo de hasta tres *Cerithium* y uno o dos *Phrontis*, la propuesta inicial sumaba 8–9 animales comprados, contando los dos caracoles ya incorporados. El directo de Fran, Tropical Fish & Products (18/10/2026), se usó como criterio de dimensionamiento, recepción y alimento posterior. Sus días 28–30 o 45–60, su relación NO₃:PO₄ de 100:1 y la luz durante el ciclado siguen siendo condiciones de su método.
 
 
-## Opción de ampliación del pastoreo
+## Ampliación del pastoreo en enero
 
-El 30/12 se observó una mancha verde extensa en el cristal izquierdo y película en el trasero. El frontal estaba relativamente limpio y el derecho presentaba poca suciedad. Se propone añadir **un Cerithium y un Trochus adicional** a los dos pastadores incorporados, con cuatro caracoles pastadores en total. El Trochus reforzaría cristal y roca. El Cerithium aprovecharía también recursos de superficies bajas y arena superficial. El Phrontis previsto tiene función de carroñero de alimento animal.
+El 30/12 se observó una mancha verde extensa en el cristal izquierdo y película en el trasero. El frontal estaba relativamente limpio y el derecho presentaba poca suciedad. Se prevé añadir **un Cerithium y un Trochus adicional** a los dos pastadores incorporados, con cuatro caracoles pastadores en total. El Trochus reforzaría cristal y roca. El Cerithium aprovecharía también recursos de superficies bajas y arena superficial. El Phrontis previsto tiene función de carroñero de alimento animal.
 
-La opción queda para valorar con el distribuidor. Consultar la identidad y talla adulta del Trochus y seguir la película accesible para los cuatro ejemplares. La extensión de una mancha no determina por sí sola el recurso que se renovará a largo plazo. [Calendario](../incorporaciones/README.md#calendario-de-2027).
+El 01/01/2027 se decidió prever ambos para enero; aún no se han incorporado. Consultar la identidad y talla adulta del Trochus y seguir la película accesible para los cuatro ejemplares. La extensión de una mancha no determina por sí sola el recurso que se renovará a largo plazo. [Calendario](../incorporaciones/README.md#calendario-de-2027).
 
 ## Alternativas y etiquetas comerciales
 

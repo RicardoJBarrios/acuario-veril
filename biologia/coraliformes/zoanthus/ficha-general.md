@@ -1,5 +1,30 @@
 # *Zoanthus* sp. · zoas
 
+## Ficha técnica
+
+### Datos clave
+
+- **Distribución natural** · Costas y arrecifes tropicales y subtropicales. La distribución concreta depende de la especie.
+- **Tamaño de referencia** · Tamaño de pólipo variable; colonia expansiva, sin máximo asignable al grupo.
+- **Alimentación** · Fotosimbiosis y posible captura de partículas finas; no requiere ración fija.
+- **Rasgo práctico** · Pólipos coloniales con gran variedad de colores comerciales.
+
+### Parámetros y mantenimiento en acuario
+
+| Parámetro | Orientación de mantenimiento |
+| --- | --- |
+| Temperatura | 24–26 °C |
+| Densidad relativa (SG) | 1,023–1,026 |
+| pH | 7,9–8,3 |
+| Sistema carbonato | KH 8–12 dKH, Ca 380–450 ppm y Mg 1.250–1.350 ppm, en las unidades de la fuente. En blandos sirve como referencia del agua compartida. |
+| Nutrientes | Amoníaco y nitrito no detectables. OATA sugiere NO₃ ≤40 mg/L y PO₄ ≤0,05 mg/L para su grupo. |
+
+Orientación de grupo para preparar el agua. Las condiciones del vivero y la respuesta de la colonia guían la aclimatación. [OATA, guía de grupo](https://ornamentalfish.org/what-we-do/advice-information/care-sheets/corals/how-to-look-after-soft-corals/).
+
+**Luz, flujo y espacio** · 50–150 µmol de fotones/m²/s como punto de partida para zoántidos. Aclimatar según el morfo y observar apertura y extensión. Corriente indirecta que retire depósitos. Manipular con protección frente a palitoxina. [Referencia de mantenimiento](https://www.youtube.com/watch?v=iOfypaMcU_s).
+
+Para el acuario concreto, consultar las [referencias químicas de Veril](../../../quimica/referencias-quimicas.md).
+
 ## Referencia visual
 
 ![Los siete frags de Veril en La Baja en la vista de posiciones del 24/12/2026](fotos/posiciones-z01-24-diciembre.png)

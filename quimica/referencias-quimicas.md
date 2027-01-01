@@ -8,7 +8,7 @@
 
 Criterios documentados para la maduración de Veril. La tabla distingue objetivos adoptados y bandas de comparación. El [plan de medición](medicion/procedimiento.md#mediciones-de-la-semana) fija las rondas previstas. La serie de cada parámetro recoge las tomas realizadas.
 
-El [RO/DI de Veril](condiciones-del-agua/tds/sistema-ro-di/sistema-ro-di.md#inventario-y-puesta-en-servicio) se instaló el 29/12/2026 y dio **0 TDS** en las primeras pruebas. Antes se usaba [agua desionizada de garrafa](condiciones-del-agua/tds/unex-neutrex-agua-desionizada/unex-neutrex-agua-desionizada.md) para el [ATO Gen 2](../sistema/circulacion/dd-h2ocean-compact-ato-gen-2-unidad.md) y para preparar mezclas. El primer uso del agua del nuevo equipo queda por registrar. Solo se añade sal al preparar agua salada. La [pauta de cambio](condiciones-del-agua/preparacion-y-cambios/preparacion-y-control-del-agua-salada.md) es de **7,5 L semanales**, el 10 % de **75 L nominales** del sistema. Los **60 L del display** están incluidos en esos 75 L. El volumen efectivo inicial sigue sin determinarse.
+El [RO/DI de Veril](condiciones-del-agua/tds/sistema-ro-di/sistema-ro-di.md#inventario-y-puesta-en-servicio) se instaló el 29/12/2026 y dio **0 TDS** en las primeras pruebas. Antes se usaba [agua desionizada de garrafa](condiciones-del-agua/tds/unex-neutrex-agua-desionizada/unex-neutrex-agua-desionizada.md) para el [ATO Gen 2](../sistema/circulacion/dd-h2ocean-compact-ato-gen-2/dd-h2ocean-compact-ato-gen-2-unidad.md) y para preparar mezclas. El primer uso del agua del nuevo equipo queda por registrar. Solo se añade sal al preparar agua salada. La [pauta de cambio](condiciones-del-agua/preparacion-y-cambios/preparacion-y-control-del-agua-salada.md) es de **7,5 L semanales**, el 10 % de **75 L nominales** del sistema. Los **60 L del display** están incluidos en esos 75 L. El volumen efectivo inicial sigue sin determinarse.
 
 ## Valores y condiciones
 
@@ -56,7 +56,7 @@ El [oxígeno disuelto](condiciones-del-agua/oxigeno/oxigeno.md) requiere tempera
 
 ### Agua del arranque biológico
 
-El llenado se hizo con agua de mar filtrada con UV de Elite Reef Kanarias. Los recipientes, la corrección sobre el volumen y la recepción del RO6CB se conservan en [Material y estado documentados](../sistema/zonas-del-sump.md#llenado-inicial). La base nominal de cálculo sigue siendo **75 L**; durante el ciclado se contrastó el agua con la referencia `S_P = 35` mediante salinidad, temperatura, pH y alcalinidad.
+El llenado se hizo con agua de mar filtrada con UV de Elite Reef Kanarias. Los recipientes, la corrección sobre el volumen y la recepción del RO6CB se conservan en [Material y estado documentados](../sistema/urna-vistas/display.md#llenado-inicial). La base nominal de cálculo sigue siendo **75 L**; durante el ciclado se contrastó el agua con la referencia `S_P = 35` mediante salinidad, temperatura, pH y alcalinidad.
 
 El ciclado empezó el [12 de octubre](../operaciones/2026/10.md#dia-12). La preparación previa tomaba como referencia **24,5–26,5 °C**, preferentemente **25–26 °C**; ahora las cargas, dosis y seguimiento se consultan en el [plan](nutrientes-y-ciclo-del-nitrogeno/ciclado/ciclado.md#cargas-y-confirmación) y su [procedimiento](nutrientes-y-ciclo-del-nitrogeno/ciclado/ciclado.md#ronda-de-seguimiento).
 
@@ -114,7 +114,7 @@ Una hoja de prueba trabaja con una diferencia hipotética de **2 mg/L** de un el
 
 Al multiplicar mg/L por L quedan miligramos del elemento. La primera celda da 120 mg y la segunda 150 mg. Usar 60 en vez de 75 reduce el resultado un 20 % respecto al cálculo de 150 mg.
 
-En Veril, [60 L y 75 L son referencias nominales](../sistema/zonas-del-sump.md) del display y del sistema, respectivamente. La masa calculada cambia con el volumen elegido. Para expresarla como volumen de una solución haría falta conocer cuántos miligramos de ese mismo elemento contiene cada mililitro de la formulación concreta. El ejemplo cuantifica la diferencia entre supuestos, sin proponer una dosis.
+En Veril, [60 L y 75 L son referencias nominales](../sistema/urna-vistas/display.md#volúmenes-de-referencia) del display y del sistema, respectivamente. La masa calculada cambia con el volumen elegido. Para expresarla como volumen de una solución haría falta conocer cuántos miligramos de ese mismo elemento contiene cada mililitro de la formulación concreta. El ejemplo cuantifica la diferencia entre supuestos, sin proponer una dosis.
 
 </details>
 
@@ -137,7 +137,7 @@ El máximo limita el cálculo. La decisión depende del rango, la necesidad conf
 
 </details>
 
-[Estudiar una demanda sostenida](sistema-carbonato/alcalinidad/alcalinidad.md#caso-consumo-kh-dos-semanas-y-un-cambio-de-agua) · [Comparar puntos de aporte](../sistema/circulacion/README.md#adónde-llega-un-aporte)
+[Estudiar una demanda sostenida](sistema-carbonato/alcalinidad/alcalinidad.md#caso-consumo-kh-dos-semanas-y-un-cambio-de-agua) · [Comparar puntos de aporte](../sistema/circulacion/movimiento-del-display.md#adónde-llega-un-aporte)
 
 <a id="caso-valorar-correccion-práctica-de-interpretación"></a>
 

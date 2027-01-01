@@ -1,6 +1,6 @@
 # Veril: iluminación
 
-> La [dimensión de iluminación](dimension-de-iluminacion.md) define el régimen de espectro, intensidad y tiempo. La [dimensión espacial](../hardscape/README.md) define la relación entre relieve, superficies, gradientes y sombras. La [dimensión biológica](../../biologia/dimension-biologica.md) establece que la iluminación debe ser compatible con las comunidades y organismos previstos. Esta ficha registra la implementación concreta de Veril.
+> La [dimensión de iluminación](dimension-de-iluminacion.md) define el régimen de espectro, intensidad y tiempo. La [dimensión espacial](../hardscape/dimension-espacial.md) define la relación entre relieve, superficies, gradientes y sombras. La [dimensión biológica](../../biologia/dimension-biologica.md) establece que la iluminación debe ser compatible con las comunidades y organismos previstos. Esta ficha registra la implementación concreta de Veril.
 
 [Dimensión de iluminación](dimension-de-iluminacion.md) · [Plan y horarios](plan-iluminacion.md) · [Adaptación de nuevas incorporaciones](plan-iluminacion.md#nuevas-incorporaciones-tras-la-transición) · [Mapa de PPFD](mapa-de-luz.md) · [Procedimiento de medición](procedimiento-de-medicion.md) · [DanoPlus DP-414](danoplus-dp-414.md)
 
@@ -10,7 +10,7 @@
 
 La [AI Prime 16HD Reef](ai-prime-16hd-reef-unidad.md) está centrada sobre el display. La distancia vertical desde la superficie del agua hasta los **emisores** es de **26 cm**. El [22 de diciembre](../../operaciones/2026/12.md#dia-22) el propietario confirmó que la pantalla sigue en la posición del [17 de octubre](../../operaciones/2026/10.md#dia-17). Esta precisión sustituye las estimaciones iniciales para describir el montaje.
 
-El [display](../zonas-del-sump.md) mide 594 × 308 mm en planta interior. La urna tiene 400 mm de altura exterior. La [composición de roca](../hardscape/README.md#separaciones-y-alturas) y el [mapa de luz](mapa-de-luz.md) permiten relacionar el relieve con la cobertura.
+El [display](../urna-vistas/display.md#display-y-accesos) mide 594 × 308 mm en planta interior. La urna tiene 400 mm de altura exterior. La [composición de roca](../hardscape/README.md#separaciones-y-alturas) y el [mapa de luz](mapa-de-luz.md) permiten relacionar el relieve con la cobertura.
 
 ## Estado de la decisión
 
@@ -38,7 +38,7 @@ Z11 · El Acantilado, Z12 · El Muro y Z13 · El Túnel carecen de lectura propi
 
 La zona técnica lateral no forma parte de la superficie principal de iluminación.
 
-La geometría de las masas iluminadas y la distribución del sustrato se documentan en la [dimensión espacial de Veril](../hardscape/README.md).
+La geometría de las masas iluminadas y la distribución del sustrato se documentan en la [dimensión espacial de Veril](../hardscape/dimension-espacial.md).
 
 ## Gradiente y sombras
 
@@ -49,7 +49,7 @@ El conjunto conservará una distribución no uniforme:
 - Luz baja o filtrada en caras laterales y superficies inferiores
 - Sombras estables en refugios, grietas, huecos y espacios bajo voladizos
 
-La distribución final dependerá de la luminaria, la altura, el agua, la orientación y la geometría de la estructura. La [dimensión espacial](../hardscape/README.md) establece el criterio general de utilizar gradientes accesibles y funcionales, no una distribución uniforme obligatoria.
+La distribución final dependerá de la luminaria, la altura, el agua, la orientación y la geometría de la estructura. La [dimensión espacial](../hardscape/dimension-espacial.md) establece el criterio general de utilizar gradientes accesibles y funcionales, no una distribución uniforme obligatoria.
 
 ## Medición y clasificación de zonas por PPFD
 
@@ -122,7 +122,7 @@ La configuración elegida el 31/12 aplica directamente el ciclo completo de Arre
 
 ## Relaciones con otras decisiones de Veril
 
-- La dimensión espacial (enlace pendiente) define la altura, la orientación, las superficies inferiores y la playa que deben recibir luz o formar parte de la composición
+- La [dimensión espacial](../hardscape/dimension-espacial.md) define la altura, la orientación, las superficies inferiores y la playa que deben recibir luz o formar parte de la composición
 - La [hidráulica](../circulacion/README.md) conserva las condiciones de movimiento y renovación que deben coordinarse con la ocupación de las superficies
 - La [biología](../../biologia/dimension-biologica.md) documenta los organismos que ocuparán las zonas iluminadas
 - El [DanoPlus DP-414](danoplus-dp-414.md) documenta el instrumento, sus límites y el procedimiento de medición

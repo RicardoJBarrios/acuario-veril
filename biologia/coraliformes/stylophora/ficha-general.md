@@ -1,5 +1,30 @@
 # *Stylophora* sp. · coral ramificado
 
+## Ficha técnica
+
+### Datos clave
+
+- **Distribución natural** · Indo-Pacífico para especies usadas como referencia.
+- **Tamaño de referencia** · Colonia ramificada; talla adulta depende de especie y crecimiento.
+- **Alimentación** · Fotosimbiosis y posible captura de partículas finas.
+- **Rasgo práctico** · SPS de ramas romas. El crecimiento denso puede sombrear la base y reducir la circulación entre ramas.
+
+### Parámetros y mantenimiento en acuario
+
+| Parámetro | Orientación de mantenimiento |
+| --- | --- |
+| Temperatura | 24–26 °C |
+| Densidad relativa (SG) | 1,023–1,026 |
+| pH | 8,1–8,3 |
+| Sistema carbonato | KH 8–12 dKH, Ca 380–450 ppm y Mg 1.250–1.350 ppm, en las unidades de la fuente. El calcio y la alcalinidad sostienen la formación de esqueleto. El seguimiento del consumo orienta cualquier aporte. |
+| Nutrientes | Amoníaco y nitrito no detectables. OATA sugiere NO₃ ≤10 mg/L y PO₄ ≤0,05 mg/L para su grupo. |
+
+Orientación de grupo para preparar el agua. Las condiciones del vivero y la respuesta de la colonia guían la aclimatación. [OATA, guía de grupo](https://ornamentalfish.org/what-we-do/advice-information/care-sheets/corals/how-to-look-after-small-polyp-stony-corals/).
+
+**Luz, flujo y espacio** · 150–250 µmol de fotones/m²/s como pauta de acuario para el género. Aclimatar desde la exposición previa y mantener corriente que renueve el agua entre ramas. [Bulk Reef Supply](https://www.bulkreefsupply.com/content/post/stylophora-coral-care-guide).
+
+Para el acuario concreto, consultar las [referencias químicas de Veril](../../../quimica/referencias-quimicas.md).
+
 ## Referencia visual
 
 ![Stylophora pistillata de ramas gruesas y puntas redondeadas](fotos/verilpedia-stylophora.jpg)

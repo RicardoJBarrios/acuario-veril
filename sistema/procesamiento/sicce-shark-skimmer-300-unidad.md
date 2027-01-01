@@ -12,7 +12,7 @@ Disponible en el montaje de octubre de 2026. La fecha y el proveedor de adquisic
 
 ## Ubicación, uso y configuración
 
-En [S02 · Skimmer](../zonas-del-sump.md#s02--skimmer). La toma asignada el 26/12/2026 es `off-act-05`.
+En [S02 · Skimmer](../urna-vistas/sump.md#s02--skimmer). La toma asignada el 26/12/2026 es `off-act-05`.
 
 ## Observaciones y comprobaciones
 

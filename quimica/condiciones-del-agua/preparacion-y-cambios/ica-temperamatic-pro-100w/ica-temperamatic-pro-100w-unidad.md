@@ -12,7 +12,7 @@ Comprado en **Koala**. La adquisición se comunicó el **30/11/2026**, cuando ya
 
 ## Ubicación, uso y configuración
 
-Instalado en [S01 · Entrada](../../../../sistema/zonas-del-sump.md#s01--entrada), junto a las biobolas. La parte alta queda visible y, durante los cambios de agua, el calentador queda cubierto por el agua. Se apaga antes de comenzar el cambio. El 26/12 se registró la toma `off-act-06`.
+Instalado en [S01 · Entrada](../../../../sistema/urna-vistas/sump.md#s01--entrada), junto a las biobolas. La parte alta queda visible y, durante los cambios de agua, el calentador queda cubierto por el agua. Se apaga antes de comenzar el cambio. El 26/12 se registró la toma `off-act-06`.
 
 ## Observaciones y comprobaciones
 

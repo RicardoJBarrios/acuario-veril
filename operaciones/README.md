@@ -1,6 +1,6 @@
 # Operaciones de Veril
 
-Si el propietario comunica un hecho sin hora, se registra como hora asumida la hora local de recepción del mensaje, según la regla de [AGENTS.md](../AGENTS.md#hora-de-los-registros).
+Si el propietario comunica un hecho sin hora, se registra como hora asumida la hora local de recepción del mensaje, tomada de los metadatos o, si no están disponibles, del reloj local al comenzar a procesarlo, según la regla de [AGENTS.md](../AGENTS.md#hora-de-los-registros).
 
 Cada entrada incluye sus lecturas originales y los cálculos derivados pertinentes, con fórmula o tabla, unidades y aproximaciones.
 
@@ -9,6 +9,10 @@ Cada entrada incluye sus lecturas originales y los cálculos derivados pertinent
 Cada mes reúne las actuaciones y observaciones por día. El selector de fechas de cada mes lleva directamente a la entrada diaria. Las evidencias enlazadas desde cada entrada se consultan en las fichas del tema correspondiente. Para seguir un proceso, compara las fechas de una misma fila antes de consultar el caso práctico.
 
 [Consultar el histórico SQLite](historico/README.md) para filtrar días y lecturas por fecha, magnitud, muestra e instrumento.
+
+## Diario de 2027
+
+[Enero](2027/01.md)
 
 ## Diario de 2026
 

@@ -20,3 +20,7 @@
 - En cada ficha, documenta o enlaza la razón de selección, la función en Veril, la red trófica, la comparación con alternativas y el procedimiento de aclimatación aplicable. Mantén las decisiones en su fuente común y enlaza directamente.
 
 - Conserva las alternativas en la comparativa del grupo, con vínculo a Conocimiento, motivo de reserva y criterio para reconsiderarlas. Desde cada ficha elegida enlaza su comparación concreta. Las sustituciones entre zonas explican qué otra plaza cambia.
+
+- En los README de Biología, resume la composición vigente y el plan previsto pertinente para ese grupo o taxón; enlaza el calendario común como autoridad de fechas, condiciones y secuencia. Distingue lo incorporado, lo previsto y lo opcional. Al cambiar una selección, sincroniza los README afectados y evita reproducir tablas completas del calendario sin necesidad.
+
+- Aplica la ficha técnica de la plantilla a cada taxón. Usa las referencias de mantenimiento más específicas disponibles, evalúa qué rasgos influyen en elección y cuidados, y documenta procedencia, talla medida y peculiaridades del ejemplar en su unidad.

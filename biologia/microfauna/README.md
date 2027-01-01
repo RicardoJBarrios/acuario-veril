@@ -16,6 +16,10 @@ Este grupo reúne pequeños invertebrados que llegaron con roca viva, se observa
 
 [Cronología y métodos de observación](observacion-y-maduracion.md).
 
+## Plan y seguimiento
+
+El objetivo es conservar una comunidad residente con superficies, alimento y refugios para los organismos de la roca viva y los copépodos inoculados. Seguir su presencia y acceso a refugios conforme avancen los peces y los corales del [calendario común](../incorporaciones/README.md#seguimiento-quincenal-y-mensual). No hay nuevas inoculaciones fechadas: las opciones de suministro se mantienen más abajo para valorar una necesidad concreta.
+
 ## Criterio de seguimiento
 
 Conservar refugios y superficies colonizadas; registrar reapariciones y evidencia fechada. Consulta la [red trófica](../red-trofica.md) para seguir el destino del alimento.

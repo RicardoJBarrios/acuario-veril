@@ -7,7 +7,7 @@
 <a id="composición-que-se-estudia"></a>
 ## Composición aprobada
 
-Elite Reef Kanarias aprobó la composición de tres peces el 30/12/2026. Las incorporaciones siguen el [calendario común](../incorporaciones/README.md).
+Elite Reef Kanarias aprobó la composición de tres peces el 30/12/2026. No hay peces incorporados en la población registrada. Se prevé el blénido en febrero de 2027 y la pareja de payasos junta en marzo; las entradas siguen el [calendario común](../incorporaciones/README.md#calendario-de-2027).
 
 | Opción | Papel | Estado y condición |
 | --- | --- | --- |

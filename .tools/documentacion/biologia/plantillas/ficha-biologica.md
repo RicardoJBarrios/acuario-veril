@@ -9,6 +9,7 @@ móviles y microfauna, ajustando la atención al tipo de organismo.
 
 | Sección | Contenido que debe resolver |
 | --- | --- |
+| Ficha técnica | Resume distribución natural, hábitat, talla típica o máxima con la dimensión medida, dieta y rasgos útiles del taxón. Da las recomendaciones de mantenimiento mejor respaldadas por especie o grupo, con cifras, unidades, fuente y alcance. Incluye luz, flujo, espacio, sustrato, convivencia, reproducción o señales de salud cuando ayuden a tomar decisiones. Distingue recomendaciones de acuario, condiciones experimentales y objetivos de Veril. La procedencia, talla medida e historia del individuo o lote se documentan en la unidad. |
 | Referencia visual | Incluye una imagen del organismo. Para una propuesta, muestra el porte, rasgo y color descritos en el plan. Para una unidad de Veril, usa su foto si existe. Da crédito a la fuente e identifica los ejemplos de otro taxón o lote. |
 | Identificación y variantes | Nombre aceptado y sinónimos útiles, familia si está contrastada, nombres comerciales, señales visibles, confusiones y certeza alcanzable. Distingue rasgos del morfo, la especie y el grupo. |
 | Anatomía y rasgos distintivos | Partes observables y función, formato y tamaño adulto cuando exista fuente, rasgos que explican el comportamiento o condicionan la manipulación. Indica qué conviene fotografiar. |

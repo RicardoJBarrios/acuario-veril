@@ -212,7 +212,7 @@ La [configuración química](../../referencias-quimicas.md#aplicación-adoptada)
 
 El sistema de reposición automática se conoce como ATO, de *automatic top-off*. En el diseño de Veril la referencia de nivel corresponde a la cámara de retorno. Si se detiene la circulación, parte del agua puede redistribuirse entre el display y la zona técnica aunque la cantidad total siga igual. Por eso interesa comparar niveles con el mismo régimen de funcionamiento.
 
-La [ficha del DDATO2](../../../sistema/circulacion/dd-h2ocean-compact-ato-gen-2-unidad.md) documenta la instalación del 31 de octubre de 2026. La [infraestructura](../../../sistema/zonas-del-sump.md) distingue la capacidad de 15 L del barril de los aproximadamente 10 L comunicados en ese momento.
+La [ficha del DDATO2](../../../sistema/circulacion/dd-h2ocean-compact-ato-gen-2/dd-h2ocean-compact-ato-gen-2-unidad.md) documenta la instalación del 31 de octubre de 2026. La [infraestructura](../../../sistema/urna-vistas/display.md#volúmenes-de-referencia) distingue la capacidad de 15 L del barril de los aproximadamente 10 L comunicados en ese momento.
 
 **¿Cuántos días durará el depósito?**
 
@@ -236,10 +236,10 @@ Son dos niveles finales de llenado. Para estimar cuánto salió entre dos visita
 
 **Ejemplo simulado.** Al inicio hay 10 L. Durante cuatro días se añaden 3 L y al terminar quedan 9 L. Salieron 10 + 3 − 9 = **4 L**, una media de **1 L/día**. Ignorar la recarga daría 0,25 L/día. Para atribuir toda la salida a reposición automática habría que descartar otras salidas del depósito.
 
-Si se revisa el sensor, compara también el [nivel de la cámara de retorno](../../../sistema/circulacion/README.md#nivel-reposición-y-reinicio) con la bomba en el mismo régimen. El volumen que falta en el barril y la respuesta del sensor son comprobaciones distintas.
+Si se revisa el sensor, compara también el [nivel de la cámara de retorno](../../../sistema/circulacion/nivel-y-reposicion.md#nivel-reposición-y-reinicio) con la bomba en el mismo régimen. El volumen que falta en el barril y la respuesta del sensor son comprobaciones distintas.
 
 </details>
 
-[De dónde viene el agua RO/DI](../tds/tds.md#agua-de-partida-y-ósmosis) · [Comparar niveles entre cámaras](../../../sistema/zonas-del-sump.md#niveles-observados)
+[De dónde viene el agua RO/DI](../tds/tds.md#agua-de-partida-y-ósmosis) · [Comparar niveles entre cámaras](../../../sistema/urna-vistas/sump.md#niveles-observados)
 
-[Comparar los niveles de las cuatro zonas](../../../sistema/circulacion/README.md#nivel-reposición-y-reinicio)
+[Comparar los niveles de las cuatro zonas](../../../sistema/circulacion/nivel-y-reposicion.md#nivel-reposición-y-reinicio)

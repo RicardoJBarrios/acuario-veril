@@ -19,9 +19,9 @@ Correspondencia comunicada el **26/12/2026**. Las seis tomas son [SONOFF S60ZBTP
 | Toma | Equipo | Identificador físico |
 | --- | --- | --- |
 | [off-act-01](sonoff-s60zbtpf-off-act-01-unidad.md) | [AI Prime 16HD Reef](../iluminacion/ai-prime-16hd-reef-unidad.md) | `ver-lgt-01` |
-| [off-act-02](sonoff-s60zbtpf-off-act-02-unidad.md) | [Bomba del ATO D-D](../circulacion/dd-h2ocean-compact-ato-gen-2-unidad.md) | `ver-pmp-03` |
-| [off-act-03](sonoff-s60zbtpf-off-act-03-unidad.md) | [Mantis Tourbon 60](../circulacion/mantis-tourbon-60-unidad.md) | `ver-pmp-02` |
-| [off-act-04](sonoff-s60zbtpf-off-act-04-unidad.md) | [Jebao DC-650](../circulacion/jebao-dc-650-unidad.md) | `ver-pmp-01` |
+| [off-act-02](sonoff-s60zbtpf-off-act-02-unidad.md) | [Bomba del ATO D-D](../circulacion/dd-h2ocean-compact-ato-gen-2/dd-h2ocean-compact-ato-gen-2-unidad.md) | `ver-pmp-03` |
+| [off-act-03](sonoff-s60zbtpf-off-act-03-unidad.md) | [Mantis Tourbon 60](../circulacion/mantis-tourbon-60/mantis-tourbon-60-unidad.md) | `ver-pmp-02` |
+| [off-act-04](sonoff-s60zbtpf-off-act-04-unidad.md) | [Jebao DC-650](../circulacion/jebao-dc-650/jebao-dc-650-unidad.md) | `ver-pmp-01` |
 | [off-act-05](sonoff-s60zbtpf-off-act-05-unidad.md) | [Sicce Shark Skimmer 300](../procesamiento/sicce-shark-skimmer-300-unidad.md) | `ver-skm-01` |
 | [off-act-06](sonoff-s60zbtpf-off-act-06-unidad.md) | [ICA Temperamatic Pro 100 W](../../quimica/condiciones-del-agua/preparacion-y-cambios/ica-temperamatic-pro-100w/ica-temperamatic-pro-100w-unidad.md) | `ver-htg-01` |
 
@@ -35,12 +35,12 @@ El diseño de supervisión contempla registrar estado, potencia, corriente, tens
 
 Como criterios de revisión se propusieron avisos por apagado inesperado, consumo anómalo sostenido, pérdida de disponibilidad o recuperación fallida. Antes de utilizar un umbral hace falta caracterizarlo. Una lectura de potencia baja no identifica por sí sola la causa de la anomalía. El diseño también contemplaba comprobar el comportamiento de la toma y del controlador al recuperar la alimentación, junto con el movimiento físico de la bomba. Estas pruebas y avisos son propuestas de la documentación de integración y su ejecución se registra en [validaciones](validaciones.md).
 
-Al interpretar una incidencia, conserva por separado el ajuste del controlador, la señal de la toma, la última actualización y cualquier observación física o limpieza. La [ficha de la unidad](../circulacion/mantis-tourbon-60-unidad.md) recoge su configuración y seguimiento. [Referencia Zigbee2MQTT del S60ZBTPF](https://www.zigbee2mqtt.io/devices/S60ZBTPF.html).
+Al interpretar una incidencia, conserva por separado el ajuste del controlador, la señal de la toma, la última actualización y cualquier observación física o limpieza. La [ficha de la unidad](../circulacion/mantis-tourbon-60/mantis-tourbon-60-unidad.md) recoge su configuración y seguimiento. [Referencia Zigbee2MQTT del S60ZBTPF](https://www.zigbee2mqtt.io/devices/S60ZBTPF.html).
 
 | Señal | Comprobación que permite interpretarla |
 | --- | --- |
 | Aviso de agua | El [SNZB-05P](sonoff-snzb-05p-unidad.md) entrega una señal binaria. Localiza físicamente el agua y distingue un mensaje nuevo de una interrupción de comunicación. Las reglas de aviso del documento original son propuestas. |
-| Caudal bajo o retorno parado | Comprueba agua visible en la salida, nivel simultáneo de las cámaras y posibles restricciones en aspiración, tubo y boquilla. La potencia de la toma documenta consumo. [Retorno y nivel](../circulacion/README.md#retorno-y-caudal-medido). |
+| Caudal bajo o retorno parado | Comprueba agua visible en la salida, nivel simultáneo de las cámaras y posibles restricciones en aspiración, tubo y boquilla. La potencia de la toma documenta consumo. [Retorno y nivel](../circulacion/retorno.md#retorno-y-caudal-medido). |
 | Microburbujas persistentes | Observa si la aspiración permanece sumergida y compara S03 con el display y S02. El 06/09, tras añadir agua y reactivar, la bomba quedó sumergida sin microburbujas anómalas durante la observación. |
 | Temperatura inesperada | Contrasta la última muestra de `off-sns-05` con una lectura manual comparable y revisa la respuesta física del ICA o el Rowenta. [Control térmico](../../quimica/condiciones-del-agua/temperatura/control-termico.md). |
 | Corte de suministro o restablecimiento | Identifica qué equipos recuperan su función y en qué orden. Observa el margen de parada, el nivel de aspiración y la salida del retorno. Si se evalúa un SAI, registra la carga conectada, la duración y la función que se mantuvo. |
@@ -51,7 +51,7 @@ Cuando coinciden un aviso, una lectura remota y una intervención, anota sus hor
 
 - El **05/09/2026** la bomba quedó parcialmente descubierta tras arrancar y aparecieron muchas microburbujas. Se detuvo el retorno. El **06/09** se añadieron ≈7 L de agua de mar y se reactivó. Durante la observación quedó sumergida sin vórtice, aspiración de aire ni microburbujas anómalas. Los 7 L corresponden a aquel llenado.
 - Antes del **29/09**, la salida llegó a reencenderse aunque Home Assistant mostraba apagado. Se identificó y desactivó la temporización. El día 29 a las **18:14:36 UTC** se leyó salida apagada, **0 W**, **0 A** y temporización desactivada. La lectura describe ese momento.
-- El **19/10** se documentó una caída de caudal con filtro obstruido y una recuperación tras lavado y reinstalación. [Mediciones de la Micra y sustitución](../circulacion/README.md#interpretar-un-cambio-de-caudal).
+- El **19/10** se documentó una caída de caudal con filtro obstruido y una recuperación tras lavado y reinstalación. [Mediciones de la Micra y sustitución](../circulacion/retorno.md#interpretar-un-cambio-de-caudal).
 
 ## Avisos interrumpidos y respaldo eléctrico
 

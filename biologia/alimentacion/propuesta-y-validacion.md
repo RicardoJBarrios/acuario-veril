@@ -22,7 +22,7 @@ La [configuración de luz documentada](../../sistema/iluminacion/README.md) term
 
 La propuesta sitúa la **salida**, medida desde los cristales interiores, a **28–32 cm del izquierdo** y **4–6 cm del frontal**, sobre arena frontal central. Es un punto aproximado de caída, no la posición del cuerpo del aparato. Se propuso ensayar la fijación al borde frontal con el soporte del fabricante. Verifica espacio para abrir y rellenar el aparato, holgura frente a la luminaria, altura sobre salpicaduras, inclinación, sombra y acceso de sifonado. Un soporte a medida sobre la repisa BESTÅ queda como opción si el anclaje en el cristal no encaja.
 
-La elección aprovecha la columna de agua abierta y la visibilidad desde el frente. Queda lejos de la zona inmediata de la Tourbon sobre Z02 y del conjunto de entrada y retorno junto a Z12. Las trayectorias reales dependen del ángulo y del modo de las bombas. El refugio del blénido y su acceso a la toma siguen por observar. [Zonas del sump](../../sistema/zonas-del-sump.md).
+La elección aprovecha la columna de agua abierta y la visibilidad desde el frente. Queda lejos de la zona inmediata de la Tourbon sobre Z02 y del conjunto de entrada y retorno junto a Z12. Las trayectorias reales dependen del ángulo y del modo de las bombas. El refugio del blénido y su acceso a la toma siguen por observar. [Zonas del sump](../../sistema/urna-vistas/sump.md).
 
 | Zona | Papel en la comparación |
 | --- | --- |

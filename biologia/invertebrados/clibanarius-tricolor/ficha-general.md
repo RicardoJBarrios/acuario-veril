@@ -1,5 +1,29 @@
 # *Clibanarius tricolor*
 
+## Ficha técnica
+
+### Datos clave
+
+- **Distribución natural** · Caribe y Atlántico occidental tropical.
+- **Tamaño de referencia** · Hasta unos 25 mm según la referencia comercial; medir cuerpo y concha por separado.
+- **Alimentación** · Omnívoro oportunista, con película y aportes animales.
+- **Rasgo práctico** · Usa una concha ajena y muda el exoesqueleto.
+
+### Parámetros y mantenimiento en acuario
+
+| Parámetro | Orientación de mantenimiento |
+| --- | --- |
+| Temperatura | 24–28 °C |
+| Densidad relativa (SG) | 1,023–1,025 |
+| pH | 8,1–8,2 |
+| Química y seguimiento | La guía indica Ca 380–430 ppm y alcalinidad 2,5 meq/L (≈7 dKH). La estabilidad ayuda durante la muda. |
+
+Pauta de mantenimiento orientativa. [Tropical Fish Hobbyist, ficha de la especie](https://www.tfhmagazine.com/articles/saltwater/clibanarius-tricolor).
+
+**Manejo prioritario** · Dar conchas limpias con aperturas de varias tallas y refugio. El exoesqueleto vacío se distingue de un animal muerto por su estructura hueca.
+
+Para el acuario concreto, consultar las [referencias químicas de Veril](../../../quimica/referencias-quimicas.md).
+
 ## Referencia visual
 
 ![Clibanarius tricolor, ermitaño de patas azules con bandas rojizas](fotos/verilpedia-ermitanos-pequenos.jpg)

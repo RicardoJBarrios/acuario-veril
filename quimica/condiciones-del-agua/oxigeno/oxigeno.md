@@ -38,7 +38,7 @@ Es un parámetro operativo. Aunque no siempre se mida durante el mantenimiento r
 
 ## Evolución en Veril
 
-**29/12/2026.** La comprobación de Veril es visual: se observa que tanto la salida de la [bomba de retorno Jebao DC-650](../../../sistema/circulacion/jebao-dc-650-unidad.md) como la corriente de la [Mantis Tourbon 60](../../../sistema/circulacion/mantis-tourbon-60-unidad.md) rompan la película superficial del display para favorecer el intercambio gaseoso.
+**29/12/2026.** La comprobación de Veril es visual: se observa que tanto la salida de la [bomba de retorno Jebao DC-650](../../../sistema/circulacion/jebao-dc-650/jebao-dc-650-unidad.md) como la corriente de la [Mantis Tourbon 60](../../../sistema/circulacion/mantis-tourbon-60/mantis-tourbon-60-unidad.md) rompan la película superficial del display para favorecer el intercambio gaseoso.
 
 La observación describe el movimiento de la superficie. La serie de oxígeno disuelto sigue sin lecturas directas en mg/L o en porcentaje de saturación.
 

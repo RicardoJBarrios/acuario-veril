@@ -341,7 +341,7 @@ La diversidad microbiana requiere información sobre qué organismos hay y cómo
 | ¿Se siguen viendo copépodos? | [Mismos refugios, duración y fase de luz](../../biologia/microfauna/copepodos/README.md#seguimiento-en-agua-cristal-y-refugios) en fechas sucesivas. | Cuántos ejemplares permanecen ocultos y qué parte procede de reproducción. |
 | ¿Cambió el fosfato durante una pauta? | [Serie de mediciones](interpretar-una-serie.md) con método, horas, aportes, limpiezas y cambios de agua. | La contribución de cada entrada cuando coinciden varias. |
 
-[Preparar una comparación](../../sistema/mantenimiento.md#ficha-para-copiar) · [Revisar el resultado](../../sistema/circulacion/README.md#interpretar-un-depósito-nuevo)
+[Preparar una comparación](../../sistema/mantenimiento.md#ficha-para-copiar) · [Revisar el resultado](../../sistema/circulacion/movimiento-del-display.md#interpretar-un-depósito-nuevo)
 
 <a id="caso-tests-discrepantes"></a>
 

@@ -42,7 +42,7 @@ Estas tres zonas carecen de punto propio en el mapa inicial. La [ficha de circul
 
 [Vista frontal](../vistas/frontal.png) · [Vista superior](../vistas/superior.png) · [Rocas y correspondencias](../README.md#del-montaje-a-las-zonas-actuales).
 
-Las cámaras técnicas [S01–S03](../../zonas-del-sump.md) tienen su propio recorrido.
+Las cámaras técnicas [S01–S03](../../urna-vistas/sump.md) tienen su propio recorrido.
 
 ## Mapa de orientación
 
@@ -82,7 +82,7 @@ Las alturas proceden de las [medidas de la composición](../README.md#separacion
 | Cristales frontal e izquierdo | Pastoreo, visibilidad desde el exterior y paso del limpiacristales. |
 | Corredores perimetrales | Circulación, desplazamiento de animales y acceso para retirar depósitos. |
 
-Para un caracol que pasa de la isla a un cristal, por ejemplo, basta indicar «Z01 → cristal frontal». Si un animal usa varios refugios se anotan todos. La zona técnica se sigue en [infraestructura](../../zonas-del-sump.md#construcción-y-acceso).
+Para un caracol que pasa de la isla a un cristal, por ejemplo, basta indicar «Z01 → cristal frontal». Si un animal usa varios refugios se anotan todos. La zona técnica se sigue en [infraestructura](../../urna-vistas/fabricacion.md#construcción).
 
 ## Cuándo distinguir una subzona
 

@@ -1,5 +1,29 @@
 # *Phrontis vibex*
 
+## Ficha técnica
+
+### Datos clave
+
+- **Distribución natural** · Atlántico occidental tropical.
+- **Tamaño de referencia** · Concha de hasta unos 15 mm.
+- **Alimentación** · Carroñero de alimento de origen animal; no es un pastador de algas.
+- **Rasgo práctico** · Se entierra y emerge ante señales químicas de comida.
+
+### Parámetros y mantenimiento en acuario
+
+| Parámetro | Orientación de mantenimiento |
+| --- | --- |
+| Temperatura | 22–26 °C |
+| Densidad relativa (SG) | 1,023–1,026 (referencia de arrecife) |
+| pH | 8,1–8,4 |
+| Química y seguimiento | Ca 380–450 mg/L y KH 7–8 dKH (referencias de Veril) como referencia general de arrecife para la concha. |
+
+Pauta de mantenimiento orientativa. [Abyss Aquatics, pauta comercial para Nassarius vibex](https://www.abyssaquatics.co.uk/product/nassarius-snail/).
+
+**Manejo prioritario** · Conservar arena donde pueda enterrarse y verificar que alcanza partículas de origen animal. El sifón puede quedar visible durante el reposo.
+
+Para el acuario concreto, consultar las [referencias químicas de Veril](../../../quimica/referencias-quimicas.md).
+
 ## Referencia visual
 
 ![Dos vistas de la concha de Phrontis vibex, también catalogado como Nassarius vibex](fotos/referencia-phrontis.jpg)
@@ -9,6 +33,15 @@ Dos vistas de la concha de Phrontis vibex, también catalogado como Nassarius vi
 ## Identificación y variantes
 
 *Phrontis vibex*, comercializado también como *Nassarius vibex*. El museo Bailey-Matthews indica conchas de hasta unos 15 mm. «Super Tongan», «blanco» y «Nassarius grande» no son sustitutos identificados. [Bailey-Matthews](https://shells.shellmuseum.org/shell/phrontis-vibex/) · [WoRMS](https://www.marinespecies.org/aphia.php?p=taxdetails&id=160401)
+
+### Variedades y nombres comerciales
+
+| Nombre | Rasgos y utilidad | Consideración para Veril |
+| --- | --- | --- |
+| *Phrontis vibex* / *Nassarius vibex* | Dos nombres para la misma especie, el segundo todavía frecuente en el comercio. Pequeño carroñero de alimento animal; concha de hasta unos 15 mm. | Es el previsto para el fondo cuando reciba alimento adecuado. |
+| «Tongan» o «super Tongan Nassarius» | Etiquetas comerciales de caracoles mayores; se venden como *Nassarius* spp. y no identifican una única especie. | No asumir que sea *P. vibex*. Su mayor tamaño y necesidad de comida hacen preferible mantener la selección pequeña para Veril. |
+
+No son pastadores de algas. La arena y los restos de comida no aseguran por sí solos una ración suficiente; también pueden necesitar alimentación dirigida. [Bailey-Matthews](https://shells.shellmuseum.org/shell/phrontis-vibex/) · [Reef Cleaners, vibex](https://www.reefcleaners.org/100-nassarius-vibex) · [Blue Zoo Aquatics, Tongan](https://www.bluezooaquatics.com/productDetail.asp?cid=82&did=2&pid=1240).
 
 ## Anatomía y rasgos distintivos
 

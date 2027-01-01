@@ -1,16 +1,37 @@
 # *Tisbe* sp. · copépodos bentónicos
 
+## Ficha técnica
+
+### Datos clave
+
+- **Distribución natural** · Harpacticoides marinos bentónicos. Como referencia, T. holothuriae se ha estudiado en la laguna de Messolonghi, Grecia.
+- **Tamaño de referencia** · Escala submilimétrica a milimétrica según fase y especie. Los nauplios son menores que los adultos.
+- **Alimentación** · Según especie y fase: microalgas, recursos microbianos y material fino.
+- **Rasgo práctico** · Copépodos asociados a superficies y refugios.
+
+### Parámetros y mantenimiento en acuario
+
+| Parámetro | Orientación de mantenimiento |
+| --- | --- |
+| Temperatura y salinidad | ≈19 °C y 37 ppt en el mantenimiento de las poblaciones de referencia de Messolonghi. |
+| Cultivo | Suministro diario de mezcla de microalgas en el estudio. Las respuestas a salinidad y alimento varían entre poblaciones. |
+| En acuario | Conservar refugios, superficies colonizadas y agua oxigenada. Usar las condiciones del cultivo de origen para decidir la adaptación. |
+
+Condiciones publicadas para poblaciones experimentales. [Hotos y colaboradores](https://www.mdpi.com/2077-1312/10/11/1663).
+
+Para el acuario concreto, consultar las [referencias químicas de Veril](../../../../quimica/referencias-quimicas.md).
+
 ## Referencia visual
 
 ![Tisbe holothuriae en los paneles A, B y E. Los paneles C y D corresponden a Tigriopus](fotos/referencia-tisbe.jpg)
 
 Tisbe holothuriae en los paneles A, B y E. Los paneles C y D corresponden a Tigriopus. [Hotos, Kourelea y Fotodimas (2022), figura 2](https://www.mdpi.com/2077-1312/10/11/1663) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-Referencia para comparar el género. El cultivo de Lunaqua procede de otro lote.
+Referencia visual del género.
 
 ## Identificación y variantes
 
-*Tisbe* sp. según el producto inoculado. *T. biminiensis* y *T. holothuriae* son referencias de literatura y suministro. Para diagnosticar especie hace falta observación diagnóstica o trazabilidad del cultivo; no se deduce del cristal donde aparece un punto móvil. [Ribeiro y Souza-Santos](https://doi.org/10.1016/j.aquaculture.2011.09.016)
+*T. biminiensis* y *T. holothuriae* son referencias de literatura y suministro. Para diagnosticar especie hace falta observación diagnóstica o trazabilidad del cultivo; no se deduce del cristal donde aparece un punto móvil. [Ribeiro y Souza-Santos](https://doi.org/10.1016/j.aquaculture.2011.09.016)
 
 ## Anatomía y rasgos distintivos
 

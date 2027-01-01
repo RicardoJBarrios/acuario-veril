@@ -28,7 +28,7 @@ La opción `temperature_precision` permite reducir el número de decimales publi
 
 ### Uso en Veril
 
-La [configuración del piloto](../control-termico.md) identifica la sonda de agua como `off-sns-05` en [S02 · Skimmer](../../../../sistema/zonas-del-sump.md#s02--skimmer). La lectura interviene en la refrigeración del despacho. La lista siguiente recoge posibilidades de aviso de la integración. Para consultar las alarmas del piloto, véanse [sus límites y protecciones](../control-termico.md#refrigeración-del-despacho).
+La [configuración del piloto](../control-termico.md) identifica la sonda de agua como `off-sns-05` en [S02 · Skimmer](../../../../sistema/urna-vistas/sump.md#s02--skimmer). La lectura interviene en la refrigeración del despacho. La lista siguiente recoge posibilidades de aviso de la integración. Para consultar las alarmas del piloto, véanse [sus límites y protecciones](../control-termico.md#refrigeración-del-despacho).
 
 Home Assistant podrá registrar la temperatura y generar avisos por:
 

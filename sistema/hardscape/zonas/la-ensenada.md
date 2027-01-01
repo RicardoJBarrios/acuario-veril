@@ -10,7 +10,7 @@ Franja de **≈15 × 5 cm** entre El Roque y la esquina del compartimento técni
 
 En **Azul 55**, 30 interpolado → ≈40. En **Arrecife 75**, 40 medido → ≈50. Valores en µmol de fotones·m⁻²·s⁻¹. A la derecha de cada flecha figura la referencia corregida y redondeada (×1,25). [Mapa de luz y perfiles](../../iluminacion/mapa-de-luz.md).
 
-Forma parte del corredor de circulación general. El flujo local detrás de El Roque queda por describir. [Circulación del display](../../circulacion/README.md#movimiento-del-display).
+Forma parte del corredor de circulación general. El flujo local detrás de El Roque queda por describir. [Circulación del display](../../circulacion/movimiento-del-display.md#movimiento-del-display).
 
 ## Uso y ocupación
 

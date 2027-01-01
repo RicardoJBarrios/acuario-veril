@@ -1,16 +1,37 @@
 # *Tigriopus* sp. · copépodos harpacticoides
 
+## Ficha técnica
+
+### Datos clave
+
+- **Distribución natural** · Harpacticoides marinos de aguas someras y charcas, según especie. T. californicus es una referencia del Pacífico nororiental.
+- **Tamaño de referencia** · Escala milimétrica en adultos, con variación por especie. Distinguir nauplio, copepodito y adulto.
+- **Alimentación** · Microalgas y otros recursos, según especie y condiciones.
+- **Rasgo práctico** · Copépodos con fases de nauplio, copepodito y adulto.
+
+### Parámetros y mantenimiento en acuario
+
+| Parámetro | Orientación de mantenimiento |
+| --- | --- |
+| Temperatura y salinidad | ≈19 °C y 37 ppt en el mantenimiento de las poblaciones de referencia de Messolonghi. |
+| Cultivo | Suministro diario de mezcla de microalgas en el estudio. Las respuestas a salinidad y alimento varían entre poblaciones. |
+| En acuario | Conservar refugios, superficies colonizadas y agua oxigenada. Usar las condiciones del cultivo de origen para decidir la adaptación. |
+
+Condiciones publicadas para poblaciones experimentales. [Hotos y colaboradores](https://www.mdpi.com/2077-1312/10/11/1663).
+
+Para el acuario concreto, consultar las [referencias químicas de Veril](../../../../quimica/referencias-quimicas.md).
+
 ## Referencia visual
 
 ![Tigriopus sp. al microscopio, en una población de Messolonghi](fotos/referencia-tigriopus.jpg)
 
 Tigriopus sp. al microscopio, en una población de Messolonghi. [Hotos, Kourelea y Fotodimas (2022), figura 1](https://www.mdpi.com/2077-1312/10/11/1663) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-Referencia para comparar el género. El cultivo de Lunaqua procede de otro lote.
+Referencia visual del género.
 
 ## Identificación y variantes
 
-*Tigriopus* sp. según el lote inoculado. *T. californicus* aporta una referencia de copépodo del Pacífico de Norteamérica; *T. japonicus* es otra especie. Actividad visible en la columna o a saltos no distingue *Tigriopus* de otro copépodo. [USDA, *T. californicus*](https://i5k.nal.usda.gov/Tigriopus_californicus)
+*T. californicus* aporta una referencia de copépodo del Pacífico de Norteamérica; *T. japonicus* es otra especie. Actividad visible en la columna o a saltos no distingue *Tigriopus* de otro copépodo. [USDA, *T. californicus*](https://i5k.nal.usda.gov/Tigriopus_californicus)
 
 ## Anatomía y rasgos distintivos
 

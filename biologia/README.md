@@ -22,6 +22,18 @@ Las fichas generales siguen la [plantilla avanzada de ficha biológica](../.tool
 
 [Aclimatación por tipo de organismo](aclimatacion.md) · [Red trófica](red-trofica.md).
 
+## Plan biológico previsto
+
+El [calendario común](incorporaciones/README.md#calendario-de-2027) coordina las entradas y es la referencia de fechas, condiciones y cambios. Cada grupo reúne su composición, función y selección:
+
+- [Peces](peces/README.md#composición-aprobada): un blénido *Ecsenius stigmatura* y una pareja de *Amphiprion ocellaris*.
+- [Invertebrados](invertebrados/README.md#composición-y-estado): pastadores de roca, cristal y arena, un carroñero de arena, una gamba y un ermitaño.
+- [Coraliformes](coraliformes/README.md#propuesta-2027): jardín de zoas y una sucesión de blandos y LPS, con gorgonia fotosintética prevista para 2028 y *Stylophora* opcional.
+- [Microfauna](microfauna/README.md#plan-y-seguimiento): proteger las poblaciones existentes, valorar su establecimiento y reservar refugios; no hay una cuota de compra.
+- [Alimentación](alimentacion/README.md#plan-de-alimentación-según-la-población): preparar dietas por habitante y adaptar las raciones cuando cada uno llegue.
+
+Las fechas son ventanas previstas, no prueba de incorporación. El registro de cada habitante y sus observaciones se consulta en su unidad y en Operaciones.
+
 ## Cómo leer el estado
 
 Estados de las fichas: incorporado, propuesto o alternativa. Las fichas individuales se crean para habitantes incorporados o selecciones futuras explícitas, no para cada organismo mencionado como alternativa.

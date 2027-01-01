@@ -12,7 +12,7 @@ Fecha de compra y número de serie pendientes de localizar.
 
 ## Ubicación, uso y configuración
 
-Alimenta [Mantis Tourbon 60](../circulacion/mantis-tourbon-60-unidad.md), identificado como `ver-pmp-02`.
+Alimenta [Mantis Tourbon 60](../circulacion/mantis-tourbon-60/mantis-tourbon-60-unidad.md), identificado como `ver-pmp-02`.
 
 ## Observaciones y comprobaciones
 

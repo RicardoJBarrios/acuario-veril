@@ -1,5 +1,7 @@
 # *Zoanthus* sp. · grupo incorporado
 
+
+[Plan de incorporación y condiciones](../../incorporaciones/README.md#calendario-de-2027) · [Composición del grupo](../README.md).
 [Ficha general](ficha-general.md) · [Zoa pox: signos y actuación](ficha-general.md#zoa-pox)
 
 ## Ficha general aplicada a Veril

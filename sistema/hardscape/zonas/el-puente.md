@@ -10,7 +10,7 @@ La [roca 09](../rocas/README.md#roca-09) forma una sola losa, con superficie rel
 
 En **Azul 55**, 69,2 interpolado → ≈85. En **Arrecife 75**, 100 medido → ≈125. Valores en µmol de fotones·m⁻²·s⁻¹. A la derecha de cada flecha figura la referencia corregida y redondeada (×1,25). [Mapa de luz y perfiles](../../iluminacion/mapa-de-luz.md).
 
-Alta según la observación local, con influencia de ambas bombas. La salida de retorno apunta ligeramente hacia el frontal. [Circulación del display](../../circulacion/README.md#movimiento-del-display).
+Alta según la observación local, con influencia de ambas bombas. La salida de retorno apunta ligeramente hacia el frontal. [Circulación del display](../../circulacion/movimiento-del-display.md#movimiento-del-display).
 
 ## Uso y ocupación
 

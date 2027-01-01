@@ -16,11 +16,11 @@ La referencia de nivel prevista está en S03. La bomba quedó dentro de un barri
 
 ## Observaciones y comprobaciones
 
-El 31/10 se comprobó su funcionamiento al instalarla. El 04/12 se registró un relleno del depósito hasta **13,5 L** con RO/DI. El [barril GRAF de la estación de mezcla](../../quimica/condiciones-del-agua/preparacion-y-cambios/graf-barril-agroalimentario-15l/graf-barril-agroalimentario-15l-unidad.md) también tiene 15 L. La coincidencia de capacidad no identifica por sí sola el ejemplar.
+El 31/10 se comprobó su funcionamiento al instalarla. El 04/12 se registró un relleno del depósito hasta **13,5 L** con RO/DI. El [barril GRAF de la estación de mezcla](../../../quimica/condiciones-del-agua/preparacion-y-cambios/graf-barril-agroalimentario-15l/graf-barril-agroalimentario-15l-unidad.md) también tiene 15 L. La coincidencia de capacidad no identifica por sí sola el ejemplar.
 
 ## Historial y estado actual
 
-Instalado el **31/10/2026**. El [apartado de reposición y nivel](README.md#nivel-reposición-y-reinicio) explica su relación con el retorno.
+Instalado el **31/10/2026**. El [apartado de reposición y nivel](../nivel-y-reposicion.md#nivel-reposición-y-reinicio) explica su relación con el retorno.
 
 ## Evidencias y pendientes
 

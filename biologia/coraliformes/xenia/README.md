@@ -1,5 +1,7 @@
 # Xenia pulsante compacta
 
+
+[Plan de incorporación y condiciones](../../incorporaciones/README.md#calendario-de-2027) · [Composición del grupo](../README.md).
 [Alternativa en reserva](../alternativas.md#alternativa-xenia).
 
 [Ficha general integrada de Verilpedia](ficha-general.md)

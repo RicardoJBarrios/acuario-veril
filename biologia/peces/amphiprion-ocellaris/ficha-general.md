@@ -1,5 +1,29 @@
 # *Amphiprion ocellaris*
 
+## Ficha técnica
+
+### Datos clave
+
+- **Distribución natural** · Indo-Pacífico occidental. En acuariofilia hay líneas de cría como Snowflake y Frostbite.
+- **Tamaño de referencia** · Hasta 11 cm de longitud total, según FishBase.
+- **Alimentación** · Omnívoro; granulado aceptado y alimento animal variado.
+- **Rasgo práctico** · Pareja territorial; la pareja de cría no necesita anémona.
+
+### Parámetros y mantenimiento en acuario
+
+| Parámetro | Orientación de mantenimiento |
+| --- | --- |
+| Temperatura | 24–26 °C |
+| Densidad relativa (SG) | 1,020–1,025 |
+| pH | 7,9–8,3 |
+| Química y seguimiento | OATA propone KH 8–12 dKH y NO₃ hasta 50 mg/L para peces payaso. En un arrecife mixto gobierna el criterio más exigente de los habitantes que comparten agua. |
+
+Pauta de mantenimiento orientativa. [Guía OATA para peces payaso](https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-marine-fish/how-to-look-after-clown-fish/).
+
+**Manejo prioritario** · Prioriza territorio para una pareja compatible y un punto de retirada para el subordinado.
+
+Para el acuario concreto, consultar las [referencias químicas de Veril](../../../quimica/referencias-quimicas.md).
+
 ## Referencia visual
 
 ![Snowflake de cría, con bandas blancas irregulares](fotos/referencia-snowflake.jpg)

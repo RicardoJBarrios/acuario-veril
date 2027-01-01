@@ -33,10 +33,10 @@ El contraste de refractómetro conserva el valor antes de cualquier ajuste y el 
 
 | Hallazgo | Comprobación |
 | --- | --- |
-| La bomba consume pero sale menos agua | Revisar nivel, aspiración, tubo y boquilla. Si se mide caudal, anotar volumen, tiempo y ajuste con el mismo punto de recogida. [Caso de la Micra](circulacion/README.md#retorno-y-caudal-medido). |
-| Cambia el nivel de una cámara | Comparar simultáneamente el display y las tres cámaras, el estado del retorno y los rellenos o retiradas. [Niveles y reposición](circulacion/README.md#nivel-reposición-y-reinicio). |
+| La bomba consume pero sale menos agua | Revisar nivel, aspiración, tubo y boquilla. Si se mide caudal, anotar volumen, tiempo y ajuste con el mismo punto de recogida. [Caso de la Micra](circulacion/retorno.md#retorno-y-caudal-medido). |
+| Cambia el nivel de una cámara | Comparar simultáneamente el display y las tres cámaras, el estado del retorno y los rellenos o retiradas. [Niveles y reposición](circulacion/nivel-y-reposicion.md#nivel-reposición-y-reinicio). |
 | Cambia lo que recoge la copa | Comparar horas efectivas de marcha, volumen retirado, ajuste de aire y profundidad de inmersión. [Espumado en S02](procesamiento/README.md#espumado-en-s02). |
-| Hay una alerta sin cambios visibles | Registrar hora y origen de la señal, marcar la última lectura válida y comprobar físicamente la función afectada. [Control térmico](../quimica/condiciones-del-agua/temperatura/control-termico.md) y [supervisión eléctrica](circulacion/README.md#alimentación-y-supervisión). |
+| Hay una alerta sin cambios visibles | Registrar hora y origen de la señal, marcar la última lectura válida y comprobar físicamente la función afectada. [Control térmico](../quimica/condiciones-del-agua/temperatura/control-termico.md) y [supervisión eléctrica](circulacion/supervision-de-equipos.md#alimentación-y-supervisión). |
 
 La comprobación general de circulación se cerró con las observaciones de diciembre. Las observaciones de flujo local se utilizan cuando cambian la posición, el montaje o la respuesta de los organismos.
 
@@ -56,7 +56,7 @@ Para interpretar una vuelta diaria, anota la hora y ubicación de lo observado y
 
 Fija una referencia repetible antes de actuar, comprueba el efecto inmediato y repite la observación en otra visita tras un intervalo conocido. Una limpieza puede dejar un filtro limpio sin demostrar por sí sola la recuperación del caudal. Si coinciden varias tareas, conserva el orden: por ejemplo, una limpieza del espumador y un cambio de agua pueden coincidir con una bajada de nitrato sin que se pueda atribuir el resultado a una sola acción.
 
-El 19/10/2026 la Micra pasó de 120 a 306 L/h tras lavar el filtro y reinstalar la bomba: una recuperación inmediata de 186 L/h. El cambio a la Jebao el 31/10 inicia otra serie; los 9,74 W registrados en la toma son potencia, no una medida de caudal. El tiempo entre esas fechas no demuestra cuánto duró la mejoría. Los detalles están en [circulación](circulacion/README.md#retorno-y-caudal-medido).
+El 19/10/2026 la Micra pasó de 120 a 306 L/h tras lavar el filtro y reinstalar la bomba: una recuperación inmediata de 186 L/h. El cambio a la Jebao el 31/10 inicia otra serie; los 9,74 W registrados en la toma son potencia, no una medida de caudal. El tiempo entre esas fechas no demuestra cuánto duró la mejoría. Los detalles están en [circulación](circulacion/retorno.md#retorno-y-caudal-medido).
 
 ## Ficha para comparar una intervención
 
@@ -87,6 +87,6 @@ Al cerrar la comparación, conserva el cálculo junto a los valores originales. 
 | [Aportes de Easybooster](../quimica/medicion/interpretar-una-serie.md#caso-evaluar-aportes) | Ordena la luz, la apertura, el aporte y la observación antes de atribuir un efecto. |
 | [Historial de la sonda y el Rowenta](../quimica/condiciones-del-agua/temperatura/control-termico.md#leer-el-historial-del-controlador) | Conserva la última actualización numérica y el último mensaje. |
 | [Detrito y apertura de los zoas](../biologia/coraliformes/zoanthus/README.md#medir-apertura-y-crecimiento) | Compara la misma base y la vecina. Revisa encuadre y fase de luz al contar. |
-| [Material que vuelve a acumularse](circulacion/README.md#interpretar-un-depósito-nuevo) | Contrasta la imagen nada más limpiar con la posterior y con una zona vecina. |
+| [Material que vuelve a acumularse](circulacion/movimiento-del-display.md#interpretar-un-depósito-nuevo) | Contrasta la imagen nada más limpiar con la posterior y con una zona vecina. |
 | [Repetir una medida de luz](iluminacion/mapa-de-luz.md#caso-de-repetición-por-puntos) | Usa el mismo punto y perfil y distingue la lectura original del valor redondeado. |
-| [Cambio de rendimiento del retorno](circulacion/README.md#interpretar-un-cambio-de-caudal) | Mantén equivalentes la bomba, salida, ajuste y altura para comparar caudales. |
+| [Cambio de rendimiento del retorno](circulacion/retorno.md#interpretar-un-cambio-de-caudal) | Mantén equivalentes la bomba, salida, ajuste y altura para comparar caudales. |

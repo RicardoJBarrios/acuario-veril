@@ -10,7 +10,7 @@ Arena abierta entre La Baja y La Cala, con continuidad hacia la boca frontal del
 
 En **Azul 55**, 72,8 interpolado → ≈90. En **Arrecife 75**, 100 y 110 medidos, media 105 → ≈130. Valores en µmol de fotones·m⁻²·s⁻¹. A la derecha de cada flecha figura la referencia corregida y redondeada (×1,25). [Mapa de luz y perfiles](../../iluminacion/mapa-de-luz.md).
 
-Corriente general circular. En el punto de un futuro coral plato interesa el desplazamiento de arena y la estabilidad del soporte. [Circulación del display](../../circulacion/README.md#movimiento-del-display).
+Corriente general circular. En el punto de un futuro coral plato interesa el desplazamiento de arena y la estabilidad del soporte. [Circulación del display](../../circulacion/movimiento-del-display.md#movimiento-del-display).
 
 ## Uso y ocupación
 

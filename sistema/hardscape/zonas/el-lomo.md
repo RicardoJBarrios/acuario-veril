@@ -10,7 +10,7 @@ La [roca 07](../rocas/README.md#roca-07) descansa sobre la [10](../rocas/README.
 
 En **Azul 55**, 67,2 interpolado → ≈85. En **Arrecife 75**, 90 medido → ≈115. Valores en µmol de fotones·m⁻²·s⁻¹. A la derecha de cada flecha figura la referencia corregida y redondeada (×1,25). [Mapa de luz y perfiles](../../iluminacion/mapa-de-luz.md).
 
-Media a alta, estimada, más intensa hacia la derecha. Las terrazas de la izquierda pueden amortiguar el flujo para los LPS carnosos. [Circulación del display](../../circulacion/README.md#movimiento-del-display).
+Media a alta, estimada, más intensa hacia la derecha. Las terrazas de la izquierda pueden amortiguar el flujo para los LPS carnosos. [Circulación del display](../../circulacion/movimiento-del-display.md#movimiento-del-display).
 
 ## Uso y ocupación
 

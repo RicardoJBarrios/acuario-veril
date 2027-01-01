@@ -12,7 +12,7 @@ Fecha de compra y número de serie pendientes de localizar.
 
 ## Ubicación, uso y configuración
 
-Alimenta [Jebao DC-650](../circulacion/jebao-dc-650-unidad.md), identificado como `ver-pmp-01`.
+Alimenta [Jebao DC-650](../circulacion/jebao-dc-650/jebao-dc-650-unidad.md), identificado como `ver-pmp-01`.
 
 ## Observaciones y comprobaciones
 

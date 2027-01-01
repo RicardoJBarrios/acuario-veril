@@ -1,5 +1,29 @@
 # «Astraea» · caracol pastador
 
+## Ficha técnica
+
+### Datos clave
+
+- **Distribución natural** · Para Lithopoma tectum, Atlántico occidental tropical. «Astraea» también se aplica a otros pastadores.
+- **Tamaño de referencia** · En el comercio, L. tectum se describe con una concha de unos 2,5 cm como referencia. Las tallas varían según el taxón.
+- **Alimentación** · Pastoreo de películas y algas finas en roca y cristal.
+- **Rasgo práctico** · Algunas formas presentan una concha estrellada. Pueden necesitar ayuda al caer invertidas.
+
+### Parámetros y mantenimiento en acuario
+
+| Parámetro | Orientación de mantenimiento |
+| --- | --- |
+| Temperatura | 22–26 °C |
+| Densidad relativa (SG) | 1,023–1,025 |
+| pH | 8,1–8,4 |
+| Química y seguimiento | Como referencia general de arrecife para la concha, Ca 380–450 mg/L y KH 7–8 dKH (referencias de Veril). |
+
+Pauta de mantenimiento orientativa. La pauta corresponde a la especie de referencia. El nombre comercial agrupa especies diferentes. [Aquarium Arcanum, guía de L. tectum](https://www.aquariumarcanum.com/species/astraea-snail/).
+
+**Manejo prioritario** · Colocar sobre roca con película. Vigilar caídas sobre arena, donde puede faltarle apoyo para volver a la posición normal.
+
+Para el acuario concreto, consultar las [referencias químicas de Veril](../../../quimica/referencias-quimicas.md).
+
 ## Referencia visual
 
 ![Astraea de Veril durante la recepción del 23/12/2026](fotos/caracol-grande.jpg)
@@ -8,7 +32,16 @@ Astraea de Veril durante la recepción del 23/12/2026. Foto: Veril.
 
 ## Identificación y variantes
 
-«Astraea» es una denominación comercial que puede cubrir distintos caracoles. La concha estrellada de Veril y la identificación del propietario respaldan *Astraea* en sentido de inventario, sin resolver la especie. En el comercio aparecen caracoles de conchas similares y nombres solapados. Para decidir cuándo ayudarlo a enderezarse, observa el comportamiento del ejemplar sobre arena y roca. [Practical Fishkeeping](https://www.practicalfishkeeping.co.uk/features/essential-cleaners-for-the-reef-tank/)
+«Astraea» es una denominación comercial que puede cubrir distintos caracoles. Las proyecciones estrelladas son un rasgo de algunas formas comerciales. Para identificar la especie también interesa la abertura y su procedencia. En el comercio aparecen caracoles de conchas similares y nombres solapados. Para decidir cuándo ayudarlo a enderezarse, observa el comportamiento del ejemplar sobre arena y roca. [Practical Fishkeeping](https://www.practicalfishkeeping.co.uk/features/essential-cleaners-for-the-reef-tank/)
+
+### Variedades y nombres de venta
+
+| Nombre | Rasgos y utilidad | Consideración para Veril |
+| --- | --- | --- |
+| *Lithopoma tectum*, también vendido como *Astraea tecta* o «star astrea» | Pastador de película en roca y cristal; algunas conchas tienen contorno estrellado. | El Astraea de Veril es de especie no determinada: la forma de la concha no basta para asignarle este nombre. |
+| *Lithopoma americanum*, vendido como «Astraea turbo» | Otro caracol comercializado bajo el nombre Astraea; pastador de algas de superficies. | No confundir la etiqueta «turbo» con una identificación del género *Turbo*. Comprobar talla y especie. |
+
+El Astraea mediano ya presente cubre la plaza prevista, teniendo en cuenta la roca y los corales. Ante una caída, su capacidad de enderezarse depende del individuo y la superficie. [GBIF/WoRMS, *L. tectum*](https://www.gbif.org/taxon/3VL2V) · [Pacific East Aquaculture](https://pacificeastaquaculture.com/products/astrea-snail) · [MosaicMacros](https://mosaicmacros.com/products/astraea-turbo-snail-astraea-sp).
 
 ## Anatomía y rasgos distintivos
 

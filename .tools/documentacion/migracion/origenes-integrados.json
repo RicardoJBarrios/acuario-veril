@@ -385,41 +385,41 @@
     "ancla": "separaciones-y-alturas"
   },
   "conocimiento/01_dimensiones/02_espacial.md": {
-    "documento": "sistema/hardscape/README.md",
-    "ancla": "apoyos-arena-y-mantenimiento"
+    "documento": "sistema/hardscape/dimension-espacial.md"
   },
   "aprender/rocas.md": {
     "documento": "sistema/hardscape/README.md",
     "ancla": "cómo-estimar-el-espacio-de-una-roca"
   },
   "sistema/01_dimensiones/03_hidraulica.md": {
-    "documento": "sistema/circulacion/README.md",
+    "documento": "sistema/circulacion/movimiento-del-display.md",
     "ancla": "movimiento-del-display"
   },
   "aprender/retorno.md": {
-    "documento": "sistema/circulacion/README.md",
+    "documento": "sistema/circulacion/retorno.md",
     "ancla": "retorno-y-caudal-medido"
   },
   "sistema/01_dimensiones/01_infraestructura.md": {
-    "documento": "sistema/zonas-del-sump.md",
-    "ancla": "construcción-y-acceso"
+    "documento": "sistema/urna-vistas/display.md",
+    "ancla": "entorno"
   },
   "conocimiento/04_hardware/urna/README.md": {
-    "documento": "sistema/zonas-del-sump.md"
+    "documento": "sistema/urna-vistas/README.md"
   },
   "conocimiento/04_hardware/urna/tecnica.md": {
-    "documento": "sistema/zonas-del-sump.md",
+    "documento": "sistema/urna-vistas/sump.md",
     "ancla": "s01--entrada"
   },
   "conocimiento/04_hardware/urna/fabricacion.md": {
-    "documento": "sistema/zonas-del-sump.md",
-    "ancla": "construcción-y-acceso"
+    "documento": "sistema/urna-vistas/fabricacion.md",
+    "ancla": "construcción"
   },
   "conocimiento/04_hardware/urna/espuma.md": {
-    "documento": "sistema/bibodu-espuma-eva.md"
+    "documento": "sistema/urna-vistas/bibodu-espuma-eva.md"
   },
   "conocimiento/04_hardware/urna/display.md": {
-    "documento": "sistema/zonas-del-sump.md"
+    "documento": "sistema/urna-vistas/display.md",
+    "ancla": "display-y-accesos"
   },
   "sistema/01_dimensiones/07_procesamiento.md": {
     "documento": "sistema/procesamiento/README.md"
@@ -433,21 +433,21 @@
     "ancla": "biofiltro-y-medios"
   },
   "aprender/niveles.md": {
-    "documento": "sistema/circulacion/README.md",
+    "documento": "sistema/circulacion/nivel-y-reposicion.md",
     "ancla": "nivel-reposición-y-reinicio"
   },
   "aprender/circulacion.md": {
-    "documento": "sistema/circulacion/README.md",
+    "documento": "sistema/circulacion/movimiento-del-display.md",
     "ancla": "adónde-llega-un-aporte"
   },
   "aprender/urna.md": {
-    "documento": "sistema/zonas-del-sump.md"
+    "documento": "sistema/urna-vistas/README.md"
   },
   "sistema/04_control-termico.md": {
     "documento": "quimica/condiciones-del-agua/temperatura/control-termico.md"
   },
   "conocimiento/04_hardware/jebao-dc-650/manual-transcripcion.md": {
-    "documento": "sistema/circulacion/jebao-dc-650.md",
+    "documento": "sistema/circulacion/jebao-dc-650/jebao-dc-650.md",
     "ancla": "manual"
   },
   "planes-y-procedimientos/operacion-recurrente/05_mantenimiento-preventivo.md": {
@@ -455,13 +455,13 @@
     "ancla": "vuelta-diaria-y-revisión-semanal"
   },
   "conocimiento/01_dimensiones/03_hidraulica.md": {
-    "documento": "sistema/circulacion/README.md"
+    "documento": "sistema/circulacion/dimension-hidraulica.md"
   },
   "conocimiento/01_dimensiones/07_procesamiento.md": {
-    "documento": "sistema/procesamiento/README.md"
+    "documento": "sistema/procesamiento/dimension-de-procesamiento.md"
   },
   "planes-y-procedimientos/01_sustitucion-bomba-retorno-jebao-dc-650.md": {
-    "documento": "sistema/circulacion/README.md",
+    "documento": "sistema/circulacion/retorno.md",
     "ancla": "sustitución-por-la-jebao-dc-650"
   },
   "planes-y-procedimientos/proliferacion/zonas/z01-la-baja.md": {
@@ -524,7 +524,7 @@
     "documento": "sistema/iluminacion/ai-prime-16hd-reef-unidad.md"
   },
   "planes-y-procedimientos/disenos-3d/rejilla-dc650/README.md": {
-    "documento": "sistema/circulacion/rejilla-dc650/README.md"
+    "documento": "sistema/circulacion/jebao-dc-650/rejilla-dc650/README.md"
   },
   "planes-y-procedimientos/disenos-3d/soporte-biobolas-cradle/README.md": {
     "documento": "sistema/procesamiento/soporte-biobolas-cradle/README.md"
@@ -538,7 +538,7 @@
     "ancla": "leer-el-historial-del-controlador"
   },
   "aprender/comparar-zonas.md": {
-    "documento": "sistema/circulacion/README.md",
+    "documento": "sistema/circulacion/movimiento-del-display.md",
     "ancla": "interpretar-un-depósito-nuevo"
   },
   "aprender/control-termico.md": {
@@ -554,11 +554,11 @@
     "ancla": "caso-de-dosis-diaria-en-la-baja"
   },
   "aprender/hipotesis.md": {
-    "documento": "sistema/circulacion/README.md",
+    "documento": "sistema/circulacion/movimiento-del-display.md",
     "ancla": "interpretar-un-depósito-nuevo"
   },
   "aprender/historial-retorno.md": {
-    "documento": "sistema/circulacion/README.md",
+    "documento": "sistema/circulacion/retorno.md",
     "ancla": "interpretar-un-cambio-de-caudal"
   },
   "aprender/incidencias-del-retorno.md": {
@@ -594,7 +594,7 @@
     "ancla": "relaciones-observadas"
   },
   "aprender/rendimiento-del-retorno.md": {
-    "documento": "sistema/circulacion/README.md",
+    "documento": "sistema/circulacion/retorno.md",
     "ancla": "interpretar-un-cambio-de-caudal"
   },
   "aprender/repaso.md": {
@@ -610,7 +610,7 @@
     "ancla": "comparar-intervenciones-e-intervalos"
   },
   "aprender/revision-de-resultados.md": {
-    "documento": "sistema/circulacion/README.md",
+    "documento": "sistema/circulacion/movimiento-del-display.md",
     "ancla": "interpretar-un-depósito-nuevo"
   },
   "aprender/alimentacion.md": {
@@ -648,12 +648,11 @@
     "ancla": "casos-por-tema"
   },
   "conocimiento/01_dimensiones/01_infraestructura.md": {
-    "documento": "sistema/zonas-del-sump.md",
-    "ancla": "construcción-y-acceso"
+    "documento": "sistema/urna-vistas/dimension-fisica.md"
   },
   "conocimiento/01_dimensiones/README.md": {
     "documento": "sistema/README.md",
-    "ancla": "cómo-se-relacionan-las-áreas"
+    "ancla": "las-siete-dimensiones"
   },
   "conocimiento/04_hardware/cepillo-dientes-cerdas-suaves/cepillo-dientes-cerdas-suaves.md": {
     "documento": "sistema/limpieza-manual/cepillo-dientes-cerdas-suaves/cepillo-dientes-cerdas-suaves.md"
@@ -688,25 +687,25 @@
     "ancla": "alimentación-de-la-mantis-tourbon-60"
   },
   "conocimiento/04_hardware/jebao-dc-650/jebao-dc-650.md": {
-    "documento": "sistema/circulacion/jebao-dc-650.md"
+    "documento": "sistema/circulacion/jebao-dc-650/jebao-dc-650.md"
   },
   "conocimiento/04_hardware/dd-h2ocean-compact-ato-gen-2/dd-h2ocean-compact-ato-gen-2.md": {
-    "documento": "sistema/circulacion/dd-h2ocean-compact-ato-gen-2.md"
+    "documento": "sistema/circulacion/dd-h2ocean-compact-ato-gen-2/dd-h2ocean-compact-ato-gen-2.md"
   },
   "conocimiento/04_hardware/dd-h2ocean-compact-ato/dd-h2ocean-compact-ato.md": {
-    "documento": "sistema/circulacion/README.md",
-    "ancla": "antecedentes-de-equipos-de-circulación"
+    "documento": "sistema/circulacion/nivel-y-reposicion.md",
+    "ancla": "documentación-del-ato-de-primera-generación"
   },
   "conocimiento/04_hardware/sicce-micra-plus-600/sicce-micra-plus-600.md": {
-    "documento": "sistema/circulacion/README.md",
-    "ancla": "antecedentes-de-equipos-de-circulación"
+    "documento": "sistema/circulacion/retorno.md",
+    "ancla": "identificación-de-la-bomba-anterior"
   },
   "conocimiento/04_hardware/dd-h2ocean-compact-ato/home-assistant-zigbee2mqtt.md": {
-    "documento": "sistema/circulacion/README.md",
+    "documento": "sistema/circulacion/supervision-de-equipos.md",
     "ancla": "alimentación-y-supervisión"
   },
   "conocimiento/04_hardware/sicce-micra-plus-600/home-assistant-zigbee2mqtt.md": {
-    "documento": "sistema/circulacion/README.md",
+    "documento": "sistema/circulacion/supervision-de-equipos.md",
     "ancla": "alimentación-y-supervisión"
   },
   "conocimiento/04_hardware/sicce-shark-skimmer-300/home-assistant-zigbee2mqtt.md": {
